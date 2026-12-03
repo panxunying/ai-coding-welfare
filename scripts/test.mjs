@@ -1402,6 +1402,10 @@ test('在架站点按目录排序，OmniAI 排第五，Claude Agent 排末位，
   for (const id of ['conduit', 'omnirush', 'mirasim', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/go-kx9cd5');
+  const OMNIAI = CATALOG.find((s) => s.id === 'omniai');
+  assert.equal(OMNIAI.signupUrl, 'https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723');
+  assert.equal(OMNIAI.homeUrl, 'https://sub.omniai.cc');
+  assert.equal(OMNIAI.statusApi, 'https://sub.omniai.cc/api/v1/settings/public');
 });
 const DOCODE = CATALOG.find((s) => s.id === 'docode');
 // ai.docode.life / ai.docode.pro 和 docode.cc 是同一台服务器，证书却只签了 docode.cc：
