@@ -269,8 +269,8 @@
     {
       "id": "omniai",
       "name": "OmniAI",
-      "subtitle": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 进 Telegram 群领取邀请码",
-      "remarks": "需进 Telegram 群 https://t.me/omniai_zh 领取邀请码",
+      "subtitle": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取邀请码",
+      "remarks": "通过本页 Telegram 机器人邀请链接领取邀请码后前往 https://sub.omniai.cc 注册",
       "recommended": false,
       "panel": "sub2api",
       "credits": {
@@ -281,7 +281,7 @@
         "unit": "tokens",
         "note": "免费使用 GPT-6 系列 API，不限调用额度与次数。"
       },
-      "signupUrl": "https://sub.omniai.cc",
+      "signupUrl": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
       "homeUrl": "https://sub.omniai.cc",
       "docsUrl": null,
       "statusApi": "https://sub.omniai.cc/api/v1/settings/public",
@@ -297,8 +297,8 @@
       "highlights": [
         "OmniAI 公益站 GPT-6 API 不限额度使用，量大管饱！",
         "不必因为 TOKEN 成本而减少尝试，让更多精力回归创意和代码",
-        "进入 Telegram 群领取邀请码：https://t.me/omniai_zh",
-        "新进群没有邀请码的，可在小红书、推特等平台推广，截图后回群领取邀请码"
+        "通过本页邀请链接启动 Telegram 机器人领取邀请码：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
+        "拿到邀请码后前往控制台 https://sub.omniai.cc 完成注册；官方群：https://t.me/omniai_zh"
       ],
       "endpoints": {
         "anthropic": null,
@@ -308,8 +308,8 @@
         "client": "控制台内查看",
         "note": "登录 OmniAI 控制台查看 API 接入地址、可用模型和 API Key 创建说明。",
         "steps": [
-          "打开 OmniAI 页面，按站方要求完成注册或获取邀请码",
-          "登录控制台查看 GPT-6 系列模型及可用服务",
+          "打开本页完整邀请链接，在 Telegram 中启动 @OmniAI_cc_Assistant_Bot（保留 start=ref_8111640723），按提示领取邀请码",
+          "前往控制台 https://sub.omniai.cc 使用邀请码完成注册并登录，查看 GPT-6 系列模型及可用服务",
           "按控制台说明获取 API Key、接入地址和模型 ID，再配置客户端"
         ],
         "dashboardUrl": "https://sub.omniai.cc"
@@ -323,7 +323,7 @@
         ],
         [
           "如何获取 OmniAI 邀请码？",
-          "进入 Telegram 群 https://t.me/omniai_zh 领取；没有邀请码的可在小红书、推特等平台推广后截图回群申请。"
+          "打开 https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723 启动 Telegram 机器人（保留 start=ref_8111640723），按提示获取邀请码后前往 https://sub.omniai.cc 注册；也可加入官方群 https://t.me/omniai_zh 交流。"
         ],
         [
           "OmniAI 支持哪些模型和 API 地址？",
@@ -332,16 +332,17 @@
       ],
       "register": {
         "methods": [
-          "账号密码（启用邀请码）"
+          "Telegram 机器人领邀请码 + 账号密码注册"
         ],
         "requirements": [
-          "进入 Telegram 群 https://t.me/omniai_zh 领取邀请码",
-          "新进群没有邀请码的，可在小红书、推特等平台推广，截图后回群领取邀请码"
+          "通过本页完整邀请链接进入 @OmniAI_cc_Assistant_Bot（保留 start=ref_8111640723），按机器人提示领取邀请码",
+          "前往控制台 https://sub.omniai.cc 填写邀请码完成账号注册"
         ]
       },
       "earnMore": [],
       "caveats": [],
       "community": [
+        "Telegram 机器人：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
         "Telegram 群：https://t.me/omniai_zh"
       ]
     },

@@ -105,10 +105,10 @@
       "notes": "利用可能なモデル、料金、API キー、接続先、クライアントの設定方法はコンソールで確認してください。"
     },
     "omniai": {
-      "summary": "GPT-6 系 API を無料・無制限で利用できます。Telegram グループで招待コードを受け取れます。",
-      "registration": "招待コードを受け取るには Telegram グループに参加してください。新規参加でコードがない場合は、Xiaohongshu や X などでサービスを紹介し、スクリーンショットをグループに送ってコードを受け取ります。",
-      "notes": "OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コストを気にせず、創造性とコードに集中できます。利用可能なモデルと API 設定はコンソールで確認してください。",
-      "remarks": "Telegram グループ https://t.me/omniai_zh で招待コードを受け取る必要があります"
+      "summary": "GPT-6 系 API を無料・無制限で利用できます。Telegram の紹介ボットから招待コードを受け取れます。",
+      "registration": "Telegram で紹介リンク全体を開き、start=ref_8111640723 を残したまま @OmniAI_cc_Assistant_Bot を開始して招待コードを受け取り、https://sub.omniai.cc でアカウント登録してください。",
+      "notes": "OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コストを気にせず、創造性とコードに集中できます。利用可能なモデルと API 設定は https://sub.omniai.cc のコンソールで確認でき、最新情報は https://t.me/omniai_zh でも案内されています。",
+      "remarks": "@OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723）で招待コードを受け取り、https://sub.omniai.cc で登録"
     },
     "happycode": {
       "summary": "Happy Code に登録すると $100 分のクレジットを受け取れます。QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください。",

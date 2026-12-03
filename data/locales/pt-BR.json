@@ -105,10 +105,10 @@
       "notes": "Consulte o console para ver os modelos disponíveis, preços, chaves de API, endpoints e instruções de configuração do cliente."
     },
     "omniai": {
-      "summary": "Acesso gratuito e ilimitado à API da série GPT-6. Entre no grupo do Telegram para receber um código de convite.",
-      "registration": "Entre no grupo do Telegram para receber um código de convite. Se você acabou de entrar e ainda não tem um código, divulgue o serviço em plataformas como Xiaohongshu ou X e envie uma captura de tela no grupo para receber o código.",
-      "notes": "A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Consulte o console para ver os modelos disponíveis e a configuração da API.",
-      "remarks": "Entre no grupo do Telegram https://t.me/omniai_zh para receber o código de convite"
+      "summary": "Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite pelo bot de indicação no Telegram.",
+      "registration": "Abra o link completo de indicação no Telegram, mantenha start=ref_8111640723 e inicie @OmniAI_cc_Assistant_Bot para receber um código de convite; depois, conclua o cadastro em https://sub.omniai.cc.",
+      "notes": "A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Consulte o console em https://sub.omniai.cc para ver os modelos disponíveis e a configuração da API, ou acompanhe novidades em https://t.me/omniai_zh.",
+      "remarks": "Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc"
     },
     "happycode": {
       "summary": "Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários.",
