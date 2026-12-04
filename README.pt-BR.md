@@ -22,7 +22,7 @@ Gateways comunitários, créditos de API gratuitos e planos econômicos para Cla
 
 Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links de indicação são gerados a partir dos mesmos dados da edição chinesa. Comparações detalhadas, histórico, documentação dos provedores e algumas interfaces continuam em chinês.
 
-**Dados atualizados em:** 2026-12-04 07:57 UTC
+**Dados atualizados em:** 2026-12-04 14:23 UTC
 
 ## Visão geral
 
@@ -31,6 +31,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **DoCode** | Acessível | **300 unidades internas (não USD)** | Sorteio grátis + cupons de desconto para recarga | [Abrir serviço / cadastrar](https://docode.cc/register?aff=zMRe) | Entre no grupo do QQ para desbloquear muito mais benefícios |
 | **星驰管家** | Acessível | **$1000** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro |
 | **AgentRouter** | Acessível | **$175** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://agentrouter.org/register?aff=szt3) | O cadastro exige uma conta GitHub com pelo menos 1 ano |
+| **Mirasim** | Acessível | **$15** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://mirasim.ai/r/a-yajgc4p8) | Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2 |
 | **AnyRouter** | Acessível | **$150** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://anyrouter.top/register?aff=Z24N) | O cadastro exige uma conta LinuxDO de nível 2 |
 | **OmniAI** | Acessível | **Não divulgado publicamente** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) | Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc |
 | **Happy Code** | Acessível | **$100** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários |
@@ -40,7 +41,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **万家灯火** | Acessível | **50 unidades internas (não USD) + ¥2 crédito geral de teste** | Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário | [Abrir serviço / cadastrar](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral |
 | **Claude Agent** | Acessível | **Não divulgado publicamente** | Sem check-in | [Abrir serviço / cadastrar](https://claudeagent.com.cn/sign-up?aff=MW5x) | Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso. |
 
-**Créditos indicativos em USD no primeiro dia: $1455 em 6 serviços que aceitam novos usuários.**
+**Créditos indicativos em USD no primeiro dia: $1470 em 7 serviços que aceitam novos usuários.**
 
 Crédito no primeiro dia = cadastro + indicação + primeiro check-in (ou uma cota diária). São saldos separados em cada serviço, não dinheiro. Pontos, unidades internas, planos pagos, serviços arquivados e cadastros fechados ficam fora do total em USD. Condições e créditos recebidos podem variar.
 
@@ -64,7 +65,7 @@ Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólare
 - **Bônus de indicação**: 250 unidades internas (não USD)
 - **Créditos diários**: Sorteio grátis + cupons de desconto para recarga
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: Entre no grupo do QQ para desbloquear muito mais benefícios
 
 
@@ -104,7 +105,7 @@ Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0
 - **Cadastre-se por este link de indicação**: $1000
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro
 
 
@@ -174,6 +175,44 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 | gpt-6-astra | $4 | $20 | — | openai |
 
 [Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/agentrouter/)
+## Mirasim
+
+Ambiente multiagente para programação. As faixas de indicação somam até 300 créditos (1 crédito = US$ 1); com os 10× tokens por tempo limitado do GPT-6.2, isso equivale a cerca de US$ 3.000 em uso de GPT. Novos usuários que se cadastram por este link podem receber até 15 créditos.
+
+[Abrir serviço / cadastrar](https://mirasim.ai/r/a-yajgc4p8) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/mirasim/)
+
+
+- **Créditos no primeiro dia / plano**: $15
+- **Concluir o Get started**: $5
+- **Bônus de indicação**: $10
+- **Créditos diários**: Não divulgado publicamente
+- **Status**: Acessível
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
+- **Observações**: Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2
+
+
+### Requisitos de cadastro
+
+Cadastre-se pelo link de indicação completo com Apple, GitHub, Google, X, passkey ou código por e-mail. Quem se cadastrou sem o link pode informar uma vez, no app, um link ou código de convite em até 7 dias. Em até 30 dias, concluir o Get started rende 5 créditos (válidos por 7 dias), e 2 turnos de conversa com a própria conta de agente ou chave de API rendem mais 10 créditos (válidos por 30 dias; exige quem convidou). Só a primeira conta de cada dispositivo recebe a recompensa do Get started, e cadastros por código de e-mail com domínios incomuns não recebem o presente de boas-vindas.
+
+### Recompensas, limites e cuidados importantes
+
+O teto de 300 créditos é a recompensa escalonada de quem convida (1/3/5/10/20/50 indicações bem-sucedidas somam 5/15/25/50/110/300 créditos), não um bônus de cadastro. O próprio link de convite é liberado após 3 turnos de conversa em até 3 dias. As recompensas expiram 90 dias após o crédito e não podem ser sacadas; crescimento incomum passa por revisão manual, e recompensas de convidados suspensos são estornadas. A estimativa de US$ 3.000 usa a comparação por tempo limitado de 10× tokens do GPT-6.2 com Cursor e OpenCode na página de preços; modelos Claude rendem cerca de 1,4–2×. As regras de indicação v9 valem desde 2026-11-20 e podem mudar. Os créditos são usados no cliente Mirasim, inclusive com agentes Claude Code e Codex; não há Base URL de relay genérica publicada. As regras de robots permitem verificar a página de preços, não o caminho de indicação; o status online não comprova cadastro, créditos nem inferência.
+
+### Configuração do cliente
+
+Crie uma chave de API no painel e use apenas um modelo disponível para sua conta. URLs base Anthropic não incluem /v1; as compatíveis com OpenAI geralmente incluem. Um endpoint de protocolo não garante suporte a todos os modelos ou clientes.
+
+- [Painel](https://mirasim.ai/account)
+- [Documentação do provedor (pode estar em chinês)](https://mirasim.ai/docs/zh/quickstart)
+
+### Dados públicos dos modelos
+
+Somente modelos retornados pelos dados públicos são listados; a ausência de dados não significa ausência de modelos. Confirme preços atuais, grupos da conta e disponibilidade no painel. Preços por requisição não são preços por token.
+
+Não divulgado publicamente
+
+[Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/)
 ## AnyRouter
 
 Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas Anthropic/OpenAI.
@@ -186,7 +225,7 @@ Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas A
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: O cadastro exige uma conta LinuxDO de nível 2
 
 
@@ -222,7 +261,7 @@ Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc
 
 
@@ -258,7 +297,7 @@ Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 3677
 - **Cadastro**: $100
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários
 
 
@@ -294,7 +333,7 @@ O Prime Relay oferece $20 em créditos no primeiro dia de cadastro e permite che
 - **Cadastro**: $20
 - **Créditos diários**: Check-in diário disponível
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: É necessário entrar no grupo do QQ 239561070
 
 
@@ -330,7 +369,7 @@ Cadastre-se no Codex Relay para receber US$ 10 em créditos de API.
 - **Cadastro**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 
 
 ### Requisitos de cadastro
@@ -365,7 +404,7 @@ Gateway compatível com OpenAI e loja de apps com pontos internos, indicações 
 - **Bônus de indicação**: 600 pontos
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 
 
 ### Requisitos de cadastro
@@ -401,7 +440,7 @@ Entre no grupo QQ 1064350952 e vincule suas contas QQ e do site para receber 50 
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + ¥2 crédito geral de teste
 - **Créditos diários**: Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral
 
 
@@ -437,7 +476,7 @@ O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Sem check-in
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-04 07:57 UTC
+- **Dados atualizados em**: 2026-12-04 14:23 UTC
 - **Observações**: Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso.
 
 
@@ -476,7 +515,6 @@ Não são mais recomendados para cadastro, incluídos nos totais ou verificados 
 - [cheapcodex](https://panxunying.github.io/ai-coding-welfare/sites/cheapcodex/) · 2026-10-28
 - [conduit](https://panxunying.github.io/ai-coding-welfare/sites/conduit/) · 2026-10-19
 - [omnirush](https://panxunying.github.io/ai-coding-welfare/sites/omnirush/) · 2026-10-14
-- [mirasim](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/) · 2026-10-12
 - [artbloom](https://panxunying.github.io/ai-coding-welfare/sites/artbloom/) · 2026-10-10
 - [gorouter](https://panxunying.github.io/ai-coding-welfare/sites/gorouter/) · 2026-09-21
 - [tabitoken](https://panxunying.github.io/ai-coding-welfare/sites/tabitoken/) · 2026-09-21

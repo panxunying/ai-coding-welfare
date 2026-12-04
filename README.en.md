@@ -22,7 +22,7 @@ Community gateways, free API credits and low-cost plans for Claude Code, Codex a
 
 A translated guide to the listed services. Amounts, model IDs, prices and referral URLs are generated from the same data as the Chinese edition. Detailed comparison, history, upstream documentation and some service interfaces remain in Chinese.
 
-**Snapshot updated:** 2026-12-04 07:57 UTC
+**Snapshot updated:** 2026-12-04 14:23 UTC
 
 ## Site overview
 
@@ -31,6 +31,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **DoCode** | Reachable | **300 site units (not USD)** | Free prize draw + top-up discount coupons | [Open service / register](https://docode.cc/register?aff=zMRe) | Join the QQ group to unlock many more perks |
 | **星驰管家** | Reachable | **$1000** | Not publicly specified | [Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
 | **AgentRouter** | Reachable | **$175** | $25/day · Daily check-in | [Open service / register](https://agentrouter.org/register?aff=szt3) | Registration requires a GitHub account at least 1 year old |
+| **Mirasim** | Reachable | **$15** | Not publicly specified | [Open service / register](https://mirasim.ai/r/a-yajgc4p8) | Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate |
 | **AnyRouter** | Reachable | **$150** | $25/day · Daily check-in | [Open service / register](https://anyrouter.top/register?aff=Z24N) | Registration requires a level 2 LinuxDO account |
 | **OmniAI** | Reachable | **Not publicly specified** | Not publicly specified | [Open service / register](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) | Claim an invitation code via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723), then register at https://sub.omniai.cc |
 | **Happy Code** | Reachable | **$100** | Not publicly specified | [Open service / register](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Join QQ group 367746547 and ask the group owner for the newcomer trial pack |
@@ -40,7 +41,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **万家灯火** | Reachable | **50 site units (not USD) + ¥2 general trial credit** | After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in | [Open service / register](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance |
 | **Claude Agent** | Reachable | **Not publicly specified** | No check-in | [Open service / register](https://claudeagent.com.cn/sign-up?aff=MW5x) | A user reports good response quality on the pay-as-you-go Claude relay. |
 
-**Indicative first-day USD credits: $1455 across 6 services accepting new users.**
+**Indicative first-day USD credits: $1470 across 7 services accepting new users.**
 
 First-day credit = signup + referral + first check-in (or one daily pool). Credits are separate service balances, not cash. Points, site units, paid plans, archived services and closed registrations are excluded from the USD total. Conditions and actual awards may vary.
 
@@ -64,7 +65,7 @@ New API gateway with Claude and GPT services; bonuses use internal site units, n
 - **Referral bonus**: 250 site units (not USD)
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -104,7 +105,7 @@ Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a acce
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -174,6 +175,44 @@ Only models returned by the public snapshot are listed; missing data does not me
 | gpt-6-astra | $4 | $20 | — | openai |
 
 [Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/agentrouter/)
+## Mirasim
+
+Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = US$1); at the limited-time GPT-6.2 rate of 10× tokens, that is roughly US$3,000 of GPT usage. New users who join through this link can receive up to 15 credits.
+
+[Open service / register](https://mirasim.ai/r/a-yajgc4p8) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/mirasim/)
+
+
+- **First-day credits / plan**: $15
+- **Finish Get started**: $5
+- **Referral bonus**: $10
+- **Daily credits**: Not publicly specified
+- **Status**: Reachable
+- **Snapshot updated**: 2026-12-04 14:23 UTC
+- **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
+
+
+### Registration requirements
+
+Sign up through the full referral link with Apple, GitHub, Google, X, a passkey or an email code. If you joined without it, you can add an inviter's link or code once in the app within 7 days. Within 30 days, finishing Get started gives 5 credits (valid 7 days), and completing 2 chat turns with your own agent account or API key gives another 10 credits (valid 30 days; requires an inviter). Only the first account on a device gets the Get started reward, and email-code signups from uncommon domains get no welcome gift.
+
+### Rewards, limits and important caveats
+
+The 300-credit cap is the inviter's tiered reward (1/3/5/10/20/50 successful invites reach 5/15/25/50/110/300 credits in total), not a signup bonus. Your own invite link unlocks after 3 chat turns within 3 days. Rewards expire 90 days after they are credited and cannot be cashed out; unusual growth triggers manual review, and rewards for suspended invitees are reclaimed. The US$3,000 estimate uses the pricing page's limited-time 10× GPT-6.2 token comparison with Cursor and OpenCode; Claude models get about 1.4–2×. Referral rules v9 took effect on 2026-11-20 and may change. Credits are used inside the Mirasim client, including Claude Code and Codex agents; no general relay base URL is published. Robots rules permit probing the pricing page, not the referral path; online status does not verify signup, credits or inference.
+
+### Client setup
+
+Create an API key in the service dashboard and use only a model listed for your account. Anthropic base URLs do not include /v1; OpenAI-compatible URLs usually do. A protocol endpoint does not guarantee access to every model or client.
+
+- [Dashboard](https://mirasim.ai/account)
+- [Provider documentation (may be Chinese)](https://mirasim.ai/docs/zh/quickstart)
+
+### Public model snapshot
+
+Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.
+
+Not publicly specified
+
+[Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/)
 ## AnyRouter
 
 New API gateway with signup/referral credits, daily check-ins and Anthropic/OpenAI-compatible routes.
@@ -186,7 +225,7 @@ New API gateway with signup/referral credits, daily check-ins and Anthropic/Open
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -222,7 +261,7 @@ Free, unlimited GPT-6-series API access. Claim an invitation code via the Telegr
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: Claim an invitation code via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723), then register at https://sub.omniai.cc
 
 
@@ -258,7 +297,7 @@ Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and
 - **Signup**: $100
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -294,7 +333,7 @@ Prime Relay offers $20 in credits on the first day of registration and supports 
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -330,7 +369,7 @@ Register with Codex Relay to receive $10 in API credits.
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 
 
 ### Registration requirements
@@ -365,7 +404,7 @@ OpenAI-compatible gateway and app store using internal points, with referral and
 - **Referral bonus**: 600 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 
 
 ### Registration requirements
@@ -401,7 +440,7 @@ Join QQ group 1064350952 and link your QQ and site accounts to receive 50 intern
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + ¥2 general trial credit
 - **Daily credits**: After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -437,7 +476,7 @@ The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax.
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: No check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-04 07:57 UTC
+- **Snapshot updated**: 2026-12-04 14:23 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 
@@ -476,7 +515,6 @@ No longer recommended for registration, counted in totals or probed. Original re
 - [cheapcodex](https://panxunying.github.io/ai-coding-welfare/sites/cheapcodex/) · 2026-10-28
 - [conduit](https://panxunying.github.io/ai-coding-welfare/sites/conduit/) · 2026-10-19
 - [omnirush](https://panxunying.github.io/ai-coding-welfare/sites/omnirush/) · 2026-10-14
-- [mirasim](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/) · 2026-10-12
 - [artbloom](https://panxunying.github.io/ai-coding-welfare/sites/artbloom/) · 2026-10-10
 - [gorouter](https://panxunying.github.io/ai-coding-welfare/sites/gorouter/) · 2026-09-21
 - [tabitoken](https://panxunying.github.io/ai-coding-welfare/sites/tabitoken/) · 2026-09-21
