@@ -1251,6 +1251,12 @@ test('有需要手填邀请码的站才出「邀请码」列，并保留手填�
   const mixed = renderReadme({ meta: META, sites: [coded, bare], live, groups: [], history: HIST });
   const bareRow = mixed.split('\n').find((l) => l.startsWith('| **Bare**'));
   assert.ok(bareRow.endsWith(' — |') && !bareRow.includes('注册链接中已自带'));
+
+  // 邀请码写在路径里（Mirasim 的 /r/<码>）也是链接自带，不能因为没有查询串就写成「—」
+  const pathRef = { ...SITE, id: 'pathref', name: 'PathRef', signupUrl: 'https://pathref.test/r/a-abc123' };
+  const pathMd = renderReadme({ meta: META, sites: [coded, bare, pathRef], live, groups: [], history: HIST });
+  assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **PathRef**')).endsWith(' 注册链接中已自带 |'));
+  assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **Bare**')).endsWith(' — |'));
 });
 test('投稿公告在首屏：README 的 [!TIP] 排在总表前，首页排在大标题上方，两边都给提交和逛 Issue 两个入口', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
@@ -1395,13 +1401,35 @@ for (const locale of TRANSLATED_LANGUAGES) {
     }
   });
 }
-// 订阅渲染使用未归档样例；真实推荐列表仍从 CATALOG 读取归档状态。
-const MIRASIM = { ...CATALOG.find((s) => s.id === 'mirasim'), archived: undefined };
-test('在架站点按目录排序，OmniAI 排第五，Claude Agent 排末位，归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'xingchi', 'agentrouter', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
-  for (const id of ['conduit', 'omnirush', 'mirasim', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
+const MIRASIM = CATALOG.find((s) => s.id === 'mirasim');
+// Mirasim 的 Go $1/月套餐已从官网下线（2026-12-03 核对），真实目录不再登记订阅。
+// 订阅区块和「只有免费范围、没有美元赠额」的渲染，改用 2026-09-23 核对时的 Go 快照作样例。
+const GO_SAMPLE = {
+  ...MIRASIM,
+  signupUrl: 'https://mirasim.ai/r/go-kx9cd5',
+  remarks: undefined,
+  credits: { signup: null, invite: null, dailyCheckin: null, approx: false, note: '自带 Key 免费；赠额未公示' },
+  subscription: {
+    name: 'Go',
+    monthlyUsd: 1,
+    windowHours: 5,
+    estimates: [
+      { model: 'Kimi K3', requests: 130 },
+      { model: 'GLM 5.3 Flash', requests: 1900 },
+      { model: 'DS 4.1 Flash', requests: 7800 },
+    ],
+    sourceUrl: 'https://mirasim.ai/pricing',
+    verifiedAt: '2026-09-23',
+  },
+  faq: [
+    ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
+  ],
+};
+test('在架站点按目录排序，Mirasim 排第四、OmniAI 第六，Claude Agent 排末位，归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'xingchi', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+  for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
-  assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/go-kx9cd5');
+  assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
   const OMNIAI = CATALOG.find((s) => s.id === 'omniai');
   assert.equal(OMNIAI.signupUrl, 'https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723');
   assert.equal(OMNIAI.homeUrl, 'https://sub.omniai.cc');
@@ -1448,36 +1476,71 @@ test('不抓 robots 禁止的邀请路径，展示链接仍保持原样', () => 
   assert.equal(MIRASIM.statusApi, 'https://mirasim.ai/pricing');
   assert.equal(MIRASIM.panel, 'relay');
 });
-test('自带 Key 免费不是赠送 API 额度，不增加美元合计或站点数', () => {
+test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $10，300 额度只写成邀请人阶梯奖励', () => {
+  assert.equal(isArchived(MIRASIM), false);
+  assert.equal(MIRASIM.subscription, undefined, 'Go 套餐已下线，不再登记订阅');
   const plan = creditPlan(MIRASIM);
+  assert.equal(plan.unit, 'usd');
+  assert.equal(plan.signup, 5);
+  assert.equal(plan.invite, 10);
+  assert.equal(plan.firstDay, 15, '300 是邀请人按人数阶梯累计的上限，不能算进新人首日额度');
+  assert.equal(breakdown(plan), '完成新手引导 $5 + 本页邀请 $10');
+  assert.deepEqual(auditCredits([MIRASIM], LIVE), []);
+  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: MIRASIM.id }] }, [MIRASIM]);
+  assert.equal(event.text, '新收录 Mirasim：注册送 $5，邀请再加 $10');
+
+  const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
+  assert.deepEqual(rows.slice(0, 5).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**星驰管家**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
+  const row = rows[3];
+  assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
+  assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
+  assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');
+  assert.ok(row.includes('邀请好友最高累计 300 额度') && row.includes('约合 $3000 GPT 用量'));
+  assert.ok(!row.includes('**$300**') && !row.includes('**$315**'));
+  for (const text of [MIRASIM.subtitle, ...MIRASIM.caveats]) assert.ok(!/注册(?:即)?送 ?\$?300/.test(text));
+});
+test('Mirasim 详情页：邀请阶梯、限时 10 倍折算口径与站点专属 FAQ 都可见', () => {
+  const args = { meta: META, sites: [MIRASIM], live: LIVE, css: '', groups: [], history: HIST };
+  const html = renderSitePage({ ...args, site: MIRASIM, history: HIST });
+  assert.match(html, /50 人 \+190/);
+  assert.match(html, /GPT-6\.2 Astra \/ Sol 限时 10 倍 token/);
+  assert.match(html, /https:\/\/mirasim\.ai\/invite\/rules/);
+  assert.ok(!html.includes('ANTHROPIC_BASE_URL'));
+  const faq = jsonLd(html).flat().find((x) => x['@type'] === 'FAQPage');
+  assert.equal(faq.mainEntity.length, MIRASIM.faq.length);
+});
+test('自带 Key 免费不是赠送 API 额度，不增加美元合计或站点数', () => {
+  const plan = creditPlan(GO_SAMPLE);
   assert.equal(plan.firstDay, null);
   assert.equal(plan.invite, null);
   assert.match(plan.note, /赠额未公示/);
   assert.deepEqual(usdTotals([creditPlan(SITE), plan]), usdTotals([creditPlan(SITE)]));
-  assert.deepEqual(auditCredits([MIRASIM], LIVE), []);
-  assert.equal(estimateTurns(MIRASIM, TOKEN_SNAP), null);
+  assert.deepEqual(auditCredits([GO_SAMPLE], LIVE), []);
+  assert.equal(estimateTurns(GO_SAMPLE, TOKEN_SNAP), null);
 });
-test('Mirasim 收录事件说明免费范围，不捏造美元额度', () => {
-  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: MIRASIM.id }] }, [MIRASIM]);
-  assert.equal(event.text, `新收录 Mirasim：${MIRASIM.credits.note}`);
+test('只有免费范围的站，收录事件说明免费范围，不捏造美元额度', () => {
+  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: GO_SAMPLE.id }] }, [GO_SAMPLE]);
+  assert.equal(event.text, `新收录 Mirasim：${GO_SAMPLE.credits.note}`);
 });
-test('Mirasim 的免费范围与有条件赠月显示到页面，不套用注册即送的 FAQ', () => {
-  const args = { meta: META, sites: [MIRASIM], live: LIVE, css: '', groups: [], history: HIST };
+test('Go 样例的免费范围与有条件赠月显示到页面，不套用注册即送的 FAQ', () => {
+  const args = { meta: META, sites: [GO_SAMPLE], live: LIVE, css: '', groups: [], history: HIST };
   for (const output of [renderHtml(args), renderReadme(args), renderComparePage(args)]) {
-    assert.ok(output.includes(MIRASIM.credits.note));
+    assert.ok(output.includes(GO_SAMPLE.credits.note));
   }
-  const html = renderSitePage({ ...args, site: MIRASIM, history: HIST });
+  const html = renderSitePage({ ...args, site: GO_SAMPLE, history: HIST });
   assert.match(html, /模型与套餐说明/);
   assert.match(html, /三人都开通 Go 后/);
   assert.ok(!html.includes('退出登录再重新登录一次通常就到账'));
   assert.ok(!html.includes('ANTHROPIC_BASE_URL'));
   const faq = jsonLd(html).flat().find((x) => x['@type'] === 'FAQPage');
-  assert.equal(faq.mainEntity.length, MIRASIM.faq.length);
+  assert.equal(faq.mainEntity.length, GO_SAMPLE.faq.length);
 });
 
 console.log('Go 套餐价量展示：月费、窗口、模型用量同时可见');
 test('订阅独立记录价格、5 小时窗口和三档估算，不拼成美元赠额', () => {
-  const sub = subscriptionPlan(MIRASIM);
+  const sub = subscriptionPlan(GO_SAMPLE);
   assert.equal(sub.price, '$1/月');
   assert.equal(sub.listPrice, null);
   assert.equal(sub.label, 'Go套餐 $1/月');
@@ -1487,11 +1550,11 @@ test('订阅独立记录价格、5 小时窗口和三档估算，不拼成美元
   ]);
   assert.equal(subscriptionPlan(SITE), null);
   assert.equal(renderSubscription(SITE), '');
-  assert.equal(creditPlan(MIRASIM).firstDay, null);
-  assert.equal(usdTotals([creditPlan(MIRASIM)]).count, 0);
+  assert.equal(creditPlan(GO_SAMPLE).firstDay, null);
+  assert.equal(usdTotals([creditPlan(GO_SAMPLE)]).count, 0);
 });
 test('README 总表的未归档订阅样例直接呈现 $1 月费与三档用量', () => {
-  const sites = CATALOG.map((site) => site.id === 'mirasim' ? MIRASIM : site);
+  const sites = CATALOG.map((site) => site.id === 'mirasim' ? GO_SAMPLE : site);
   const md = renderReadme({ meta: META, sites, live: LIVE, groups: [], history: HIST });
   const table = md.split('\n').filter((l) => l.startsWith('| '));
   const row = table.find((l) => l.startsWith('| **Mirasim**'));
@@ -1509,9 +1572,9 @@ test('README 总表的未归档订阅样例直接呈现 $1 月费与三档用量
   assert.match(intro, /\*\*\$1455\*\*/);
 });
 test('卡片和详情页使用同一价量区块，免费范围是补充信息', () => {
-  const args = { meta: META, sites: [MIRASIM], live: LIVE, css: '', groups: [], history: HIST };
-  for (const html of [renderHtml(args), renderSitePage({ ...args, site: MIRASIM })]) {
-    assert.ok(html.includes(renderSubscription(MIRASIM)));
+  const args = { meta: META, sites: [GO_SAMPLE], live: LIVE, css: '', groups: [], history: HIST };
+  for (const html of [renderHtml(args), renderSitePage({ ...args, site: GO_SAMPLE })]) {
+    assert.ok(html.includes(renderSubscription(GO_SAMPLE)));
     assert.match(html, /Go套餐 \$1\/月/);
     assert.ok(!html.includes('标价 $18'));
     assert.match(html, /≈7,800 次/);
@@ -1521,7 +1584,7 @@ test('卡片和详情页使用同一价量区块，免费范围是补充信息',
   }
 });
 test('横评展示付费月费和窗口用量，不把官方请求量当成免费 Claude 往返次数', () => {
-  const html = renderComparePage({ meta: META, sites: [MIRASIM], live: LIVE, css: '' });
+  const html = renderComparePage({ meta: META, sites: [GO_SAMPLE], live: LIVE, css: '' });
   assert.match(html, /Go 月订阅（付费）/);
   assert.match(html, /Go套餐 \$1\/月/);
   assert.ok(!html.includes('标价 $18'));
@@ -1529,10 +1592,10 @@ test('横评展示付费月费和窗口用量，不把官方请求量当成免�
   assert.match(html, /每 5 小时/);
   assert.match(html, /≈7,800 次/);
   assert.match(html, /各模型次数不可相加/);
-  assert.equal(estimateTurns(MIRASIM, TOKEN_SNAP), null);
+  assert.equal(estimateTurns(GO_SAMPLE, TOKEN_SNAP), null);
 });
 test('订阅区块转义模型名与来源属性，没有标价时不捏造原价', () => {
-  const site = { ...MIRASIM, subscription: { ...MIRASIM.subscription, name: '<Go>', listMonthlyUsd: null, sourceUrl: 'https://example.test/?a="b"', estimates: [{ model: '<img src=x>', requests: 130 }] } };
+  const site = { ...GO_SAMPLE, subscription: { ...GO_SAMPLE.subscription, name: '<Go>', listMonthlyUsd: null, sourceUrl: 'https://example.test/?a="b"', estimates: [{ model: '<img src=x>', requests: 130 }] } };
   const html = renderSubscription(site);
   assert.ok(!html.includes('<img src=x>'));
   assert.match(html, /&lt;img src=x&gt;/);
@@ -1648,7 +1711,7 @@ for (const catalog of TRANSLATIONS) {
     const ld = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
     assert.deepEqual(ld.itemListElement.map((item) => item.name), activeSites(CATALOG).map((site) => site.name));
     assert.equal(ld.numberOfItems, activeSites(CATALOG).length);
-    assert.ok(readme.includes('$1455') && homepage.includes('$1455'));
+    assert.ok(readme.includes('$1470') && homepage.includes('$1470'));
     for (const s of activeSites(CATALOG)) {
       assert.ok(readme.includes(s.signupUrl));
       assert.ok(homepage.includes(`href="${s.signupUrl.replace(/&/g, '&amp;')}"`));
@@ -1660,7 +1723,7 @@ for (const catalog of TRANSLATIONS) {
     const live = structuredClone(I18N_LIVE);
     live.sites.find((s) => s.id === 'agentrouter').registerOpen = false;
     const html = renderLocalizedHome({ ...args, live });
-    assert.ok(html.includes('$1280') && !html.includes('$1455'));
+    assert.ok(html.includes('$1295') && !html.includes('$1470'));
     assert.ok(html.includes('<b class="struck">$175</b>'));
     const md = renderLocalizedReadme({ ...args, live });
     assert.ok(md.includes('~~$175~~'));
@@ -1671,7 +1734,7 @@ for (const catalog of TRANSLATIONS) {
     assert.ok(oauth.includes(catalog.ui.checkinUnknown) && !oauth.includes('class="struck"'));
   });
   test(`${locale.id}：订阅窗口与模型数量动态生成，变化不用改五份译文`, () => {
-    const edited = structuredClone(MIRASIM);
+    const edited = structuredClone(GO_SAMPLE);
     edited.subscription.monthlyUsd = 2;
     edited.subscription.windowHours = 7;
     edited.subscription.estimates[0].requests = 131;

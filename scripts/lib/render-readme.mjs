@@ -82,8 +82,10 @@ function overviewTable(sites, liveById) {
         : sub ? `[查看 ${sub.name} →](${s.signupUrl})` : route.state === 'oauth'
           ? `[${route.oauth[0]} 注册 →](${s.signupUrl})`
           : `[点此注册 →](${s.signupUrl})`;
-    // 注册链接不带任何参数（如 OmniAI：邀请码要进群领），就没有「自带」可言，写「—」交给备注列说明
-    const refInLink = new URL(s.signupUrl).search !== '';
+    // 注册链接不带任何参数（如 OmniAI：邀请码要进群领），就没有「自带」可言，写「—」交给备注列说明；
+    // 邀请码也可能写在路径里（Mirasim 的 /r/<码>），这种同样是链接自带
+    const ref = new URL(s.signupUrl);
+    const refInLink = ref.search !== '' || /^\/(?:r|ref|invite)\/[^/]+\/?$/.test(ref.pathname);
     const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : refInLink ? ' 注册链接中已自带 |' : ' — |';
     return (
       `| **${s.name}**${s.recommended ? ' 🔥' : ''} | ${state} | ${first} | ${detail} | ${checkin} | ${proto} | ${models} | ${cta} |` +
