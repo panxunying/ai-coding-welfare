@@ -89,8 +89,10 @@ npm run check     # 确认新链接可访问
 
 ## 非数值权益与邀请路径
 
-- 像 Mirasim 这样免费使用工作台、但模型需自带 Key 或付费订阅的站点，额度填 `null`，用
+- 免费使用工作台、但模型需自带 Key 或付费订阅的站点（如 2026-09 收录时的 Mirasim），额度填 `null`，用
   `credits.note` 写清免费范围；不能把订阅价格或有条件的赠月算成首日 API 额度。
+- 邀请人按成功邀请人数拿的阶梯奖励（如 Mirasim 邀请好友最高累计 300 额度）同样不进首日额度：
+  `credits` 只登记被邀请的新人自己能拿到的部分，阶梯奖励写进 `highlights`、`earnMore` 或 `remarks`。
 - 付费套餐用独立的 `subscription` 登记：`name`、`monthlyUsd`、`listMonthlyUsd`、`windowHours`、
   `estimates: [{ model, requests }]`、`sourceUrl`、`verifiedAt`。总表、卡片、详情与横评会展示月费和
   每个时间窗口的官网用量估算；共享额度的各模型次数不能相加，也不外推每天 / 每月保证量。

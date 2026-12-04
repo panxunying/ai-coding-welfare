@@ -216,6 +216,112 @@
       ]
     },
     {
+      "id": "mirasim",
+      "name": "Mirasim",
+      "subtitle": "邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度",
+      "remarks": "邀请好友最高累计 300 额度，按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 5,
+        "signupLabel": "完成新手引导",
+        "invite": 10,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "usd",
+        "note": "新人礼最多 15 额度（1 额度 = $1）：完成新手引导 5 额度，再用自己的 Agent 账号或 API Key 对话 2 轮得 10 额度；邀请好友另有阶梯奖励，最高累计 300 额度。"
+      },
+      "signupUrl": "https://mirasim.ai/r/a-yajgc4p8",
+      "signupProbeUrl": "https://mirasim.ai/pricing",
+      "homeUrl": "https://mirasim.ai",
+      "docsUrl": "https://mirasim.ai/docs/zh/quickstart",
+      "statusApi": "https://mirasim.ai/pricing",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "邀请最高 300 额度",
+        "新人 15 额度",
+        "GPT-6.2 限时 10 倍 token",
+        "多智能体",
+        "Claude Code",
+        "Codex"
+      ],
+      "highlights": [
+        "邀请好友阶梯奖励最高累计 300 额度（1 额度 = $1）：成功邀请 1 / 3 / 5 / 10 / 20 / 50 人，累计分别到 5 / 15 / 25 / 50 / 110 / 300 额度，自动充入个人额度",
+        "额度通用所有模型：官网定价页标注 GPT-6.2 Astra / Sol 限时 10 倍 token（与 Cursor、OpenCode 同价位对比），按此折算 300 额度约合 $3000 的 GPT 用量；Claude Opus / Sonnet / Haiku 5.5 为 2 倍",
+        "新人从本页链接注册最多领 15 额度：完成新手引导 5 额度，再用自己的 Agent 账号或 API Key 对话 2 轮得 10 额度（第二笔需要有邀请人）",
+        "额度在客户端里给 Claude Code、Codex 等内置 Agent 使用；不用额度时也能免费自带账号 / API Key 使用工作台"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": null
+      },
+      "setup": {
+        "client": "Mirasim 客户端",
+        "note": "Mirasim 是多智能体工作台，额度在客户端里给内置 Agent（含 Claude Code、Codex）使用，官网没有公开可直接复制的通用 Base URL；本页不猜测中转地址。",
+        "steps": [
+          "从本页邀请链接注册，可用 Apple、GitHub、Google、X、通行密钥或邮箱验证码登录",
+          "在官网「下载」页安装桌面端（macOS 13+ / Windows 10 1809+ / Linux AppImage），按引导安装一个 Agent、选择额度来源和开始方式，完成新手引导即到账 5 额度",
+          "注册 30 天内用自己的 Agent 账号或 API Key 完成 2 轮对话，再到账 10 额度；之后可用 Mira 额度驱动 Claude Code、Codex 等 Agent",
+          "想拿邀请奖励：3 天内与 Agent 完成 3 轮对话后，点桌面端左下角礼物图标（或个人菜单「邀请好友」）获取自己的邀请链接"
+        ],
+        "dashboardUrl": "https://mirasim.ai/account"
+      },
+      "modelsSummary": "Claude / GPT / Gemini / Kimi / DeepSeek 等",
+      "modelsNote": "额度通用所有模型（1 额度 = $1），按各模型倍率扣费。官网定价页按同样 $10 可得的 token 量对比 Cursor / OpenCode：GPT-6.2 Astra / Sol 限时 10 倍，Claude Opus / Sonnet / Haiku 5.5 为 2 倍，Claude Fable 5.2 为 1.4 倍。限时价会调整，完整清单与每 1M tokens 扣费见 https://mirasim.ai/models。",
+      "register": {
+        "methods": [
+          "Apple",
+          "GitHub",
+          "Google",
+          "X",
+          "通行密钥",
+          "邮箱验证码"
+        ],
+        "requirements": [
+          "保留本页完整邀请链接 https://mirasim.ai/r/a-yajgc4p8，注册即绑定邀请人；没走链接的新用户，注册后 7 天内可在应用内补填一次邀请链接，绑定后不能更换",
+          "新人礼要在注册 30 天内完成：新手引导（安装 Agent、选择额度来源、选择开始方式）得 5 额度，7 天有效；用自己的 Agent 账号或 API Key 完成 2 轮对话再得 10 额度，30 天有效，用 Mira 额度的对话不算",
+          "同一设备只有第一个账号能领新手引导奖励；用冷门邮箱域名、通过邮箱验证码注册的账号不发新人礼"
+        ]
+      },
+      "earnMore": [
+        "解锁邀请：3 天内与 Agent 完成 3 轮对话（每条完整 AI 回复算 1 轮），桌面端左下角礼物图标里就有自己的邀请链接和邀请码",
+        "邀请阶梯：成功邀请 1 人 +5、3 人 +10、5 人 +10、10 人 +25、20 人 +60、50 人 +190，各档累加最高 300 额度，自动到账、90 天有效、不可提现",
+        "前 3 个邀请在好友 30 天内完成新手引导后计入；第 4 个起，好友还要用自己的 Agent 账号或 API Key 完成 2 轮对话"
+      ],
+      "caveats": [
+        "300 额度是邀请人按成功邀请人数阶梯累计的上限，不是注册即送；从本页链接注册的新人最多拿 15 额度",
+        "「约合 $3000 GPT 用量」按官网定价页 GPT-6.2 Astra / Sol 限时 10 倍 token 折算，限时价随时可能调整；换成 Claude 只有约 1.4～2 倍",
+        "额度有效期短：新手引导 5 额度 7 天、对话奖励 10 额度 30 天、邀请奖励 90 天，到期作废，不可提现",
+        "邀请数增长异常或好友注册后很少使用时，奖励转人工审核；被邀请账号 30 天内被封禁会收回奖励，自邀或与邀请人同设备登录的账号不计入",
+        "邀请规则为第 9 版，2026-11-20 起生效，官方可能更新，以 https://mirasim.ai/invite/rules 为准；本页 2026-12-03 核对",
+        "robots.txt 禁止自动抓取 /r/ 邀请路径，因此定时检查只访问允许抓取的定价页；在线仅说明官网可访问，不代表登录、额度到账或模型调用已经实测"
+      ],
+      "faq": [
+        [
+          "从本页链接注册 Mirasim 能拿多少？",
+          "新人礼最多 15 额度（1 额度 = $1）：注册 30 天内完成新手引导得 5 额度（7 天有效），再用自己的 Agent 账号或 API Key 完成 2 轮对话得 10 额度（30 天有效）。第二笔需要有邀请人，所以请用本页完整邀请链接注册。"
+        ],
+        [
+          "「最高 300 额度」怎么拿？",
+          "这是邀请人的阶梯奖励：3 天内与 Agent 完成 3 轮对话后，在桌面端左下角礼物图标拿到自己的邀请链接；成功邀请 1 / 3 / 5 / 10 / 20 / 50 人时，累计奖励分别达到 5 / 15 / 25 / 50 / 110 / 300 额度，自动到账、90 天有效、不可提现。"
+        ],
+        [
+          "为什么说 300 额度约合 $3000 GPT 用量？",
+          "官网定价页标注 GPT-6.2 Astra / Sol 限时可得 10 倍 token（与 Cursor、OpenCode 同价位对比），按此折算 300 额度约等于 $3000 的 GPT 用量。这是限时价，Claude 系列约 1.4～2 倍，实际扣费以 https://mirasim.ai/models 为准。"
+        ],
+        [
+          "能直接复制 Base URL 到其它客户端吗？",
+          "本页核对的公开资料没有提供可直接使用的通用中转地址。额度在 Mirasim 客户端里给 Claude Code、Codex 等内置 Agent 使用，请不要把官网域名猜成 API 地址。"
+        ]
+      ],
+      "community": [
+        "Discord: https://discord.gg/Nc97NUfdhP",
+        "X: https://x.com/Mirasim_ADE",
+        "邮箱: support@mirasim.ai"
+      ]
+    },
+    {
       "id": "anyrouter",
       "name": "AnyRouter",
       "remarks": "注册需要 2 级 LinuxDO 账号",
@@ -693,97 +799,6 @@
       "earnMore": [],
       "caveats": [],
       "community": []
-    },
-    {
-      "id": "mirasim",
-      "name": "Mirasim",
-      "subtitle": "Go套餐 $1/月 · 每 5 小时官网估算：Kimi 约 130 次 / GLM 约 1,900 次 / DS 约 7,800 次",
-      "recommended": false,
-      "archived": {
-        "at": "2026-10-12",
-        "reason": "按维护者要求下架，移入历史区，不再推荐注册"
-      },
-      "panel": "relay",
-      "credits": {
-        "signup": null,
-        "invite": null,
-        "dailyCheckin": null,
-        "approx": false,
-        "note": "自带 Key 免费；赠额未公示"
-      },
-      "subscription": {
-        "name": "Go",
-        "monthlyUsd": 1,
-        "windowHours": 5,
-        "estimates": [
-          { "model": "Kimi K3", "requests": 130 },
-          { "model": "GLM 5.3 Flash", "requests": 1900 },
-          { "model": "DS 4.1 Flash", "requests": 7800 }
-        ],
-        "sourceUrl": "https://mirasim.ai/pricing",
-        "verifiedAt": "2026-09-23"
-      },
-      "signupUrl": "https://mirasim.ai/r/go-kx9cd5",
-      "signupProbeUrl": "https://mirasim.ai/pricing",
-      "homeUrl": "https://mirasim.ai",
-      "docsUrl": "https://mirasim.ai/docs/zh/quickstart",
-      "statusApi": "https://mirasim.ai/pricing",
-      "pricingApi": null,
-      "mirrors": [],
-      "tags": ["$1/月", "Go 订阅", "多智能体", "邀请赠月", "Claude Code", "Codex"],
-      "highlights": [
-        "Go套餐 $1/月：低成本体验云端模型，不需要先买高档套餐",
-        "用量优势看 5 小时窗口：官网估算 Kimi K3 约 130 次、GLM 5.3 Flash 约 1,900 次、DS 4.1 Flash 约 7,800 次；同一份额度按不同模型折算，三项不能相加",
-        "邀请活动：在应用内取得自己的邀请链接，邀请 3 位好友且三人都开通 Go 后，邀请者可获赠 1 个月 Go；公开规则未承诺被邀请人注册即送",
-        "不订阅也能用工作台：自带账号 / Key 的接入能力免费，第三方订阅和 API 调用费用另算",
-        "桌面端提供 macOS / Windows / Linux，支持多模型、并行会话与独立 worktree，也有命令行入口"
-      ],
-      "endpoints": {
-        "anthropic": null,
-        "openai": null
-      },
-      "setup": {
-        "client": "Mirasim 客户端 / CLI",
-        "note": "这是带云端中转选项的多智能体工作台，不是公开给出通用 Base URL 的 New API 面板。本页不猜测中转地址，也不把 Go 套餐等同于 Claude / GPT 权益。",
-        "steps": [
-          "从本页邀请链接进入账号页，用 GitHub 或邮箱验证码登录，确认页面展示的 Go 活动规则",
-          "在官网「下载」页安装适合系统的客户端，或按官方文档使用 Mirasim CLI",
-          "免费路径：接入自有账号 / API Key 或本地模型；如需 Mirasim 云端 Go 服务，在账号页确认价格、支持模型与额度后自行开通",
-          "参加赠月活动时，在应用内获取自己的邀请链接；受邀的 3 位好友全部开通 Go 后，再到账号页核对权益"
-        ],
-        "dashboardUrl": "https://mirasim.ai/account"
-      },
-      "modelsNote": "Go 的 $1/月套餐包含 Kimi K3、GLM 5.3 Flash、DS 4.1 Flash。定价页按每 5 小时给出约 130 / 1,900 / 7,800 次的请求量估算，不是整月只有这些次数。三项共用同一份套餐额度、不能相加，也不是保证次数；本页不外推为每天或每月的固定总量。Claude / Codex 对应的 Basic、Pro、Max 是另列的套餐，不属于 $1 Go 的承诺。",
-      "register": {
-        "methods": ["GitHub OAuth", "邮箱验证码"],
-        "requirements": [
-          "保留本页完整邀请链接 https://mirasim.ai/r/go-kx9cd5；公开定价页未承诺被邀请人注册即得额度，具体权益以账号页为准",
-          "官方命令行文档支持 GitHub 授权或邮箱验证码登录；没有公开账号年龄门槛，本页不额外作承诺",
-          "使用自有账号 / Key 无需邀请码；Go 订阅与邀请赠月按站内活动规则办理"
-        ]
-      },
-      "earnMore": [
-        "邀请 3 位好友且三人均开通 Go，邀请者获得 1 个月 Go（官方定价页 Invite offer）",
-        "未查到公开的每日签到或注册赠送 API 额度规则，本页不登记美元额度，也不计入跨站合计"
-      ],
-      "caveats": [
-        "免费的是自带账号 / Key 的工作台接入能力，第三方模型费用另算；Go 是付费套餐，邀请赠月也有开通条件",
-        "$1/月与模型清单来自 2026-09-23 公开定价页 https://mirasim.ai/pricing，后续可能变动，以开通时页面为准",
-        "官网仍标注 Alpha：模型可能响应缓慢、会话可能中断，版本之间规则也可能调整，不承诺稳定性",
-        "8 月公告提到的早期内测 Pro 赠送 / 补偿针对特定旧用户，不能当成现在通过此链接注册的普遍权益",
-        "robots.txt 禁止自动抓取 /r/ 邀请路径，因此定时检查只访问允许抓取的定价页；在线仅说明官网可访问，不代表登录、支付或模型调用已经实测"
-      ],
-      "faq": [
-        ["$1/月的 Go 大约能用多少？", "官网按每 5 小时估算：Kimi K3 约 130 次，GLM 5.3 Flash 约 1,900 次，DS 4.1 Flash 约 7,800 次。这不是整月总次数，而是同一份额度按模型折算的参考值；三项不能相加，实际用量以站内为准。"],
-        ["Mirasim 免费的是哪些部分？", "自带账号 / API Key 或本地模型的工作台接入能力免费；第三方订阅和 API 费用另算。Go 云端套餐在本次核对时标价 $1/月，不是免费 API 额度。"],
-        ["通过本页链接注册就送一个月 Go 吗？", "公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。"],
-        ["能直接复制 Base URL 到其它客户端吗？", "本页核对的公开资料没有提供可直接使用的通用中转地址。请按官方文档使用 Mirasim 客户端或 CLI，并在账号页确认可用服务，不要把官网域名猜成 API 地址。"]
-      ],
-      "community": [
-        "Discord: https://discord.gg/ECexTPJrj",
-        "X: https://x.com/Mirasim_ADE",
-        "邮箱: support@mirasim.ai"
-      ]
     },
     {
       "id": "gorouter",
