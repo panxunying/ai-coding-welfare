@@ -87,6 +87,15 @@
     "remarks": "Observações"
   },
   "sites": {
+    "redapi": {
+      "summary": "Gateway unificado de APIs de IA (exibido no site como 红联 API) para GPT, Claude, Gemini, Grok e modelos chineses. Depois do cadastro, entre no grupo do QQ 894796942 e envie “/绑定” seguido do e-mail cadastrado para receber 50 unidades internas de crédito de assinatura mais 0,5 unidade interna de saldo geral. Não exige código de convite nem tarefas; há endpoints compatíveis com Anthropic e OpenAI.",
+      "registration": "Use o link de indicação completo e mantenha aff=KCKPKZ2GTFAU. O cadastro é por e-mail e senha, com código de verificação por e-mail e checagem do Cloudflare; a configuração pública não restringe domínios de e-mail. Depois, entre no grupo do QQ 894796942 e envie “/绑定” com o e-mail cadastrado para resgatar o bônus de novo usuário — uma vez por conta do site e por conta do QQ. O número de cadastros por IP é limitado pelo controle de risco do painel. A redefinição de senha está desativada na configuração pública, então guarde bem a sua senha.",
+      "notes": "A oferta para novos usuários, o rebate de indicação de 10% e o suporte aos protocolos vêm da Issue #85 do operador. Em 2026-12-04 foram verificados a configuração pública, a página inicial, a vitrine de modelos e o aviso do grupo exibido após o cadastro; o crédito e as chamadas reais de modelos não foram testados. O saldo é exibido em $, mas o operador afirma que o bônus de cadastro não é dinheiro nem equivale a dólares, e os rebates de indicação passam de CNY para saldo na proporção 1:1; por isso o crédito aparece em unidades internas e fica fora dos totais em USD. As 50 unidades são uma assinatura exibida em “我的订阅” (Minhas assinaturas); grupos válidos e validade seguem o que o site mostra, e as 0,5 unidade vão para o saldo geral. O comando de vínculo é enviado no chat do grupo, então outros membros veem o seu e-mail. Os multiplicadores dos grupos na vitrine pública vão de 0,01 a 3,2, e grupos baratos como “GPT 福利分组” avisam que não garantem qualidade. Rebates de indicação e check-ins no grupo não entram no crédito do primeiro dia.",
+      "signupLabel": "Receba após entrar no QQ e vincular a conta",
+      "remarks": "Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ",
+      "dailyNote": "Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo",
+      "signupExtraLabel": "saldo geral"
+    },
     "xingchi": {
       "summary": "Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0.25 e acesso ao GPT6a.",
       "registration": "Abra o link completo de indicação no Telegram, mantenha start=inv_8111640723 e inicie @xingchi66bot tocando em Start. Siga as instruções do bot para concluir o cadastro e conferir o saldo recebido.",
