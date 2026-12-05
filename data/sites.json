@@ -19,6 +19,8 @@
       "公益站签到",
       "免费大模型 API",
       "免费 Claude API",
+      "Claude Fable 5.2 中转",
+      "Claude Opus 5.5 中转",
       "GPT-6 Astra 免费",
       "New API 中转站",
       "AnyRouter 签到",
@@ -1551,7 +1553,7 @@
     {
       "id": "claudeagent",
       "name": "Claude Agent",
-      "subtitle": "限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转，有用户反馈回答质量好。",
+      "subtitle": "限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转（可用 Fable 5.2、Opus 5.5、Sonnet 5.5），有用户反馈回答质量好。",
       "remarks": "Claude 官转按量计费，有用户反馈回答质量好。",
       "recommended": false,
       "panel": "newapi",
@@ -1577,8 +1579,8 @@
         "anthropic": "https://claudeagent.com.cn",
         "openai": "https://claudeagent.com.cn/v1"
       },
-      "modelsSummary": "Claude / DeepSeek / GLM / MiniMax",
-      "modelsNote": "官转组提供 Claude Opus 和 Sonnet。具体型号和对应分组可查阅站方模型表。",
+      "modelsSummary": "Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax",
+      "modelsNote": "Claude 官转分组可用 claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5 等型号（2026-12-05 按站方公开定价接口核对），按量计费；福利组提供 DeepSeek、GLM 和 MiniMax 的 Flash 模型。具体型号和对应分组可查阅站方模型表。",
       "faq": [
         ["限时福利组也能用 Claude 官转吗？", "站方模型表将 DeepSeek、GLM 和 MiniMax 的 Flash 模型列在「福利组」。调用 Claude 官转需选择「claude官转」分组，费用按实际用量从余额扣除。"]
       ],
