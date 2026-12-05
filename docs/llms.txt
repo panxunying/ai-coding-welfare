@@ -1,6 +1,6 @@
 # AI Coding 福利站导航
 
-> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 13 个在架站点，数据更新于 2026-12-05 09:06 UTC。
+> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 13 个在架站点，数据更新于 2026-12-05 10:05 UTC。
 
 汇总能免费领取额度的 Claude Code / Codex API 中转站与公益站：注册赠送、邀请额度、每日签到、可用模型、在线状态与接入配置，由脚本每 6 小时抓取各站公开接口自动更新。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。
 
@@ -18,7 +18,7 @@
 - [Codex Relay](https://panxunying.github.io/ai-coding-welfare/sites/codex-relay/): 注册可获得 $10 API 额度
 - [Matrix](https://panxunying.github.io/ai-coding-welfare/sites/matrix/): 统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000
 - [万家灯火](https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/): 进群绑定 QQ 赠 50 站内刀 GPT 订阅（1 个月）+ ¥2 通用体验额度 · 充值 ¥10 后可每日签到
-- [Claude Agent](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/): 限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转，有用户反馈回答质量好。
+- [Claude Agent](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/): 限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转（可用 Fable 5.2、Opus 5.5、Sonnet 5.5），有用户反馈回答质量好。
 
 ## 横评与数据
 
