@@ -22,3 +22,10 @@ updates:
       prefix: chore
     labels:
       - dependencies
+    # CodeQL 的 init 和 analyze 是同一个 action 仓库里的两个子 action，版本必须一起升。
+    # 不分组的话 Dependabot 每次都把它们当两个依赖、各开一个 PR（#27/#29、#36/#37、#41/#42、#58/#59、#88/#89），
+    # 不管先合哪个，main 上都会夹一个 init 和 analyze 版本对不上的提交。归成一组，以后只开一个 PR。
+    groups:
+      codeql-action:
+        patterns:
+          - 'github/codeql-action*'

@@ -15,6 +15,9 @@ on:
     branches: [main]
     paths:
       - 'scripts/**'
+      # 改 CodeQL 自己的 PR（主要是 Dependabot 升 action 版本）也要在合并前跑一遍：
+      # 不加这行，那种 PR 只有 DCO 和单测两项检查，全绿也证明不了新版本的 CodeQL 能用
+      - '.github/workflows/codeql.yml'
   schedule:
     # 每周一次兜底，避开整点
     - cron: '41 4 * * 1'
@@ -36,7 +39,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: 初始化 CodeQL
-        uses: github/codeql-action/init@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: javascript-typescript
           # 用 security-extended 而不是默认套件：issue #3 里那两条规则
@@ -52,6 +55,6 @@ jobs:
               - promo
 
       - name: 执行分析
-        uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           category: /language:javascript-typescript
