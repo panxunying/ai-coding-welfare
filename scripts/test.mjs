@@ -1401,6 +1401,74 @@ for (const locale of TRANSLATED_LANGUAGES) {
     }
   });
 }
+const REDAPI = CATALOG.find((s) => s.id === 'redapi');
+// Redapi（Issue #85）与万家灯火同属 sub2api + QQ 群绑定领订阅：站内余额以 $ 计价，
+// 但运营方声明赠送余额不代表等值美元，返利按 1 返利额度 = ¥1 直接转入余额，所以登记为站内刀。
+test('Redapi 进群绑定 QQ 领 50 站内刀订阅 + 0.5 站内刀通用余额，站内刀不计入美元合计', () => {
+  assert.equal(REDAPI.signupUrl, 'https://redapi.vip/register?aff=KCKPKZ2GTFAU');
+  assert.equal(REDAPI.panel, 'sub2api');
+  assert.equal(REDAPI.statusApi, 'https://redapi.vip/api/v1/settings/public');
+  assert.equal(signupProbeUrl(REDAPI), REDAPI.signupUrl);
+  assert.deepEqual(REDAPI.endpoints, { anthropic: 'https://redapi.vip', openai: 'https://redapi.vip/v1' });
+  const plan = creditPlan(REDAPI);
+  assert.equal(plan.unit, 'site-usd');
+  assert.equal(plan.firstDay, 50);
+  assert.equal(plan.invite, null, '邀请链接只给邀请人返利，被邀请人没有额外赠额');
+  assert.equal(plan.daily, null, '群内签到数额未公示，不编数字');
+  assert.equal(firstDayLabel(plan), '50 站内刀 + 0.5 站内刀 通用余额');
+  assert.equal(breakdown(plan), '进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额');
+  assert.match(perDay(plan), /QQ 群内可 \/签到/);
+  const totals = usdTotals([creditPlan(AR), plan]);
+  assert.equal(totals.total, 175);
+  assert.equal(totals.count, 1);
+  assert.match(othersNote(totals.others), /50 站内刀 \+ 0\.5 站内刀 通用余额.*进群绑定 QQ/);
+  const all = activeSites(CATALOG);
+  const withRedapi = usdTotals(all.map((s) => creditPlan(s)));
+  const withoutRedapi = usdTotals(all.filter((s) => s.id !== 'redapi').map((s) => creditPlan(s)));
+  const usdOnly = ({ count, best, total }) => ({ count, best, total });
+  assert.deepEqual(usdOnly(withRedapi), usdOnly(withoutRedapi), '美元合计、站数和首日最高都不因 Redapi 变化');
+  assert.ok(withRedapi.others.some((o) => o.name === 'Redapi'), 'Redapi 进「非美元站」单独说明');
+  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: REDAPI.id }] }, [REDAPI]);
+  assert.match(event.text, /^新收录 Redapi：.*50 站内刀/);
+  assert.ok(!event.text.includes('$'), '站内刀不能写成美元');
+});
+test('Redapi 在总表第二行，首页、详情和横评都显示进群绑定领取、链接自带邀请码与站内刀口径', () => {
+  const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
+  assert.equal(rows[1].split('|')[1].trim(), '**Redapi**');
+  const row = rows[1];
+  assert.ok(row.includes('进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额'));
+  assert.ok(row.includes('[点此注册 →](https://redapi.vip/register?aff=KCKPKZ2GTFAU)'));
+  assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，不用手填邀请码');
+  assert.ok(row.includes('894796942'));
+  assert.ok(!row.includes('$50') && !row.includes('注册即送'));
+  const args = { meta: META, sites: [REDAPI], live: LIVE, css: '', groups: [], history: HIST };
+  const site = renderSitePage({ ...args, site: REDAPI });
+  for (const html of [renderHtml(args), site]) {
+    assert.ok(html.includes('50 站内刀 + 0.5 站内刀 通用余额'));
+    assert.ok(html.includes('进群绑定 QQ 后领取'));
+    assert.ok(html.includes('QQ 群内可 /签到'));
+  }
+  assert.ok(site.includes('https://redapi.vip/v1'));
+  assert.ok(site.includes('不代表等值美元'));
+  const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
+  assert.equal(faq.mainEntity.length, REDAPI.faq.length);
+  assert.ok(renderComparePage(args).includes('50 站内刀 + 0.5 站内刀 通用余额'));
+});
+for (const locale of TRANSLATED_LANGUAGES) {
+  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
+  test(`${locale.id}：Redapi 的站内单位、领取条件和群内签到在总表、首页与详情保持一致`, () => {
+    const args = { meta: META, sites: [REDAPI], site: REDAPI, live: { sites: [] }, css: '', catalog };
+    const copy = catalog.sites.redapi;
+    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(output.includes(`0.5 ${catalog.ui.siteUnits} ${copy.signupExtraLabel}`));
+      assert.ok(output.includes(copy.signupLabel));
+      assert.ok(output.includes(copy.dailyNote));
+      assert.ok(!output.includes('$50'));
+    }
+  });
+}
 const MIRASIM = CATALOG.find((s) => s.id === 'mirasim');
 // Mirasim 的 Go $1/月套餐已从官网下线（2026-12-03 核对），真实目录不再登记订阅。
 // 订阅区块和「只有免费范围、没有美元赠额」的渲染，改用 2026-09-23 核对时的 Go 快照作样例。
@@ -1425,8 +1493,8 @@ const GO_SAMPLE = {
     ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
   ],
 };
-test('在架站点按目录排序，Mirasim 排第四、OmniAI 第六，Claude Agent 排末位，归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'xingchi', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+test('在架站点按目录排序，Redapi 排第二、Mirasim 第五、OmniAI 第七，Claude Agent 排末位，归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'redapi', 'xingchi', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1492,8 +1560,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 5).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**星驰管家**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
-  const row = rows[3];
+  assert.deepEqual(rows.slice(0, 6).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**Redapi**', '**星驰管家**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
+  const row = rows[4];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');

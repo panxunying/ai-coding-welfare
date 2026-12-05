@@ -98,6 +98,99 @@
       "remarks": "加qq群可以解锁超多福利"
     },
     {
+      "id": "redapi",
+      "name": "Redapi",
+      "subtitle": "进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议",
+      "remarks": "QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": 50,
+        "signupLabel": "进群绑定 QQ 后领取",
+        "signupNote": "订阅额度在「我的订阅」中查看",
+        "signupExtra": {
+          "amount": 0.5,
+          "unit": "site-usd",
+          "label": "通用余额"
+        },
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": "QQ 群内可 /签到，奖励与条件以群内为准",
+        "approx": false,
+        "unit": "site-usd",
+        "note": "注册后加入 QQ 群 894796942，在群里发送「/绑定 注册邮箱」领取 50 站内刀订阅额度和 0.5 站内刀通用余额，每个站内账号和 QQ 限领一次。站内 $ 是计价单位，运营方说明赠送余额不是现金、不代表等值美元，因此按站内刀登记、不计入美元合计；邀请返利与群内签到未计入首日额度。"
+      },
+      "signupUrl": "https://redapi.vip/register?aff=KCKPKZ2GTFAU",
+      "homeUrl": "https://redapi.vip",
+      "docsUrl": null,
+      "statusApi": "https://redapi.vip/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "新人 50 站内刀订阅",
+        "QQ 群绑定",
+        "无需邀请码",
+        "Claude Code",
+        "Codex",
+        "Anthropic 兼容",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "注册后加入 QQ 群 894796942，在群里发送「/绑定 你的注册邮箱」，即领 50 站内刀订阅额度和 0.5 站内刀通用余额；订阅在「我的订阅」查看，每个站内账号和 QQ 仅限领取一次",
+        "无需邀请码、无需完成任务；进群后还能用 /签到、/查询 等指令",
+        "公开模型广场列出 32 个分组：GPT、Claude、Gemini、Grok 与 DeepSeek、GLM、Kimi、Qwen、MiniMax；GPT 文本分组倍率 0.03 起，Claude 分组 0.1～3.2（2026-12-04 核对）",
+        "同时提供 Anthropic 与 OpenAI 兼容协议：Claude Code 的 Base URL 填 https://redapi.vip，Codex、Cursor 与 OpenAI SDK 用 https://redapi.vip/v1",
+        "邀请返利 10%：好友通过你的邀请链接注册后每次充值都返利，返利可转入站内余额，或满 ¥10 提现到支付宝"
+      ],
+      "endpoints": {
+        "anthropic": "https://redapi.vip",
+        "openai": "https://redapi.vip/v1"
+      },
+      "modelsSummary": "GPT / Claude / Gemini / Grok / 国产模型",
+      "modelsNote": "2026-12-04 核对公开模型广场 https://redapi.vip/model-plaza：共 32 个分组，覆盖 GPT、Claude、Gemini、Grok，以及 DeepSeek、GLM、Kimi、Qwen、MiniMax 等国产模型；分组倍率 0.01～3.2 不等，同一模型在不同分组价格不同。新人订阅适用的分组以「我的订阅」显示为准，模型 ID、倍率和单价以模型广场最新公示为准。",
+      "faq": [
+        [
+          "Redapi 的新人福利怎么领？",
+          "用本页邀请链接注册后，加入 QQ 群 894796942，在群里发送「/绑定 你的注册邮箱」，绑定成功后自动发放 50 站内刀订阅额度和 0.5 站内刀通用余额。订阅在站内「我的订阅」查看；每个站内账号和 QQ 仅限领取一次，无需邀请码、无需完成任务。"
+        ],
+        [
+          "为什么写「50 站内刀」而不是 $50？",
+          "Redapi 站内余额以 $ 计价，但运营方说明注册赠送余额不是现金、不代表等值美元；邀请返利按 1 返利额度 = ¥1 计，并可直接转入站内余额。所以本页按站内单位显示，不计入跨站美元合计。"
+        ],
+        [
+          "可以用 Claude Code 和 Codex 吗？",
+          "运营方声明支持 Anthropic 与 OpenAI 兼容协议：Claude Code 的 Base URL 填 https://redapi.vip，Codex、Cursor 与 OpenAI SDK 用 https://redapi.vip/v1。不同分组的模型和倍率不同，创建 API Key 时确认绑定的分组，再到模型广场核对价格。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "邮箱 + 密码"
+        ],
+        "requirements": [
+          "使用本页完整邀请链接，保留 aff=KCKPKZ2GTFAU，邀请关系以站内记录为准",
+          "邮箱注册需要验证码，并通过 Cloudflare 人机验证；公开配置没有限制邮箱后缀",
+          "注册后加入 QQ 群 894796942，在群里发送「/绑定 你的注册邮箱」领取 50 站内刀订阅额度和 0.5 站内刀通用余额；每个站内账号和 QQ 仅限领取一次",
+          "同一 IP 可注册的账号数量有限（面板风控），正常个人用户一般不受影响",
+          "公开配置未开启找回密码，注册后请保存好密码"
+        ]
+      },
+      "earnMore": [
+        "邀请返利：好友通过你的邀请链接注册后，每次充值你得 10% 返利；返利有冻结期，解冻后可一键转入站内余额，或满 ¥10 申请支付宝提现（管理员审核后人工转账，1 返利额度 = ¥1）",
+        "进群后可用 /签到、/查询 等指令，签到奖励与条件以群内为准"
+      ],
+      "caveats": [
+        "新人福利、返利比例与协议支持来自运营方提交的 Issue #85：https://github.com/panxunying/ai-coding-welfare/issues/85；2026-12-04 已核对公开设置、首页、模型广场与注册后的进群弹窗，赠额到账和实际模型调用未经实测",
+        "站内余额以 $ 计价，但运营方说明注册赠送余额不是现金、不代表等值美元；返利按 1 返利额度 = ¥1 计，并可直接转入站内余额。因此这里按站内单位登记为「站内刀」，不计入本站跨站美元合计",
+        "50 站内刀是订阅额度，在「我的订阅」查看，适用分组与有效期以站内显示为准；0.5 站内刀进入通用余额，两种额度分别使用",
+        "绑定指令要在 QQ 群聊里发送，注册邮箱会被其他群成员看到；介意的话可以换一个单独的邮箱注册",
+        "模型广场的分组倍率从 0.01 到 3.2 不等，低价分组如「GPT 福利分组」自述「各种低价渠道，不保证质量」；分组、渠道和倍率随上游调整，以站内最新公示为准",
+        "公开配置未开启找回密码，忘记密码可能无法自助找回"
+      ],
+      "community": [
+        "QQ 群：894796942（发 /绑定 注册邮箱 领取新人福利；群内可 /签到、/查询）"
+      ]
+    },
+    {
       "id": "xingchi",
       "name": "星驰管家",
       "subtitle": "通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足",

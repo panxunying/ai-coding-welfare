@@ -87,6 +87,15 @@
     "remarks": "Hinweise"
   },
   "sites": {
+    "redapi": {
+      "summary": "Einheitliches KI-API-Gateway (auf der Website „红联 API“) für GPT, Claude, Gemini, Grok und chinesische Modelle. Nach der Registrierung der QQ-Gruppe 894796942 beitreten und dort „/绑定“ mit der Anmelde-E-Mail senden: Dafür gibt es 50 interne Einheiten Abo-Guthaben plus 0,5 interne Einheiten allgemeines Guthaben. Kein Einladungscode und keine Aufgaben nötig; Anthropic- und OpenAI-kompatible Endpunkte.",
+      "registration": "Den vollständigen Empfehlungslink verwenden und aff=KCKPKZ2GTFAU beibehalten. Registrierung mit E-Mail und Passwort; ein E-Mail-Bestätigungscode und eine Cloudflare-Prüfung sind erforderlich, E-Mail-Domains sind laut öffentlicher Konfiguration nicht eingeschränkt. Danach der QQ-Gruppe 894796942 beitreten und „/绑定“ mit der Anmelde-E-Mail senden, um das Neukundenguthaben zu erhalten – einmal pro Website-Konto und QQ-Konto. Die Zahl der Registrierungen pro IP ist durch die Risikokontrolle des Panels begrenzt. Das Zurücksetzen des Passworts ist in der öffentlichen Konfiguration deaktiviert, also das Passwort gut aufbewahren.",
+      "notes": "Neukundenangebot, 10 % Empfehlungsrabatt und Protokollunterstützung stammen aus Issue #85 des Betreibers. Am 2026-12-04 wurden öffentliche Konfiguration, Startseite, Modellübersicht und der Gruppenhinweis nach der Registrierung geprüft; Gutschrift und tatsächliche Modellaufrufe wurden nicht getestet. Guthaben wird in $ angezeigt, laut Betreiber ist das Startguthaben aber kein Bargeld und nicht gleichwertig mit US-Dollar; Empfehlungsrabatte werden 1:1 von CNY in Guthaben umgebucht. Daher wird es in internen Einheiten geführt und nicht in USD-Summen gezählt. Die 50 Einheiten sind ein Abo unter „我的订阅“ (Meine Abos); gültige Gruppen und Laufzeit richten sich nach der Anzeige auf der Website, die 0,5 Einheiten landen im allgemeinen Guthaben. Der Bindungsbefehl wird im Gruppenchat gesendet, andere Mitglieder sehen also die E-Mail-Adresse. Die Gruppenmultiplikatoren in der öffentlichen Modellübersicht reichen von 0,01 bis 3,2; günstige Gruppen wie „GPT 福利分组“ geben an, keine Qualität zu garantieren. Empfehlungsrabatte und Check-ins in der Gruppe zählen nicht zum Guthaben am ersten Tag.",
+      "signupLabel": "Nach QQ-Beitritt und Kontoverknüpfung erhalten",
+      "remarks": "QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto",
+      "dailyNote": "Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe",
+      "signupExtraLabel": "allgemeines Guthaben"
+    },
     "xingchi": {
       "summary": "Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, einem Multiplikator von 0.25 und Zugang zu GPT6a.",
       "registration": "Öffne den vollständigen Einladungslink in Telegram, behalte start=inv_8111640723 bei und starte @xingchi66bot mit Start. Folge den Registrierungsanweisungen des Bots und prüfe das gutgeschriebene Guthaben.",
