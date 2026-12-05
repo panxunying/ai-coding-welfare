@@ -1,0 +1,37 @@
+# AI Coding 福利站导航
+
+> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 13 个在架站点，数据更新于 2026-12-05 09:06 UTC。
+
+汇总能免费领取额度的 Claude Code / Codex API 中转站与公益站：注册赠送、邀请额度、每日签到、可用模型、在线状态与接入配置，由脚本每 6 小时抓取各站公开接口自动更新。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。
+
+## 站点
+
+- [DoCode](https://panxunying.github.io/ai-coding-welfare/sites/docode/): New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上
+- [Redapi](https://panxunying.github.io/ai-coding-welfare/sites/redapi/): 进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议
+- [星驰管家](https://panxunying.github.io/ai-coding-welfare/sites/xingchi/): 通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足
+- [AgentRouter](https://panxunying.github.io/ai-coding-welfare/sites/agentrouter/): AI Coding 公益站 · 注册即送额度，签到每日续命
+- [Mirasim](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/): 邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度
+- [AnyRouter](https://panxunying.github.io/ai-coding-welfare/sites/anyrouter/): New API 中转站 · 注册送 $75，本页邀请码再加 $50，Anthropic 与 OpenAI 两条原生路由都开着
+- [OmniAI](https://panxunying.github.io/ai-coding-welfare/sites/omniai/): GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取邀请码
+- [Happy Code](https://panxunying.github.io/ai-coding-welfare/sites/happycode/): 注册可获得 $100 额度，加入 QQ 群领取新人体验包
+- [Prime Relay](https://panxunying.github.io/ai-coding-welfare/sites/primerelay/): 注册首日可获得 $20 额度，后续支持每日签到
+- [Codex Relay](https://panxunying.github.io/ai-coding-welfare/sites/codex-relay/): 注册可获得 $10 API 额度
+- [Matrix](https://panxunying.github.io/ai-coding-welfare/sites/matrix/): 统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000
+- [万家灯火](https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/): 进群绑定 QQ 赠 50 站内刀 GPT 订阅（1 个月）+ ¥2 通用体验额度 · 充值 ¥10 后可每日签到
+- [Claude Agent](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/): 限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转，有用户反馈回答质量好。
+
+## 横评与数据
+
+- [按次 vs 按量折算横评](https://panxunying.github.io/ai-coding-welfare/compare/): 把各站首日额度折算成能跑多少次 Claude Code 一问一答
+- [可用性历史](https://panxunying.github.io/ai-coding-welfare/status/): 每 6 小时探测一次的在线率与接口延迟
+- [变动日志](https://panxunying.github.io/ai-coding-welfare/changelog/): 新站收录、额度调整、掉线恢复、模型上下线
+- [Atom 订阅](https://panxunying.github.io/ai-coding-welfare/feed.xml): 重要变动的订阅源
+
+## Optional
+
+- [English](https://panxunying.github.io/ai-coding-welfare/en/)
+- [हिन्दी](https://panxunying.github.io/ai-coding-welfare/hi/)
+- [Português (Brasil)](https://panxunying.github.io/ai-coding-welfare/pt-BR/)
+- [日本語](https://panxunying.github.io/ai-coding-welfare/ja/)
+- [Deutsch](https://panxunying.github.io/ai-coding-welfare/de/)
+- [GitHub 仓库](https://github.com/panxunying/ai-coding-welfare): 数据源 data/sites.json 与一键配置 Claude Code 的 quickstart 脚本
