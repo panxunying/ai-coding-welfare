@@ -146,7 +146,8 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
   const route = signupRoute(snap);
   const shut = route.state === 'closed';
   const url = `${meta.pagesUrl}sites/${site.id}/`;
-  const title = sub ? `${site.name} ${sub.label} / 套餐用量 / 邀请链接 — ${meta.title}` : `${site.name} 免费额度 / 邀请链接 / Claude Code 配置 — ${meta.title}`;
+  // 站名后面跟的是搜索联想里最常见的问法：「xx 注册」「xx 官网入口」「xx 邀请码」「xx 免费额度」
+  const title = sub ? `${site.name} ${sub.label} / 套餐用量 / 邀请链接 — ${meta.title}` : `${site.name} 注册入口 / 邀请码 / 免费额度 / Claude Code 配置 — ${meta.title}`;
   const desc = `${site.name}：${site.subtitle}${
     shut ? '。⚠ 站点接口自报已暂停新用户注册' : p.firstDay != null ? `。首日可得 ${firstDayLabel(p)}${breakdown(p) ? `（${breakdown(p)}）` : ''}` : ''
   }。含实时在线状态、模型价格、Claude Code / Codex 接入配置与踩坑清单，数据快照 ${fmt(snap?.checkedAt)}。`;

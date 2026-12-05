@@ -9,6 +9,7 @@ import { subscriptionPlan } from './subscription.mjs';
 import { readmeLanguages } from './locales.mjs';
 import { esc } from './layout.mjs';
 import { communityReadme } from './community.mjs';
+import { SEARCH_FAQ, faqMarkdown } from './faq.mjs';
 
 /** shields.io 转义：- → --，_ → __，其余走 URI 编码 */
 const shield = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
@@ -525,6 +526,7 @@ function tail(meta, sites, live) {
     '| [`scripts/history.mjs`](scripts/history.mjs) | 归档历史 + 生成 CHANGELOG / Release / 推送素材 |',
     '| [`scripts/build.mjs`](scripts/build.mjs) | 用数据重新生成 README 与 docs/ 全站 |',
     '| [`scripts/notify.mjs`](scripts/notify.mjs) | 重要变动推到 Telegram（没配 secret 就跳过） |',
+    '| [`scripts/indexnow.mjs`](scripts/indexnow.mjs) | 内容变动后请 Bing 等 IndexNow 搜索引擎重新抓取落地页 |',
     '| [`scripts/check.mjs`](scripts/check.mjs) | 链接与站点健康检查，失效即 CI 报警 |',
     '| [`scripts/test.mjs`](scripts/test.mjs) | 合并逻辑与额度口径的单测（零依赖，`npm test`） |',
     '| [`scripts/quickstart.sh`](scripts/quickstart.sh) / [`.ps1`](scripts/quickstart.ps1) | 交互式配置 Claude Code 环境变量 |',
@@ -541,6 +543,7 @@ function tail(meta, sites, live) {
     '',
     '## ❓ 常见问题',
     '',
+    ...faqMarkdown(SEARCH_FAQ),
     '<details><summary><b>注册完为什么看不到额度？</b></summary>',
     '',
     '公益站的额度多在登录时结算，**退出登录再重新登录一次**通常就会到账；余额偶尔显示 $0 是前端展示问题，稍后刷新即可。',
@@ -569,7 +572,18 @@ function tail(meta, sites, live) {
   ].join('\n');
 }
 
+/**
+ * 「已收录」徽章：站长挂在公告 / 页脚，就是一条指回落地页的外链。
+ * 落地页（GitHub Pages）的收录明显弱于仓库页，外链是让搜索引擎发现它最直接的办法。
+ */
+export function listedBadge(meta) {
+  const pages = (meta.pagesUrl ?? '').replace(/\/?$/, '/');
+  const img = B('已收录于', meta.title, '7c5cff');
+  return { pages, img, html: `<a href="${pages}"><img src="${img}" alt="已收录于 ${esc(meta.title)}"></a>` };
+}
+
 function tailFooter(meta, sites) {
+  const badge = listedBadge(meta);
   return [
     '## 🤝 收录新的福利站',
     '',
@@ -579,6 +593,12 @@ function tailFooter(meta, sites) {
     '- 或者直接 PR：往 `data/sites.json` 加一条、五份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成',
     '',
     '收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测。',
+    '',
+    `已收录的站长，欢迎把这枚徽章挂在站点公告或页脚，让更多人找到这份清单：[![已收录于 ${meta.title}](${badge.img})](${badge.pages})`,
+    '',
+    `${F}html`,
+    badge.html,
+    F,
     '',
     '## ⚠️ 免责声明',
     '',

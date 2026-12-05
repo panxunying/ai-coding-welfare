@@ -14,16 +14,19 @@
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
     "notify": "node scripts/notify.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "test": "node scripts/test.mjs",
     "all": "npm test && npm run refresh && npm run history && npm run build && npm run check"
   },
   "keywords": [
     "claude-code",
     "codex",
-    "ai-api",
+    "codex-cli",
     "free-credits",
+    "free-llm-api",
+    "api-relay",
     "new-api",
-    "agentrouter"
+    "vibe-coding"
   ],
   "license": "MIT"
 }
