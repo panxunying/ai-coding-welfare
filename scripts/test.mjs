@@ -18,7 +18,10 @@ import { groupByDay, renderAtom, summarize, icon } from './lib/changelog.mjs';
 import { renderSitePage } from './lib/render-site-page.mjs';
 import { renderComparePage, renderStatusPage, renderChangelogPage, estimateTurns } from './lib/render-aux-pages.mjs';
 import { renderHtml } from './lib/render-html.mjs';
-import { renderReadme } from './lib/render-readme.mjs';
+import { renderReadme, listedBadge } from './lib/render-readme.mjs';
+import { SEARCH_FAQ, plainFaq, faqHtml, faqMarkdown } from './lib/faq.mjs';
+import { renderLlmsTxt } from './lib/render-llms.mjs';
+import { validKey, keyFile, sitemapUrls, indexNowPayload } from './lib/indexnow.mjs';
 import { signupRoute, acceptsNew, signupProbeUrl } from './lib/signup.mjs';
 import { isArchived, activeSites, archivedSites, archivedAt, archivedReason } from './lib/archived.mjs';
 import { telegramText } from './lib/telegram.mjs';
@@ -1843,6 +1846,84 @@ for (const catalog of TRANSLATIONS) {
     assert.doesNotThrow(() => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]));
   });
 }
+
+console.log('曝光：热搜问答、llms.txt、IndexNow 与关键词');
+
+const REAL = JSON.parse(await readFile(new URL('../data/sites.json', import.meta.url), 'utf8'));
+
+test('热搜问答排在首页 FAQ 最前面；反引号变 <code>，结构化数据里是纯文本', () => {
+  const html = renderHtml({ meta: META, sites: [SITE], live: LIVE, css: '', groups: [], history: HIST });
+  const faq = html.slice(html.indexOf('<section id="faq">'));
+  const questions = [...faq.matchAll(/<summary>([^<]+)<\/summary>/g)].map((m) => m[1]);
+  assert.deepEqual(questions.slice(0, SEARCH_FAQ.length), SEARCH_FAQ.map(([q]) => q));
+  assert.ok(questions.includes('Claude Code 报 401？'), '原来的踩坑排查不能丢');
+  assert.match(faq, /<code>ANTHROPIC_BASE_URL<\/code>/);
+  assert.ok(!faq.includes('`'));
+  const ld = jsonLd(html).flat().find((x) => x['@type'] === 'FAQPage').mainEntity;
+  assert.equal(ld.length, questions.length);
+  assert.ok(ld.every((q) => !q.acceptedAnswer.text.includes('`')));
+  assert.equal(faqHtml('用 `a<b`'), '用 <code>a&lt;b</code>');
+  assert.deepEqual(plainFaq([['`q`', '`a`']]), [['q', 'a']]);
+});
+test('README 常见问题带上热搜问答（Markdown 保留反引号），收录区给出指回落地页的徽章', () => {
+  const md = renderReadme({ meta: META, sites: [SITE], live: LIVE, groups: [], history: HIST });
+  const faq = md.slice(md.indexOf('## ❓ 常见问题'), md.indexOf('## 🤝 收录新的福利站'));
+  for (const [q] of SEARCH_FAQ) assert.ok(faq.includes(`<details><summary><b>${q}</b></summary>`), q);
+  assert.ok(faq.includes('`ANTHROPIC_BASE_URL`'));
+  assert.ok(faq.indexOf(SEARCH_FAQ[0][0]) < faq.indexOf('注册完为什么看不到额度？'));
+  assert.equal(faqMarkdown([['问', '答']]).join('\n'), '<details><summary><b>问</b></summary>\n\n答\n\n</details>\n');
+  const badge = listedBadge(META);
+  assert.equal(badge.pages, META.pagesUrl);
+  assert.ok(md.includes(badge.html));
+  assert.match(badge.html, /^<a href="https:\/\/panxunying\.github\.io\/ai-coding-welfare\/"><img src="https:\/\/img\.shields\.io\/badge\/[^"]+" alt="已收录于 AI Coding 福利站导航"><\/a>$/);
+});
+test('站点详情页标题接住「xx 注册 / 邀请码 / 免费额度」这类搜索', () => {
+  const html = renderSitePage({ meta: META, site: SITE, snap: FIXED_SNAP, live: LIVE, css: '', history: HIST, siblings: [] });
+  assert.match(html, /<title>Demo 站 注册入口 \/ 邀请码 \/ 免费额度 \/ Claude Code 配置 — AI Coding 福利站导航<\/title>/);
+});
+test('llms.txt：只列在架站点、链到详情页，停注与探测异常要标出来，Markdown 不被站名弄坏', () => {
+  const shut = { ...SITE, id: 'shut', name: '停注 [站]', subtitle: '第一行\n第二行' };
+  const live = { ...ARCHIVED_LIVE, sites: [...ARCHIVED_LIVE.sites, { ...SHUT_SNAP, id: 'shut', online: false }] };
+  const txt = renderLlmsTxt({ meta: META, sites: [SITE, shut, ARCHIVED], live });
+  assert.ok(txt.startsWith('# AI Coding 福利站导航\n\n> 免费额度合集。当前收录 2 个在架站点'));
+  assert.ok(txt.includes(`- [Demo 站](${META.pagesUrl}sites/demo/): 注册送额度的示例站\n`));
+  assert.ok(txt.includes(`- [停注 站](${META.pagesUrl}sites/shut/): 第一行 第二行（最近一次探测异常；站点自报暂停新用户注册）`));
+  assert.ok(!txt.includes(ARCHIVED.name) && !txt.includes('sites/retired/'), '归档站不进 llms.txt');
+  assert.ok(txt.includes(`- [English](${META.pagesUrl}en/)`));
+  assert.ok(txt.includes(`(${META.pagesUrl}compare/)`) && txt.includes(`(${META.pagesUrl}feed.xml)`));
+});
+test('IndexNow：密钥格式、密钥文件、只提交落地页目录下的地址', () => {
+  const meta = { ...META, indexNowKey: '0123456789abcdef' };
+  assert.equal(validKey('0123456789abcdef'), true);
+  assert.equal(validKey('short'), false);
+  assert.equal(validKey('has space 12345'), false);
+  assert.equal(validKey(undefined), false);
+  assert.deepEqual(keyFile(meta), { path: '0123456789abcdef.txt', content: '0123456789abcdef' });
+  assert.equal(keyFile(META), null);
+  const xml = `<urlset><url><loc>${META.pagesUrl}</loc></url><url><loc> ${META.pagesUrl}sites/demo/ </loc></url>` +
+    `<url><loc>${META.pagesUrl}</loc></url><url><loc>https://panxunying.github.io/other/</loc></url><url><loc>${META.pagesUrl}?a=1&amp;b=2</loc></url></urlset>`;
+  const urls = sitemapUrls(xml);
+  assert.equal(urls[1], `${META.pagesUrl}sites/demo/`);
+  assert.equal(urls[4], `${META.pagesUrl}?a=1&b=2`);
+  const payload = indexNowPayload({ meta, urls });
+  assert.deepEqual(payload, {
+    host: 'panxunying.github.io',
+    key: '0123456789abcdef',
+    keyLocation: `${META.pagesUrl}0123456789abcdef.txt`,
+    urlList: [META.pagesUrl, `${META.pagesUrl}sites/demo/`, `${META.pagesUrl}?a=1&b=2`],
+  });
+  assert.equal(indexNowPayload({ meta: META, urls }), null, '没配密钥就不提交');
+  assert.equal(indexNowPayload({ meta, urls: ['https://panxunying.github.io/other/'] }), null, '没有本站地址就不提交');
+  assert.equal(indexNowPayload({ meta: { ...meta, pagesUrl: 'http://insecure.test/' }, urls: ['http://insecure.test/'] }), null);
+});
+test('线上数据：关键词不能带已归档站点的名字，IndexNow 密钥合法', () => {
+  const keywords = REAL.meta.keywords.join(' ').toLowerCase();
+  const stale = archivedSites(REAL.sites).filter((s) => keywords.includes(s.name.toLowerCase()));
+  assert.deepEqual(stale.map((s) => s.name), [], '归档站的名字还挂在关键词里，会把搜索流量引到已停用的站');
+  assert.equal(new Set(REAL.meta.keywords).size, REAL.meta.keywords.length, '关键词有重复');
+  assert.ok(validKey(REAL.meta.indexNowKey));
+  assert.ok(sitemapUrls(`<loc>${REAL.meta.pagesUrl}</loc>`).length === 1 && indexNowPayload({ meta: REAL.meta, urls: [REAL.meta.pagesUrl] }));
+});
 
 // ──────────────────────────────────────────────────────────────────────
 // 一键配置脚本：写进用户 rc 文件的东西，错一个字就是 Claude Code 连不上

@@ -94,3 +94,10 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: npm run notify
+
+      # 请 Bing / Yandex 等 IndexNow 搜索引擎重新抓落地页。只在内容真变了时报：
+      # 人工改动（push / 手动触发）或重要数据变动；6 小时一次的例行刷新只是时间戳在变，频繁报会被当成刷量。
+      # 脚本会等 Pages 部署出密钥文件再提交，任何失败都只打日志
+      - name: 通知搜索引擎重新抓取（IndexNow）
+        if: steps.commit.outputs.pushed == '1' && (github.event_name != 'schedule' || steps.history.outputs.major != '0')
+        run: npm run indexnow

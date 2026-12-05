@@ -10,6 +10,8 @@
  *   docs/status/index.html     可用性历史
  *   docs/changelog/index.html  变动日志
  *   docs/feed.xml              Atom 订阅
+ *   docs/llms.txt              给 AI 搜索读的 Markdown 站点摘要
+ *   docs/<indexNowKey>.txt     IndexNow 密钥文件（scripts/indexnow.mjs 靠它证明站点归属）
  */
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -24,6 +26,8 @@ import { auditCredits } from './lib/credits.mjs';
 import { activeSites, archivedSites } from './lib/archived.mjs';
 import { TRANSLATED_LANGUAGES } from './lib/locales.mjs';
 import { validateCatalog, renderLocalizedReadme, renderLocalizedHome, renderLocalizedSite } from './lib/render-localized.mjs';
+import { renderLlmsTxt } from './lib/render-llms.mjs';
+import { keyFile } from './lib/indexnow.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const p = (...s) => path.join(ROOT, ...s);
@@ -92,6 +96,9 @@ await write('compare/index.html', renderComparePage({ meta, sites, live, css }))
 await write('status/index.html', renderStatusPage({ meta, sites, live, css, history }));
 await write('changelog/index.html', renderChangelogPage({ meta, groups, live, css, siteIds: sites.map((s) => s.id) }));
 await write('feed.xml', renderAtom({ meta, groups, updated: changelog.updatedAt ?? live.generatedAt }));
+await write('llms.txt', renderLlmsTxt({ meta, sites: allSites, live }));
+const indexNow = keyFile(meta);
+if (indexNow) await write(indexNow.path, indexNow.content);
 
 for (const locale of TRANSLATED_LANGUAGES) {
   const catalog = catalogs.find((c) => c.locale === locale.id);
@@ -140,4 +147,4 @@ if (/USERNAME/.test(`${meta.repoUrl}${meta.pagesUrl}`)) {
 }
 
 console.log(`✔ README.md + ${catalogs.length} 种翻译已生成（${sites.length} 个站点）`);
-console.log(`✔ docs/ 已生成 ${urls.length} 个页面 + ${dead.length * (catalogs.length + 1)} 个归档说明页 + feed.xml + sitemap.xml`);
+console.log(`✔ docs/ 已生成 ${urls.length} 个页面 + ${dead.length * (catalogs.length + 1)} 个归档说明页 + feed.xml + sitemap.xml + llms.txt`);

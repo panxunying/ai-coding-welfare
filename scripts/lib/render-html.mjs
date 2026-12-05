@@ -13,6 +13,7 @@ import { coverage } from './history.mjs';
 import { activeSites, archivedSites, archivedAt, archivedReason } from './archived.mjs';
 import { subscriptionPlan, renderSubscription } from './subscription.mjs';
 import { communityBanner } from './community.mjs';
+import { SEARCH_FAQ, plainFaq, faqHtml } from './faq.mjs';
 
 function claudeSnippet(site, snap) {
   const model = snap?.defaults?.claude ?? '在站内模型列表中选择';
@@ -161,7 +162,9 @@ function recentSection(groups, history, activeIds) {
     </section>`;
 }
 
+/** 先答新手最常搜的问题（lib/faq.mjs，与 README 共用），再接踩坑排查 */
 const FAQ = [
+  ...SEARCH_FAQ,
   ['注册完看不到额度？', '公益站额度多在登录时结算，退出后重新登录一次通常就到账；余额短暂显示 $0 属于展示问题，稍后刷新即可。'],
   ['Claude Code 报 401？', 'Anthropic 协议的 Base URL 不要带 /v1；再确认 Key 完整、模型名在站内可用清单里、客户端属于该站支持的类型。'],
   ['返回 400 content blocked？', '部分站点只放行中 / 英 / 法 / 德 / 俄，提示词混入其它语言会被上游拦截。'],
@@ -258,8 +261,8 @@ ${recentSection(groups, history, sites.map((s) => s.id))}
 ${graveyardSection(allSites)}
   <section id="faq">
     <h2>常见问题</h2>
-    <p class="hint">踩坑集中在这四个。</p>
-    ${FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n    ')}
+    <p class="hint">新手最常问的和最容易踩的坑，都在这儿。</p>
+    ${FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${faqHtml(a)}</p></details>`).join('\n    ')}
   </section>
 ${COPY_SCRIPT}`;
 
@@ -288,7 +291,7 @@ ${COPY_SCRIPT}`;
     desc,
     canonical: meta.pagesUrl,
     languagePath: '',
-    jsonLd: [itemList, faqLd(FAQ)],
+    jsonLd: [itemList, faqLd(plainFaq(FAQ))],
     body,
   });
 }
