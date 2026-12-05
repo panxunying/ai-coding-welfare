@@ -208,7 +208,7 @@
       "signupExtraLabel": "汎用体験クレジット"
     },
     "claudeagent": {
-      "summary": "期間限定の特典グループで DeepSeek、GLM、MiniMax の Flash モデルを試せます。Claude には別途、従量課金の中継サービスがあります。",
+      "summary": "期間限定の特典グループで DeepSeek、GLM、MiniMax の Flash モデルを試せます。Claude には別途、従量課金の中継サービスがあります（claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5）。",
       "registration": "招待リンクを開くと招待コードが自動入力されます。ユーザー名とパスワードを設定し、メールで届く確認コードを入力してください。",
       "notes": "モデル一覧では特典グループを「福利组」と表記しています。利用枠と実施期間はサイトで確認できます。Claude を使うには、API キーの作成時に「claude官转」を選びます。利用料は残高から引かれます。",
       "remarks": "従量課金の Claude 中継について、回答の質が良いという利用者の声があります。"

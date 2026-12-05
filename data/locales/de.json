@@ -208,7 +208,7 @@
       "signupExtraLabel": "allgemeines Testguthaben"
     },
     "claudeagent": {
-      "summary": "Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für Claude gibt es einen separaten Zugang mit Abrechnung nach Verbrauch.",
+      "summary": "Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für Claude gibt es einen separaten Zugang mit Abrechnung nach Verbrauch (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).",
       "registration": "Der Einladungslink trägt den Code automatisch ein. Wähle einen Benutzernamen und ein Passwort und gib den Bestätigungscode aus der E-Mail ein.",
       "notes": "Die Aktionsgruppe heißt im Modellverzeichnis 福利组. Laufzeit und Kontingent stehen auf der Website. Wähle für Claude beim Erstellen des API-Schlüssels die Gruppe claude官转. Die Kosten werden vom Guthaben abgezogen.",
       "remarks": "Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang."

@@ -1881,6 +1881,13 @@ test('站点详情页标题接住「xx 注册 / 邀请码 / 免费额度」这�
   const html = renderSitePage({ meta: META, site: SITE, snap: FIXED_SNAP, live: LIVE, css: '', history: HIST, siblings: [] });
   assert.match(html, /<title>Demo 站 注册入口 \/ 邀请码 \/ 免费额度 \/ Claude Code 配置 — AI Coding 福利站导航<\/title>/);
 });
+test('副标题自带句号时，详情页摘要不出现「。。」', () => {
+  const noCredits = { ...SITE, subtitle: '有 Claude 官转。', credits: { note: '额度以站内公告为准' } };
+  const html = renderSitePage({ meta: META, site: noCredits, snap: FIXED_SNAP, live: LIVE, css: '', history: HIST, siblings: [] });
+  const desc = html.match(/<meta name="description" content="([^"]*)"/)[1];
+  assert.ok(desc.startsWith('Demo 站：有 Claude 官转。含实时在线状态'), desc);
+  assert.ok(!desc.includes('。。'));
+});
 test('llms.txt：只列在架站点、链到详情页，停注与探测异常要标出来，Markdown 不被站名弄坏', () => {
   const shut = { ...SITE, id: 'shut', name: '停注 [站]', subtitle: '第一行\n第二行' };
   const live = { ...ARCHIVED_LIVE, sites: [...ARCHIVED_LIVE.sites, { ...SHUT_SNAP, id: 'shut', online: false }] };

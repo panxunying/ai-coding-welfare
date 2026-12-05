@@ -208,7 +208,7 @@
       "signupExtraLabel": "crédito geral de teste"
     },
     "claudeagent": {
-      "summary": "O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM e MiniMax. O acesso ao Claude usa um serviço separado, com cobrança por uso.",
+      "summary": "O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM e MiniMax. O acesso ao Claude usa um serviço separado, com cobrança por uso (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).",
       "registration": "O link de convite preenche o código automaticamente. Escolha um nome de usuário e uma senha e informe o código de verificação recebido por e-mail.",
       "notes": "Na lista de modelos, procure o grupo 福利组. Consulte o site para ver a cota e o período da promoção. Para usar o Claude, selecione claude官转 ao criar a chave de API. O valor do uso é descontado do saldo.",
       "remarks": "Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso."
