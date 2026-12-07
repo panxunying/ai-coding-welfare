@@ -1599,11 +1599,13 @@ test('ChatflowsAI 在总表第四行，首页、详情和横评都按站内刀�
   assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
   assert.ok(row.includes('https://linux.do/t/topic/3249865'), '备注列要说明注册邀请码去哪换');
+  assert.ok(row.includes('https://t.me/+FSgo-MTBEN5hNGY0'), '备注列给出 Telegram 群');
   assert.ok(!row.includes('$50'), '站内刀不能写成美元');
   const args = { meta: META, sites: [CHATFLOWSAI], live: LIVE, css: '', groups: [], history: HIST };
   const site = renderSitePage({ ...args, site: CHATFLOWSAI });
   for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('50 站内刀'));
   assert.ok(site.includes('LINUX DO CDK'));
+  assert.ok(site.includes('https://t.me/+FSgo-MTBEN5hNGY0'), '官方渠道列出 Telegram 群');
   assert.ok(site.includes('不能当注册邀请码用'));
   assert.ok(!site.replaceAll('而不是 $50', '').includes('$50'), '除了 FAQ 解释「为什么不是 $50」，详情页不能出现 $50');
   const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
@@ -1620,6 +1622,8 @@ for (const locale of TRANSLATED_LANGUAGES) {
       assert.ok(!output.includes('$50'));
     }
     for (const text of [copy.registration, copy.remarks]) assert.ok(text.includes('https://linux.do/t/topic/3249865'));
+    assert.ok(copy.remarks.includes('https://t.me/+FSgo-MTBEN5hNGY0'));
+    assert.ok(renderLocalizedReadme(args).includes('https://t.me/+FSgo-MTBEN5hNGY0'), '各语言总表备注都给出 Telegram 群');
   });
 }
 const DOCODE = CATALOG.find((s) => s.id === 'docode');
