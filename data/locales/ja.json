@@ -114,10 +114,10 @@
       "notes": "利用可能なモデル、料金、API キー、接続先、クライアントの設定方法はコンソールで確認してください。"
     },
     "omniai": {
-      "summary": "GPT-6 系 API を無料・無制限で利用できます。Telegram の紹介ボットから招待コードを受け取れます。",
-      "registration": "Telegram で紹介リンク全体を開き、start=ref_8111640723 を残したまま @OmniAI_cc_Assistant_Bot を開始して招待コードを受け取り、https://sub.omniai.cc でアカウント登録してください。",
-      "notes": "OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コストを気にせず、創造性とコードに集中できます。利用可能なモデルと API 設定は https://sub.omniai.cc のコンソールで確認でき、最新情報は https://t.me/omniai_zh でも案内されています。",
-      "remarks": "@OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723）で招待コードを受け取り、https://sub.omniai.cc で登録"
+      "summary": "GPT-6 系 API を無料・無制限で利用できます。登録用の招待コードを Telegram ボットで受け取り、このページの紹介リンクから登録します。",
+      "registration": "@OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）で登録用の招待コードを受け取り、このページの紹介リンク全体を開いてください。紹介者コード CWPJYJMPCYJ8 が自動入力され、変更できない状態になります。メールアドレス、パスワード、招待コードを入力して登録します。紹介者コードは紹介者との紐付け用で、招待コードの代わりにはなりません。",
+      "notes": "OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コストを気にせず、創造性とコードに集中できます。このページの紹介リンクから登録したアカウントは、初回の有効な API 呼び出し（実際に課金が発生したもの）の後に残高 800 サイト内単位、有効な利用額が 500 に達するとさらに 1000 を受け取れます。条件は運営者の紹介ページの規則に従い（2026-12-06 確認）、紹介や利用の記録が審査中の間は報酬が凍結または取り消される場合があります。残高は $ 表記ですが、OmniAI はサイト内 API 残高と呼び、チャージ機能もないため、サイト内単位として扱い米ドル合計には含めません。利用可能なモデルと API 設定は https://sub.omniai.cc のコンソールで確認でき、最新情報は https://t.me/omniai_zh でも案内されています。",
+      "remarks": "@OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）で招待コードを受け取り、このページのリンクから登録：初回の有効な呼び出し後に 800 サイト内単位、有効利用額 500 到達でさらに 1000"
     },
     "happycode": {
       "summary": "Happy Code に登録すると $100 分のクレジットを受け取れます。QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください。",

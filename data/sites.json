@@ -479,19 +479,19 @@
     {
       "id": "omniai",
       "name": "OmniAI",
-      "subtitle": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取邀请码",
-      "remarks": "通过本页 Telegram 机器人邀请链接领取邀请码后前往 https://sub.omniai.cc 注册",
+      "subtitle": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取注册邀请码",
+      "remarks": "注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取；用本页链接注册，首次有效调用得 800 站内刀，累计有效消费满 500 站内刀再得 1000 站内刀",
       "recommended": false,
       "panel": "sub2api",
       "credits": {
         "signup": null,
-        "invite": null,
+        "invite": 800,
         "dailyCheckin": null,
         "approx": false,
-        "unit": "tokens",
-        "note": "免费使用 GPT-6 系列 API，不限调用额度与次数。"
+        "unit": "site-usd",
+        "note": "免费使用 GPT-6 系列 API，不限调用额度与次数。通过本页邀请链接注册，首次有效调用得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀；站方称之为站内 API 余额，站点未开放充值，按站内刀登记、不计入美元合计。"
       },
-      "signupUrl": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
+      "signupUrl": "https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8",
       "homeUrl": "https://sub.omniai.cc",
       "docsUrl": null,
       "statusApi": "https://sub.omniai.cc/api/v1/settings/public",
@@ -507,8 +507,8 @@
       "highlights": [
         "OmniAI 公益站 GPT-6 API 不限额度使用，量大管饱！",
         "不必因为 TOKEN 成本而减少尝试，让更多精力回归创意和代码",
-        "通过本页邀请链接启动 Telegram 机器人领取邀请码：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
-        "拿到邀请码后前往控制台 https://sub.omniai.cc 完成注册；官方群：https://t.me/omniai_zh"
+        "通过本页邀请链接注册，推荐人推广码 CWPJYJMPCYJ8 会自动填入并锁定：首次有效调用得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀受邀奖励",
+        "注册还需要单独的注册邀请码：先在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取，再到本页链接打开的注册表单填写；官方群：https://t.me/omniai_zh"
       ],
       "endpoints": {
         "anthropic": null,
@@ -518,9 +518,9 @@
         "client": "控制台内查看",
         "note": "登录 OmniAI 控制台查看 API 接入地址、可用模型和 API Key 创建说明。",
         "steps": [
-          "打开本页完整邀请链接，在 Telegram 中启动 @OmniAI_cc_Assistant_Bot（保留 start=ref_8111640723），按提示领取邀请码",
-          "前往控制台 https://sub.omniai.cc 使用邀请码完成注册并登录，查看 GPT-6 系列模型及可用服务",
-          "按控制台说明获取 API Key、接入地址和模型 ID，再配置客户端"
+          "在 Telegram 中打开 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot），按提示领取注册邀请码",
+          "打开本页完整邀请链接（推荐人推广码 CWPJYJMPCYJ8 自动填入并锁定），填写邮箱、密码和注册邀请码完成注册并登录，查看 GPT-6 系列模型及可用服务",
+          "按控制台说明获取 API Key、接入地址和模型 ID，再配置客户端；完成首次有效调用后可得 800 站内刀余额奖励"
         ],
         "dashboardUrl": "https://sub.omniai.cc"
       },
@@ -529,11 +529,11 @@
       "faq": [
         [
           "OmniAI 提供多少免费额度？",
-          "GPT-6 系列 API 免费使用，不限调用额度与次数。"
+          "GPT-6 系列 API 免费使用，不限调用额度与次数。通过本页邀请链接注册，首次有效调用另得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀。"
         ],
         [
           "如何获取 OmniAI 邀请码？",
-          "打开 https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723 启动 Telegram 机器人（保留 start=ref_8111640723），按提示获取邀请码后前往 https://sub.omniai.cc 注册；也可加入官方群 https://t.me/omniai_zh 交流。"
+          "注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取，拿到后打开本页邀请链接 https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8 填写注册。链接里的 CWPJYJMPCYJ8 是推荐人推广码，只用于关联推荐人和发放邀请奖励，不能代替注册邀请码；也可加入官方群 https://t.me/omniai_zh 交流。"
         ],
         [
           "OmniAI 支持哪些模型和 API 地址？",
@@ -542,17 +542,24 @@
       ],
       "register": {
         "methods": [
-          "Telegram 机器人领邀请码 + 账号密码注册"
+          "Telegram 机器人领注册邀请码 + 本页邀请链接账号密码注册"
         ],
         "requirements": [
-          "通过本页完整邀请链接进入 @OmniAI_cc_Assistant_Bot（保留 start=ref_8111640723），按机器人提示领取邀请码",
-          "前往控制台 https://sub.omniai.cc 填写邀请码完成账号注册"
+          "在 Telegram 机器人 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）领取注册邀请码",
+          "打开本页完整邀请链接，推荐人推广码 CWPJYJMPCYJ8 会自动填入并锁定，再填写邮箱、密码和注册邀请码完成注册"
         ]
       },
-      "earnMore": [],
-      "caveats": [],
+      "earnMore": [
+        "通过本页链接注册的账号累计有效消费满 500 站内刀后，再得 1000 站内刀受邀余额奖励",
+        "注册后在控制台「邀请好友」页复制自己的邀请链接：好友首次有效调用得 800 站内刀，累计有效消费满 500 站内刀后好友再得 1000 站内刀，你得 1000 邀请积分"
+      ],
+      "caveats": [
+        "邀请奖励规则以 OmniAI 控制台「邀请好友」页为准（2026-12-06 核对）：800 站内刀在首次有效调用（产生实际扣费）后发放，1000 站内刀要等累计有效消费满 500 站内刀；邀请或消费记录进入站方审核时，奖励可能被冻结或取消",
+        "推荐人推广码和注册邀请码是两回事：推广码 CWPJYJMPCYJ8 只关联推荐人，没有注册邀请码仍然无法完成注册",
+        "站内余额以 $ 计价，站方称之为站内 API 余额，站点也未开放充值；本页按站内刀登记，不计入跨站美元合计"
+      ],
       "community": [
-        "Telegram 机器人：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
+        "Telegram 机器人（领注册邀请码）：https://t.me/OmniAI_cc_Assistant_Bot",
         "Telegram 群：https://t.me/omniai_zh"
       ]
     },
