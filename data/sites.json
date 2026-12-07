@@ -264,7 +264,7 @@
       "id": "chatflowsai",
       "name": "ChatflowsAI",
       "subtitle": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换",
-      "remarks": "注册邀请码要在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里用 LDC 兑换，本页链接的 aff 只绑定推荐人；每天北京时间 12:00 起可签到领 50 站内刀",
+      "remarks": "注册邀请码要在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里用 LDC 兑换，本页链接的 aff 只绑定推荐人；每天北京时间 12:00 起可签到领 50 站内刀；Telegram 群：https://t.me/+FSgo-MTBEN5hNGY0",
       "recommended": false,
       "panel": "sub2api",
       "credits": {
@@ -348,7 +348,8 @@
         "2026-12-07 核对了公开配置、签到页、维护者账号的邀请奖励页和运营方 LINUX DO 帖子；签到到账和模型调用没有实测"
       ],
       "community": [
-        "LINUX DO 帖子（注册邀请码、余额兑换码）：https://linux.do/t/topic/3249865"
+        "LINUX DO 帖子（注册邀请码、余额兑换码）：https://linux.do/t/topic/3249865",
+        "Telegram 群（群名「King-AI 公益站」）：https://t.me/+FSgo-MTBEN5hNGY0"
       ]
     },
     {
