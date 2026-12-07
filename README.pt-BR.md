@@ -22,7 +22,7 @@ Gateways comunitários, créditos de API gratuitos e planos econômicos para Cla
 
 Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links de indicação são gerados a partir dos mesmos dados da edição chinesa. Comparações detalhadas, histórico, documentação dos provedores e algumas interfaces continuam em chinês.
 
-**Dados atualizados em:** 2026-12-06 20:34 UTC
+**Dados atualizados em:** 2026-12-07 05:56 UTC
 
 ## Visão geral
 
@@ -34,7 +34,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **AgentRouter** | Acessível | **$175** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://agentrouter.org/register?aff=szt3) | O cadastro exige uma conta GitHub com pelo menos 1 ano |
 | **Mirasim** | Acessível | **$15** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://mirasim.ai/r/a-yajgc4p8) | Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2 |
 | **AnyRouter** | Acessível | **$150** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://anyrouter.top/register?aff=Z24N) | O cadastro exige uma conta LinuxDO de nível 2 |
-| **OmniAI** | Acessível | **Não divulgado publicamente** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) | Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc |
+| **OmniAI** | Acessível | **800 unidades internas (não USD)** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido |
 | **Happy Code** | Acessível | **$100** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários |
 | **Prime Relay** | Acessível | **$20** | Check-in diário disponível | [Abrir serviço / cadastrar](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | É necessário entrar no grupo do QQ 239561070 |
 | **Codex Relay** | Acessível | **$10** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://codex-relay.codes/register?aff=6jAq) | — |
@@ -66,7 +66,7 @@ Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólare
 - **Bônus de indicação**: 250 unidades internas (não USD)
 - **Créditos diários**: Sorteio grátis + cupons de desconto para recarga
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: Entre no grupo do QQ para desbloquear muito mais benefícios
 
 
@@ -106,7 +106,7 @@ Gateway unificado de APIs de IA (exibido no site como 红联 API) para GPT, Clau
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral
 - **Créditos diários**: Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ
 
 
@@ -143,7 +143,7 @@ Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0
 - **Cadastre-se por este link de indicação**: $1000
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro
 
 
@@ -225,7 +225,7 @@ Ambiente multiagente para programação. As faixas de indicação somam até 300
 - **Bônus de indicação**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2
 
 
@@ -263,7 +263,7 @@ Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas A
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: O cadastro exige uma conta LinuxDO de nível 2
 
 
@@ -291,25 +291,26 @@ Não divulgado publicamente
 [Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/anyrouter/)
 ## OmniAI
 
-Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite pelo bot de indicação no Telegram.
+Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite de cadastro pelo bot do Telegram e cadastre-se pelo link de indicação desta página.
 
-[Abrir serviço / cadastrar](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/omniai/)
+[Abrir serviço / cadastrar](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/omniai/)
 
 
-- **Créditos no primeiro dia / plano**: Não divulgado publicamente
+- **Créditos no primeiro dia / plano**: 800 unidades internas (não USD)
+- **Bônus de indicação**: 800 unidades internas (não USD)
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
-- **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
+- **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido
 
 
 ### Requisitos de cadastro
 
-Abra o link completo de indicação no Telegram, mantenha start=ref_8111640723 e inicie @OmniAI_cc_Assistant_Bot para receber um código de convite; depois, conclua o cadastro em https://sub.omniai.cc.
+Obtenha um código de convite de cadastro em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e abra o link completo de indicação desta página: ele preenche e bloqueia o código de indicação CWPJYJMPCYJ8. Informe e-mail, senha e o código de convite para se cadastrar. O código de indicação só vincula a conta a quem indicou e não substitui o código de convite.
 
 ### Recompensas, limites e cuidados importantes
 
-A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Consulte o console em https://sub.omniai.cc para ver os modelos disponíveis e a configuração da API, ou acompanhe novidades em https://t.me/omniai_zh.
+A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Contas cadastradas pelo link de indicação desta página recebem 800 unidades internas de saldo após a primeira chamada de API válida (que gere cobrança real) e mais 1000 quando o consumo válido chega a 500. Valem as regras da página de indicações do operador (verificadas em 2026-12-06), e as recompensas podem ser congeladas ou canceladas enquanto registros de indicação ou de uso estiverem em análise. O saldo aparece em $, mas a OmniAI o chama de saldo interno de API e não oferece recarga, por isso ele é registrado em unidades internas e fica fora dos totais em USD. Consulte o console em https://sub.omniai.cc para ver os modelos disponíveis e a configuração da API, ou acompanhe novidades em https://t.me/omniai_zh.
 
 ### Configuração do cliente
 
@@ -335,7 +336,7 @@ Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 3677
 - **Cadastro**: $100
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários
 
 
@@ -371,7 +372,7 @@ O Prime Relay oferece $20 em créditos no primeiro dia de cadastro e permite che
 - **Cadastro**: $20
 - **Créditos diários**: Check-in diário disponível
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: É necessário entrar no grupo do QQ 239561070
 
 
@@ -407,7 +408,7 @@ Cadastre-se no Codex Relay para receber US$ 10 em créditos de API.
 - **Cadastro**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 
 
 ### Requisitos de cadastro
@@ -442,7 +443,7 @@ Gateway compatível com OpenAI e loja de apps com pontos internos, indicações 
 - **Bônus de indicação**: 600 pontos
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 
 
 ### Requisitos de cadastro
@@ -478,7 +479,7 @@ Entre no grupo QQ 1064350952 e vincule suas contas QQ e do site para receber 50 
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + ¥2 crédito geral de teste
 - **Créditos diários**: Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral
 
 
@@ -514,7 +515,7 @@ O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Sem check-in
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 20:34 UTC
+- **Dados atualizados em**: 2026-12-07 05:56 UTC
 - **Observações**: Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso.
 
 
