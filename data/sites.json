@@ -261,6 +261,97 @@
       "community": []
     },
     {
+      "id": "chatflowsai",
+      "name": "ChatflowsAI",
+      "subtitle": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换",
+      "remarks": "注册邀请码要在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里用 LDC 兑换，本页链接的 aff 只绑定推荐人；每天北京时间 12:00 起可签到领 50 站内刀",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": 50,
+        "approx": false,
+        "unit": "site-usd",
+        "note": "控制台「每日签到」每天北京时间 12:00 开放新一轮，每轮签到一次领 50 站内刀（站内称「额度」），直接进余额。站点没有公开新用户注册赠额，被邀请人也没有额外赠额，邀请奖励只发给邀请人。站点未开放充值，额度没有公开的美元换算，所以按站内刀登记、不计入美元合计。"
+      },
+      "signupUrl": "https://ai.chatflowsai.com/register?aff=6M92RZJQCP93",
+      "homeUrl": "https://ai.chatflowsai.com",
+      "docsUrl": null,
+      "statusApi": "https://ai.chatflowsai.com/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "公益站",
+        "每日签到 50 站内刀",
+        "邀请码注册",
+        "LINUX DO",
+        "GPT-6.2",
+        "Sub2API"
+      ],
+      "highlights": [
+        "每天签到领 50 站内刀：控制台左侧「每日签到」（https://ai.chatflowsai.com/checkin/）每天北京时间 12:00 开放新一轮，每轮可签一次，额度直接进余额",
+        "运营方在 LINUX DO 发帖称提供 gpt-6.2-astra、gpt-6.2-sol 两个 GPT-6.2 系列模型",
+        "有注册邀请码就能直接用邮箱注册：公开配置没有开启邮箱验证码和人机验证，也不限邮箱后缀",
+        "运营方不定期在 LINUX DO CDK 上架余额兑换码，领到后在控制台「兑换」页使用"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": null
+      },
+      "setup": {
+        "client": "控制台内查看",
+        "note": "站点公开配置没有下发 API 接入地址，也没有开放模型广场；登录后在控制台查看接入地址、可用分组和模型。",
+        "steps": [
+          "在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里打开 LINUX DO CDK 链接，用 LDC 兑换注册邀请码",
+          "打开本页完整邀请链接（保留 aff=6M92RZJQCP93），填写邮箱、密码和注册邀请码完成注册",
+          "登录后在左侧「每日签到」领 50 站内刀，再到「API 密钥」创建 Key，按控制台显示的接入地址和模型配置客户端"
+        ],
+        "dashboardUrl": "https://ai.chatflowsai.com"
+      },
+      "modelsSummary": "GPT-6.2 系列",
+      "modelsNote": "站点没有开放公开模型广场。运营方 2026-11-26 在 LINUX DO 帖子里列出 gpt-6.2-astra、gpt-6.2-sol 两个模型，2026-12-04 有回帖说 gpt-6.2-astra 已经没有了；可用模型、分组和倍率以登录后控制台显示为准。",
+      "faq": [
+        [
+          "ChatflowsAI 怎么注册？",
+          "站点开启了邀请码注册。先在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里的 LINUX DO CDK 链接用 LDC 兑换注册邀请码（帖子写 5 LDC 一个，库存有限），再打开本页邀请链接 https://ai.chatflowsai.com/register?aff=6M92RZJQCP93，填写邮箱、密码和注册邀请码。链接里的 6M92RZJQCP93 是推荐码，只用来绑定推荐人，不能代替注册邀请码。"
+        ],
+        [
+          "ChatflowsAI 每天能领多少额度？",
+          "控制台左侧「每日签到」每天北京时间 12:00 开放新一轮，每轮签到一次领 50 站内刀。站点没有公开新用户注册赠额，所以本页的首日额度只算首次签到的 50 站内刀。"
+        ],
+        [
+          "为什么写「50 站内刀」而不是 $50？",
+          "站点把余额叫「额度」，没有开放充值，也没有公开额度和美元的换算关系。所以本页按站内单位显示，不计入跨站美元合计。"
+        ]
+      ],
+      "register": {
+        "methods": ["邮箱 + 密码（需注册邀请码）"],
+        "requirements": [
+          "需要注册邀请码：运营方在 LINUX DO 帖子 https://linux.do/t/topic/3249865 里通过 LINUX DO CDK 发放，帖子写 5 LDC 一个、库存有限；兑换需要 LINUX DO 账号，并满足 CDK 页面的领取条件",
+          "使用本页完整邀请链接，保留 aff=6M92RZJQCP93，再填写邮箱、密码和注册邀请码；aff 推荐码只绑定推荐人，不能当注册邀请码用",
+          "公开配置没有开启邮箱验证码和人机验证，也不限邮箱后缀",
+          "登录页另有 Telegram 与 LINUX DO 登录；帖子回复建议新用户直接用邮箱注册，注册后再绑定 LINUX DO",
+          "公开配置未开启找回密码，注册后请保存好密码"
+        ]
+      },
+      "earnMore": [
+        "每日签到：每天北京时间 12:00 开放新一轮，每轮领 50 站内刀",
+        "邀请奖励：在控制台「邀请奖励」页复制自己的邀请链接，好友通过链接注册或 Telegram 登录即绑定你；好友累计消耗满 30 额度后，你得 66 额度，直接到账余额，每名有效用户只发一次",
+        "运营方不定期在 LINUX DO CDK 上架余额兑换码，领到后在控制台「兑换」页使用"
+      ],
+      "caveats": [
+        "注册邀请码和推荐码是两回事：2026-12-07 用站点的邀请码校验接口核对，推荐码 6M92RZJQCP93 不是有效的注册邀请码；没有注册邀请码就无法完成邮箱注册",
+        "注册邀请码要在 LINUX DO CDK 用 LDC 兑换，库存有限；帖子回复里也有人反映兑换到的码无效或已被使用",
+        "2026-12-04～12-07 的帖子回复里有人反映注册不了、访问返回 403，也有已注册的账号登录时提示未注册（回帖称账号可能被清理）；公开配置开启了风控",
+        "站点没有开放充值，签到和邀请奖励都是站内额度；本页按站内刀登记，不计入跨站美元合计",
+        "2026-12-07 核对了公开配置、签到页、维护者账号的邀请奖励页和运营方 LINUX DO 帖子；签到到账和模型调用没有实测"
+      ],
+      "community": [
+        "LINUX DO 帖子（注册邀请码、余额兑换码）：https://linux.do/t/topic/3249865"
+      ]
+    },
+    {
       "id": "agentrouter",
       "name": "AgentRouter",
       "remarks": "注册需要满 1 年的 GitHub 账号",
