@@ -114,10 +114,10 @@
       "notes": "Consulte o console para ver os modelos disponíveis, preços, chaves de API, endpoints e instruções de configuração do cliente."
     },
     "omniai": {
-      "summary": "Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite pelo bot de indicação no Telegram.",
-      "registration": "Abra o link completo de indicação no Telegram, mantenha start=ref_8111640723 e inicie @OmniAI_cc_Assistant_Bot para receber um código de convite; depois, conclua o cadastro em https://sub.omniai.cc.",
-      "notes": "A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Consulte o console em https://sub.omniai.cc para ver os modelos disponíveis e a configuração da API, ou acompanhe novidades em https://t.me/omniai_zh.",
-      "remarks": "Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc"
+      "summary": "Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite de cadastro pelo bot do Telegram e cadastre-se pelo link de indicação desta página.",
+      "registration": "Obtenha um código de convite de cadastro em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e abra o link completo de indicação desta página: ele preenche e bloqueia o código de indicação CWPJYJMPCYJ8. Informe e-mail, senha e o código de convite para se cadastrar. O código de indicação só vincula a conta a quem indicou e não substitui o código de convite.",
+      "notes": "A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Contas cadastradas pelo link de indicação desta página recebem 800 unidades internas de saldo após a primeira chamada de API válida (que gere cobrança real) e mais 1000 quando o consumo válido chega a 500. Valem as regras da página de indicações do operador (verificadas em 2026-12-06), e as recompensas podem ser congeladas ou canceladas enquanto registros de indicação ou de uso estiverem em análise. O saldo aparece em $, mas a OmniAI o chama de saldo interno de API e não oferece recarga, por isso ele é registrado em unidades internas e fica fora dos totais em USD. Consulte o console em https://sub.omniai.cc para ver os modelos disponíveis e a configuração da API, ou acompanhe novidades em https://t.me/omniai_zh.",
+      "remarks": "Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido"
     },
     "happycode": {
       "summary": "Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários.",

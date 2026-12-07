@@ -1502,10 +1502,61 @@ test('在架站点按目录排序，Redapi 排第二、Mirasim 第五、OmniAI �
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
   const OMNIAI = CATALOG.find((s) => s.id === 'omniai');
-  assert.equal(OMNIAI.signupUrl, 'https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723');
+  assert.equal(OMNIAI.signupUrl, 'https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8');
   assert.equal(OMNIAI.homeUrl, 'https://sub.omniai.cc');
   assert.equal(OMNIAI.statusApi, 'https://sub.omniai.cc/api/v1/settings/public');
 });
+const OMNIAI = CATALOG.find((s) => s.id === 'omniai');
+// 2026-12-06 OmniAI 改用站内「邀请好友」页的推广链接：aff 只锁定推荐人，注册邀请码仍要去 Telegram 机器人领。
+// 被邀请人首次有效调用得 $800、累计有效消费 $500 后再得 $1000，都是站内 API 余额（站点不开放充值），
+// 所以 800 按站内刀登记成邀请额度、不进美元合计；1000 有消费门槛，只写进文案。
+test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美元合计，注册邀请码仍去 Telegram 机器人领', () => {
+  assert.equal(signupProbeUrl(OMNIAI), OMNIAI.signupUrl);
+  assert.ok(!JSON.stringify(OMNIAI).includes('ref_8111640723'), '旧的 Telegram 机器人推广参数要全部换掉');
+  const plan = creditPlan(OMNIAI);
+  assert.equal(plan.unit, 'site-usd');
+  assert.equal(plan.signup, null);
+  assert.equal(plan.invite, 800);
+  assert.equal(plan.daily, null, '签到奖励未公示，不编数字');
+  assert.equal(firstDayLabel(plan), '800 站内刀');
+  assert.equal(breakdown(plan), '本页邀请 800 站内刀');
+  const all = activeSites(CATALOG);
+  const usdOnly = ({ count, best, total }) => ({ count, best, total });
+  const withOmni = usdTotals(all.map((s) => creditPlan(s)));
+  const withoutOmni = usdTotals(all.filter((s) => s.id !== 'omniai').map((s) => creditPlan(s)));
+  assert.deepEqual(usdOnly(withOmni), usdOnly(withoutOmni), '美元合计、站数和首日最高都不因 OmniAI 变化');
+  assert.ok(withOmni.others.some((o) => o.name === 'OmniAI'), 'OmniAI 进「非美元站」单独说明');
+  const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const row = md.split('\n').find((l) => l.startsWith('| **OmniAI**'));
+  assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8)'));
+  assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
+  assert.ok(row.includes('本页邀请 800 站内刀'));
+  assert.ok(row.includes('https://t.me/OmniAI_cc_Assistant_Bot'), '备注列要说明注册邀请码去哪领');
+  assert.ok(!md.includes('ref_8111640723'));
+  const start = md.search(/### \S+ OmniAI\n/);
+  assert.ok(start >= 0);
+  const section = md.slice(start, md.indexOf('\n---\n', start));
+  assert.ok(section.includes('800 站内刀'));
+  // 星驰管家的 $1000 按美元登记，所以只检查 OmniAI 自己的总表行和详情段
+  for (const text of [row, section]) assert.ok(!text.includes('$800') && !text.includes('$1000'), '站内刀不能写成美元');
+  const args = { meta: META, sites: [OMNIAI], live: LIVE, css: '', groups: [], history: HIST };
+  for (const html of [renderHtml(args), renderSitePage({ ...args, site: OMNIAI })]) {
+    assert.ok(html.includes('800 站内刀'));
+    assert.ok(html.includes('https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8'));
+  }
+});
+for (const locale of TRANSLATED_LANGUAGES) {
+  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
+  test(`${locale.id}：OmniAI 邀请额度按站内单位显示，译文不再带旧的机器人推广参数`, () => {
+    const args = { meta: META, sites: [OMNIAI], site: OMNIAI, live: { sites: [] }, css: '', catalog };
+    assert.ok(!JSON.stringify(catalog.sites.omniai).includes('ref_8111640723'));
+    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(output.includes(`800 ${catalog.ui.siteUnits}`));
+      assert.ok(output.includes('https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8'));
+    }
+  });
+}
 const DOCODE = CATALOG.find((s) => s.id === 'docode');
 // ai.docode.life / ai.docode.pro 和 docode.cc 是同一台服务器，证书却只签了 docode.cc：
 // 2026-09-25 把注册链接换成 ai.docode.life 后，访客点进去就是浏览器证书报错，死链巡检也从此天天 ✖

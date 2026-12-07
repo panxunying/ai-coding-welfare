@@ -114,10 +114,10 @@
       "notes": "Check the console for available models, prices, API keys, endpoints and client setup instructions."
     },
     "omniai": {
-      "summary": "Free, unlimited GPT-6-series API access. Claim an invitation code via the Telegram referral bot.",
-      "registration": "Open the full referral link in Telegram, keep start=ref_8111640723 and start @OmniAI_cc_Assistant_Bot to claim an invitation code, then register on https://sub.omniai.cc.",
-      "notes": "OmniAI offers free, unlimited GPT-6-series API access. The service says this lets developers focus on creativity and code instead of token costs. Check the console at https://sub.omniai.cc for available models and API setup, or join https://t.me/omniai_zh for updates.",
-      "remarks": "Claim an invitation code via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723), then register at https://sub.omniai.cc"
+      "summary": "Free, unlimited GPT-6-series API access. Get a registration invitation code from the Telegram bot, then sign up through this page's referral link.",
+      "registration": "Get a registration invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot), then open this page's full referral link: it fills in and locks referrer code CWPJYJMPCYJ8. Enter your email, password and the invitation code to register. The referrer code only links your account to the referrer and does not replace the invitation code.",
+      "notes": "OmniAI offers free, unlimited GPT-6-series API access. The service says this lets developers focus on creativity and code instead of token costs. Accounts registered through this page's referral link receive 800 site units of balance after their first valid API call (one that incurs an actual charge), plus another 1000 once their valid spending reaches 500. The rules on the operator's referral page apply (checked 2026-12-06), and rewards can be frozen or cancelled while referral or usage records are under review. Balances are shown in $, but OmniAI calls them site API balance and offers no top-up, so they are listed in site units and excluded from USD totals. Check the console at https://sub.omniai.cc for available models and API setup, or join https://t.me/omniai_zh for updates.",
+      "remarks": "Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending"
     },
     "happycode": {
       "summary": "Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and ask the group owner for the newcomer trial pack.",
