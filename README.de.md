@@ -22,7 +22,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 
 Übersetzter Leitfaden zu den aufgeführten Diensten. Beträge, Modell-IDs, Preise und Empfehlungslinks stammen aus denselben Daten wie die chinesische Ausgabe. Ausführliche Vergleiche, Verlauf, Anbieterdokumentation und manche Benutzeroberflächen bleiben auf Chinesisch.
 
-**Datenstand:** 2026-12-07 05:56 UTC
+**Datenstand:** 2026-12-07 08:17 UTC
 
 ## Anbieterübersicht
 
@@ -66,7 +66,7 @@ New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten verge
 - **Empfehlungsbonus**: 250 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -106,7 +106,7 @@ Einheitliches KI-API-Gateway (auf der Website „红联 API“) für GPT, Claude
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben
 - **Tägliches Guthaben**: Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
 
 
@@ -143,7 +143,7 @@ Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, ei
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -225,7 +225,7 @@ Multi-Agent-Arbeitsumgebung fürs Programmieren. Empfehlungsstufen summieren sic
 - **Empfehlungsbonus**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
 
 
@@ -263,7 +263,7 @@ New-API-Gateway mit Registrierungs-/Empfehlungsprämien, täglichen Check-ins un
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -300,7 +300,7 @@ Kostenloser, unbegrenzter API-Zugriff auf GPT-6-Modelle. Den Registrierungs-Einl
 - **Empfehlungsbonus**: 800 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
 
 
@@ -336,7 +336,7 @@ Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 
 - **Registrierung**: $100
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -372,7 +372,7 @@ Prime Relay bietet am Registrierungstag $20 Guthaben und unterstützt tägliche 
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -408,7 +408,7 @@ Registriere dich bei Codex Relay und erhalte 10 US-Dollar API-Guthaben.
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -443,7 +443,7 @@ OpenAI-kompatibles Gateway und App-Store mit internen Punkten, Empfehlungsprämi
 - **Empfehlungsbonus**: 600 Punkte
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -479,7 +479,7 @@ Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben
 - **Tägliches Guthaben**: Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -515,7 +515,7 @@ Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Kein Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-07 05:56 UTC
+- **Datenstand**: 2026-12-07 08:17 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
