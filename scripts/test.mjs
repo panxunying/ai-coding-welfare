@@ -1496,8 +1496,8 @@ const GO_SAMPLE = {
     ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
   ],
 };
-test('在架站点按目录排序，Redapi 排第二、Mirasim 第五、OmniAI 第七，Claude Agent 排末位，归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'redapi', 'xingchi', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+test('在架站点按目录排序，Redapi 排第二、ChatflowsAI 第四、Mirasim 第六、OmniAI 第八，Claude Agent 排末位，归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'redapi', 'xingchi', 'chatflowsai', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1557,6 +1557,71 @@ for (const locale of TRANSLATED_LANGUAGES) {
     }
   });
 }
+const CHATFLOWSAI = CATALOG.find((s) => s.id === 'chatflowsai');
+// ChatflowsAI（sub2api）开了邀请码注册：注册邀请码由运营方在 LINUX DO CDK 用 LDC 兑换，
+// 本页链接的 aff 只绑定推荐人（2026-12-07 用 /api/v1/auth/validate-invitation-code 核对，推荐码不是有效注册邀请码）。
+// 公开写明的额度只有签到页的每轮 50「额度」；站点不开放充值、没有美元换算，按站内刀登记。
+test('ChatflowsAI 每日签到 50 站内刀不计入美元合计，aff 链接自带、注册邀请码另去 LINUX DO 兑换', () => {
+  assert.equal(CHATFLOWSAI.signupUrl, 'https://ai.chatflowsai.com/register?aff=6M92RZJQCP93');
+  assert.equal(CHATFLOWSAI.homeUrl, 'https://ai.chatflowsai.com');
+  assert.equal(CHATFLOWSAI.panel, 'sub2api');
+  assert.equal(CHATFLOWSAI.statusApi, 'https://ai.chatflowsai.com/api/v1/settings/public');
+  assert.equal(signupProbeUrl(CHATFLOWSAI), CHATFLOWSAI.signupUrl);
+  assert.equal(CHATFLOWSAI.inviteCode, undefined, '推荐码在链接里自带；注册邀请码要另外兑换，不能登记成手填邀请码');
+  assert.deepEqual(CHATFLOWSAI.endpoints, { anthropic: null, openai: null }, '公开配置没下发 Base URL，不凭猜测填');
+  assert.ok(CHATFLOWSAI.setup.steps.some((step) => step.includes('https://linux.do/t/topic/3249865')));
+  const plan = creditPlan(CHATFLOWSAI);
+  assert.equal(plan.unit, 'site-usd');
+  assert.equal(plan.signup, null, '注册赠额未公示，不编数字');
+  assert.equal(plan.invite, null, '邀请奖励只发给邀请人，被邀请人没有额外赠额');
+  assert.equal(plan.daily, 50);
+  assert.equal(plan.resets, false, '签到额度直接进余额，不是每天清零的额度池');
+  assert.equal(firstDayLabel(plan), '50 站内刀');
+  assert.equal(breakdown(plan), '首签 50 站内刀');
+  assert.equal(perDay(plan), '50 站内刀/天');
+  const all = activeSites(CATALOG);
+  const usdOnly = ({ count, best, total }) => ({ count, best, total });
+  const withSite = usdTotals(all.map((s) => creditPlan(s)));
+  const withoutSite = usdTotals(all.filter((s) => s.id !== 'chatflowsai').map((s) => creditPlan(s)));
+  assert.deepEqual(usdOnly(withSite), usdOnly(withoutSite), '美元合计、站数和首日最高都不因 ChatflowsAI 变化');
+  assert.ok(withSite.others.some((o) => o.name === 'ChatflowsAI'), 'ChatflowsAI 进「非美元站」单独说明');
+  assert.deepEqual(auditCredits([CHATFLOWSAI], LIVE), []);
+  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: CHATFLOWSAI.id }] }, [CHATFLOWSAI]);
+  assert.equal(event.text, '新收录 ChatflowsAI：每日签到 50 站内刀');
+});
+test('ChatflowsAI 在总表第四行，首页、详情和横评都按站内刀显示签到额度，并写明注册邀请码去哪换', () => {
+  const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
+  assert.equal(rows[3].split('|')[1].trim(), '**ChatflowsAI**');
+  const row = rows[3];
+  assert.ok(row.includes('**50 站内刀**') && row.includes('50 站内刀/天'));
+  assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
+  assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
+  assert.ok(row.includes('https://linux.do/t/topic/3249865'), '备注列要说明注册邀请码去哪换');
+  assert.ok(!row.includes('$50'), '站内刀不能写成美元');
+  const args = { meta: META, sites: [CHATFLOWSAI], live: LIVE, css: '', groups: [], history: HIST };
+  const site = renderSitePage({ ...args, site: CHATFLOWSAI });
+  for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('50 站内刀'));
+  assert.ok(site.includes('LINUX DO CDK'));
+  assert.ok(site.includes('不能当注册邀请码用'));
+  assert.ok(!site.replaceAll('而不是 $50', '').includes('$50'), '除了 FAQ 解释「为什么不是 $50」，详情页不能出现 $50');
+  const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
+  assert.equal(faq.mainEntity.length, CHATFLOWSAI.faq.length);
+});
+for (const locale of TRANSLATED_LANGUAGES) {
+  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
+  test(`${locale.id}：ChatflowsAI 签到额度按站内单位显示，译文写明注册邀请码去 LINUX DO 帖子兑换`, () => {
+    const args = { meta: META, sites: [CHATFLOWSAI], site: CHATFLOWSAI, live: { sites: [] }, css: '', catalog };
+    const copy = catalog.sites.chatflowsai;
+    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(output.includes(`50 ${catalog.ui.siteUnits}`));
+      assert.ok(output.includes('https://ai.chatflowsai.com/register?aff=6M92RZJQCP93'));
+      assert.ok(!output.includes('$50'));
+    }
+    for (const text of [copy.registration, copy.remarks]) assert.ok(text.includes('https://linux.do/t/topic/3249865'));
+  });
+}
 const DOCODE = CATALOG.find((s) => s.id === 'docode');
 // ai.docode.life / ai.docode.pro 和 docode.cc 是同一台服务器，证书却只签了 docode.cc：
 // 2026-09-25 把注册链接换成 ai.docode.life 后，访客点进去就是浏览器证书报错，死链巡检也从此天天 ✖
@@ -1614,8 +1679,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 6).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**Redapi**', '**星驰管家**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
-  const row = rows[4];
+  assert.deepEqual(rows.slice(0, 7).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**Redapi**', '**星驰管家**', '**ChatflowsAI**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
+  const row = rows[5];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');
