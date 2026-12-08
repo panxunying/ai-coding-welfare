@@ -101,3 +101,28 @@ jobs:
       - name: 通知搜索引擎重新抓取（IndexNow）
         if: steps.commit.outputs.pushed == '1' && (github.event_name != 'schedule' || steps.history.outputs.major != '0')
         run: npm run indexnow
+
+      # 同步国内直连镜像站（Cloudflare Pages，可选：未配置 Secret 时安静跳过，不弄红 CI）
+      - name: 同步国内镜像站（Cloudflare Pages）
+        if: steps.commit.outputs.pushed == '1' || github.event_name != 'schedule'
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "未配置 Cloudflare Pages Secret，跳过镜像站同步。"
+            exit 0
+          fi
+          for i in 1 2; do
+            if npx --yes wrangler@4 pages deploy docs \
+              --project-name=ai-coding-welfare \
+              --branch=main \
+              --commit-dirty=true; then
+              exit 0
+            fi
+            echo "Cloudflare Pages 部署失败（第 $i 次），10 秒后重试..."
+            sleep 10
+          done
+          echo "Cloudflare Pages 两次重试均失败，请检查 Token 或服务状态。" >&2
+          exit 1
