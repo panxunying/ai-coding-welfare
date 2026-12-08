@@ -1496,8 +1496,8 @@ const GO_SAMPLE = {
     ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
   ],
 };
-test('在架站点按目录排序，Redapi 排第二、ChatflowsAI 第四、Mirasim 第六、OmniAI 第八，Claude Agent 排末位，归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'redapi', 'xingchi', 'chatflowsai', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+test('在架站点按目录排序，Redapi 排第二、ChatflowsAI 第四、OpenMinds 第五、Mirasim 第七、OmniAI 第九，Claude Agent 排末位，归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'redapi', 'xingchi', 'chatflowsai', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1626,6 +1626,70 @@ for (const locale of TRANSLATED_LANGUAGES) {
     assert.ok(renderLocalizedReadme(args).includes('https://t.me/+FSgo-MTBEN5hNGY0'), '各语言总表备注都给出 Telegram 群');
   });
 }
+const OPENMINDS = CATALOG.find((s) => s.id === 'openminds');
+// OpenMinds（sub2api）的「每日领取」是把余额补满到当日额度（最低 $200，北京时间 0 点刷新、没用完的不累积），
+// 属于每天重置的额度池（dailyQuota），不是越签越多的签到；站点不开放充值，按站内刀登记。
+// 福利码、邀请奖励（朋友注册且 7 天内用过本站，邀请人每位得 $30）和 Astra 余额都是另算的永久额度，只写进文案。
+test('OpenMinds 每日领取补满到 200 站内刀，按每日额度池登记：不累积、不计入美元合计', () => {
+  assert.equal(OPENMINDS.signupUrl, 'https://openminds.one/register?aff=35U385GAKGWL');
+  assert.equal(OPENMINDS.homeUrl, 'https://openminds.one');
+  assert.equal(OPENMINDS.panel, 'sub2api');
+  assert.equal(OPENMINDS.statusApi, 'https://openminds.one/api/v1/settings/public');
+  assert.equal(signupProbeUrl(OPENMINDS), OPENMINDS.signupUrl);
+  assert.equal(OPENMINDS.inviteCode, undefined, '不需要注册邀请码，aff 在链接里自带');
+  const plan = creditPlan(OPENMINDS);
+  assert.equal(plan.unit, 'site-usd');
+  assert.equal(plan.signup, null);
+  assert.equal(plan.invite, null, '邀请奖励发给邀请人，被邀请人没有额外赠额');
+  assert.equal(plan.daily, 200);
+  assert.equal(plan.resets, true, '领取是补满到当日额度，没用完的不累积');
+  assert.equal(firstDayLabel(plan), '200 站内刀');
+  assert.equal(breakdown(plan), '每日额度池 200 站内刀（每天重置，不累积）');
+  assert.equal(perDay(plan), '200 站内刀/天（重置）');
+  const all = activeSites(CATALOG);
+  const usdOnly = ({ count, best, total }) => ({ count, best, total });
+  const withSite = usdTotals(all.map((s) => creditPlan(s)));
+  const withoutSite = usdTotals(all.filter((s) => s.id !== 'openminds').map((s) => creditPlan(s)));
+  assert.deepEqual(usdOnly(withSite), usdOnly(withoutSite), '美元合计、站数和首日最高都不因 OpenMinds 变化');
+  assert.ok(withSite.others.some((o) => o.name === 'OpenMinds'), 'OpenMinds 进「非美元站」单独说明');
+  assert.deepEqual(auditCredits([OPENMINDS], LIVE), []);
+  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: OPENMINDS.id }] }, [OPENMINDS]);
+  assert.equal(event.text, '新收录 OpenMinds：每日额度池 200 站内刀');
+});
+test('OpenMinds 在总表第五行，首页、详情和横评都写清每日补满、不累积和 TG 福利码', () => {
+  const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
+  assert.equal(rows[4].split('|')[1].trim(), '**OpenMinds**');
+  const row = rows[4];
+  assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
+  assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
+  assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=35U385GAKGWL)'));
+  assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
+  assert.ok(row.includes('https://t.me/openminds_one'), '备注列给出发福利码的 TG 频道');
+  assert.ok(!row.includes('$200'), '站内刀不能写成美元');
+  const args = { meta: META, sites: [OPENMINDS], live: LIVE, css: '', groups: [], history: HIST };
+  const site = renderSitePage({ ...args, site: OPENMINDS });
+  for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('200 站内刀'));
+  assert.ok(site.includes('每日领取') && site.includes('不累积'));
+  assert.ok(site.includes('https://t.me/openminds_one_chat'));
+  assert.ok(site.includes('评估和改进模型效果'), '隐私说明里的数据用途要写进风险提示');
+  const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
+  assert.equal(faq.mainEntity.length, OPENMINDS.faq.length);
+});
+for (const locale of TRANSLATED_LANGUAGES) {
+  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
+  test(`${locale.id}：OpenMinds 每日额度池按站内单位显示并标成重置，备注给出 TG 频道`, () => {
+    const args = { meta: META, sites: [OPENMINDS], site: OPENMINDS, live: { sites: [] }, css: '', catalog };
+    const copy = catalog.sites.openminds;
+    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(output.includes(`200 ${catalog.ui.siteUnits}`));
+      assert.ok(output.includes('https://openminds.one/register?aff=35U385GAKGWL'));
+    }
+    assert.ok(copy.remarks.includes('https://t.me/openminds_one'));
+    assert.ok(renderLocalizedReadme(args).includes(catalog.ui.pool), '每日额度池要标成重置，不能写成签到');
+  });
+}
 const DOCODE = CATALOG.find((s) => s.id === 'docode');
 // ai.docode.life / ai.docode.pro 和 docode.cc 是同一台服务器，证书却只签了 docode.cc：
 // 2026-09-25 把注册链接换成 ai.docode.life 后，访客点进去就是浏览器证书报错，死链巡检也从此天天 ✖
@@ -1683,8 +1747,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 7).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**Redapi**', '**星驰管家**', '**ChatflowsAI**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
-  const row = rows[5];
+  assert.deepEqual(rows.slice(0, 8).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**Redapi**', '**星驰管家**', '**ChatflowsAI**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
+  const row = rows[6];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');
