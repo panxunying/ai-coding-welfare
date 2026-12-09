@@ -22,7 +22,7 @@ Gateways comunitários, créditos de API gratuitos e planos econômicos para Cla
 
 Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links de indicação são gerados a partir dos mesmos dados da edição chinesa. Comparações detalhadas, histórico, documentação dos provedores e algumas interfaces continuam em chinês.
 
-**Dados atualizados em:** 2026-12-08 18:31 UTC
+**Dados atualizados em:** 2026-12-09 08:36 UTC
 
 ## Visão geral
 
@@ -31,6 +31,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **DoCode** | Acessível | **300 unidades internas (não USD)** | Sorteio grátis + cupons de desconto para recarga | [Abrir serviço / cadastrar](https://docode.cc/register?aff=zMRe) | Entre no grupo do QQ para desbloquear muito mais benefícios |
 | **Redapi** | Acessível | **50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral** | Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo | [Abrir serviço / cadastrar](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ |
 | **星驰管家** | Acessível | **$1000** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro |
+| **KEY RUO** | Acessível | **200 pontos** | 100 pontos/dia · Check-in diário | [Abrir serviço / cadastrar](https://t.me/+1MrpSJTNGwo5MWYx) | Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换” |
 | **ChatflowsAI** | Acessível | **50 unidades internas (não USD)** | 50 unidades internas (não USD)/dia · Check-in diário | [Abrir serviço / cadastrar](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Código de convite com LDC no tópico do operador no LINUX DO https://linux.do/t/topic/3249865; o aff desta página só vincula quem indicou. Check-in diário de 50 unidades internas a partir das 12:00 no horário de Pequim. Grupo no Telegram: https://t.me/+FSgo-MTBEN5hNGY0 |
 | **OpenMinds** | Acessível | **200 unidades internas (não USD)** | 200 unidades internas (não USD)/dia · Cota diária (reinicia; não acumula) | [Abrir serviço / cadastrar](https://openminds.one/register?aff=35U385GAKGWL) | Zera à 0h no horário de Pequim: “每日领取” completa o saldo até a cota do dia (pelo menos 200 unidades internas, sem acumular); códigos bônus às 16:00 e 20:00 em https://t.me/openminds_one |
 | **AgentRouter** | Acessível | **$175** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://agentrouter.org/register?aff=szt3) | O cadastro exige uma conta GitHub com pelo menos 1 ano |
@@ -68,7 +69,7 @@ Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólare
 - **Bônus de indicação**: 250 unidades internas (não USD)
 - **Créditos diários**: Sorteio grátis + cupons de desconto para recarga
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Entre no grupo do QQ para desbloquear muito mais benefícios
 
 
@@ -108,7 +109,7 @@ Gateway unificado de APIs de IA (exibido no site como 红联 API) para GPT, Clau
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral
 - **Créditos diários**: Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ
 
 
@@ -145,7 +146,7 @@ Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0
 - **Cadastre-se por este link de indicação**: $1000
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro
 
 
@@ -169,6 +170,43 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 Não divulgado publicamente
 
 [Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/xingchi/)
+## KEY RUO
+
+Relay comunitário Sub2API (keyruo): entre no grupo do Telegram “keyruo公益” e mande DM ao bot para receber um código de resgate de 100 pontos; o check-in diário dá +100 pontos (+300 por check-in a partir de uma sequência de 3 dias). Não precisa de código de convite, e dá para entrar com LINUX DO.
+
+[Abrir serviço / cadastrar](https://t.me/+1MrpSJTNGwo5MWYx) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/keyruo/)
+
+
+- **Créditos no primeiro dia / plano**: 200 pontos
+- **Código de resgate do grupo do Telegram**: 100 pontos
+- **Créditos diários**: 100 pontos/dia · Check-in diário
+- **Status**: Acessível
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
+- **Observações**: Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换”
+
+
+### Requisitos de cadastro
+
+Os créditos vêm do grupo do Telegram: abra o link desta página https://t.me/+1MrpSJTNGwo5MWYx (um convite pessoal para o grupo; entrar por ele conta como indicação), entre em “keyruo公益”, mande DM ao bot do grupo e toque no botão para receber um código de resgate de 100 pontos. É preciso ter conta no Telegram. O cadastro em https://www.keyruo.com não pede código de convite nem código de verificação por e-mail: cadastre-se com e-mail e senha ou entre com LINUX DO. Depois de entrar, resgate o código na página “兑换” (Resgatar) e crie uma chave em “API 密钥” (chaves de API). A redefinição de senha está desativada, então guarde bem sua senha.
+
+### Recompensas, limites e cuidados importantes
+
+O check-in diário dá +100 pontos; a partir de uma sequência de 3 dias, cada check-in dá +300. Quem convida ganha 1.000 pontos por amigo que entra no grupo pelo seu link, mais 500 / 1.000 / 3.000 pontos extras ao chegar a 3 / 5 / 10 convites válidos; isso vai para quem convida e não entra no seu crédito do primeiro dia. O site não divulga conversão de pontos para USD nem oferece recarga, então os créditos aparecem em pontos e ficam fora dos totais em USD. As configurações públicas indicam https://api.keyruo.com como base da API: o Claude Code usa o endpoint compatível com Anthropic, e Codex, Cursor e SDKs usam https://api.keyruo.com/v1. Não há lista pública de modelos; confira os modelos disponíveis no console. Verificado em 2026-12-09 pelas configurações públicas, pelos endpoints da API e pela página pública do grupo do Telegram (cerca de 1.700 membros); os valores em pontos vêm do pedido de inclusão (Issue #118), e o resgate e as chamadas de modelo não foram testados.
+
+### Configuração do cliente
+
+Crie uma chave de API no painel e use apenas um modelo disponível para sua conta. URLs base Anthropic não incluem /v1; as compatíveis com OpenAI geralmente incluem. Um endpoint de protocolo não garante suporte a todos os modelos ou clientes.
+
+- Anthropic Base URL: `https://api.keyruo.com`
+- OpenAI Base URL: `https://api.keyruo.com/v1`
+
+### Dados públicos dos modelos
+
+Somente modelos retornados pelos dados públicos são listados; a ausência de dados não significa ausência de modelos. Confirme preços atuais, grupos da conta e disponibilidade no painel. Preços por requisição não são preços por token.
+
+Não divulgado publicamente
+
+[Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/keyruo/)
 ## ChatflowsAI
 
 Estação comunitária com modelos da série GPT-6.2 e check-in diário de 50 unidades internas. O cadastro exige um código de convite, que o operador distribui no LINUX DO CDK em troca de créditos LINUX DO (LDC).
@@ -179,7 +217,7 @@ Estação comunitária com modelos da série GPT-6.2 e check-in diário de 50 un
 - **Créditos no primeiro dia / plano**: 50 unidades internas (não USD)
 - **Créditos diários**: 50 unidades internas (não USD)/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Código de convite com LDC no tópico do operador no LINUX DO https://linux.do/t/topic/3249865; o aff desta página só vincula quem indicou. Check-in diário de 50 unidades internas a partir das 12:00 no horário de Pequim. Grupo no Telegram: https://t.me/+FSgo-MTBEN5hNGY0
 
 
@@ -214,7 +252,7 @@ Estação comunitária para Codex (GPT): resgate uma vez por dia depois da 0h no
 - **Créditos no primeiro dia / plano**: 200 unidades internas (não USD)
 - **Créditos diários**: 200 unidades internas (não USD)/dia · Cota diária (reinicia; não acumula)
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Zera à 0h no horário de Pequim: “每日领取” completa o saldo até a cota do dia (pelo menos 200 unidades internas, sem acumular); códigos bônus às 16:00 e 20:00 em https://t.me/openminds_one
 
 
@@ -297,7 +335,7 @@ Ambiente multiagente para programação. As faixas de indicação somam até 300
 - **Bônus de indicação**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2
 
 
@@ -335,7 +373,7 @@ Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas A
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: O cadastro exige uma conta LinuxDO de nível 2
 
 
@@ -372,7 +410,7 @@ Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite
 - **Bônus de indicação**: 800 unidades internas (não USD)
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido
 
 
@@ -408,7 +446,7 @@ Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 3677
 - **Cadastro**: $100
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários
 
 
@@ -444,7 +482,7 @@ O Prime Relay oferece $20 em créditos no primeiro dia de cadastro e permite che
 - **Cadastro**: $20
 - **Créditos diários**: Check-in diário disponível
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: É necessário entrar no grupo do QQ 239561070
 
 
@@ -480,7 +518,7 @@ Cadastre-se no Codex Relay para receber US$ 10 em créditos de API.
 - **Cadastro**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 
 
 ### Requisitos de cadastro
@@ -515,7 +553,7 @@ Gateway compatível com OpenAI e loja de apps com pontos internos, indicações 
 - **Bônus de indicação**: 600 pontos
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 
 
 ### Requisitos de cadastro
@@ -551,7 +589,7 @@ Entre no grupo QQ 1064350952 e vincule suas contas QQ e do site para receber 50 
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + ¥2 crédito geral de teste
 - **Créditos diários**: Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral
 
 
@@ -587,7 +625,7 @@ O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Sem check-in
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-08 18:31 UTC
+- **Dados atualizados em**: 2026-12-09 08:36 UTC
 - **Observações**: Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso.
 
 

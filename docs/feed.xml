@@ -5,8 +5,16 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-08T18:31:38.802Z</updated>
+  <updated>2026-12-09T08:36:41.326Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-09 · 1 项变动</title>
+    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-09"/>
+    <id>tag:panxunying.github.io,2026-12-09:changelog</id>
+    <updated>2026-12-09T08:36:41.326Z</updated>
+    <summary>新收录 KEY RUO：注册送 100 积分，每日签到 100 积分</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 KEY RUO：注册送 100 积分，每日签到 100 积分&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-08 · 1 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-08"/>
@@ -318,13 +326,5 @@
     <updated>2026-09-17T17:01:46.784Z</updated>
     <summary>GoRouter 探测不到了：注册页与公开接口都没响应（另有 1 项变动）</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🟢 GoRouter 恢复在线&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-09-16 · 5 项变动</title>
-    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-09-16"/>
-    <id>tag:panxunying.github.io,2026-09-16:changelog</id>
-    <updated>2026-09-16T21:20:07.726Z</updated>
-    <summary>GoRouter 探测不到了：注册页与公开接口都没响应（另有 4 项变动）</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;📢 DoCode 发了公告：现在免费用户体验期，可用模型作出如下调整，下架gpt模型，新上架grok，如有使用问题请联系管理&lt;/li&gt;&lt;li&gt;🟢 GoRouter 恢复在线&lt;/li&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🟢 RawChat 公益站 恢复在线&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
