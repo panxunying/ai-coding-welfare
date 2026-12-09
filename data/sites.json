@@ -261,6 +261,96 @@
       "community": []
     },
     {
+      "id": "keyruo",
+      "name": "KEY RUO",
+      "subtitle": "keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录",
+      "remarks": "先从本页链接进 TG 群「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，再到 https://www.keyruo.com 注册（或 LINUX DO 登录）后在「兑换」页兑换",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": 100,
+        "signupLabel": "进群领兑换码",
+        "invite": null,
+        "dailyCheckin": 100,
+        "approx": false,
+        "unit": "point",
+        "note": "从本页链接进 TG 群「keyruo公益」后私聊群机器人，点按钮领 100 积分兑换码，到站内「兑换」页兑换；每天签到 +100 积分，连续签到满 3 天起每次 +300 积分，首日按兑换码加首签共 200 积分计。邀请奖励（好友从你的专属链接进群，每人 1000 积分，另有阶梯奖励）只发给邀请人，未计入首日额度。站点未开放充值，积分与美元没有公开换算，按积分原样登记、不计入美元合计。积分数字来自收录申请（Issue #118）。"
+      },
+      "signupUrl": "https://t.me/+1MrpSJTNGwo5MWYx",
+      "homeUrl": "https://www.keyruo.com",
+      "docsUrl": null,
+      "statusApi": "https://www.keyruo.com/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "公益站",
+        "进群领 100 积分",
+        "每日签到",
+        "无需邀请码",
+        "LINUX DO 登录",
+        "Telegram",
+        "Claude Code",
+        "Codex",
+        "Sub2API"
+      ],
+      "highlights": [
+        "从本页链接进 TG 群「keyruo公益」，私聊群机器人点按钮就能领 100 积分兑换码，到站内「兑换」页兑换即可开用",
+        "每天签到 +100 积分，连续签到满 3 天起每次 +300 积分",
+        "无需注册邀请码，也不用邮箱验证码：邮箱 + 密码直接注册，或用 LINUX DO 账号登录",
+        "公开配置下发的 API 地址是 https://api.keyruo.com：Claude Code 走 Anthropic 兼容直连，Codex / Cursor / SDK 走 https://api.keyruo.com/v1",
+        "邀请好友进群：每进一位你得 1000 积分，累计有效邀请 3 / 5 / 10 人再额外得 500 / 1000 / 3000 积分"
+      ],
+      "endpoints": {
+        "anthropic": "https://api.keyruo.com",
+        "openai": "https://api.keyruo.com/v1"
+      },
+      "modelsNote": "站点没有开放模型广场，公开配置也不含模型清单和价格。收录申请勾选了 Anthropic 兼容（Claude Code 可直连）和 OpenAI 兼容（Codex / Cursor / SDK 可直连）；2026-12-09 实测 https://api.keyruo.com 的 /v1/messages、/v1/chat/completions、/v1/responses 都在（不带 Key 返回 401），具体可用模型以登录后控制台为准。",
+      "faq": [
+        [
+          "KEY RUO（keyruo）新用户能拿多少额度？",
+          "从本页链接 https://t.me/+1MrpSJTNGwo5MWYx 进 TG 群「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，到站内「兑换」页兑换；之后每天签到 +100 积分，连续签到满 3 天起每次 +300 积分。积分与美元没有公开换算，本页按积分原样显示。"
+        ],
+        [
+          "KEY RUO 需要邀请码吗？怎么注册？",
+          "站点注册不需要邀请码，也不用邮箱验证码：打开 https://www.keyruo.com 用邮箱 + 密码注册，或直接用 LINUX DO 账号登录。兑换码要先进 TG 群找机器人领。"
+        ],
+        [
+          "KEY RUO 的 Claude Code / Codex 怎么配置？",
+          "Claude Code 把 ANTHROPIC_BASE_URL 设为 https://api.keyruo.com（不带 /v1）；Codex、Cursor、OpenAI SDK 的 Base URL 填 https://api.keyruo.com/v1。API Key 在站内「API 密钥」页创建，可用模型名登录后在控制台查看。"
+        ],
+        [
+          "为什么写「积分」而不是美元？",
+          "额度通过群机器人的积分兑换码发放，站点没有开放充值，积分和美元也没有公开换算，所以本页按积分原样显示，不计入跨站美元合计。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "邮箱 + 密码",
+          "LINUX DO"
+        ],
+        "requirements": [
+          "兑换码要进 TG 群领：用本页链接 https://t.me/+1MrpSJTNGwo5MWYx 加入「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，需要 Telegram 账号；本页链接是群专属邀请链接，从它进群会记入邀请关系",
+          "站点注册不需要邀请码，也不用邮箱验证码：在 https://www.keyruo.com 用邮箱 + 密码注册，或直接用 LINUX DO 账号登录",
+          "登录后在左侧「兑换」页输入兑换码，再到「API 密钥」创建 Key",
+          "公开配置未开启找回密码，注册后请保存好密码"
+        ]
+      },
+      "earnMore": [
+        "每日签到：每天 +100 积分，连续签到满 3 天起每次 +300 积分",
+        "邀请奖励：把你的专属邀请链接发给好友，好友一进群你立刻得 1000 积分",
+        "阶梯奖励：累计有效邀请 3 人额外 500 积分、5 人额外 1000 积分、10 人额外 3000 积分"
+      ],
+      "caveats": [
+        "额度按群机器人的「积分」发放，积分与站内余额、美元的换算站方没有公开，本页按积分原样显示，不折算美元、也不并入跨站美元合计",
+        "兑换码、签到和邀请奖励都在 TG 群和群机器人里领，没有 Telegram 账号就领不到额度",
+        "站点未开放充值；公开配置也没开启找回密码",
+        "2026-12-09 核对了站点公开配置、API 接口和 TG 群公开页（「keyruo公益」约 1700 人）；积分数字来自收录申请（Issue #118），兑换码到账和模型调用没有实测"
+      ],
+      "community": [
+        "TG 群「keyruo公益」（领兑换码、签到、邀请）：https://t.me/+1MrpSJTNGwo5MWYx"
+      ]
+    },
+    {
       "id": "chatflowsai",
       "name": "ChatflowsAI",
       "subtitle": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换",
