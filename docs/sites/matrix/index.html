@@ -292,10 +292,58 @@ tr.shut td { color: var(--fg-dim); }
   .navrow { padding: 8px 12px; gap: 2px; }
   .navlink { padding: 6px 9px; font-size: 13px; }
 }
+
+/* ---------- 生态联动与配套自动签到插件 ---------- */
+section.ecosystem { padding: 18px 0 12px; }
+.eco-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
+.eco-card {
+  display: flex; flex-direction: column; gap: 14px; padding: 22px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(155deg, rgba(124, 92, 255, 0.08), rgba(34, 211, 238, 0.05) 55%, var(--card));
+}
+.eco-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.eco-head h3 { margin: 0; font-size: 18px; line-height: 1.35; color: var(--fg); }
+.eco-card .desc { margin: 0; color: var(--fg-dim); font-size: 14px; line-height: 1.65; }
+.eco-card .desc b { color: var(--fg); }
+.eco-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 999px;
+  background: rgba(34, 211, 238, 0.14); color: var(--accent-2);
+  font-size: 12px; font-weight: 600;
+}
+.eco-badge-bili { background: rgba(251, 114, 153, 0.16); color: #fb7299; }
+.eco-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.eco-btn { padding: 10px 16px; font-size: 14px; }
+.eco-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.eco-link {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 12, 17, 0.45);
+  text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.eco-link:hover { border-color: var(--accent-2); transform: translateY(-1px); }
+.eco-link b { color: var(--fg); font-size: 13px; }
+.eco-link span { color: var(--fg-dim); font-size: 12px; line-height: 1.4; }
+.tag.tag-auto {
+  border: 1px solid rgba(34, 211, 238, 0.4); background: rgba(34, 211, 238, 0.12);
+  color: var(--accent-2); text-decoration: none; font-weight: 600;
+}
+.tag.tag-auto:hover { background: rgba(34, 211, 238, 0.22); }
+.checkin-callout {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  margin: 24px 0; padding: 20px 22px; border: 1px solid rgba(34, 211, 238, 0.38);
+  border-radius: var(--radius); background: rgba(34, 211, 238, 0.06);
+}
+.checkin-callout h2 { margin: 0 0 6px; font-size: 18px; }
+.checkin-callout .hint { margin: 0; max-width: 640px; }
+@media (max-width: 820px) {
+  .eco-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .eco-links { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../compare/">按次 vs 按量</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="../../feed.xml">Atom 订阅</a></div></nav>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../compare/">按次 vs 按量</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="../../#checkin-plugin">自动签到插件</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站</a><a class="navlink" href="../../feed.xml">Atom 订阅</a></div></nav>
 <div class="wrap">
 <nav class="languages" aria-label="语言 / Language"><a href="../../sites/matrix/" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a><a href="../../en/sites/matrix/" lang="en" hreflang="en">English</a><a href="../../hi/sites/matrix/" lang="hi" hreflang="hi">हिन्दी</a><a href="../../pt-BR/sites/matrix/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../../ja/sites/matrix/" lang="ja" hreflang="ja">日本語</a><a href="../../de/sites/matrix/" lang="de" hreflang="de">Deutsch</a></nav>
   <header class="hero">
@@ -330,6 +378,7 @@ tr.shut td { color: var(--fg-dim); }
   <section id="config"><h2>接入配置</h2><p class="hint">官方文档把网关地址写成占位符「&lt;Matrix 网关地址&gt;/v1」，并注明当前地址只显示在登录后的 API Key 详情页，本页不做猜测。</p>
 <ol class="hl"><li>从本页邀请链接注册并登录（杭电统一身份认证 / 手机验证码 / 邮箱 + 密码 任选一种）</li><li>进入控制台「API Key」新建一把 Key：Token 以 mat- 开头且只显示一次，复制好；同一页面能看到当前网关地址</li><li>客户端里填 Base URL = 网关地址 + /v1、API Key = 刚复制的 mat- Key，模型名到控制台「模型列表」页确认</li></ol>
 <p><a class="btn btn-ghost" href="https://matrix.mzsjai.com/app/apikey" target="_blank" rel="noopener">打开控制台</a></p></section>
+
   <section><h2>如何继续拿额度</h2><ul class="hl"><li>完成个人实名认证，在钱包页领 2,000 积分（一次性）</li><li>邀请好友注册，邀请者与被邀请者各得 600 积分 / 人</li><li>站内「反馈赢兑换码」：建议被采纳会送额度</li><li>注册后钱包里还有一笔初始体验额度，站方没公示具体数目，本页不计入合计</li></ul></section>
   <section><h2>⚠️ 使用前必读</h2><ul class="hl"><li>额度是站内积分，站方没有公开积分与美元的换算，本页按积分原样显示，不折算美元、也不并入跨站的美元合计</li><li>活动奖励发的是「获赠积分」，长期有效，但只能调用支持获赠积分的模型与平台服务</li><li>增长活动官方写明有效期至 2026 年 12 月 31 日，之后规则可能调整</li><li>只提供 OpenAI 兼容协议，官方文档没有 Anthropic 原生接口，Claude Code 不能直连（要用得自己做协议转换）</li><li>应用商店的容器实例按规格 × 运行时长计费，体验完记得在控制台关停 / 删除，否则会一直扣额度</li><li>站内的 Qoder 订阅、充值等是付费商品，注意与免费活动奖励区分</li><li>实名认证要提交个人身份信息，为 2,000 积分做不做这一步请自行判断</li></ul></section>
   <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自动探测 25 次，在线 25 次（<b>100%</b>）。</p>
@@ -382,7 +431,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
       <li>请勿把生产密钥、隐私数据、企业代码交给来源不明的中转服务；重要项目请使用官方 API。</li>
       <li>请遵守各站点与上游服务商条款，禁止批量注册、刷量、转售额度。</li>
     </ul>
-    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
+    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://ai.6659993.xyz/" target="_blank" rel="noopener noreferrer">国内直连镜像</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自动签到插件</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
   </footer>
 </div>
 </body>

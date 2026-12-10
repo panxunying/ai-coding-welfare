@@ -34,11 +34,31 @@
     ],
     "repoUrl": "https://github.com/panxunying/ai-coding-welfare",
     "pagesUrl": "https://panxunying.github.io/ai-coding-welfare/",
+    "mirrorUrl": "https://ai.6659993.xyz/",
     "indexNowKey": "4da368399a4e73edcd3ae102586c3b37",
     "community": {
       "qqGroup": "1121553067",
       "joinUrl": "https://qm.qq.com/q/wPrVbwIKs2",
       "qrPath": "assets/qq-group.svg"
+    },
+    "bilibili": {
+      "name": "做题好恶心",
+      "spaceUrl": "https://space.bilibili.com/430355212",
+      "videoUrl": "https://www.bilibili.com/video/BV152kZzLEPM/"
+    },
+    "checkinPlugin": {
+      "name": "AnyRouter & 多站自动签到",
+      "version": "2.1.1",
+      "repoUrl": "https://github.com/panxunying/anyrouter-auto-checkin",
+      "releaseUrl": "https://github.com/panxunying/anyrouter-auto-checkin/releases/latest",
+      "downloadPath": "assets/anyrouter-auto-checkin.zip",
+      "siteIds": [
+        "anyrouter",
+        "omniai",
+        "xingchi",
+        "chatflowsai",
+        "agentrouter"
+      ]
     }
   },
   "sites": [

@@ -13,6 +13,7 @@ import { coverage } from './history.mjs';
 import { activeSites, archivedSites, archivedAt, archivedReason } from './archived.mjs';
 import { subscriptionPlan, renderSubscription } from './subscription.mjs';
 import { communityBanner } from './community.mjs';
+import { supportsAutoCheckin, ecosystemSectionHtml } from './ecosystem.mjs';
 import { SEARCH_FAQ, plainFaq, faqHtml } from './faq.mjs';
 
 function claudeSnippet(site, snap) {
@@ -38,7 +39,7 @@ function accessBlock(site, snap) {
   }`;
 }
 
-function siteCard(site, snap) {
+function siteCard(site, snap, meta) {
   const sub = subscriptionPlan(site);
   const up = Boolean(snap?.online);
   const p = creditPlan(site, snap);
@@ -84,7 +85,9 @@ function siteCard(site, snap) {
         }${shut ? '<span class="tag warn">暂停注册</span>' : ''}</h3>
         <p class="desc">${esc(site.subtitle)}</p>
         ${route.note ? `<p class="notice">${esc(route.note)}</p>` : ''}
-        <div class="tags">${(site.tags ?? []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+        <div class="tags">${(site.tags ?? []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}${
+          supportsAutoCheckin(meta, site.id) ? '<a class="tag tag-auto" href="#checkin-plugin">🤖 支持自动签到</a>' : ''
+        }</div>
         ${renderSubscription(site)}
         <dl class="kv">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join('')}</dl>
         <ul class="hl">${(site.highlights ?? []).slice(0, 3).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
@@ -238,9 +241,11 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
           : `<a class="btn btn-primary" href="#sites">收录的站现在都停注了，看看各站状态 →</a>`
       }
       <a class="btn btn-ghost" href="compare/">哪个站最耐用？按次 vs 按量 →</a>
+      ${meta.checkinPlugin?.repoUrl ? '<a class="btn btn-ghost" href="#checkin-plugin">🤖 自动签到插件</a>' : ''}
       <a class="btn btn-ghost" href="${esc(meta.repoUrl)}" target="_blank" rel="noopener">GitHub 仓库 ⭐</a>
     </div>
   </header>
+${ecosystemSectionHtml(meta, '')}
 
   <section id="sites">
     <h2>站点一览</h2>
@@ -253,7 +258,7 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
         : ''
     }
     ${extra ? `<p class="hint">${esc(extra)}——站内积分与美元没有公开换算关系，未计入上面的美元合计。</p>` : ''}
-    <div class="grid">${sites.map((s) => siteCard(s, byId.get(s.id))).join('')}
+    <div class="grid">${sites.map((s) => siteCard(s, byId.get(s.id), meta)).join('')}
     </div>
   </section>
 ${modelsTable(sites, byId)}

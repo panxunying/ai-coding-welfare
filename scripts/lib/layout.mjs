@@ -6,6 +6,7 @@
  * 单文件转发到社群不掉样式，也省掉一次请求。
  */
 import { language, languageNav, languageAlternates } from './locales.mjs';
+import { navEcosystemLinks, footerEcosystemLinks } from './ecosystem.mjs';
 
 export const esc = (s) =>
   String(s ?? '')
@@ -30,7 +31,7 @@ export const NAV = [
   { href: 'changelog/', label: '变动日志' },
 ];
 
-function navBar(base, current, locale, copy) {
+function navBar(meta, base, current, locale, copy) {
   const links = copy ? [
     { href: language(locale).path, label: copy.overview },
     { href: 'compare/', label: copy.compareZh },
@@ -41,7 +42,11 @@ function navBar(base, current, locale, copy) {
     const active = n.href === current;
     return `<a class="navlink${active ? ' active' : ''}" href="${esc(base + n.href)}">${esc(n.label)}</a>`;
   });
-  return `<nav class="nav${copy ? ' localized-nav' : ''}"><div class="wrap navrow">${items.join('')}<span class="navspace"></span><a class="navlink" href="${esc(
+  return `<nav class="nav${copy ? ' localized-nav' : ''}"><div class="wrap navrow">${items.join('')}<span class="navspace"></span>${navEcosystemLinks(
+    meta,
+    base,
+    copy,
+  )}<a class="navlink" href="${esc(
     `${base}feed.xml`,
   )}">${esc(copy?.feedZh ?? 'Atom 订阅')}</a></div></nav>`;
 }
@@ -105,13 +110,18 @@ ${jsonLd.length ? `<script type="application/ld+json">${ld(jsonLd.length === 1 ?
 ${css ? `<style>\n${css}</style>` : `<link rel="stylesheet" href="${esc(base)}assets/style.css">`}
 </head>
 <body>
-${navBar(base, current, locale, copy)}
+${navBar(meta, base, current, locale, copy)}
 <div class="wrap">
 ${languageNav({ locale, base, path: languagePath ?? '', label: copy?.language })}
 ${body}
   <footer>
-    ${copy ? `<h2>${esc(copy.safety)}</h2><ul>${copy.disclaimer.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
-    <p>${esc(copy.updated)}: ${esc(live?.generatedAt ? fmt(live.generatedAt) : copy.unknown)} · <a href="${esc(meta.repoUrl)}">${esc(copy.repository)}</a> · <a href="${esc(feed)}">${esc(copy.feedZh)}</a></p>` : `
+    ${(() => {
+      const eco = footerEcosystemLinks(meta, copy);
+      const ecoSuffix = eco ? ` · ${eco}` : '';
+      return copy
+        ? `<h2>${esc(copy.safety)}</h2><ul>${copy.disclaimer.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+    <p>${esc(copy.updated)}: ${esc(live?.generatedAt ? fmt(live.generatedAt) : copy.unknown)} · <a href="${esc(meta.repoUrl)}">${esc(copy.repository)}</a>${ecoSuffix} · <a href="${esc(feed)}">${esc(copy.feedZh)}</a></p>`
+        : `
     <ul>
       <li>本页包含<strong>邀请链接</strong>，邀请奖励、领取条件与免费范围以各站活动规则为准，不保证注册即有奖励。</li>
       <li>本站只做信息聚合，与各站点无隶属关系，不代收费用、不承诺可用性；公益站可能随时改规则或关站。</li>
@@ -120,7 +130,8 @@ ${body}
     </ul>
     <p>数据快照时间：${esc(fmt(live?.generatedAt))} · 由 <a href="${esc(meta.repoUrl)}">${esc(
       meta.repoUrl.replace(/^https:\/\//, ''),
-    )}</a> 自动生成 · <a href="${esc(feed)}">Atom 订阅</a></p>`}
+    )}</a> 自动生成${ecoSuffix} · <a href="${esc(feed)}">Atom 订阅</a></p>`;
+    })()}
   </footer>
 </div>
 </body>

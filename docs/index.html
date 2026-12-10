@@ -292,10 +292,58 @@ tr.shut td { color: var(--fg-dim); }
   .navrow { padding: 8px 12px; gap: 2px; }
   .navlink { padding: 6px 9px; font-size: 13px; }
 }
+
+/* ---------- 生态联动与配套自动签到插件 ---------- */
+section.ecosystem { padding: 18px 0 12px; }
+.eco-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
+.eco-card {
+  display: flex; flex-direction: column; gap: 14px; padding: 22px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(155deg, rgba(124, 92, 255, 0.08), rgba(34, 211, 238, 0.05) 55%, var(--card));
+}
+.eco-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.eco-head h3 { margin: 0; font-size: 18px; line-height: 1.35; color: var(--fg); }
+.eco-card .desc { margin: 0; color: var(--fg-dim); font-size: 14px; line-height: 1.65; }
+.eco-card .desc b { color: var(--fg); }
+.eco-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 999px;
+  background: rgba(34, 211, 238, 0.14); color: var(--accent-2);
+  font-size: 12px; font-weight: 600;
+}
+.eco-badge-bili { background: rgba(251, 114, 153, 0.16); color: #fb7299; }
+.eco-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.eco-btn { padding: 10px 16px; font-size: 14px; }
+.eco-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.eco-link {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 12, 17, 0.45);
+  text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.eco-link:hover { border-color: var(--accent-2); transform: translateY(-1px); }
+.eco-link b { color: var(--fg); font-size: 13px; }
+.eco-link span { color: var(--fg-dim); font-size: 12px; line-height: 1.4; }
+.tag.tag-auto {
+  border: 1px solid rgba(34, 211, 238, 0.4); background: rgba(34, 211, 238, 0.12);
+  color: var(--accent-2); text-decoration: none; font-weight: 600;
+}
+.tag.tag-auto:hover { background: rgba(34, 211, 238, 0.22); }
+.checkin-callout {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  margin: 24px 0; padding: 20px 22px; border: 1px solid rgba(34, 211, 238, 0.38);
+  border-radius: var(--radius); background: rgba(34, 211, 238, 0.06);
+}
+.checkin-callout h2 { margin: 0 0 6px; font-size: 18px; }
+.checkin-callout .hint { margin: 0; max-width: 640px; }
+@media (max-width: 820px) {
+  .eco-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .eco-links { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="">站点总览</a><a class="navlink" href="compare/">按次 vs 按量</a><a class="navlink" href="status/">可用性</a><a class="navlink" href="changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="feed.xml">Atom 订阅</a></div></nav>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="">站点总览</a><a class="navlink" href="compare/">按次 vs 按量</a><a class="navlink" href="status/">可用性</a><a class="navlink" href="changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="#checkin-plugin">自动签到插件</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站</a><a class="navlink" href="feed.xml">Atom 订阅</a></div></nav>
 <div class="wrap">
 <nav class="languages" aria-label="语言 / Language"><a href="" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a><a href="en/" lang="en" hreflang="en">English</a><a href="hi/" lang="hi" hreflang="hi">हिन्दी</a><a href="pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="ja/" lang="ja" hreflang="ja">日本語</a><a href="de/" lang="de" hreflang="de">Deutsch</a></nav>
   <header class="hero">
@@ -331,9 +379,33 @@ tr.shut td { color: var(--fg-dim); }
     <div class="cta-row">
       <a class="btn btn-primary" href="https://docode.cc/register?aff=zMRe" target="_blank" rel="noopener">立即免费注册 DoCode →</a>
       <a class="btn btn-ghost" href="compare/">哪个站最耐用？按次 vs 按量 →</a>
+      <a class="btn btn-ghost" href="#checkin-plugin">🤖 自动签到插件</a>
       <a class="btn btn-ghost" href="https://github.com/panxunying/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库 ⭐</a>
     </div>
   </header>
+
+  <section id="checkin-plugin" class="ecosystem">
+    <h2>生态联动与配套工具</h2>
+    <p class="hint">国内免梯子访问、浏览器自动签到插件与 B 站视频教程同步维护。</p>
+    <div class="eco-grid"><article class="eco-card">
+        <div class="eco-head">
+          <span class="eco-badge">Chrome / Edge · v2.1.1</span>
+          <h3>🤖 配套多站自动签到插件</h3>
+        </div>
+        <p class="desc">沿用浏览器已登录会话，每日定时自动签到、休眠补签并核对到账差额，免去每天手动点签到。已支持 <b>AnyRouter</b>、<b>OmniAI</b>、<b>星驰API</b>、<b>ChatflowsAI</b>、<b>AgentRouter</b> 5 站。</p>
+        <div class="eco-actions">
+          <a class="btn btn-primary eco-btn" href="assets/anyrouter-auto-checkin.zip" download>免梯子下载 ZIP ↓</a>
+          <a class="btn btn-ghost eco-btn" href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">GitHub 源码 ⭐</a>
+          <a class="btn btn-ghost eco-btn" href="https://github.com/panxunying/anyrouter-auto-checkin/releases/latest" target="_blank" rel="noopener noreferrer">Releases</a>
+        </div>
+      </article><article class="eco-card">
+        <div class="eco-head">
+          <span class="eco-badge eco-badge-bili">多端同步</span>
+          <h3>🌐 直连镜像 · 仓库 · B 站联动</h3>
+        </div>
+        <div class="eco-links"><a class="eco-link" href="https://ai.6659993.xyz/" target="_blank" rel="noopener noreferrer"><b>⚡ 国内直连镜像</b><span>ai.6659993.xyz · 免梯子秒开</span></a><a class="eco-link" href="https://panxunying.github.io/ai-coding-welfare/" target="_blank" rel="noopener noreferrer"><b>🌐 GitHub Pages 主站</b><span>国际线路 · 与镜像每 6 小时同步</span></a><a class="eco-link" href="https://github.com/panxunying/ai-coding-welfare" target="_blank" rel="noopener noreferrer"><b>⭐ 福利站开源仓库</b><span>数据脚本、Issue 投稿与变动日志</span></a><a class="eco-link" href="https://www.bilibili.com/video/BV152kZzLEPM/" target="_blank" rel="noopener noreferrer"><b>📺 B 站演示视频</b><span>实机介绍与置顶评论实时汇总</span></a><a class="eco-link" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer"><b>🎬 B 站 UP 主主页</b><span>做题好恶心 · 持续挖掘新福利站</span></a></div>
+      </article></div>
+  </section>
 
   <section id="sites">
     <h2>站点一览</h2>
@@ -381,7 +453,7 @@ claude</code></pre>
         <h3><span class="dot up" title="在线"></span>星驰管家</h3>
         <p class="desc">通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足</p>
 
-        <div class="tags"><span class="tag">免费额度</span><span class="tag">邀请注册 $1000</span><span class="tag">倍率 0.25</span><span class="tag">GPT6a</span><span class="tag">Telegram</span></div>
+        <div class="tags"><span class="tag">免费额度</span><span class="tag">邀请注册 $1000</span><span class="tag">倍率 0.25</span><span class="tag">GPT6a</span><span class="tag">Telegram</span><a class="tag tag-auto" href="#checkin-plugin">🤖 支持自动签到</a></div>
 
         <dl class="kv"><dt>首日可得</dt><dd><b>$1000</b><small> 通过本页邀请链接注册 $1000</small></dd><dt>可用模型</dt><dd><b>GPT6a</b></dd><dt>接口延迟</dt><dd>2061 ms</dd><dt>备注</dt><dd>倍率 0.25，可用 GPT6a，额度充足；通过本页邀请链接注册领取</dd></dl>
         <ul class="hl"><li>通过本页完整邀请链接注册可获得 $1000 额度</li><li>倍率 0.25，可用 GPT6a，额度充足</li><li>在 Telegram 中打开星驰管家（@xingchi66bot），点击 Start / 开始后按提示完成注册</li></ul>
@@ -413,7 +485,7 @@ claude</code></pre>
         <h3><span class="dot up" title="在线"></span>ChatflowsAI</h3>
         <p class="desc">GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换</p>
 
-        <div class="tags"><span class="tag">公益站</span><span class="tag">每日签到 50 站内刀</span><span class="tag">邀请码注册</span><span class="tag">LINUX DO</span><span class="tag">GPT-6.2</span><span class="tag">Sub2API</span></div>
+        <div class="tags"><span class="tag">公益站</span><span class="tag">每日签到 50 站内刀</span><span class="tag">邀请码注册</span><span class="tag">LINUX DO</span><span class="tag">GPT-6.2</span><span class="tag">Sub2API</span><a class="tag tag-auto" href="#checkin-plugin">🤖 支持自动签到</a></div>
 
         <dl class="kv"><dt>首日可得</dt><dd><b>50 站内刀</b></dd><dt>之后每天</dt><dd>签到 50 站内刀</dd><dt>注册通道</dt><dd>开放注册</dd><dt>登录方式</dt><dd>LinuxDO / 账号密码</dd><dt>可用模型</dt><dd><b>GPT-6.2 系列</b></dd><dt>接口延迟</dt><dd>2020 ms</dd><dt>备注</dt><dd>注册邀请码要在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里用 LDC 兑换，本页链接的 aff 只绑定推荐人；每天北京时间 12:00 起可签到领 50 站内刀；Telegram 群：https://t.me/+FSgo-MTBEN5hNGY0</dd></dl>
         <ul class="hl"><li>每天签到领 50 站内刀：控制台左侧「每日签到」（https://ai.chatflowsai.com/checkin/）每天北京时间 12:00 开放新一轮，每轮可签一次，额度直接进余额</li><li>运营方在 LINUX DO 发帖称提供 gpt-6.2-astra、gpt-6.2-sol 两个 GPT-6.2 系列模型</li><li>有注册邀请码就能直接用邮箱注册：公开配置没有开启邮箱验证码和人机验证，也不限邮箱后缀</li></ul>
@@ -441,7 +513,7 @@ claude</code></pre>
         <h3><span class="dot up" title="在线"></span>AgentRouter</h3>
         <p class="desc">AI Coding 公益站 · 注册即送额度，签到每日续命</p>
 
-        <div class="tags"><span class="tag">公益站</span><span class="tag">免费额度</span><span class="tag">Claude Code</span><span class="tag">Codex</span><span class="tag">Anthropic 兼容</span></div>
+        <div class="tags"><span class="tag">公益站</span><span class="tag">免费额度</span><span class="tag">Claude Code</span><span class="tag">Codex</span><span class="tag">Anthropic 兼容</span><a class="tag tag-auto" href="#checkin-plugin">🤖 支持自动签到</a></div>
 
         <dl class="kv"><dt>首日可得</dt><dd><b>$175</b><small> 注册 $100 + 本页邀请 $50 + 首签 $25</small></dd><dt>之后每天</dt><dd>签到 $25</dd><dt>邀请他人</dt><dd>$50</dd><dt>登录方式</dt><dd>GitHub / LinuxDO</dd><dt>可用模型</dt><dd>claude-opus-4-8、claude-opus-5、deepseek-v4-flash、gpt-6-astra</dd><dt>接口延迟</dt><dd>300 ms</dd><dt>数据快照</dt><dd>2026-09-23 14:55 UTC（接口暂未响应，沿用上次结果）</dd><dt>备注</dt><dd>注册需要满 1 年的 GitHub 账号</dd></dl>
         <ul class="hl"><li>注册即送 $100，从本页邀请链接进入再多 $50，不需要充值、不需要信用卡</li><li>每日签到再领 $25，首日合计最高 $175，长期白嫖不断供</li><li>同时提供 Anthropic 与 OpenAI 两种兼容协议，Claude Code / Codex / Cline / Cursor 都能直连</li></ul>
@@ -473,7 +545,7 @@ claude</code></pre>
         <h3><span class="dot up" title="在线"></span>AnyRouter</h3>
         <p class="desc">New API 中转站 · 注册送 $75，本页邀请码再加 $50，Anthropic 与 OpenAI 两条原生路由都开着</p>
 
-        <div class="tags"><span class="tag">New API</span><span class="tag">免费额度</span><span class="tag">签到</span><span class="tag">Claude Code</span><span class="tag">按 token 计费</span><span class="tag">Anthropic 兼容</span><span class="tag">OpenAI 兼容</span></div>
+        <div class="tags"><span class="tag">New API</span><span class="tag">免费额度</span><span class="tag">签到</span><span class="tag">Claude Code</span><span class="tag">按 token 计费</span><span class="tag">Anthropic 兼容</span><span class="tag">OpenAI 兼容</span><a class="tag tag-auto" href="#checkin-plugin">🤖 支持自动签到</a></div>
 
         <dl class="kv"><dt>首日可得</dt><dd><b>$150</b><small> 注册 $75 + 本页邀请 $50 + 首签 $25</small></dd><dt>之后每天</dt><dd>签到 $25</dd><dt>可用模型</dt><dd>登录后台查看</dd><dt>接口延迟</dt><dd>208 ms</dd><dt>备注</dt><dd>注册需要 2 级 LinuxDO 账号</dd></dl>
         <ul class="hl"><li>注册送 $75，从本页邀请链接进入再加 $50，每日签到再领 $25，首日合计 $150</li><li>Anthropic 与 OpenAI 两条原生路由都开着：未鉴权 POST /v1/messages 与 /v1/chat/completions 都由 New API 亲自回「无效的令牌」，Claude Code 与 Codex 填个 Base URL 就能直连</li><li>站内公示按 token 计价：输入 $5 / 百万 tokens、输出 $25 / 百万 tokens，按量扣不是按次，短问答很省</li></ul>
@@ -491,7 +563,7 @@ claude</code></pre>
         <h3><span class="dot up" title="在线"></span>OmniAI</h3>
         <p class="desc">GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取注册邀请码</p>
 
-        <div class="tags"><span class="tag">GPT-6</span><span class="tag">免费使用</span><span class="tag">不限调用额度</span><span class="tag">邀请码注册</span><span class="tag">Sub2API</span></div>
+        <div class="tags"><span class="tag">GPT-6</span><span class="tag">免费使用</span><span class="tag">不限调用额度</span><span class="tag">邀请码注册</span><span class="tag">Sub2API</span><a class="tag tag-auto" href="#checkin-plugin">🤖 支持自动签到</a></div>
 
         <dl class="kv"><dt>首日可得</dt><dd><b>800 站内刀</b></dd><dt>注册通道</dt><dd>开放注册</dd><dt>登录方式</dt><dd>账号密码</dd><dt>可用模型</dt><dd><b>GPT-6 系列</b></dd><dt>接口延迟</dt><dd>3615 ms</dd><dt>备注</dt><dd>注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取；用本页链接注册，首次有效调用得 800 站内刀，累计有效消费满 500 站内刀再得 1000 站内刀</dd></dl>
         <ul class="hl"><li>OmniAI 公益站 GPT-6 API 不限额度使用，量大管饱！</li><li>不必因为 TOKEN 成本而减少尝试，让更多精力回归创意和代码</li><li>通过本页邀请链接注册，推荐人推广码 CWPJYJMPCYJ8 会自动填入并锁定：首次有效调用得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀受邀奖励</li></ul>
@@ -670,7 +742,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
       <li>请勿把生产密钥、隐私数据、企业代码交给来源不明的中转服务；重要项目请使用官方 API。</li>
       <li>请遵守各站点与上游服务商条款，禁止批量注册、刷量、转售额度。</li>
     </ul>
-    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
+    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://ai.6659993.xyz/" target="_blank" rel="noopener noreferrer">国内直连镜像</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自动签到插件</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
   </footer>
 </div>
 </body>

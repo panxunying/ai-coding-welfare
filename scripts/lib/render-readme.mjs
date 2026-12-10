@@ -9,6 +9,7 @@ import { subscriptionPlan } from './subscription.mjs';
 import { readmeLanguages } from './locales.mjs';
 import { esc } from './layout.mjs';
 import { communityReadme } from './community.mjs';
+import { ecosystemReadmeLinks, ecosystemReadmeCallout, siteCheckinReadmeNote } from './ecosystem.mjs';
 import { SEARCH_FAQ, faqMarkdown } from './faq.mjs';
 
 /** shields.io 转义：- → --，_ → __，其余走 URI 编码 */
@@ -172,7 +173,7 @@ function creditFacts(site, snap) {
     .join('\n');
 }
 
-function siteSection(site, snap) {
+function siteSection(site, snap, meta) {
   const cm = claudeModel(snap);
   const om = openaiModel(snap);
   const models = modelTable(snap);
@@ -217,6 +218,8 @@ function siteSection(site, snap) {
     accessBlock(site, cm, om),
   );
 
+  const checkinTip = siteCheckinReadmeNote(meta, site.id);
+  if (checkinTip) parts.push('', checkinTip);
   if (site.earnMore?.length) parts.push('', '**如何继续拿额度**', '', site.earnMore.map((t) => `- ${t}`).join('\n'));
   if (site.caveats?.length) parts.push('', '**⚠️ 使用前必读**', '', site.caveats.map((t) => `- ${t}`).join('\n'));
   if (site.community?.length) parts.push('', '**官方渠道**', '', site.community.map((t) => `- ${t}`).join('\n'));
@@ -379,9 +382,16 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     sites.map((s) => `  <a href="${s.signupUrl}"><b>${s.name} 注册</b></a>`).join(' ·\n'),
     '</p>',
     '',
-    `<p align="center"><a href="${pages}compare/">📊 按次 vs 按量折算横评</a> · <a href="${pages}status/">🩺 可用性历史</a> · <a href="${pages}changelog/">🗓 变动日志</a> · <a href="${pages}feed.xml">🔔 Atom 订阅</a></p>`,
+    `<p align="center">${[
+      ...ecosystemReadmeLinks(meta),
+      `<a href="${pages}compare/">📊 按次 vs 按量折算横评</a>`,
+      `<a href="${pages}status/">🩺 可用性历史</a>`,
+      `<a href="${pages}changelog/">🗓 变动日志</a>`,
+      `<a href="${pages}feed.xml">🔔 Atom 订阅</a>`,
+    ].join(' · ')}</p>`,
     '',
     ...communityReadme(meta),
+    ...ecosystemReadmeCallout(meta),
     ...submitCallout(meta.repoUrl),
     '',
     '---',
@@ -442,7 +452,7 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '',
   ];
 
-  const body = sites.map((s) => siteSection(s, byId.get(s.id))).join('\n\n---\n\n');
+  const body = sites.map((s) => siteSection(s, byId.get(s.id), meta)).join('\n\n---\n\n');
   return [
     head.filter((l) => l !== null).join('\n'),
     body,

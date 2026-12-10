@@ -292,10 +292,58 @@ tr.shut td { color: var(--fg-dim); }
   .navrow { padding: 8px 12px; gap: 2px; }
   .navlink { padding: 6px 9px; font-size: 13px; }
 }
+
+/* ---------- 生态联动与配套自动签到插件 ---------- */
+section.ecosystem { padding: 18px 0 12px; }
+.eco-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
+.eco-card {
+  display: flex; flex-direction: column; gap: 14px; padding: 22px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(155deg, rgba(124, 92, 255, 0.08), rgba(34, 211, 238, 0.05) 55%, var(--card));
+}
+.eco-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.eco-head h3 { margin: 0; font-size: 18px; line-height: 1.35; color: var(--fg); }
+.eco-card .desc { margin: 0; color: var(--fg-dim); font-size: 14px; line-height: 1.65; }
+.eco-card .desc b { color: var(--fg); }
+.eco-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 999px;
+  background: rgba(34, 211, 238, 0.14); color: var(--accent-2);
+  font-size: 12px; font-weight: 600;
+}
+.eco-badge-bili { background: rgba(251, 114, 153, 0.16); color: #fb7299; }
+.eco-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.eco-btn { padding: 10px 16px; font-size: 14px; }
+.eco-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.eco-link {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 12, 17, 0.45);
+  text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.eco-link:hover { border-color: var(--accent-2); transform: translateY(-1px); }
+.eco-link b { color: var(--fg); font-size: 13px; }
+.eco-link span { color: var(--fg-dim); font-size: 12px; line-height: 1.4; }
+.tag.tag-auto {
+  border: 1px solid rgba(34, 211, 238, 0.4); background: rgba(34, 211, 238, 0.12);
+  color: var(--accent-2); text-decoration: none; font-weight: 600;
+}
+.tag.tag-auto:hover { background: rgba(34, 211, 238, 0.22); }
+.checkin-callout {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  margin: 24px 0; padding: 20px 22px; border: 1px solid rgba(34, 211, 238, 0.38);
+  border-radius: var(--radius); background: rgba(34, 211, 238, 0.06);
+}
+.checkin-callout h2 { margin: 0 0 6px; font-size: 18px; }
+.checkin-callout .hint { margin: 0; max-width: 640px; }
+@media (max-width: 820px) {
+  .eco-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .eco-links { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../compare/">按次 vs 按量</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="../../feed.xml">Atom 订阅</a></div></nav>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../compare/">按次 vs 按量</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="../../#checkin-plugin">自动签到插件</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站</a><a class="navlink" href="../../feed.xml">Atom 订阅</a></div></nav>
 <div class="wrap">
 <nav class="languages" aria-label="语言 / Language"><a href="../../sites/mirasim/" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a><a href="../../en/sites/mirasim/" lang="en" hreflang="en">English</a><a href="../../hi/sites/mirasim/" lang="hi" hreflang="hi">हिन्दी</a><a href="../../pt-BR/sites/mirasim/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../../ja/sites/mirasim/" lang="ja" hreflang="ja">日本語</a><a href="../../de/sites/mirasim/" lang="de" hreflang="de">Deutsch</a></nav>
   <header class="hero">
@@ -330,6 +378,7 @@ tr.shut td { color: var(--fg-dim); }
   <section id="config"><h2>接入配置</h2><p class="hint">Mirasim 是多智能体工作台，额度在客户端里给内置 Agent（含 Claude Code、Codex）使用，官网没有公开可直接复制的通用 Base URL；本页不猜测中转地址。</p>
 <ol class="hl"><li>从本页邀请链接注册，可用 Apple、GitHub、Google、X、通行密钥或邮箱验证码登录</li><li>在官网「下载」页安装桌面端（macOS 13+ / Windows 10 1809+ / Linux AppImage），按引导安装一个 Agent、选择额度来源和开始方式，完成新手引导即到账 5 额度</li><li>注册 30 天内用自己的 Agent 账号或 API Key 完成 2 轮对话，再到账 10 额度；之后可用 Mira 额度驱动 Claude Code、Codex 等 Agent</li><li>想拿邀请奖励：3 天内与 Agent 完成 3 轮对话后，点桌面端左下角礼物图标（或个人菜单「邀请好友」）获取自己的邀请链接</li></ol>
 <p><a class="btn btn-ghost" href="https://mirasim.ai/account" target="_blank" rel="noopener">打开控制台</a></p></section>
+
   <section><h2>如何继续拿额度</h2><ul class="hl"><li>解锁邀请：3 天内与 Agent 完成 3 轮对话（每条完整 AI 回复算 1 轮），桌面端左下角礼物图标里就有自己的邀请链接和邀请码</li><li>邀请阶梯：成功邀请 1 人 +5、3 人 +10、5 人 +10、10 人 +25、20 人 +60、50 人 +190，各档累加最高 300 额度，自动到账、90 天有效、不可提现</li><li>前 3 个邀请在好友 30 天内完成新手引导后计入；第 4 个起，好友还要用自己的 Agent 账号或 API Key 完成 2 轮对话</li></ul></section>
   <section><h2>⚠️ 使用前必读</h2><ul class="hl"><li>300 额度是邀请人按成功邀请人数阶梯累计的上限，不是注册即送；从本页链接注册的新人最多拿 15 额度</li><li>「约合 $3000 GPT 用量」按官网定价页 GPT-6.2 Astra / Sol 限时 10 倍 token 折算，限时价随时可能调整；换成 Claude 只有约 1.4～2 倍</li><li>额度有效期短：新手引导 5 额度 7 天、对话奖励 10 额度 30 天、邀请奖励 90 天，到期作废，不可提现</li><li>邀请数增长异常或好友注册后很少使用时，奖励转人工审核；被邀请账号 30 天内被封禁会收回奖励，自邀或与邀请人同设备登录的账号不计入</li><li>邀请规则为第 9 版，2026-11-20 起生效，官方可能更新，以 https://mirasim.ai/invite/rules 为准；本页 2026-12-03 核对</li><li>robots.txt 禁止自动抓取 /r/ 邀请路径，因此定时检查只访问允许抓取的定价页；在线仅说明官网可访问，不代表登录、额度到账或模型调用已经实测</li></ul></section>
   <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自动探测 22 次，在线 22 次（<b>100%</b>）。</p>
@@ -383,7 +432,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
       <li>请勿把生产密钥、隐私数据、企业代码交给来源不明的中转服务；重要项目请使用官方 API。</li>
       <li>请遵守各站点与上游服务商条款，禁止批量注册、刷量、转售额度。</li>
     </ul>
-    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
+    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://ai.6659993.xyz/" target="_blank" rel="noopener noreferrer">国内直连镜像</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自动签到插件</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
   </footer>
 </div>
 </body>

@@ -30,7 +30,7 @@
   <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent 注册</b></a>
 </p>
 
-<p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 可用性历史</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 变动日志</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 订阅</a></p>
+<p align="center"><a href="https://ai.6659993.xyz/">⚡ 国内直连镜像（免梯子）</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自动签到插件</a> · <a href="https://space.bilibili.com/430355212">📺 B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 可用性历史</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 变动日志</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 订阅</a></p>
 
 > [!TIP]
 > **💬 AI Coding 项目交流群 · QQ 群号：1121553067**
@@ -38,6 +38,13 @@
 > 交流 Claude Code / Codex 配置、额度使用和站点动态，分享 AI 编程实践与项目体验。
 >
 > **[加入 QQ 群 →](https://qm.qq.com/q/wPrVbwIKs2)** · [入群二维码](docs/assets/qq-group.svg)
+
+> [!NOTE]
+> **🔗 多端直连与配套开源工具**
+>
+> - ⚡ **国内免梯子直连镜像**：<https://ai.6659993.xyz/>（Cloudflare Pages 每 6 小时随本仓库自动同步，国内 IPv4/IPv6 秒开）
+> - 🤖 **配套自动签到扩展**：[AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin)（Chrome / Edge 定时自动签到 + 额度核对，覆盖 AnyRouter / OmniAI / 星驰API / ChatflowsAI / AgentRouter） — [免梯子下载 v2.1.1 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) · [GitHub Releases](https://github.com/panxunying/anyrouter-auto-checkin/releases/latest)
+> - 📺 **B 站频道与更新动态**：[UP 主主页（做题好恶心）](https://space.bilibili.com/430355212) · [实时榜演示视频](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
 > **📣 欢迎投稿：Issue 区就是你的免费推广位**
@@ -380,6 +387,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 2. 按机器人提示完成注册，查看 $1000 赠送额度
 3. 在机器人内查看 GPT6a 的实际调用名称、0.25 倍率及接入说明
 
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
+
 ---
 
 ### 🟢 KEY RUO
@@ -545,6 +554,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 控制台入口：<https://ai.chatflowsai.com>
 
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
+
 **如何继续拿额度**
 
 - 每日签到：每天北京时间 12:00 开放新一轮，每轮领 50 站内刀
@@ -656,7 +667,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 1860 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
+- ⚠ 接口已连续 1861 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**
@@ -744,6 +755,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 ```
 
 </details>
+
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
 
 **如何继续拿额度**
 
@@ -932,6 +945,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 
 </details>
 
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
+
 **如何继续拿额度**
 
 - 每日签到领 $25（登录后台点签到，之后退出重新登录一次刷新额度）
@@ -988,6 +1003,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 3. 按控制台说明获取 API Key、接入地址和模型 ID，再配置客户端；完成首次有效调用后可得 800 站内刀余额奖励
 
 控制台入口：<https://sub.omniai.cc>
+
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
 
 **如何继续拿额度**
 

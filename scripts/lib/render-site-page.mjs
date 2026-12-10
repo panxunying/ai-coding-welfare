@@ -12,6 +12,7 @@ import { esc, fmt, pageShell, breadcrumb, faqLd, COPY_SCRIPT } from './layout.mj
 import { uptime } from './history.mjs';
 import { isArchived, archivedAt, archivedReason } from './archived.mjs';
 import { subscriptionPlan, renderSubscription } from './subscription.mjs';
+import { siteCheckinBannerHtml } from './ecosystem.mjs';
 
 const yes = (v) => (v === true ? '✅' : v === false ? '❌' : '—');
 
@@ -198,6 +199,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
   ${!snap?.models?.length && site.modelsNote ? `<section><h2>模型与套餐说明</h2><p class="hint">${esc(site.modelsNote)}</p></section>` : ''}
   ${list('注册要求', site.register?.requirements)}
   ${configBlocks(site, snap)}
+  ${siteCheckinBannerHtml(meta, site.id, '../../')}
   ${list('如何继续拿额度', site.earnMore)}
   ${list('⚠️ 使用前必读', site.caveats)}
   ${uptimeBlock(site, history)}

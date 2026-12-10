@@ -2250,4 +2250,40 @@ if (HAS_BASH) {
   console.log('  · 没有 bash，跳过 quickstart.sh 的实跑用例');
 }
 
+console.log('生态联动：国内镜像、自动签到扩展与 B 站互链');
+test('生态联动信息同时渲染进 README、首页与支持自动签到的站点详情页，缺省配置时安静降级', () => {
+  const ecoMeta = {
+    ...META,
+    mirrorUrl: 'https://ai.6659993.xyz/',
+    bilibili: { name: '做题好恶心', spaceUrl: 'https://space.bilibili.com/430355212', videoUrl: 'https://www.bilibili.com/video/BV152kZzLEPM/' },
+    checkinPlugin: {
+      name: 'AnyRouter & 多站自动签到',
+      version: '2.1.1',
+      repoUrl: 'https://github.com/panxunying/anyrouter-auto-checkin',
+      releaseUrl: 'https://github.com/panxunying/anyrouter-auto-checkin/releases/latest',
+      downloadPath: 'assets/anyrouter-auto-checkin.zip',
+      siteIds: ['demo'],
+    },
+  };
+  const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
+  const md = renderReadme({ meta: ecoMeta, sites: [SITE], live, groups: [], history: HIST });
+  assert.ok(md.includes('https://ai.6659993.xyz/'), 'README 应包含国内直连镜像链接');
+  assert.ok(md.includes('https://github.com/panxunying/anyrouter-auto-checkin'), 'README 应包含自动签到插件仓库');
+  assert.ok(md.includes('https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip'), 'README 应包含镜像站免梯子直连 ZIP');
+  assert.ok(md.includes('https://space.bilibili.com/430355212'), 'README 应包含 B 站主页');
+  assert.ok(md.includes('支持自动签到'), 'README 中支持自动签到的站点应展示提示');
+
+  const html = renderHtml({ meta: ecoMeta, sites: [SITE], live, css: '', groups: [], history: HIST });
+  assert.ok(html.includes('id="checkin-plugin"'), '首页应渲染生态联动区块');
+  assert.ok(html.includes('href="assets/anyrouter-auto-checkin.zip"'), '首页应使用相对路径提供免梯子 ZIP 下载');
+  assert.ok(html.includes('https://space.bilibili.com/430355212'), '首页应包含 B 站主页入口');
+  assert.ok(html.includes('🤖 支持自动签到'), '支持自动签到的站点卡片应带徽章');
+
+  const siteHtml = renderSitePage({ meta: ecoMeta, site: SITE, snap: FIXED_SNAP, live, css: '', history: HIST, siblings: [] });
+  assert.ok(siteHtml.includes('href="../../assets/anyrouter-auto-checkin.zip"'), '站点详情页应提供相对路径 ZIP 下载');
+
+  const plainHtml = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
+  assert.ok(!plainHtml.includes('id="checkin-plugin"'), '未配置生态字段时应安静降级不渲染空区块');
+});
+
 console.log(`\n${process.exitCode ? '✘ 有用例失败' : `✔ 全部通过（${passed} 项）`}`);

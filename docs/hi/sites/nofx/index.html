@@ -286,10 +286,58 @@ tr.shut td { color: var(--fg-dim); }
   .navrow { padding: 8px 12px; gap: 2px; }
   .navlink { padding: 6px 9px; font-size: 13px; }
 }
+
+/* ---------- 生态联动与配套自动签到插件 ---------- */
+section.ecosystem { padding: 18px 0 12px; }
+.eco-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
+.eco-card {
+  display: flex; flex-direction: column; gap: 14px; padding: 22px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(155deg, rgba(124, 92, 255, 0.08), rgba(34, 211, 238, 0.05) 55%, var(--card));
+}
+.eco-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.eco-head h3 { margin: 0; font-size: 18px; line-height: 1.35; color: var(--fg); }
+.eco-card .desc { margin: 0; color: var(--fg-dim); font-size: 14px; line-height: 1.65; }
+.eco-card .desc b { color: var(--fg); }
+.eco-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 999px;
+  background: rgba(34, 211, 238, 0.14); color: var(--accent-2);
+  font-size: 12px; font-weight: 600;
+}
+.eco-badge-bili { background: rgba(251, 114, 153, 0.16); color: #fb7299; }
+.eco-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.eco-btn { padding: 10px 16px; font-size: 14px; }
+.eco-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.eco-link {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 12, 17, 0.45);
+  text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.eco-link:hover { border-color: var(--accent-2); transform: translateY(-1px); }
+.eco-link b { color: var(--fg); font-size: 13px; }
+.eco-link span { color: var(--fg-dim); font-size: 12px; line-height: 1.4; }
+.tag.tag-auto {
+  border: 1px solid rgba(34, 211, 238, 0.4); background: rgba(34, 211, 238, 0.12);
+  color: var(--accent-2); text-decoration: none; font-weight: 600;
+}
+.tag.tag-auto:hover { background: rgba(34, 211, 238, 0.22); }
+.checkin-callout {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  margin: 24px 0; padding: 20px 22px; border: 1px solid rgba(34, 211, 238, 0.38);
+  border-radius: var(--radius); background: rgba(34, 211, 238, 0.06);
+}
+.checkin-callout h2 { margin: 0 0 6px; font-size: 18px; }
+.checkin-callout .hint { margin: 0; max-width: 640px; }
+@media (max-width: 820px) {
+  .eco-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .eco-links { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
-<nav class="nav localized-nav"><div class="wrap navrow"><a class="navlink active" href="../../../hi/">सेवाओं की सूची</a><a class="navlink" href="../../../compare/">कीमतों की तुलना (चीनी)</a><a class="navlink" href="../../../status/">उपलब्धता का इतिहास (चीनी)</a><a class="navlink" href="../../../changelog/">बदलावों का रिकॉर्ड (चीनी)</a><span class="navspace"></span><a class="navlink" href="../../../feed.xml">Atom फ़ीड (चीनी)</a></div></nav>
+<nav class="nav localized-nav"><div class="wrap navrow"><a class="navlink active" href="../../../hi/">सेवाओं की सूची</a><a class="navlink" href="../../../compare/">कीमतों की तुलना (चीनी)</a><a class="navlink" href="../../../status/">उपलब्धता का इतिहास (चीनी)</a><a class="navlink" href="../../../changelog/">बदलावों का रिकॉर्ड (चीनी)</a><span class="navspace"></span><a class="navlink" href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a><a class="navlink" href="../../../feed.xml">Atom फ़ीड (चीनी)</a></div></nav>
 <div class="wrap">
 <nav class="languages" aria-label="भाषा"><a href="../../../" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../../../en/" lang="en" hreflang="en">English</a><a href="../../../hi/" lang="hi" hreflang="hi" aria-current="page">हिन्दी</a><a href="../../../pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../../../ja/" lang="ja" hreflang="ja">日本語</a><a href="../../../de/" lang="de" hreflang="de">Deutsch</a></nav>
 <main class="localized"><header class="hero"><h1>nofx</h1>
@@ -297,7 +345,7 @@ tr.shut td { color: var(--fg-dim); }
     <p><a href="https://panxunying.github.io/ai-coding-welfare/sites/nofx/">पूरी मूल जानकारी (चीनी)</a></p></main>
   <footer>
     <h2>सुरक्षा और प्रकटीकरण</h2><ul><li>लिंक में रेफ़रल कोड हो सकते हैं। पुरस्कार और पात्रता प्रत्येक प्रदाता तय करता है; केवल पंजीकरण से पुरस्कार की गारंटी नहीं है।</li><li>यह स्वतंत्र डायरेक्टरी है, सेवा संचालक या uptime की गारंटी नहीं। मुफ़्त ऑफ़र, कीमतें और नियम बदल या समाप्त हो सकते हैं।</li><li>अज्ञात गेटवे को प्रोडक्शन के गुप्त विवरण, निजी डेटा या कंपनी का कोड न भेजें। महत्वपूर्ण काम के लिए आधिकारिक API इस्तेमाल करें।</li><li>प्रदाता और मूल सेवा की शर्तें मानें। बड़े पैमाने पर खाते न बनाएँ, ऑफ़र का दुरुपयोग न करें और क्रेडिट न बेचें।</li><li>Issues समुदाय के सदस्य पोस्ट करते हैं और उनकी जाँच न हुई हो सकती है। पंजीकरण से पहले स्वयं मूल्यांकन करें।</li></ul>
-    <p>डेटा अपडेट: 2026-12-10 03:06 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub रिपॉज़िटरी</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom फ़ीड (चीनी)</a></p>
+    <p>डेटा अपडेट: 2026-12-10 03:06 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub रिपॉज़िटरी</a> · <a href="https://ai.6659993.xyz/" target="_blank" rel="noopener noreferrer">CN Mirror</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in Extension</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom फ़ीड (चीनी)</a></p>
   </footer>
 </div>
 </body>

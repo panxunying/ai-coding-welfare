@@ -292,10 +292,58 @@ tr.shut td { color: var(--fg-dim); }
   .navrow { padding: 8px 12px; gap: 2px; }
   .navlink { padding: 6px 9px; font-size: 13px; }
 }
+
+/* ---------- 生态联动与配套自动签到插件 ---------- */
+section.ecosystem { padding: 18px 0 12px; }
+.eco-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
+.eco-card {
+  display: flex; flex-direction: column; gap: 14px; padding: 22px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(155deg, rgba(124, 92, 255, 0.08), rgba(34, 211, 238, 0.05) 55%, var(--card));
+}
+.eco-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.eco-head h3 { margin: 0; font-size: 18px; line-height: 1.35; color: var(--fg); }
+.eco-card .desc { margin: 0; color: var(--fg-dim); font-size: 14px; line-height: 1.65; }
+.eco-card .desc b { color: var(--fg); }
+.eco-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 999px;
+  background: rgba(34, 211, 238, 0.14); color: var(--accent-2);
+  font-size: 12px; font-weight: 600;
+}
+.eco-badge-bili { background: rgba(251, 114, 153, 0.16); color: #fb7299; }
+.eco-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.eco-btn { padding: 10px 16px; font-size: 14px; }
+.eco-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.eco-link {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 12, 17, 0.45);
+  text-decoration: none; transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.eco-link:hover { border-color: var(--accent-2); transform: translateY(-1px); }
+.eco-link b { color: var(--fg); font-size: 13px; }
+.eco-link span { color: var(--fg-dim); font-size: 12px; line-height: 1.4; }
+.tag.tag-auto {
+  border: 1px solid rgba(34, 211, 238, 0.4); background: rgba(34, 211, 238, 0.12);
+  color: var(--accent-2); text-decoration: none; font-weight: 600;
+}
+.tag.tag-auto:hover { background: rgba(34, 211, 238, 0.22); }
+.checkin-callout {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  margin: 24px 0; padding: 20px 22px; border: 1px solid rgba(34, 211, 238, 0.38);
+  border-radius: var(--radius); background: rgba(34, 211, 238, 0.06);
+}
+.checkin-callout h2 { margin: 0 0 6px; font-size: 18px; }
+.checkin-callout .hint { margin: 0; max-width: 640px; }
+@media (max-width: 820px) {
+  .eco-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .eco-links { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../compare/">按次 vs 按量</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="../../feed.xml">Atom 订阅</a></div></nav>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../compare/">按次 vs 按量</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="../../#checkin-plugin">自动签到插件</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站</a><a class="navlink" href="../../feed.xml">Atom 订阅</a></div></nav>
 <div class="wrap">
 <nav class="languages" aria-label="语言 / Language"><a href="../../sites/chatflowsai/" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a><a href="../../en/sites/chatflowsai/" lang="en" hreflang="en">English</a><a href="../../hi/sites/chatflowsai/" lang="hi" hreflang="hi">हिन्दी</a><a href="../../pt-BR/sites/chatflowsai/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../../ja/sites/chatflowsai/" lang="ja" hreflang="ja">日本語</a><a href="../../de/sites/chatflowsai/" lang="de" hreflang="de">Deutsch</a></nav>
   <header class="hero">
@@ -330,6 +378,17 @@ tr.shut td { color: var(--fg-dim); }
   <section id="config"><h2>接入配置</h2><p class="hint">站点公开配置没有下发 API 接入地址，也没有开放模型广场；登录后在控制台查看接入地址、可用分组和模型。</p>
 <ol class="hl"><li>在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里打开 LINUX DO CDK 链接，用 LDC 兑换注册邀请码</li><li>打开本页完整邀请链接（保留 aff=6M92RZJQCP93），填写邮箱、密码和注册邀请码完成注册</li><li>登录后在左侧「每日签到」领 50 站内刀，再到「API 密钥」创建 Key，按控制台显示的接入地址和模型配置客户端</li></ol>
 <p><a class="btn btn-ghost" href="https://ai.chatflowsai.com" target="_blank" rel="noopener">打开控制台</a></p></section>
+
+  <section class="checkin-callout" aria-label="配套自动签到插件">
+    <div>
+      <h2>🤖 支持配套自动签到插件</h2>
+      <p class="hint">本站点已接入开源 Chrome / Edge 扩展 <b>AnyRouter &amp; 多站自动签到</b>（v2.1.1），沿用本机浏览器登录态每日定时自动签到并记录余额变动。</p>
+    </div>
+    <div class="eco-actions">
+      <a class="btn btn-primary eco-btn" href="../../assets/anyrouter-auto-checkin.zip" download>免梯子下载 ZIP ↓</a>
+      <a class="btn btn-ghost eco-btn" href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a>
+    </div>
+  </section>
   <section><h2>如何继续拿额度</h2><ul class="hl"><li>每日签到：每天北京时间 12:00 开放新一轮，每轮领 50 站内刀</li><li>邀请奖励：在控制台「邀请奖励」页复制自己的邀请链接，好友通过链接注册或 Telegram 登录即绑定你；好友累计消耗满 30 额度后，你得 66 额度，直接到账余额，每名有效用户只发一次</li><li>运营方不定期在 LINUX DO CDK 上架余额兑换码，领到后在控制台「兑换」页使用</li></ul></section>
   <section><h2>⚠️ 使用前必读</h2><ul class="hl"><li>注册邀请码和推荐码是两回事：2026-12-07 用站点的邀请码校验接口核对，推荐码 6M92RZJQCP93 不是有效的注册邀请码；没有注册邀请码就无法完成邮箱注册</li><li>注册邀请码要在 LINUX DO CDK 用 LDC 兑换，库存有限；帖子回复里也有人反映兑换到的码无效或已被使用</li><li>2026-12-04～12-07 的帖子回复里有人反映注册不了、访问返回 403，也有已注册的账号登录时提示未注册（回帖称账号可能被清理）；公开配置开启了风控</li><li>站点没有开放充值，签到和邀请奖励都是站内额度；本页按站内刀登记，不计入跨站美元合计</li><li>2026-12-07 核对了公开配置、签到页、维护者账号的邀请奖励页和运营方 LINUX DO 帖子；签到到账和模型调用没有实测</li></ul></section>
   <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自动探测 10 次，在线 10 次（<b>100%</b>）。</p>
@@ -382,7 +441,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
       <li>请勿把生产密钥、隐私数据、企业代码交给来源不明的中转服务；重要项目请使用官方 API。</li>
       <li>请遵守各站点与上游服务商条款，禁止批量注册、刷量、转售额度。</li>
     </ul>
-    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
+    <p>数据快照时间：2026-12-10 03:06 UTC · 由 <a href="https://github.com/panxunying/ai-coding-welfare">github.com/panxunying/ai-coding-welfare</a> 自动生成 · <a href="https://ai.6659993.xyz/" target="_blank" rel="noopener noreferrer">国内直连镜像</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自动签到插件</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 订阅</a></p>
   </footer>
 </div>
 </body>
