@@ -1631,7 +1631,7 @@ const OPENMINDS = CATALOG.find((s) => s.id === 'openminds');
 // 属于每天重置的额度池（dailyQuota），不是越签越多的签到；站点不开放充值，按站内刀登记。
 // 福利码、邀请奖励（朋友注册且 7 天内用过本站，邀请人每位得 $30）和 Astra 余额都是另算的永久额度，只写进文案。
 test('OpenMinds 每日领取补满到 200 站内刀，按每日额度池登记：不累积、不计入美元合计', () => {
-  assert.equal(OPENMINDS.signupUrl, 'https://openminds.one/register?aff=35U385GAKGWL');
+  assert.equal(OPENMINDS.signupUrl, 'https://openminds.one/register?aff=DH5NKGA3YEFR');
   assert.equal(OPENMINDS.homeUrl, 'https://openminds.one');
   assert.equal(OPENMINDS.panel, 'sub2api');
   assert.equal(OPENMINDS.statusApi, 'https://openminds.one/api/v1/settings/public');
@@ -1664,7 +1664,7 @@ test('OpenMinds 在总表第六行，首页、详情和横评都写清每日补�
   const row = rows[5];
   assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
-  assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=35U385GAKGWL)'));
+  assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
   assert.ok(row.includes('https://t.me/openminds_one'), '备注列给出发福利码的 TG 频道');
   assert.ok(!row.includes('$200'), '站内刀不能写成美元');
@@ -1684,7 +1684,7 @@ for (const locale of TRANSLATED_LANGUAGES) {
     const copy = catalog.sites.openminds;
     for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
       assert.ok(output.includes(`200 ${catalog.ui.siteUnits}`));
-      assert.ok(output.includes('https://openminds.one/register?aff=35U385GAKGWL'));
+      assert.ok(output.includes('https://openminds.one/register?aff=DH5NKGA3YEFR'));
     }
     assert.ok(copy.remarks.includes('https://t.me/openminds_one'));
     assert.ok(renderLocalizedReadme(args).includes(catalog.ui.pool), '每日额度池要标成重置，不能写成签到');

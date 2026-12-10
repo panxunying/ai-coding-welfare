@@ -458,7 +458,7 @@
         "unit": "site-usd",
         "note": "每天北京时间 0 点刷新，在「每日领取」页领取后余额补满到当日额度：最低 200 站内刀（站内写 $200），站长按账号情况不定期上调；没用完的不累积。福利码、邀请奖励和 Astra 余额是另算的永久额度，未计入首日额度。站点未开放充值，按站内刀登记、不计入美元合计。"
       },
-      "signupUrl": "https://openminds.one/register?aff=35U385GAKGWL",
+      "signupUrl": "https://openminds.one/register?aff=DH5NKGA3YEFR",
       "homeUrl": "https://openminds.one",
       "docsUrl": null,
       "statusApi": "https://openminds.one/api/v1/settings/public",
@@ -487,7 +487,7 @@
         "client": "Codex CLI",
         "note": "站点公开配置没有下发 API 接入地址；使用条款写明本站仅供个人用 Codex CLI、Claude Code、Gemini CLI 编程，登录后在控制台查看接入地址并创建 API Key。",
         "steps": [
-          "打开本页完整邀请链接（保留 aff=35U385GAKGWL），用支持的邮箱注册：填写邮箱验证码、通过人机验证并勾选同意《隐私说明》《使用条款》",
+          "打开本页完整邀请链接（保留 aff=DH5NKGA3YEFR），用支持的邮箱注册：填写邮箱验证码、通过人机验证并勾选同意《隐私说明》《使用条款》",
           "登录后在左侧「每日领取」领取当日额度（最低 200 站内刀），再到「API 密钥」创建 Key",
           "按控制台显示的接入地址和模型（gpt-6.1-sol / gpt-6-astra）配置 Codex CLI 等客户端；实时可用情况看左侧「渠道状态」"
         ],
@@ -502,7 +502,7 @@
         ],
         [
           "OpenMinds 需要邀请码吗？",
-          "不需要注册邀请码。打开本页邀请链接 https://openminds.one/register?aff=35U385GAKGWL，用支持的邮箱接收验证码、通过人机验证并勾选同意条款即可注册。"
+          "不需要注册邀请码。打开本页邀请链接 https://openminds.one/register?aff=DH5NKGA3YEFR，用支持的邮箱接收验证码、通过人机验证并勾选同意条款即可注册。"
         ],
         [
           "OpenMinds 的福利码怎么抢？",
@@ -518,7 +518,7 @@
           "邮箱 + 密码"
         ],
         "requirements": [
-          "使用本页完整邀请链接，保留 aff=35U385GAKGWL，邀请关系以站内记录为准",
+          "使用本页完整邀请链接，保留 aff=DH5NKGA3YEFR，邀请关系以站内记录为准",
           "邮箱注册需要验证码，并通过 Cloudflare 人机验证；只接受 Gmail、QQ、163、126、yeah.net、Foxmail、Outlook、Hotmail、Live、iCloud、me.com、Yahoo、Proton（proton.me / protonmail.com）、新浪和阿里云邮箱",
           "注册时要勾选同意《隐私说明》《使用条款》：仅限个人用 Codex CLI、Claude Code、Gemini CLI 编程，禁止倒卖、共享 key、批量或自动化刷量，违者封号；未满 18 周岁请勿使用",
           "无需注册邀请码；公开配置未开启找回密码，注册后请保存好密码"
