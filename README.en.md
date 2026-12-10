@@ -22,7 +22,7 @@ Community gateways, free API credits and low-cost plans for Claude Code, Codex a
 
 A translated guide to the listed services. Amounts, model IDs, prices and referral URLs are generated from the same data as the Chinese edition. Detailed comparison, history, upstream documentation and some service interfaces remain in Chinese.
 
-**Snapshot updated:** 2026-12-09 11:27 UTC
+**Snapshot updated:** 2026-12-10 01:20 UTC
 
 ## Site overview
 
@@ -33,7 +33,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **星驰管家** | Reachable | **$1000** | Not publicly specified | [Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
 | **KEY RUO** | Reachable | **200 points** | 100 points/day · Daily check-in | [Open service / register](https://t.me/+1MrpSJTNGwo5MWYx) | Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page |
 | **ChatflowsAI** | Reachable | **50 site units (not USD)** | 50 site units (not USD)/day · Daily check-in | [Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Invitation code via LDC in the operator's LINUX DO thread https://linux.do/t/topic/3249865; this page's aff only links the referrer. Check in for 50 site units each day from 12:00 Beijing time. Telegram group: https://t.me/+FSgo-MTBEN5hNGY0 |
-| **OpenMinds** | Reachable | **200 site units (not USD)** | 200 site units (not USD)/day · Daily pool (resets; no rollover) | [Open service / register](https://openminds.one/register?aff=35U385GAKGWL) | Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one |
+| **OpenMinds** | Reachable | **200 site units (not USD)** | 200 site units (not USD)/day · Daily pool (resets; no rollover) | [Open service / register](https://openminds.one/register?aff=DH5NKGA3YEFR) | Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one |
 | **AgentRouter** | Reachable | **$175** | $25/day · Daily check-in | [Open service / register](https://agentrouter.org/register?aff=szt3) | Registration requires a GitHub account at least 1 year old |
 | **Mirasim** | Reachable | **$15** | Not publicly specified | [Open service / register](https://mirasim.ai/r/a-yajgc4p8) | Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate |
 | **AnyRouter** | Reachable | **$150** | $25/day · Daily check-in | [Open service / register](https://anyrouter.top/register?aff=Z24N) | Registration requires a level 2 LinuxDO account |
@@ -69,7 +69,7 @@ New API gateway with Claude and GPT services; bonuses use internal site units, n
 - **Referral bonus**: 250 site units (not USD)
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -109,7 +109,7 @@ Unified AI API gateway (shown on the site as 红联 API) for GPT, Claude, Gemini
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + 0.5 site units (not USD) general balance
 - **Daily credits**: Check in with /签到 in the QQ group; rewards and conditions follow the group's rules
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -146,7 +146,7 @@ Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a acce
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -181,7 +181,7 @@ Sub2API community relay (keyruo): join the “keyruo公益” Telegram group and
 - **Redemption code from the Telegram group**: 100 points
 - **Daily credits**: 100 points/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -217,7 +217,7 @@ GPT-6.2-series community relay with a daily check-in worth 50 site units. Regist
 - **First-day credits / plan**: 50 site units (not USD)
 - **Daily credits**: 50 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Invitation code via LDC in the operator's LINUX DO thread https://linux.do/t/topic/3249865; this page's aff only links the referrer. Check in for 50 site units each day from 12:00 Beijing time. Telegram group: https://t.me/+FSgo-MTBEN5hNGY0
 
 
@@ -246,19 +246,19 @@ Not publicly specified
 
 Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your balance is topped up to at least 200 site units. No invitation code is needed, and the Telegram channel drops bonus codes twice a day.
 
-[Open service / register](https://openminds.one/register?aff=35U385GAKGWL) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/openminds/)
+[Open service / register](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/openminds/)
 
 
 - **First-day credits / plan**: 200 site units (not USD)
 - **Daily credits**: 200 site units (not USD)/day · Daily pool (resets; no rollover)
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
 ### Registration requirements
 
-Open this page's full referral link and keep aff=35U385GAKGWL. Register with email and password: an email verification code and a Cloudflare check are required, and only Gmail, QQ, 163, 126, yeah.net, Foxmail, Outlook, Hotmail, Live, iCloud, me.com, Yahoo, Proton (proton.me / protonmail.com), Sina and Aliyun addresses are accepted. You must accept the privacy notice and terms: personal coding use with Codex CLI, Claude Code or Gemini CLI only; reselling, sharing keys and bulk or automated usage lead to a ban, and users under 18 may not sign up. No invitation code is needed. Password reset is disabled, so keep your password safe.
+Open this page's full referral link and keep aff=DH5NKGA3YEFR. Register with email and password: an email verification code and a Cloudflare check are required, and only Gmail, QQ, 163, 126, yeah.net, Foxmail, Outlook, Hotmail, Live, iCloud, me.com, Yahoo, Proton (proton.me / protonmail.com), Sina and Aliyun addresses are accepted. You must accept the privacy notice and terms: personal coding use with Codex CLI, Claude Code or Gemini CLI only; reselling, sharing keys and bulk or automated usage lead to a ban, and users under 18 may not sign up. No invitation code is needed. Password reset is disabled, so keep your password safe.
 
 ### Rewards, limits and important caveats
 
@@ -335,7 +335,7 @@ Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = U
 - **Referral bonus**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -373,7 +373,7 @@ New API gateway with signup/referral credits, daily check-ins and Anthropic/Open
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -410,7 +410,7 @@ Free, unlimited GPT-6-series API access. Get a registration invitation code from
 - **Referral bonus**: 800 site units (not USD)
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -446,7 +446,7 @@ Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and
 - **Signup**: $100
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -482,7 +482,7 @@ Prime Relay offers $20 in credits on the first day of registration and supports 
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -518,7 +518,7 @@ Register with Codex Relay to receive $10 in API credits.
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 
 
 ### Registration requirements
@@ -553,7 +553,7 @@ OpenAI-compatible gateway and app store using internal points, with referral and
 - **Referral bonus**: 600 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 
 
 ### Registration requirements
@@ -589,7 +589,7 @@ Join QQ group 1064350952 and link your QQ and site accounts to receive 50 intern
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + ¥2 general trial credit
 - **Daily credits**: After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -625,7 +625,7 @@ The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax.
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: No check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-09 11:27 UTC
+- **Snapshot updated**: 2026-12-10 01:20 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 
