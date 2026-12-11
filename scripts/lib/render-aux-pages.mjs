@@ -51,7 +51,7 @@ function compareRows(sites, byId) {
     const p = creditPlan(s, snap);
     const sub = subscriptionPlan(s);
     const est = estimateTurns(s, snap);
-    const billing = sub ? `${sub.name} 月订阅（付费）` : est?.billing ?? (p.note && p.firstDay == null ? '自带 Key / 订阅' : p.unit === 'point' ? '站内积分' : p.resets ? '每日额度池' : '需登录查看');
+    const billing = sub ? `${sub.name} 月订阅（付费）` : est?.billing ?? (p.note && p.firstDay == null ? '自带 Key / 订阅' : p.unit === 'point' ? '站内积分' : p.unit === 'tokens' ? '按 token 额度' : p.resets ? '每日额度池' : '需登录查看');
     const per = est ? `$${Math.round(est.per * 1000) / 1000} / 次` : '—';
     const turns = sub
       ? `${esc(sub.window)}：<br>${sub.estimates.map((e) => `${esc(e.model)} ${esc(e.amount)}`).join('<br>')}<br><small>${esc(sub.note)}</small>`
@@ -59,7 +59,9 @@ function compareRows(sites, byId) {
       ? `<b>${est.turns}</b> 次${p.resets ? ' / 天' : ''}`
       : p.unit === 'point'
         ? '积分无公开换算'
-        : p.note && p.firstDay == null ? '不按赠送额度折算' : '需登录查看';
+        : p.unit === 'tokens'
+          ? 'token 额度不按美元折算'
+          : p.note && p.firstDay == null ? '不按赠送额度折算' : '需登录查看';
     // 停注的站点留在表里（老用户还用得上，也方便看它什么时候回来），但额度划掉、不参与「最耐用」排序
     const shut = !acceptsNew(snap);
     return `<tr${shut ? ' class="shut"' : ''}><td><a href="../sites/${esc(s.id)}/">${esc(s.name)}</a>${

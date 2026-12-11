@@ -56,7 +56,7 @@
     "details": "Details",
     "visit": "Open service / register",
     "visitClosed": "Visit service (registration closed)",
-    "inviteCode": "Referral code — confirm this field before submitting registration",
+    "inviteCode": "Referral code — enter during signup or redeem in Settings as required",
     "requirements": "Registration requirements",
     "notes": "Rewards, limits and important caveats",
     "setup": "Client setup",
@@ -109,6 +109,13 @@
       "notes": "Daily check-in gives +100 points; once you reach a 3-day streak, each check-in gives +300. Inviters get 1,000 points for each friend who joins the group through their link, plus 500 / 1,000 / 3,000 extra points at 3 / 5 / 10 valid invites; these go to the inviter and are not counted in your first-day credit. The site publishes no point-to-USD rate and offers no top-up, so credits are shown in points and excluded from USD totals. The public settings list https://api.keyruo.com as the API base: Claude Code connects through the Anthropic-compatible endpoint, and Codex, Cursor and SDKs use https://api.keyruo.com/v1. There is no public model list, so check available models in the console. Checked on 2026-12-09 from the public settings, the API endpoints and the Telegram group preview (about 1,700 members); the point amounts come from the listing request (Issue #118), and redemption and model calls were not tested.",
       "signupLabel": "Redemption code from the Telegram group",
       "remarks": "Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page"
+    },
+    "muse": {
+      "summary": "Meta's personal AI agent (Web, iOS and Android): join via https://muse.ai/join and redeem referral code {inviteCode} in Settings within 48 hours so both you and the referrer receive 1 billion (1B) Muse tokens.",
+      "registration": "Open https://muse.ai/join and choose Web, iOS or Android to sign up with a Meta, Facebook or Instagram account, or with a phone number or email. Within 48 hours of joining, open Settings and redeem referral code {inviteCode} so both sides receive 1 billion (1B) Muse tokens; missing the 48-hour window means the code cannot be redeemed retroactively. Under the Muse Supplemental Terms (effective 2026-11-17), users must be at least 18 years old (or the local age of majority), and bulk or automated account creation is prohibited. Regional availability, age checks and waitlists may apply.",
+      "notes": "Muse is Meta's standalone personal AI agent—each user gets an isolated cloud Linux virtual machine (Muse Secure VM) with a browser, app connectors and approval controls—not a third-party Anthropic/OpenAI relay gateway, so no generic API base URL is listed. The 1 billion (1B) Muse tokens reward is a Muse-specific token allowance with no published USD conversion and is excluded from USD totals. Because muse.ai's robots.txt allows only /.well-known/ and /sitemap.xml for generic crawlers, automated probes check /sitemap.xml; reachability does not verify code redemption or regional eligibility. Checked on 2026-12-11 from the official landing page, support page and terms.",
+      "signupLabel": "Redeem code {inviteCode} in Settings within 48 hours",
+      "remarks": "Meta's personal AI agent; redeem code {inviteCode} in Settings within 48 hours of joining for 1 billion (1B) Muse tokens each"
     },
     "chatflowsai": {
       "summary": "GPT-6.2-series community relay with a daily check-in worth 50 site units. Registration needs an invitation code, which the operator hands out on LINUX DO CDK in exchange for LINUX DO credits (LDC).",

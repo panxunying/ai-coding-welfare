@@ -371,6 +371,108 @@
       ]
     },
     {
+      "id": "muse",
+      "name": "Muse",
+      "subtitle": "Meta 个人 AI 智能体（Web / iOS / Android）· 加入后 48 小时内在 Settings 兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens",
+      "remarks": "Meta 个人 AI 智能体；加入后 48 小时内在 Settings（设置）兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 1000000000,
+        "signupLabel": "48 小时内在设置兑换邀请码",
+        "signupNote": "兑换码 DFG0E3，双方各得 10 亿（1B）Muse tokens",
+        "invite": null,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "tokens",
+        "note": "通过 https://muse.ai/join 加入后 48 小时内，在 Settings（设置）中兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens。这是 Muse 个人 AI 智能体的专用 token 用量，不是第三方 API 中转余额，与美元没有公开换算，不计入跨站美元合计；实际到账、可用地区与资格以 Muse 账号内显示为准。"
+      },
+      "signupUrl": "https://muse.ai/join",
+      "signupProbeUrl": "https://muse.ai/sitemap.xml",
+      "inviteCode": "DFG0E3",
+      "homeUrl": "https://muse.ai",
+      "docsUrl": null,
+      "statusApi": "https://muse.ai/sitemap.xml",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "Meta",
+        "个人 AI 智能体",
+        "10 亿 Muse tokens",
+        "邀请码 DFG0E3",
+        "48 小时内兑换",
+        "云端 Linux 虚拟机",
+        "Web / iOS / Android"
+      ],
+      "highlights": [
+        "加入后 48 小时内在 Settings（设置）中兑换邀请码 DFG0E3，你和邀请人双方各得 10 亿（1B）Muse tokens（超期无法补领）",
+        "Meta 推出的个人 AI 智能体，支持 Web、iOS、Android 与桌面端，并可直接在 WhatsApp 通过文字或语音交互",
+        "每位用户配有独立的 Muse Secure VM（隔离持久化云端 Linux 虚拟机与完整浏览器），智能体可执行多步真实任务，你可随时接管介入",
+        "支持连接邮件、日历、Instagram 等日常应用，发邮件、下单等关键动作执行前须经用户审批，并提供完整操作审计记录"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": null
+      },
+      "setup": {
+        "client": "Muse 客户端 / 网页端",
+        "note": "Muse 是 Meta 推出的个人 AI 智能体应用（Web / iOS / Android），不是第三方 Anthropic / OpenAI 中转 API 网关，没有通用 Base URL；注册后直接在 Muse 内使用并在 Settings 中兑换邀请码。",
+        "steps": [
+          "打开 https://muse.ai/join，选择 Web、iOS 或 Android 端，使用 Meta / Facebook / Instagram 账号或手机号/邮箱注册并登录",
+          "加入后 48 小时内，打开 Settings（设置）中的邀请码兑换入口，输入 DFG0E3 完成兑换，双方各得 10 亿（1B）Muse tokens",
+          "在 Muse 网页端或 App 中向智能体分配目标或日常任务，并在设置中按需管理互联应用权限与关键操作审批"
+        ],
+        "dashboardUrl": "https://muse.ai"
+      },
+      "modelsSummary": "Muse 个人 AI 智能体（Meta）",
+      "modelsNote": "Muse 是 Meta 的独立个人 AI 智能体产品（并非开放给 Claude Code / Codex 直连的中转 API），其专用 Muse tokens 用于驱动智能体在专属云端虚拟机与已连接应用中执行任务；免费档与付费方案的具体用量规则以登录后的 Muse 账号设置页为准。",
+      "faq": [
+        [
+          "Muse 的 10 亿（1B）Muse tokens 怎么领？",
+          "打开 https://muse.ai/join 注册登录 Muse 后，务必在加入后的 48 小时内进入 Settings（设置）兑换邀请码 DFG0E3。兑换成功后你和邀请人双方各得 10 亿（1B）Muse tokens；超过 48 小时将无法补领。"
+        ],
+        [
+          "为什么注册链接里没带邀请码，还要自己去 Settings 填？",
+          "Muse 的加入入口统一为 https://muse.ai/join，邀请关系不是通过 URL 参数自动绑定，而是需要新用户在加入后 48 小时内到 Settings（设置）手动兑换 6 位邀请码 DFG0E3。"
+        ],
+        [
+          "Muse 能直接当 Claude Code / Codex 的 API 中转站用吗？",
+          "不能。Muse 是 Meta 推出的个人 AI 智能体（Web / iOS / Android），自带独立云端 Linux 虚拟机与浏览器来执行多步任务，不提供第三方通用 Anthropic / OpenAI 中转 Base URL。10 亿 Muse tokens 仅用于 Muse 产品内。"
+        ],
+        [
+          "为什么写「1B tokens」且不计入美元合计？",
+          "奖励单位是 Muse 专用 tokens（1 billion = 10 亿），不是现金也不是第三方中转站美元余额，与美元没有固定公开换算，因此按 tokens 原样显示、不并入跨站美元合计。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "Meta / Facebook / Instagram 账号",
+          "手机号 / 邮箱"
+        ],
+        "requirements": [
+          "打开 https://muse.ai/join 选择 Web、iOS 或 Android 端注册并登录",
+          "务必在加入后 48 小时内进入 Settings（设置）兑换邀请码 DFG0E3，兑换成功后双方各得 10 亿（1B）Muse tokens；超时将无法补领",
+          "据 Muse 服务补充条款（2026-11-17 生效），用户须年满 18 周岁（或所在国家/地区规定的更大年龄），禁止批量或自动化创建账户",
+          "Muse 存在地区开放限制、年龄校验及候补名单（支持页列出“not available”与 waitlist 情形），请以实际登录结果为准"
+        ]
+      },
+      "earnMore": [
+        "加入后可在 Muse 中生成自己的邀请码分享给新用户：对方在加入后 48 小时内兑换，双方各得 10 亿（1B）Muse tokens（具体次数上限与规则以账号内显示为准）"
+      ],
+      "caveats": [
+        "48 小时硬时限：注册链接 https://muse.ai/join 不带邀请参数，必须在加入后 48 小时内到 Settings（设置）手动兑换邀请码 DFG0E3，逾期无法补领",
+        "10 亿（1B）Muse tokens 是 Muse 个人 AI 智能体专用额度，不是现金也不是第三方中转 API 余额，本页按 tokens 显示、不折算也不计入跨站美元合计",
+        "Muse 不是 Claude Code / Codex 中转站，没有公开通用 Base URL，请勿把官网域名当作中转地址配置",
+        "地区与年龄门槛：须年满 18 周岁，且服务按地区分批开放（可能遇到暂不支持地区或候补名单）；如连接邮件、日历等第三方应用，请按需控制授权与审批权限",
+        "muse.ai 的 robots.txt 对通用爬虫仅放行 /.well-known/ 与 /sitemap.xml，因此定时探测只检查 /sitemap.xml；在线仅说明网站可达，不代表邀请码兑换或地区可用性已实测（2026-12-11 核对官网、支持页与条款）"
+      ],
+      "community": [
+        "官方支持页：https://muse.ai/support",
+        "安全与隐私说明：https://muse.ai/security-and-privacy",
+        "服务补充条款：https://muse.ai/terms"
+      ]
+    },
+    {
       "id": "chatflowsai",
       "name": "ChatflowsAI",
       "subtitle": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换",
