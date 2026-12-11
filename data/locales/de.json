@@ -56,7 +56,7 @@
     "details": "Details",
     "visit": "Dienst öffnen / registrieren",
     "visitClosed": "Dienst besuchen (Registrierung geschlossen)",
-    "inviteCode": "Empfehlungscode — vor dem Absenden im Formular prüfen",
+    "inviteCode": "Empfehlungscode — je nach Dienst bei der Registrierung eingeben oder in den Einstellungen einlösen",
     "requirements": "Voraussetzungen für die Registrierung",
     "notes": "Prämien, Einschränkungen und wichtige Hinweise",
     "setup": "Client-Einrichtung",
@@ -109,6 +109,13 @@
       "notes": "Der tägliche Check-in bringt +100 Punkte, ab einer Serie von 3 Tagen +300 pro Check-in. Wer einlädt, erhält 1.000 Punkte für jede Person, die über den eigenen Link der Gruppe beitritt, dazu 500 / 1.000 / 3.000 Extrapunkte bei 3 / 5 / 10 gültigen Einladungen; das geht an die Einladenden und zählt nicht zu deinem Guthaben am ersten Tag. Die Seite nennt keinen Umrechnungskurs von Punkten in USD und bietet keine Aufladung an, daher wird das Guthaben in Punkten angezeigt und nicht in USD-Summen eingerechnet. Die öffentlichen Einstellungen nennen https://api.keyruo.com als API-Basis: Claude Code nutzt den Anthropic-kompatiblen Endpunkt, Codex, Cursor und SDKs nutzen https://api.keyruo.com/v1. Es gibt keine öffentliche Modellliste; verfügbare Modelle siehst du in der Konsole. Geprüft am 2026-12-09 anhand der öffentlichen Einstellungen, der API-Endpunkte und der öffentlichen Telegram-Gruppenseite (rund 1.700 Mitglieder); die Punktzahlen stammen aus dem Aufnahmeantrag (Issue #118), Einlösung und Modellaufrufe wurden nicht getestet.",
       "signupLabel": "Einlösecode aus der Telegram-Gruppe",
       "remarks": "Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen"
+    },
+    "muse": {
+      "summary": "Metas persönlicher KI-Agent (Web, iOS und Android): Über https://muse.ai/join beitreten und innerhalb von 48 Stunden in den Einstellungen (Settings) den Empfehlungscode {inviteCode} einlösen – beide Seiten erhalten jeweils 1 Milliarde (1B) Muse-Tokens.",
+      "registration": "Öffne https://muse.ai/join und wähle Web, iOS oder Android, um dich mit einem Meta-, Facebook- oder Instagram-Konto bzw. mit Mobilnummer oder E-Mail anzumelden. Löse innerhalb von 48 Stunden nach dem Beitritt in den Einstellungen (Settings) den Empfehlungscode {inviteCode} ein, damit beide Seiten jeweils 1 Milliarde (1B) Muse-Tokens erhalten; nach Ablauf der 48 Stunden ist keine nachträgliche Einlösung mehr möglich. Laut den ergänzenden Nutzungsbedingungen von Muse (gültig ab 2026-11-17) müssen Nutzer mindestens 18 Jahre alt sein (oder das höhere lokale Volljährigkeitsalter erreichen), und massenhafte oder automatisierte Kontoerstellungen sind untersagt. Regionale Verfügbarkeit, Altersprüfungen und Wartelisten können gelten.",
+      "notes": "Muse ist Metas eigenständiger persönlicher KI-Agent – jeder Nutzer erhält eine isolierte Cloud-Linux-VM (Muse Secure VM) mit Browser, App-Verknüpfungen und Freigabekontrollen – und kein Drittanbieter-Anthropic-/OpenAI-Relay, weshalb keine allgemeine API-Basis-URL angegeben wird. Die Prämie von 1 Milliarde (1B) Muse-Tokens ist ein produktspezifisches Token-Kontingent ohne öffentlichen USD-Umrechnungskurs und zählt nicht zu den USD-Summen. Da die robots.txt von muse.ai für allgemeine Crawler nur /.well-known/ und /sitemap.xml erlaubt, prüfen automatische Checks /sitemap.xml; Erreichbarkeit belegt weder eine erfolgreiche Code-Einlösung noch regionale Verfügbarkeit. Geprüft am 2026-12-11 anhand der offiziellen Startseite, Support-Seite und Nutzungsbedingungen.",
+      "signupLabel": "Code {inviteCode} binnen 48 Std. in den Einstellungen einlösen",
+      "remarks": "Metas persönlicher KI-Agent; Code {inviteCode} innerhalb von 48 Stunden in den Einstellungen (Settings) einlösen für je 1 Milliarde (1B) Muse-Tokens"
     },
     "chatflowsai": {
       "summary": "Gemeinnützige GPT-6.2-Station mit täglichem Check-in über 50 interne Einheiten. Für die Registrierung braucht es einen Einladungscode, den der Betreiber auf LINUX DO CDK gegen LINUX-DO-Credits (LDC) ausgibt.",

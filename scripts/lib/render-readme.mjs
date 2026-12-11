@@ -410,7 +410,7 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     codeSites.length
       ? `> 「邀请码」列写了码的站（${codeSites
           .map((s) => `${s.name} \`${s.inviteCode}\``)
-          .join('、')}），注册表单里有一栏要**自己填**，漏填就只拿得到注册基础额度、事后补不上；其余站写「注册链接中已自带」，请使用本页完整注册链接，邀请奖励与条件请看站点详情。`
+          .join('、')}），注册表单里有一栏要**自己填**（或在加入后的设置页按时限兑换，详见备注与站点详情），漏填或超时就拿不到邀请额度、事后补不上；其余站写「注册链接中已自带」，请使用本页完整注册链接，邀请奖励与条件请看站点详情。`
       : null,
     total > 0 ? '>' : null,
     total > 0

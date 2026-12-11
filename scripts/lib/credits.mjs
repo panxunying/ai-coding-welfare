@@ -84,11 +84,19 @@ export function creditPlan(site, snap) {
   };
 }
 
-/** $175 / ≈$92 / 600 积分 / null */
+/** 大额 token 用简洁后缀展示（1000000000 → 1B），避免把页面撑成一长串零 */
+export function formatTokenCount(n) {
+  if (n >= 1_000_000_000 && n % 1_000_000 === 0) return `${n / 1_000_000_000}B`;
+  if (n >= 1_000_000 && n % 1_000 === 0) return `${n / 1_000_000}M`;
+  return String(n);
+}
+
+/** $175 / ≈$92 / 600 积分 / 1B tokens / null */
 export function usd(n, approx = false, unit = DEFAULT_UNIT) {
   if (n == null) return null;
   const { prefix, suffix } = unitStyle(unit);
-  return `${approx ? '≈' : ''}${prefix}${n}${suffix}`;
+  const value = unit === 'tokens' ? formatTokenCount(n) : n;
+  return `${approx ? '≈' : ''}${prefix}${value}${suffix}`;
 }
 
 /** 首日主额度与不同单位的体验额度并列显示，数值不相加。 */

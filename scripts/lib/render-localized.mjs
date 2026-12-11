@@ -1,5 +1,5 @@
 /** Translated guides share all numeric facts, routing and signup rules with the Chinese edition. */
-import { creditPlan, usdTotals } from './credits.mjs';
+import { creditPlan, usdTotals, formatTokenCount } from './credits.mjs';
 import { activeSites, archivedSites, isArchived, archivedAt } from './archived.mjs';
 import { signupRoute, acceptsNew } from './signup.mjs';
 import { esc, fmt, pageShell, breadcrumb } from './layout.mjs';
@@ -50,7 +50,8 @@ function amount(value, plan, ui, approx = false) {
   if (plan.unit === 'usd') return `${prefix}$${value}`;
   if (plan.unit === 'cny') return `${prefix}¥${value}`;
   const unit = plan.unit === 'point' ? ui.points : plan.unit === 'site-usd' ? ui.siteUnits : plan.unit;
-  return `${prefix}${value} ${unit}`;
+  const formatted = plan.unit === 'tokens' ? formatTokenCount(value) : value;
+  return `${prefix}${formatted} ${unit}`;
 }
 
 function siteView(site, snap, catalog) {
