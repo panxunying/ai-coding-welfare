@@ -1696,7 +1696,7 @@ const KEYRUO = CATALOG.find((s) => s.id === 'keyruo');
 // 签到每天 +100 积分（累积，不是每日重置的额度池）。积分与美元没有公开换算、站点也不开放充值，
 // 按积分登记、不计入美元合计；邀请奖励（好友进群每人 1000 积分 + 阶梯奖励）只发给邀请人，只写进文案。
 test('KEY RUO 进群领 100 积分兑换码 + 每日签到 100 积分，按积分登记、不计入美元合计', () => {
-  assert.equal(KEYRUO.signupUrl, 'https://t.me/+1MrpSJTNGwo5MWYx');
+  assert.equal(KEYRUO.signupUrl, 'https://t.me/+D78ZY7g6x4MzNDBh');
   assert.equal(KEYRUO.homeUrl, 'https://www.keyruo.com');
   assert.equal(KEYRUO.panel, 'sub2api');
   assert.equal(KEYRUO.statusApi, 'https://www.keyruo.com/api/v1/settings/public');
@@ -1732,7 +1732,7 @@ test('KEY RUO 在总表第四行，首页、详情和横评都写清进群领兑
   assert.ok(row.includes('**200 积分**') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
-  assert.ok(row.includes('[点此注册 →](https://t.me/+1MrpSJTNGwo5MWYx)'));
+  assert.ok(row.includes('[点此注册 →](https://t.me/+D78ZY7g6x4MzNDBh)'));
   assert.ok(!row.includes('注册链接中已自带'), 'TG 群邀请链接不带邀请码参数，不能写成链接自带');
   assert.ok(row.includes('https://www.keyruo.com'), '备注列给出站点注册地址');
   assert.ok(!row.includes('$'), '积分不能写成美元');
@@ -1753,11 +1753,11 @@ for (const locale of TRANSLATED_LANGUAGES) {
     const copy = catalog.sites.keyruo;
     for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
       assert.ok(output.includes(`200 ${catalog.ui.points}`));
-      assert.ok(output.includes('https://t.me/+1MrpSJTNGwo5MWYx'));
+      assert.ok(output.includes('https://t.me/+D78ZY7g6x4MzNDBh'));
     }
     assert.ok(renderLocalizedSite(args).includes(copy.signupLabel), '额度构成写「进群领兑换码」，不写成注册送');
     assert.ok(copy.remarks.includes('https://www.keyruo.com'));
-    assert.ok(copy.registration.includes('https://t.me/+1MrpSJTNGwo5MWYx') && copy.registration.includes('LINUX DO'));
+    assert.ok(copy.registration.includes('https://t.me/+D78ZY7g6x4MzNDBh') && copy.registration.includes('LINUX DO'));
     assert.ok(!copy.notes.includes('$'), '积分不能写成美元');
   });
 }

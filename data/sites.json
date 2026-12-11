@@ -296,7 +296,7 @@
         "unit": "point",
         "note": "从本页链接进 TG 群「keyruo公益」后私聊群机器人，点按钮领 100 积分兑换码，到站内「兑换」页兑换；每天签到 +100 积分，连续签到满 3 天起每次 +300 积分，首日按兑换码加首签共 200 积分计。邀请奖励（好友从你的专属链接进群，每人 1000 积分，另有阶梯奖励）只发给邀请人，未计入首日额度。站点未开放充值，积分与美元没有公开换算，按积分原样登记、不计入美元合计。积分数字来自收录申请（Issue #118）。"
       },
-      "signupUrl": "https://t.me/+1MrpSJTNGwo5MWYx",
+      "signupUrl": "https://t.me/+D78ZY7g6x4MzNDBh",
       "homeUrl": "https://www.keyruo.com",
       "docsUrl": null,
       "statusApi": "https://www.keyruo.com/api/v1/settings/public",
@@ -328,7 +328,7 @@
       "faq": [
         [
           "KEY RUO（keyruo）新用户能拿多少额度？",
-          "从本页链接 https://t.me/+1MrpSJTNGwo5MWYx 进 TG 群「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，到站内「兑换」页兑换；之后每天签到 +100 积分，连续签到满 3 天起每次 +300 积分。积分与美元没有公开换算，本页按积分原样显示。"
+          "从本页链接 https://t.me/+D78ZY7g6x4MzNDBh 进 TG 群「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，到站内「兑换」页兑换；之后每天签到 +100 积分，连续签到满 3 天起每次 +300 积分。积分与美元没有公开换算，本页按积分原样显示。"
         ],
         [
           "KEY RUO 需要邀请码吗？怎么注册？",
@@ -349,7 +349,7 @@
           "LINUX DO"
         ],
         "requirements": [
-          "兑换码要进 TG 群领：用本页链接 https://t.me/+1MrpSJTNGwo5MWYx 加入「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，需要 Telegram 账号；本页链接是群专属邀请链接，从它进群会记入邀请关系",
+          "兑换码要进 TG 群领：用本页链接 https://t.me/+D78ZY7g6x4MzNDBh 加入「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，需要 Telegram 账号；本页链接是群专属邀请链接，从它进群会记入邀请关系",
           "站点注册不需要邀请码，也不用邮箱验证码：在 https://www.keyruo.com 用邮箱 + 密码注册，或直接用 LINUX DO 账号登录",
           "登录后在左侧「兑换」页输入兑换码，再到「API 密钥」创建 Key",
           "公开配置未开启找回密码，注册后请保存好密码"
@@ -367,7 +367,7 @@
         "2026-12-09 核对了站点公开配置、API 接口和 TG 群公开页（「keyruo公益」约 1700 人）；积分数字来自收录申请（Issue #118），兑换码到账和模型调用没有实测"
       ],
       "community": [
-        "TG 群「keyruo公益」（领兑换码、签到、邀请）：https://t.me/+1MrpSJTNGwo5MWYx"
+        "TG 群「keyruo公益」（领兑换码、签到、邀请）：https://t.me/+D78ZY7g6x4MzNDBh"
       ]
     },
     {
