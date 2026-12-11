@@ -1,6 +1,6 @@
 # AI Coding 福利站导航
 
-> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 16 个在架站点，数据更新于 2026-12-10 22:49 UTC。
+> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 17 个在架站点，数据更新于 2026-12-11 03:15 UTC。
 
 汇总能免费领取额度的 Claude Code / Codex API 中转站与公益站：注册赠送、邀请额度、每日签到、可用模型、在线状态与接入配置，由脚本每 6 小时抓取各站公开接口自动更新。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。
 
@@ -10,6 +10,7 @@
 - [Redapi](https://panxunying.github.io/ai-coding-welfare/sites/redapi/): 进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议
 - [星驰管家](https://panxunying.github.io/ai-coding-welfare/sites/xingchi/): 通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足
 - [KEY RUO](https://panxunying.github.io/ai-coding-welfare/sites/keyruo/): keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录
+- [Muse](https://panxunying.github.io/ai-coding-welfare/sites/muse/): Meta 个人 AI 智能体（Web / iOS / Android）· 加入后 48 小时内在 Settings 兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens
 - [ChatflowsAI](https://panxunying.github.io/ai-coding-welfare/sites/chatflowsai/): GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换
 - [OpenMinds](https://panxunying.github.io/ai-coding-welfare/sites/openminds/): Codex（GPT）公益站 · 每天北京时间 0 点起「每日领取」把余额补满到 200 站内刀（不累积）· 每天两场 TG 福利码 · 无需邀请码
 - [AgentRouter](https://panxunying.github.io/ai-coding-welfare/sites/agentrouter/): AI Coding 公益站 · 注册即送额度，签到每日续命
