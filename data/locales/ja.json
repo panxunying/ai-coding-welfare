@@ -103,6 +103,12 @@
       "signupLabel": "この招待リンクから登録",
       "remarks": "倍率 0.25、GPT6a、豊富なクレジット。登録特典を受け取るには、この招待リンクを使用してください"
     },
+    "penguin": {
+      "summary": "PenguinHarness 公式モデルゲートウェイ（penguin）。登録で ¥10 汎用残高＋¥40 Gemini 専用クレジット（計 ¥50）、毎日のチェックインで ¥100、招待は登録後 24 時間の審査通過で双方に ¥10 汎用＋¥40 Gemini を付与します。",
+      "registration": "このページの完全な招待リンク https://go.penguin.ooo/?invite=kHMvnbfAoj7E を開き、invite=kHMvnbfAoj7E を消さずにログイン・登録してください。手動の招待コード入力欄はなく、URL パラメータが自動で /api/auth/oauth/login に渡されます。ログインすると統合認証センター（qying.site）へ遷移し、携帯電話番号／メール認証コード、パスワード、GitHub OAuth、Watcha OAuth で登録できます。招待報酬は登録時に記録され、登録ログインから 24 時間後の自動審査通過で付与されます（低リスクは 48 時間後に再審査、その他は手動審査）。",
+      "notes": "残高と報酬は人民元（CNY）建てで管理されており（/api/session は displayCurrency=CNY、cnyPerUsd=7 を返却）、¥ のまま表示して米ドル合計には含めません。¥40 の Gemini 専用クレジットは無期限で Google 上流モデルに優先消費され、不足分が汎用残高から差し引かれます。毎日のチェックイン資格は北京時間 00:00 に更新されます。招待報酬（双方に ¥10 汎用＋¥40 Gemini）は 24 時間以上の審査が必要なため初日クレジットには含めていません。2026-12-12 の実測では /api/health（HTTP 200）、/api/anthropic/v1/messages および /api/openai/*（HTTP 401）が稼働中でしたが、サイト内の接続調整案内では通常ユーザーは原則 PenguinHarness の MMSP（/api/v1）経由での利用となり、Google / OpenAI / Anthropic 互換の直接接続は VIP 向け（外部クライアント利用は公式コミュニティの管理者へ相談）とされています。フロントエンド上の対応プロバイダーは Google（Gemini / NanoBanana）と DeepSeek で、クレジット額は Issue #136 の申請内容に基づき未実測です。",
+      "remarks": "このページのリンクから登録（invite=kHMvnbfAoj7E を保持）。登録 ¥10 汎用＋¥40 Gemini、毎日チェックイン ¥100。通常ユーザーは原則 PenguinHarness（MMSP）利用で、Anthropic / OpenAI 直接接続は VIP または管理者承認が必要"
+    },
     "keyruo": {
       "summary": "Sub2API の公益ステーション（keyruo）。Telegram グループ「keyruo公益」に参加してボットに DM すると 100 ポイントの引き換えコードがもらえ、毎日のチェックインで +100 ポイント（3 日連続を達成すると以降は毎回 +300）。招待コードは不要で、LINUX DO でもログインできます。",
       "registration": "クレジットは Telegram グループで受け取ります。このページのリンク https://t.me/+D78ZY7g6x4MzNDBh（メンバー専用のグループ招待リンクで、ここから参加すると紹介として記録されます）から「keyruo公益」に参加し、グループのボットに DM してボタンを押すと 100 ポイントの引き換えコードがもらえます。Telegram アカウントが必要です。https://www.keyruo.com での登録には招待コードもメール認証コードも不要で、メールアドレスとパスワードで登録するか、LINUX DO でログインできます。ログイン後、「兑换」（引き換え）ページでコードを入力し、「API 密钥」（API キー）でキーを作成してください。パスワードリセットは無効なので、パスワードは大切に保管してください。",
