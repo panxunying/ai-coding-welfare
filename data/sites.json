@@ -571,6 +571,10 @@
       "subtitle": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换",
       "remarks": "注册邀请码要在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里用 LDC 兑换，本页链接的 aff 只绑定推荐人；每天北京时间 12:00 起可签到领 50 站内刀；Telegram 群：https://t.me/+FSgo-MTBEN5hNGY0",
       "recommended": false,
+      "archived": {
+        "at": "2026-12-12",
+        "reason": "2026-12-11 23:10 起定时刷新与 2026-12-12 03:50 死链巡检（Issue #134）连续报 HTTP 401；2026-12-12 13:33 刷新与人工复查首页、注册页、公开状态接口均变为 Cloudflare HTTP 522（源站连接超时），且 LINUX DO 原帖未公告新域名，暂移历史区，确认恢复后可重新收录"
+      },
       "panel": "sub2api",
       "credits": {
         "signup": null,
