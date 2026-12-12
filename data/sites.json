@@ -281,6 +281,99 @@
       "community": []
     },
     {
+      "id": "penguin",
+      "name": "Penguin Go",
+      "subtitle": "PenguinHarness 官方模型网关（penguin）· 注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到领 ¥100，邀新审核通过后再各得 ¥10 通用 + ¥40 Gemini",
+      "remarks": "使用本页完整链接注册（保留 invite=kHMvnbfAoj7E）；注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到 ¥100；普通用户默认走 PenguinHarness（MMSP），Anthropic / OpenAI 直连协议需 VIP 或联系社群开通",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 50,
+        "signupNote": "¥10 通用额度 + ¥40 Gemini 专用额度；邀请满 24h 审核通过后双方再各得 ¥50（¥10 通用 + ¥40 Gemini）",
+        "invite": null,
+        "dailyCheckin": 100,
+        "approx": false,
+        "unit": "cny",
+        "note": "按收录申请（Issue #136），注册送 ¥10 通用额度 + ¥40 Gemini 专用额度（合计 ¥50），每日签到得 ¥100，首日合计按 ¥150 计；邀请好友双方同样各得 ¥10 通用 + ¥40 Gemini 专用额度，但站点前端规则写明需好友注册登录满 24 小时并经风控审核通过后发放（低风险满 48 小时复核，其余人工审核），未计入首日额度。实测 /api/session 返回人民币计价（displayCurrency=CNY，cnyPerUsd=7），按人民币原样登记、不计入美元合计。"
+      },
+      "signupUrl": "https://go.penguin.ooo/?invite=kHMvnbfAoj7E",
+      "homeUrl": "https://go.penguin.ooo",
+      "docsUrl": null,
+      "statusApi": "https://go.penguin.ooo/api/health",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "免费额度",
+        "每日签到",
+        "人民币计价",
+        "Gemini",
+        "DeepSeek",
+        "Anthropic 兼容",
+        "OpenAI 兼容",
+        "MMSP"
+      ],
+      "highlights": [
+        "注册送 ¥10 通用额度 + ¥40 Gemini 专用额度（合计 ¥50），每天北京时间 00:00 刷新签到资格，每日签到再得 ¥100，首日共 ¥150",
+        "Gemini 专用额度永久有效、适用于 Google 上游模型，调用时优先扣 Gemini 专用额度，不足部分再扣通用余额",
+        "使用本页完整邀请链接注册（保留 invite=kHMvnbfAoj7E），登录满 24 小时且通过自动审核后，邀请人与被邀请人各再得 ¥10 通用 + ¥40 Gemini 专用额度",
+        "登录经统一账号中心（qying.site），支持手机号 / 邮箱验证码、密码、GitHub 与观猹登录，无需手动填注册邀请码",
+        "实测 Anthropic（/api/anthropic/v1/messages）与 OpenAI（/api/openai/chat/completions、/api/openai/responses）路由均在线，同时支持原生 MMSP（/api/v1）与 Google Gen AI（/api/google）；普通用户默认在 PenguinHarness 中使用，VIP 解锁全部协议直连"
+      ],
+      "endpoints": {
+        "anthropic": "https://go.penguin.ooo/api/anthropic",
+        "openai": "https://go.penguin.ooo/api/openai"
+      },
+      "modelsSummary": "Google（Gemini / NanoBanana） / DeepSeek",
+      "modelsNote": "站点没有开放公开模型定价接口（/api/v1/models 与 /api/openai/models 均需 API Key 鉴权）。2026-12-12 核对前端代码，平台模型上游为 Google（Gemini / NanoBanana / Embedding 等）与 DeepSeek（如 deepseek-v4-flash、DeepSeek-4.1F-1017 等），支持 DeepSeek 峰谷计费与活动折扣；完整可用模型 ID、实时价格与协议权限以登录后控制台为准。",
+      "faq": [
+        [
+          "Penguin Go 新用户能领多少额度？",
+          "按收录申请（Issue #136），注册送 ¥10 通用额度 + ¥40 Gemini 专用额度，每天签到还可领 ¥100（北京时间 00:00 刷新），首日合计 ¥150。其中 Gemini 专用额度适用于 Google 上游模型且永久有效，调用时优先扣除，不足部分再用通用余额。"
+        ],
+        [
+          "通过本页邀请链接注册，邀请奖励什么时候到账？",
+          "请直接打开本页完整邀请链接 https://go.penguin.ooo/?invite=kHMvnbfAoj7E 并点击登录注册，不要去掉 invite=kHMvnbfAoj7E。前端规则写明系统会在注册时锁定邀请关系：无风险邀请在注册登录满 24 小时后自动发放双方各 ¥10 通用 + ¥40 Gemini 专用额度，低风险邀请满 48 小时复核，其余进入人工审核，因此未计入首日即时额度。"
+        ],
+        [
+          "普通用户可以直接用 Claude Code / Codex 连 Anthropic 或 OpenAI 接口吗？",
+          "实测 https://go.penguin.ooo/api/anthropic/v1/messages 与 https://go.penguin.ooo/api/openai/chat/completions（以及 /responses）路由都在线，但站点「Penguin Go 服务接入调整说明」写明：调整后普通用户默认仅支持在 PenguinHarness（https://penguin.ooo/）中通过 MMSP（/api/v1）使用，VIP 才开放 Google、OpenAI 兼容与 Anthropic 协议直连；如有第三方客户端接入需求，可加入官方社群联系管理员说明场景。"
+        ],
+        [
+          "为什么按人民币「¥150」登记且不计入美元合计？",
+          "实测 https://go.penguin.ooo/api/session 返回 displayCurrency 为 CNY（汇率参数 cnyPerUsd=7），后台奖励配置与支付宝 / 微信充值均以人民币计价，因此本页按 ¥ 如实显示，不折算也不并入跨站美元合计。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "手机号 / 邮箱验证码（qying.site 账号中心）",
+          "GitHub OAuth",
+          "观猹 OAuth",
+          "账号密码"
+        ],
+        "requirements": [
+          "务必从本页完整邀请链接进入（保留 invite=kHMvnbfAoj7E），页面会自动把邀请参数带到 /api/auth/oauth/login，站点没有单独的手动邀请码输入框",
+          "点击「登录 Penguin Go」后会跳转到统一账号中心（qying.site），支持手机号 / 邮箱验证码一键登录注册，也支持 GitHub、观猹或密码登录",
+          "邀请奖励会在注册登录满 24 小时后进行风控审核发放（低风险满 48 小时复核，其余人工审核），请正常个人使用以免触发风控"
+        ]
+      },
+      "earnMore": [
+        "每日签到：北京时间每天 00:00 刷新资格，按收录申请每日可得 ¥100（通用额度 / Gemini 专用额度分配以站内当日签到横幅显示为准）",
+        "邀请好友：在控制台复制专属邀请链接分享给好友，好友注册登录满 24 小时且审核通过后，双方各得 ¥10 通用额度 + ¥40 Gemini 专用额度",
+        "反馈奖励：站内「反馈和建议」被采纳后可获额外余额奖励；另外支持活动券与不定期模型折扣（如 DeepSeek / Gemini 折扣与 DeepSeek 闲时半价）"
+      ],
+      "caveats": [
+        "第三方客户端权限限制：站点「Penguin Go 服务接入调整说明」与接入教程明确说明，默认仅支持普通用户在 PenguinHarness 中通过 MMSP（/api/v1）调用；Google（/api/google）、OpenAI 兼容（/api/openai）与 Anthropic（/api/anthropic）直连协议面向 VIP 用户开放，普通用户如有需求需进官方社群联系管理员",
+        "邀请奖励非秒到：好友注册时锁定邀请关系，无风险邀请需满 24 小时自动发放，低风险需满 48 小时复核，较高风险进入人工审核（可能被拒），因此未计入首日额度",
+        "额度分为两个钱包：¥40 Gemini 专用额度仅用于 Google 上游模型，不可用于 DeepSeek 等其他模型；每日签到 ¥100 的实际钱包归属以登录后签到提示为准",
+        "实测 2026-12-12：/api/health 返回 200（{\"ok\":true}）、/api/session 返回 CNY 计价配置、/api/anthropic/v1/messages 与 /api/openai/* 返回 401（鉴权路由在线），登录跳转 qying.site 正常；具体额度到账、签到发放与模型调用未经实测，数字来源为收录申请（Issue #136）"
+      ],
+      "community": [
+        "PenguinHarness 官网：https://penguin.ooo/",
+        "PenguinHarness GitHub：https://github.com/Prism-Shadow/penguin-harness",
+        "MMSP 协议文档：https://mmsp.penguin.ooo/"
+      ]
+    },
+    {
       "id": "keyruo",
       "name": "KEY RUO",
       "subtitle": "keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录",
