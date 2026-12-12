@@ -34,15 +34,33 @@ jobs:
         if: steps.check.outcome == 'failure'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           TITLE="⚠️ 福利站链接巡检失败"
           EXISTING=$(gh issue list --state open --label link-broken --json number --jq '.[0].number' || true)
-          BODY=$'巡检发现关键链接不可用，请核对 `data/sites.json`。\n\n```\n'"$(tail -40 check.log)"$'\n```'
+          {
+            printf '巡检发现关键链接不可用，请核对 `data/sites.json`（[查看运行日志](%s)）。\n\n' "$RUN_URL"
+            echo '### 异常项'
+            echo '```'
+            grep -E '^(✖|!|≡) ' check.log || true
+            echo ''
+            grep -E '^(共 |⚰ |被拦|关键链接)' check.log || true
+            echo '```'
+            echo ''
+            echo '<details><summary>完整巡检输出</summary>'
+            echo ''
+            echo '```'
+            head -c 50000 check.log
+            echo ''
+            echo '```'
+            echo ''
+            echo '</details>'
+          } > issue-body.md
           if [ -n "$EXISTING" ]; then
-            gh issue comment "$EXISTING" --body "$BODY"
+            gh issue comment "$EXISTING" --body-file issue-body.md
           else
             gh label create link-broken --color d73a4a --description "推广链接或站点不可用" 2>/dev/null || true
-            gh issue create --title "$TITLE" --label link-broken --body "$BODY"
+            gh issue create --title "$TITLE" --label link-broken --body-file issue-body.md
           fi
 
       - name: 汇总到运行摘要
