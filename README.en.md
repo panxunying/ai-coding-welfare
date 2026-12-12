@@ -22,7 +22,7 @@ Community gateways, free API credits and low-cost plans for Claude Code, Codex a
 
 A translated guide to the listed services. Amounts, model IDs, prices and referral URLs are generated from the same data as the Chinese edition. Detailed comparison, history, upstream documentation and some service interfaces remain in Chinese.
 
-**Snapshot updated:** 2026-12-12 05:33 UTC
+**Snapshot updated:** 2026-12-12 05:51 UTC
 
 ## Site overview
 
@@ -34,7 +34,6 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **Penguin Go** | Reachable | **¥150** | ¥100/day · Daily check-in | [Open service / register](https://go.penguin.ooo/?invite=kHMvnbfAoj7E) | Register via this link (keep invite=kHMvnbfAoj7E); ¥10 general + ¥40 Gemini on signup and ¥100 daily check-in; standard users default to PenguinHarness (MMSP), while direct Anthropic/OpenAI endpoints require VIP or admin approval |
 | **KEY RUO** | Reachable | **200 points** | 100 points/day · Daily check-in | [Open service / register](https://t.me/+D78ZY7g6x4MzNDBh) | Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page |
 | **Muse** | Reachable | **1B tokens** | Not publicly specified | [Open service / register](https://muse.ai/join) | Meta's personal AI agent; redeem code DFG0E3 in Settings within 48 hours of joining for 1 billion (1B) Muse tokens each |
-| **ChatflowsAI** | Probe failed | **50 site units (not USD)** | 50 site units (not USD)/day · Daily check-in | [Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Invitation code via LDC in the operator's LINUX DO thread https://linux.do/t/topic/3249865; this page's aff only links the referrer. Check in for 50 site units each day from 12:00 Beijing time. Telegram group: https://t.me/+FSgo-MTBEN5hNGY0 |
 | **OpenMinds** | Reachable | **200 site units (not USD)** | 200 site units (not USD)/day · Daily pool (resets; no rollover) | [Open service / register](https://openminds.one/register?aff=DH5NKGA3YEFR) | Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one |
 | **AgentRouter** | Reachable | **$175** | $25/day · Daily check-in | [Open service / register](https://agentrouter.org/register?aff=szt3) | Registration requires a GitHub account at least 1 year old |
 | **Mirasim** | Reachable | **$15** | Not publicly specified | [Open service / register](https://mirasim.ai/r/a-yajgc4p8) | Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate |
@@ -71,7 +70,7 @@ New API gateway with Claude and GPT services; bonuses use internal site units, n
 - **Referral bonus**: 250 site units (not USD)
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -111,7 +110,7 @@ Unified AI API gateway (shown on the site as 红联 API) for GPT, Claude, Gemini
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + 0.5 site units (not USD) general balance
 - **Daily credits**: Check in with /签到 in the QQ group; rewards and conditions follow the group's rules
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -148,7 +147,7 @@ Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a acce
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -183,7 +182,7 @@ Official model gateway for PenguinHarness (penguin): signup grants ¥10 general 
 - **Signup**: ¥50
 - **Daily credits**: ¥100/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Register via this link (keep invite=kHMvnbfAoj7E); ¥10 general + ¥40 Gemini on signup and ¥100 daily check-in; standard users default to PenguinHarness (MMSP), while direct Anthropic/OpenAI endpoints require VIP or admin approval
 
 
@@ -220,7 +219,7 @@ Sub2API community relay (keyruo): join the “keyruo公益” Telegram group and
 - **Redemption code from the Telegram group**: 100 points
 - **Daily credits**: 100 points/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -257,7 +256,7 @@ Meta's personal AI agent (Web, iOS and Android): join via https://muse.ai/join a
 - **Redeem code DFG0E3 in Settings within 48 hours**: 1B tokens
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Meta's personal AI agent; redeem code DFG0E3 in Settings within 48 hours of joining for 1 billion (1B) Muse tokens each
 
 
@@ -284,42 +283,6 @@ Only models returned by the public snapshot are listed; missing data does not me
 Not publicly specified
 
 [Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/muse/)
-## ChatflowsAI
-
-GPT-6.2-series community relay with a daily check-in worth 50 site units. Registration needs an invitation code, which the operator hands out on LINUX DO CDK in exchange for LINUX DO credits (LDC).
-
-[Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/chatflowsai/)
-
-> Cached data: the latest probe did not obtain a fresh snapshot. Last successful snapshot: 2026-12-11 06:07 UTC.
-
-- **First-day credits / plan**: 50 site units (not USD)
-- **Daily credits**: 50 site units (not USD)/day · Daily check-in
-- **Status**: Probe failed
-- **Snapshot updated**: 2026-12-11 06:07 UTC
-- **Remarks**: Invitation code via LDC in the operator's LINUX DO thread https://linux.do/t/topic/3249865; this page's aff only links the referrer. Check in for 50 site units each day from 12:00 Beijing time. Telegram group: https://t.me/+FSgo-MTBEN5hNGY0
-
-
-### Registration requirements
-
-Registration requires a separate invitation code. The operator hands codes out through LINUX DO CDK in the LINUX DO thread https://linux.do/t/topic/3249865 (5 LDC each, limited stock; you need a LINUX DO account that meets the CDK page's requirements). Open this page's full referral link, keep aff=6M92RZJQCP93, and enter your email, password and the invitation code. The aff code only links your account to the referrer and does not work as an invitation code. The public settings require no email verification code or human verification and do not restrict email domains. The login page also offers Telegram and LINUX DO sign-in, but replies in the thread advise registering with email first and linking LINUX DO afterwards. Password reset is disabled, so keep your password safe.
-
-### Rewards, limits and important caveats
-
-The console's daily check-in (https://ai.chatflowsai.com/checkin/) opens a new round at 12:00 Beijing time every day; each round you can check in once for 50 site units, credited straight to your balance. No signup credit is published, and invitees get no extra credit: the referral reward (66 units once an invitee has used 30) goes only to the inviter. The site calls its balance “额度”, offers no top-up and publishes no USD rate, so it is listed in site units and excluded from USD totals. The operator's thread (2026-11-26) lists gpt-6.2-astra and gpt-6.2-sol; a reply on 2026-12-04 said gpt-6.2-astra was gone, and there is no public model list. Replies from 2026-12-04 to 12-07 also report failed registrations, HTTP 403 errors and registered accounts that could no longer log in (possibly purged). On 2026-12-07 the public settings, the check-in page, the maintainer's referral page and the operator's thread were checked; check-in payouts and model calls were not tested.
-
-### Client setup
-
-Create an API key in the service dashboard and use only a model listed for your account. Anthropic base URLs do not include /v1; OpenAI-compatible URLs usually do. A protocol endpoint does not guarantee access to every model or client.
-
-- [Dashboard](https://ai.chatflowsai.com)
-
-### Public model snapshot
-
-Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.
-
-Not publicly specified
-
-[Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/chatflowsai/)
 ## OpenMinds
 
 Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your balance is topped up to at least 200 site units. No invitation code is needed, and the Telegram channel drops bonus codes twice a day.
@@ -330,7 +293,7 @@ Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your 
 - **First-day credits / plan**: 200 site units (not USD)
 - **Daily credits**: 200 site units (not USD)/day · Daily pool (resets; no rollover)
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
@@ -413,7 +376,7 @@ Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = U
 - **Referral bonus**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -451,7 +414,7 @@ New API gateway with signup/referral credits, daily check-ins and Anthropic/Open
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -488,7 +451,7 @@ Free, unlimited GPT-6-series API access. Get a registration invitation code from
 - **Referral bonus**: 800 site units (not USD)
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -524,7 +487,7 @@ Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and
 - **Signup**: $100
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -560,7 +523,7 @@ Prime Relay offers $20 in credits on the first day of registration and supports 
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -596,7 +559,7 @@ Register with Codex Relay to receive $10 in API credits.
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 
 
 ### Registration requirements
@@ -631,7 +594,7 @@ OpenAI-compatible gateway and app store using internal points, with referral and
 - **Referral bonus**: 600 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 
 
 ### Registration requirements
@@ -667,7 +630,7 @@ Join QQ group 1064350952 and link your QQ and site accounts to receive 50 intern
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + ¥2 general trial credit
 - **Daily credits**: After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -703,7 +666,7 @@ The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax.
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: No check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-12 05:32 UTC
+- **Snapshot updated**: 2026-12-12 05:51 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 
@@ -735,6 +698,7 @@ Not publicly specified
 
 No longer recommended for registration, counted in totals or probed. Original reasons and historical records remain available in the Chinese edition.
 
+- [chatflowsai](https://panxunying.github.io/ai-coding-welfare/sites/chatflowsai/) · 2026-12-12
 - [kktoken](https://panxunying.github.io/ai-coding-welfare/sites/kktoken/) · 2026-11-15
 - [nofx](https://panxunying.github.io/ai-coding-welfare/sites/nofx/) · 2026-11-15
 - [justdowork](https://panxunying.github.io/ai-coding-welfare/sites/justdowork/) · 2026-11-03
