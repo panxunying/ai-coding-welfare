@@ -28,6 +28,13 @@ import { telegramText } from './lib/telegram.mjs';
 import { subscriptionPlan, renderSubscription } from './lib/subscription.mjs';
 import { LANGUAGES, TRANSLATED_LANGUAGES, language, languageNav } from './lib/locales.mjs';
 import { validateCatalog, interpolate, renderLocalizedReadme, renderLocalizedHome, renderLocalizedSite } from './lib/render-localized.mjs';
+import {
+  DUPLICATE_MUSE_COMMENT,
+  REDACT_TITLE,
+  evaluateIssue,
+  isBlockedLogin,
+  matchesMuseInviteSpam,
+} from './lib/issue-guard.mjs';
 
 let passed = 0;
 function test(name, fn) {
@@ -2444,5 +2451,220 @@ test('生态联动信息同时渲染进 README、首页与支持自动签到的�
   const plainHtml = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
   assert.ok(!plainHtml.includes('id="checkin-plugin"'), '未配置生态字段时应安静降级不渲染空区块');
 });
+
+console.log('issue-guard：反刷屏与已收录站点重复邀请码拦截');
+{
+  const NOW = Date.parse('2026-12-12T16:00:00Z');
+  const ago = (sec) => new Date(NOW - sec * 1000).toISOString();
+
+  test('仓库主、协作者与受信任 bot 永远放行，即使高频发 Issue', () => {
+    const ownerRes = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 200,
+        title: '[Share] Muse invite code TEST01 — 1B tokens both ways',
+        body: 'https://muse.ai/join',
+        state: 'open',
+        author_association: 'OWNER',
+        user: { login: 'panxunying' },
+        created_at: ago(5),
+      },
+      recentAuthorIssues: [197, 198, 199, 200].map((n) => ({ number: n, created_at: ago(10), state: 'open' })),
+    });
+    assert.equal(ownerRes.action, 'allow');
+    assert.equal(ownerRes.reason, 'trusted-actor');
+
+    const botRes = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 201,
+        title: '⚠️ 福利站链接巡检失败',
+        body: 'Muse 链接异常',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'github-actions[bot]' },
+        created_at: ago(1),
+      },
+    });
+    assert.equal(botRes.action, 'allow');
+  });
+
+  test('连号脚本池 axmuse5 / axmuse6 命中黑名单：直接脱敏、打 spam、关闭并回溯同号未闭 Issue', () => {
+    assert.equal(isBlockedLogin('axmuse5'), true);
+    assert.equal(isBlockedLogin('axmuse6'), true);
+    assert.equal(isBlockedLogin('AXMUSE12'), true);
+    assert.equal(isBlockedLogin('normal-user'), false);
+
+    const res = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 168,
+        title: '任意伪装标题',
+        body: '任意伪装正文',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'axmuse6' },
+        created_at: ago(3),
+      },
+      recentAuthorIssues: [
+        { number: 167, created_at: ago(12), state: 'open' },
+        { number: 168, created_at: ago(3), state: 'open' },
+      ],
+    });
+    assert.equal(res.action, 'spam');
+    assert.equal(res.reason, 'blocked-author');
+    assert.equal(res.redact, true);
+    assert.equal(res.label, 'spam');
+    assert.equal(res.lockReason, 'spam');
+    assert.deepEqual(res.sweepNumbers, [167, 168]);
+  });
+
+  test('陌生随机账号 15 分钟内连发 ≥3 条：触发高频刷屏并回溯清理窗口内前几条，跳过已脱敏条目', () => {
+    const res = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 212,
+        title: '[收录] 随机刷屏站 3',
+        body: 'spam',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'random-bot-999' },
+        created_at: ago(5),
+      },
+      recentAuthorIssues: [
+        { number: 209, created_at: ago(40), state: 'closed', title: REDACT_TITLE },
+        { number: 210, created_at: ago(25), state: 'open', title: '[收录] 随机刷屏站 1' },
+        { number: 211, created_at: ago(15), state: 'open', title: '[收录] 随机刷屏站 2' },
+        { number: 212, created_at: ago(5), state: 'open', title: '[收录] 随机刷屏站 3' },
+      ],
+    });
+    assert.equal(res.action, 'spam');
+    assert.equal(res.reason, 'rate-limit-burst');
+    assert.equal(res.redact, true);
+    assert.deepEqual(res.sweepNumbers, [210, 211, 212]);
+  });
+
+  test('24 小时内累计 ≥5 条（即使每次间隔超 15 分钟）触发日限额刷屏', () => {
+    const res = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 225,
+        title: '[收录] 慢速刷屏站 5',
+        body: 'spam',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'slow-spammer' },
+        created_at: ago(10),
+      },
+      recentAuthorIssues: [
+        { number: 221, created_at: ago(7200), state: 'open', title: '1' },
+        { number: 222, created_at: ago(5400), state: 'open', title: '2' },
+        { number: 223, created_at: ago(3600), state: 'open', title: '3' },
+        { number: 224, created_at: ago(1800), state: 'open', title: '4' },
+        { number: 225, created_at: ago(10), state: 'open', title: '5' },
+      ],
+    });
+    assert.equal(res.action, 'spam');
+    assert.equal(res.reason, 'rate-limit-daily');
+    assert.deepEqual(res.sweepNumbers, [221, 222, 223, 224, 225]);
+  });
+
+  test('英文模板 Muse 刷屏号直接按 spam 脱敏锁定；普通中文单条 Muse 邀请码礼貌回复后关闭', () => {
+    const botMuse = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 230,
+        title: '[Share] Muse invite code KTDND6 — 1B tokens both ways, redeem within 48h',
+        body: 'Sharing my Muse invite code: **KTDND6** Join at https://muse.ai/join, redeem within 48 hours',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'fresh-alt-user' },
+        created_at: ago(2),
+      },
+    });
+    assert.equal(botMuse.action, 'spam');
+    assert.equal(botMuse.reason, 'muse-invite-bot');
+    assert.equal(botMuse.redact, true);
+
+    const cnMuse = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 231,
+        title: '[收录]Muse邀请码Q44R2T（双方各得10亿词元）',
+        body: '加入后48小时内通过“设置”兑现邀请码 Q44R2T，https://muse.ai/join',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'rudongxing-sys' },
+        created_at: ago(2),
+      },
+    });
+    assert.equal(cnMuse.action, 'close-duplicate');
+    assert.equal(cnMuse.reason, 'duplicate-muse-invite');
+    assert.equal(cnMuse.redact, false);
+    assert.equal(cnMuse.comment, DUPLICATE_MUSE_COMMENT);
+    assert.equal(cnMuse.label, 'duplicate');
+  });
+
+  test('正常新站投稿与 Muse 站点故障反馈绝不误伤', () => {
+    const newSite = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 240,
+        title: '[收录] PixelGate API - 注册送 50 刀，邀请码互得 10 刀',
+        body: 'https://pixelgate.example/register?aff=abc123',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'good-contributor' },
+        created_at: ago(5),
+      },
+    });
+    assert.equal(newSite.action, 'allow');
+
+    const museBug = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 241,
+        title: '[反馈] Muse 页面在移动网络下打不开',
+        body: '今天访问 https://muse.ai 报 502，建议巡检确认一下。',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'good-reporter' },
+        created_at: ago(5),
+      },
+    });
+    assert.equal(museBug.action, 'allow');
+    assert.equal(
+      matchesMuseInviteSpam('[反馈] Muse 页面在移动网络下打不开', '今天访问 https://muse.ai 报 502，建议巡检确认一下。').matched,
+      false,
+    );
+  });
+
+  test('已脱敏关闭的 Issue 不重复触发循环', () => {
+    const already = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 250,
+        title: REDACT_TITLE,
+        body: '_Automated spam issue removed by issue-guard._',
+        state: 'closed',
+        author_association: 'NONE',
+        user: { login: 'axmuse5' },
+        created_at: ago(5),
+      },
+    });
+    assert.equal(already.action, 'allow');
+    assert.equal(already.reason, 'already-redacted');
+  });
+}
 
 console.log(`\n${process.exitCode ? '✘ 有用例失败' : `✔ 全部通过（${passed} 项）`}`);
