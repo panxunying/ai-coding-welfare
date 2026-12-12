@@ -1,0 +1,32 @@
+name: Issue 反垃圾守卫
+
+# 拦截脚本刷屏（如连号小号高频发 Muse 邀请码）与已收录站点的重复邀请码投稿。
+# 只用内置 GITHUB_TOKEN（issues: write）；仅传递整型 Issue 编号，绝不在 shell 中拼接用户输入。
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: issue-guard-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+
+      - name: 检查并处置刷屏或重复邀请码 Issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: node scripts/issue-guard.mjs

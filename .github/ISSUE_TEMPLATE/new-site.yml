@@ -3,6 +3,11 @@ description: 推荐一个能免费领额度的中转站 / 公益站
 title: '[收录] 站点名称'
 labels: [new-site]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        > **投稿须知**：请先确认 [主站清单](https://panxunying.github.io/ai-coding-welfare/) 尚未收录该站点。已收录站点（如 Muse 等）的个人邀请码重复投稿将被自动关闭；高频刷屏账号将被直接锁定并清理。
+
   - type: input
     id: name
     attributes:

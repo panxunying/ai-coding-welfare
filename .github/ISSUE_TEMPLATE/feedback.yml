@@ -1,0 +1,20 @@
+name: 站点失效反馈 / 纠错建议
+description: 反馈主站已收录站点链接失效、额度变动、模型信息纠错或页面问题
+title: '[反馈] '
+labels: [bug]
+body:
+  - type: input
+    id: site
+    attributes:
+      label: 相关站点或页面
+      placeholder: 例如 DoCode / 首页 / 某站详情页链接
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体问题描述
+      description: 请说明报错现象、额度变动或需要更正的信息（个人邀请码分享请勿在此提交）
+    validations:
+      required: true
