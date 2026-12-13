@@ -1372,6 +1372,66 @@ test('变动日志保留历史事件，但只给未归档站提供推荐详情�
   assert.ok(!html.includes('href="../sites/gorouter/"'));
 });
 const CATALOG = JSON.parse(await readFile(new URL('../data/sites.json', import.meta.url), 'utf8')).sites;
+const JARVIS = CATALOG.find((s) => s.id === 'jarvis');
+test('贾维斯排在在架站点第 4 位，使用指定邀请链接并按 Responses 协议登记', () => {
+  assert.equal(JARVIS.signupUrl, 'https://jarvisai.to/register?aff=VY5F5SEBPTCT');
+  assert.equal(JARVIS.homeUrl, 'https://jarvisai.to');
+  assert.equal(JARVIS.panel, 'sub2api');
+  assert.equal(JARVIS.statusApi, 'https://jarvisai.to/api/v1/settings/public');
+  assert.equal(signupProbeUrl(JARVIS), JARVIS.signupUrl);
+  assert.deepEqual(JARVIS.endpoints, { anthropic: null, openai: 'https://jarvisai.to/v1' });
+  assert.equal(JARVIS.openaiWireApi, 'responses');
+  assert.equal(JARVIS.openaiAuthRequired, true);
+  assert.equal(JARVIS.defaultModel, 'gpt-6.1-sol');
+  const plan = creditPlan(JARVIS);
+  assert.equal(plan.signup, null);
+  assert.equal(plan.invite, null);
+  assert.equal(plan.daily, 300);
+  assert.equal(plan.approx, true);
+  assert.equal(firstDayLabel(plan), '≈$300');
+  assert.equal(breakdown(plan), '首签 ≈$300');
+  assert.equal(perDay(plan), '≈$300/天');
+  assert.deepEqual(usdTotals([plan]), { count: 1, best: 300, total: 300, resetting: false, others: [] });
+  const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
+  assert.equal(rows[3].split('|')[1].trim(), '**贾维斯**');
+  assert.ok(rows[3].includes('**≈$300**') && rows[3].includes('≈$300/天'));
+  assert.ok(rows[3].includes('[点此注册 →](https://jarvisai.to/register?aff=VY5F5SEBPTCT)'));
+  assert.ok(rows[3].includes('OpenAI') && !rows[3].includes('Anthropic'));
+  const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
+  const jarvisMd = renderReadme(args);
+  const site = renderSitePage({ ...args, site: JARVIS });
+  assert.ok(jarvisMd.includes('wire_api = "responses"'));
+  assert.ok(jarvisMd.includes('requires_openai_auth = true'));
+  const curlTargets = [...jarvisMd.matchAll(/curl -s (\S+)/g)].map(([, url]) => new URL(url));
+  const expectedResponsePath = new URL(JARVIS.endpoints.openai).pathname.concat('/responses');
+  assert.ok(curlTargets.some((url) =>
+    url.origin === new URL(JARVIS.endpoints.openai).origin && url.pathname === expectedResponsePath,
+  ));
+  assert.ok(!jarvisMd.includes('client.chat.completions.create'));
+  assert.ok(site.includes('wire_api = &quot;responses&quot;'));
+  assert.ok(site.includes('requires_openai_auth = true'));
+  assert.ok(site.includes('OpenAI Responses'));
+  assert.ok(!site.includes('client.chat.completions.create'));
+  assert.match(site, /<title>贾维斯 注册入口 \/ 邀请码 \/ 免费额度 \/ Codex 配置/);
+  assert.match(site, /name="description" content="贾维斯：Codex 专用公益站/);
+  assert.ok(site.includes('gpt-6.1-sol'));
+  assert.ok(site.includes('Issue #174'));
+});
+for (const locale of TRANSLATED_LANGUAGES) {
+  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
+  test(`${locale.id}：贾维斯保留指定邀请链接、约 $300 签到口径与 Responses 说明`, () => {
+    const args = { meta: META, sites: [JARVIS], site: JARVIS, live: { sites: [] }, css: '', catalog };
+    const copy = catalog.sites.jarvis;
+    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(output.includes('≈$300'));
+      assert.ok(output.includes(JARVIS.signupUrl));
+    }
+    assert.ok(copy.registration.includes('aff=VY5F5SEBPTCT'));
+    assert.ok(copy.notes.includes('Responses'));
+  });
+}
 const WANJIA = CATALOG.find((s) => s.id === 'wanjiadenghuo');
 test('万家灯火的站内订阅与人民币体验额度分开展示，付费签到不计入免费额度', () => {
   const plan = creditPlan(WANJIA);
@@ -1503,8 +1563,8 @@ const GO_SAMPLE = {
     ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
   ],
 };
-test('在架站点按目录排序，Redapi 排第二、Penguin Go 第四、KEY RUO 第五、Muse 第六、OpenMinds 第七、Mirasim 第九、OmniAI 第十一，Claude Agent 排末位，归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'redapi', 'xingchi', 'penguin', 'keyruo', 'muse', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+test('在架站点按目录排序，贾维斯排第四、Penguin Go 第五、KEY RUO 第六、Muse 第七、OpenMinds 第八、Mirasim 第十，Claude Agent 排末位，归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['docode', 'redapi', 'xingchi', 'jarvis', 'penguin', 'keyruo', 'muse', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'omniai', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx', 'chatflowsai']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1681,12 +1741,12 @@ test('OpenMinds 每日领取补满到 200 站内刀，按每日额度池登记�
   const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: OPENMINDS.id }] }, [OPENMINDS]);
   assert.equal(event.text, '新收录 OpenMinds：每日额度池 200 站内刀');
 });
-test('OpenMinds 在总表第七行，首页、详情和横评都写清每日补满、不累积和 TG 福利码', () => {
+test('OpenMinds 在总表第八行，首页、详情和横评都写清每日补满、不累积和 TG 福利码', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[6].split('|')[1].trim(), '**OpenMinds**');
-  const row = rows[6];
+  assert.equal(rows[7].split('|')[1].trim(), '**OpenMinds**');
+  const row = rows[7];
   assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
   assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
@@ -1748,12 +1808,12 @@ test('KEY RUO 进群领 100 积分兑换码 + 每日签到 100 积分，按积�
   assert.match(event.text, /^新收录 KEY RUO：.*100 积分/);
   assert.ok(!event.text.includes('$'), '积分不能写成美元');
 });
-test('KEY RUO 在总表第五行，首页、详情和横评都写清进群领兑换码、积分口径、接入地址和 LINUX DO 登录', () => {
+test('KEY RUO 在总表第六行，首页、详情和横评都写清进群领兑换码、积分口径、接入地址和 LINUX DO 登录', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[4].split('|')[1].trim(), '**KEY RUO**');
-  const row = rows[4];
+  assert.equal(rows[5].split('|')[1].trim(), '**KEY RUO**');
+  const row = rows[5];
   assert.ok(row.includes('**200 积分**') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -1821,12 +1881,12 @@ test('Muse 48 小时内兑换邀请码 DFG0E3 得 1B tokens，按 tokens 登记�
   assert.equal(event.text, '新收录 Muse：注册送 1B tokens');
   assert.ok(!event.text.includes('$'), 'tokens 不能写成美元');
 });
-test('Muse 在总表第六行，首页、详情和横评都写清 1B tokens、48 小时内兑换 DFG0E3 与非中转定位', () => {
+test('Muse 在总表第七行，首页、详情和横评都写清 1B tokens、48 小时内兑换 DFG0E3 与非中转定位', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[5].split('|')[1].trim(), '**Muse**');
-  const row = rows[5];
+  assert.equal(rows[6].split('|')[1].trim(), '**Muse**');
+  const row = rows[6];
   assert.ok(row.includes('**1B tokens**'));
   assert.ok(row.includes('48 小时内在设置兑换邀请码 1B tokens'));
   assert.ok(row.includes('[点此注册 →](https://muse.ai/join)'));
@@ -1891,12 +1951,12 @@ test('Penguin Go 注册 ¥50（10 通用 + 40 Gemini）+ 每日签到 ¥100，�
   assert.equal(event.text, '新收录 Penguin Go：注册送 ¥50，每日签到 ¥100');
   assert.ok(!event.text.includes('$'), '人民币额度不能写成美元');
 });
-test('Penguin Go 在总表第四行，首页、详情和横评都写清人民币额度、邀请链接与协议权限提示', () => {
+test('Penguin Go 在总表第五行，首页、详情和横评都写清人民币额度、邀请链接与协议权限提示', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[3].split('|')[1].trim(), '**Penguin Go**');
-  const row = rows[3];
+  assert.equal(rows[4].split('|')[1].trim(), '**Penguin Go**');
+  const row = rows[4];
   assert.ok(row.includes('**¥150**') && row.includes('¥100/天'));
   assert.ok(row.includes('注册 ¥50 + 首签 ¥100'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -1984,8 +2044,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 10).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**Redapi**', '**星驰管家**', '**Penguin Go**', '**KEY RUO**', '**Muse**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**', '**AnyRouter**']);
-  const row = rows[8];
+  assert.deepEqual(rows.slice(0, 10).map((l) => l.split('|')[1].trim()), ['**DoCode**', '**Redapi**', '**星驰管家**', '**贾维斯**', '**Penguin Go**', '**KEY RUO**', '**Muse**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**']);
+  const row = rows[9];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');
@@ -2061,7 +2121,7 @@ test('README 总表的未归档订阅样例直接呈现 $1 月费与三档用量
   const intro = md.slice(0, md.indexOf('## 📚 站点详情'));
   assert.match(intro, /各模型次数不可相加/);
   assert.match(intro, /付费套餐不计入下方免费额度合计/);
-  assert.match(intro, /\*\*\$1455\*\*/);
+  assert.match(intro, /\*\*\$1755\*\*/);
 });
 test('卡片和详情页使用同一价量区块，免费范围是补充信息', () => {
   const args = { meta: META, sites: [GO_SAMPLE], live: LIVE, css: '', groups: [], history: HIST };
@@ -2203,19 +2263,20 @@ for (const catalog of TRANSLATIONS) {
     const ld = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
     assert.deepEqual(ld.itemListElement.map((item) => item.name), activeSites(CATALOG).map((site) => site.name));
     assert.equal(ld.numberOfItems, activeSites(CATALOG).length);
-    assert.ok(readme.includes('$1470') && homepage.includes('$1470'));
+    assert.ok(readme.includes('$1770') && homepage.includes('$1770'));
     for (const s of activeSites(CATALOG)) {
       assert.ok(readme.includes(s.signupUrl));
       assert.ok(homepage.includes(`href="${s.signupUrl.replace(/&/g, '&amp;')}"`));
     }
-    assert.ok(!readme.includes('$600') && !readme.includes('$300'));
+    assert.ok(!readme.includes('$600') && !readme.includes('**$300**'));
+    assert.ok(readme.includes('≈$300'));
     assert.ok(readme.includes(catalog.ui.points) && readme.includes(catalog.ui.siteUnits));
   });
   test(`${locale.id}：停注划掉额度并移出合计，OAuth-only 不误判`, () => {
     const live = structuredClone(I18N_LIVE);
     live.sites.find((s) => s.id === 'agentrouter').registerOpen = false;
     const html = renderLocalizedHome({ ...args, live });
-    assert.ok(html.includes('$1295') && !html.includes('$1470'));
+    assert.ok(html.includes('$1595') && !html.includes('$1770'));
     assert.ok(html.includes('<b class="struck">$175</b>'));
     const md = renderLocalizedReadme({ ...args, live });
     assert.ok(md.includes('~~$175~~'));
@@ -2300,7 +2361,7 @@ test('README 常见问题带上热搜问答（Markdown 保留反引号），收�
 });
 test('站点详情页标题接住「xx 注册 / 邀请码 / 免费额度」这类搜索', () => {
   const html = renderSitePage({ meta: META, site: SITE, snap: FIXED_SNAP, live: LIVE, css: '', history: HIST, siblings: [] });
-  assert.match(html, /<title>Demo 站 注册入口 \/ 邀请码 \/ 免费额度 \/ Claude Code 配置 — AI Coding 福利站导航<\/title>/);
+  assert.match(html, /<title>Demo 站 注册入口 \/ 邀请码 \/ 免费额度 \/ Claude Code \/ Codex 配置 — AI Coding 福利站导航<\/title>/);
 });
 test('副标题自带句号时，详情页摘要不出现「。。」', () => {
   const noCredits = { ...SITE, subtitle: '有 Claude 官转。', credits: { note: '额度以站内公告为准' } };

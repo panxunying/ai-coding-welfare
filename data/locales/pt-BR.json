@@ -103,6 +103,12 @@
       "signupLabel": "Cadastre-se por este link de indicação",
       "remarks": "Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro"
     },
+    "jarvis": {
+      "summary": "Gateway público focado em Codex. Cadastre-se pelo link de indicação e depois resgate cerca de US$ 300 por dia na página de check-in. O guia lista GPT-6.1 Sol, GPT-6.3 Astra e GPT-6 Astra.",
+      "registration": "Abra o link completo https://jarvisai.to/register?aff=VY5F5SEBPTCT e mantenha aff=VY5F5SEBPTCT. O cadastro usa e-mail e senha, exige código de verificação por e-mail e Cloudflare Turnstile, e aceita apenas os domínios de e-mail listados na configuração pública. Novas contas começam com saldo zero: depois do cadastro, abra a página de check-in e suprimentos e então crie uma chave de API. OAuth de terceiros está desativado.",
+      "notes": "O valor aproximado de US$ 300 por dia vem do Issue #174 e não foi testado com uma conta autenticada. O guia público informa que a recompensa cresce com a sequência de check-ins e que o valor exato aparece na conta. Somente o protocolo OpenAI Responses com streaming é suportado, portanto Claude Code e clientes Chat Completions não funcionam. O endpoint público é https://jarvisai.to/v1. O Jarvis registra prompts, respostas dos modelos, dados da conta, uso e endereços IP para operação e melhoria dos modelos. Não envie segredos nem código sem autorização.",
+      "remarks": "Cadastre-se pelo link completo, mantenha aff=VY5F5SEBPTCT, faça o check-in primeiro e use o endpoint OpenAI Responses https://jarvisai.to/v1"
+    },
     "penguin": {
       "summary": "Gateway oficial de modelos do PenguinHarness (penguin): o cadastro concede ¥10 de saldo geral + ¥40 de crédito exclusivo Gemini (¥50 no total), o check-in diário dá ¥100 e a indicação concede mais ¥10 geral + ¥40 Gemini para ambos após verificação de 24h.",
       "registration": "Abra o link completo de indicação desta página https://go.penguin.ooo/?invite=kHMvnbfAoj7E mantendo invite=kHMvnbfAoj7E — não há campo manual de código de convite; o site repassa o parâmetro automaticamente para /api/auth/oauth/login. O login redireciona para a central unificada (qying.site), com suporte a código por telefone/e-mail, senha, GitHub OAuth e Watcha OAuth. O bônus de indicação é registrado no cadastro e liberado após 24 horas caso passe na verificação automática de risco (48 horas para revisão de baixo risco, ou análise manual).",

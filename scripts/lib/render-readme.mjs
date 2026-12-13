@@ -32,8 +32,8 @@ function claudeModel(snap) {
 }
 
 /** 挑一个用于示例配置的 OpenAI 协议模型名 */
-function openaiModel(snap) {
-  return snap?.defaults?.openai ?? '<登录后台查看可用模型名>';
+function openaiModel(snap, site) {
+  return snap?.defaults?.openai ?? site?.defaultModel ?? '<登录后台查看可用模型名>';
 }
 
 function overviewTable(sites, liveById) {
@@ -175,7 +175,7 @@ function creditFacts(site, snap) {
 
 function siteSection(site, snap, meta) {
   const cm = claudeModel(snap);
-  const om = openaiModel(snap);
+  const om = openaiModel(snap, site);
   const models = modelTable(snap);
   const mirror = (site.mirrors ?? [])
     .map((m) => `- ${m.label ?? '备用域名'}：<${m.homeUrl}> · [从备用域名注册](${m.signupUrl})`)
@@ -254,6 +254,7 @@ function accessBlock(site, claude, openai) {
 function codeBlocks(site, claude, openai) {
   const anth = site.endpoints?.anthropic;
   const oai = site.endpoints?.openai;
+  const responses = site.openaiWireApi === 'responses';
   const out = [];
 
   if (anth) {
@@ -283,7 +284,7 @@ function codeBlocks(site, claude, openai) {
 
   if (oai) {
     out.push(
-      '<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>',
+      `<details><summary><b>Codex CLI</b>（${responses ? 'OpenAI Responses' : 'OpenAI 兼容'}，写入 <code>~/.codex/config.toml</code>）</summary>`,
       '',
       `${F}toml`,
       `model = "${openai}"`,
@@ -293,31 +294,37 @@ function codeBlocks(site, claude, openai) {
       `name = "${site.name}"`,
       `base_url = "${oai}"`,
       `env_key = "${site.id.toUpperCase()}_API_KEY"`,
-      'wire_api = "chat"',
+      `wire_api = "${responses ? 'responses' : 'chat'}"`,
+      ...(site.openaiAuthRequired ? ['requires_openai_auth = true'] : []),
       F,
       '',
       '</details>',
       '',
-      '<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>',
+      `<details><summary><b>${responses ? 'OpenAI Responses SDK / Codex 等客户端' : 'OpenAI SDK / Cherry Studio / Cursor 等通用客户端'}</b></summary>`,
       '',
       `${F}python`,
       'from openai import OpenAI',
       '',
       `client = OpenAI(api_key="你的 Key", base_url="${oai}")`,
-      `resp = client.chat.completions.create(model="${openai}", messages=[{"role": "user", "content": "ping"}])`,
-      'print(resp.choices[0].message.content)',
+      ...(responses
+        ? [`resp = client.responses.create(model="${openai}", input="ping", stream=True)`, 'for event in resp:', '    print(event)']
+        : [`resp = client.chat.completions.create(model="${openai}", messages=[{"role": "user", "content": "ping"}])`, 'print(resp.choices[0].message.content)']),
       F,
       '',
-      '通用客户端只需填两项：**Base URL** = `' + oai + '`，**API Key** = 站点后台创建的 Key。',
+      responses
+        ? 'Responses 接口必须开启流式输出；Base URL 填 `' + oai + '`，API Key 使用站点后台创建的 Key。'
+        : '通用客户端只需填两项：**Base URL** = `' + oai + '`，**API Key** = 站点后台创建的 Key。',
       '',
       '</details>',
       '',
       '<details><summary><b>连通性自测</b></summary>',
       '',
       `${F}bash`,
-      `curl -s ${oai}/chat/completions \\`,
+      `curl -s ${oai}/${responses ? 'responses' : 'chat/completions'} \\`,
       '  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \\',
-      `  -d '{"model":"${openai}","messages":[{"role":"user","content":"只回复 OK"}]}'`,
+      responses
+        ? `  -d '{"model":"${openai}","input":"只回复 OK","stream":true}'`
+        : `  -d '{"model":"${openai}","messages":[{"role":"user","content":"只回复 OK"}]}'`,
       F,
       '',
       '</details>',
