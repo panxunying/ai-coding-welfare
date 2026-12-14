@@ -1924,7 +1924,7 @@ const PENGUIN = CATALOG.find((s) => s.id === 'penguin');
 // 邀请奖励（双方各 ¥10 通用 + ¥40 Gemini）需好友注册登录满 24 小时且审核通过后发放，未计入首日额度。
 // 定时探测走 /api/health（200 {"ok":true}）。
 test('Penguin Go 注册 ¥50（10 通用 + 40 Gemini）+ 每日签到 ¥100，按人民币登记、不计入美元合计', () => {
-  assert.equal(PENGUIN.signupUrl, 'https://go.penguin.ooo/?invite=kHMvnbfAoj7E');
+  assert.equal(PENGUIN.signupUrl, 'https://go.penguin.ooo/?invite=eZkaA95nqQNU');
   assert.equal(signupProbeUrl(PENGUIN), PENGUIN.signupUrl);
   assert.equal(PENGUIN.homeUrl, 'https://go.penguin.ooo');
   assert.equal(PENGUIN.panel, 'relay');
@@ -1960,7 +1960,7 @@ test('Penguin Go 在总表第五行，首页、详情和横评都写清人民币
   assert.ok(row.includes('**¥150**') && row.includes('¥100/天'));
   assert.ok(row.includes('注册 ¥50 + 首签 ¥100'));
   assert.ok(row.includes('Anthropic + OpenAI'));
-  assert.ok(row.includes('[点此注册 →](https://go.penguin.ooo/?invite=kHMvnbfAoj7E)'));
+  assert.ok(row.includes('[点此注册 →](https://go.penguin.ooo/?invite=eZkaA95nqQNU)'));
   assert.ok(row.includes('注册链接中已自带'), 'invite 参数在链接里自带');
   assert.ok(!row.includes('$'), '人民币额度不能写成美元');
   const args = { meta: META, sites: [PENGUIN], live: LIVE, css: '', groups: [], history: HIST };
@@ -1968,7 +1968,7 @@ test('Penguin Go 在总表第五行，首页、详情和横评都写清人民币
   for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('¥150'));
   assert.ok(site.includes('export ANTHROPIC_BASE_URL=https://go.penguin.ooo/api/anthropic'));
   assert.ok(site.includes('base_url = &quot;https://go.penguin.ooo/api/openai&quot;'));
-  assert.ok(site.includes('invite=kHMvnbfAoj7E') && site.includes('PenguinHarness'));
+  assert.ok(site.includes('invite=eZkaA95nqQNU') && site.includes('PenguinHarness'));
   const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
   assert.equal(faq.mainEntity.length, PENGUIN.faq.length);
 });
@@ -1980,10 +1980,10 @@ for (const locale of TRANSLATED_LANGUAGES) {
     for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
       assert.ok(output.includes('¥150'));
       assert.ok(output.includes('¥100'));
-      assert.ok(output.includes('https://go.penguin.ooo/?invite=kHMvnbfAoj7E'));
+      assert.ok(output.includes('https://go.penguin.ooo/?invite=eZkaA95nqQNU'));
     }
-    assert.ok(copy.registration.includes('invite=kHMvnbfAoj7E'));
-    assert.ok(copy.remarks.includes('invite=kHMvnbfAoj7E'));
+    assert.ok(copy.registration.includes('invite=eZkaA95nqQNU'));
+    assert.ok(copy.remarks.includes('invite=eZkaA95nqQNU'));
     assert.ok(!copy.notes.includes('$'), '人民币额度不能写成美元');
   });
 }
