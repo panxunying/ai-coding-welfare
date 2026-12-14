@@ -362,7 +362,7 @@
       "id": "penguin",
       "name": "Penguin Go",
       "subtitle": "PenguinHarness 官方模型网关（penguin）· 注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到领 ¥100，邀新审核通过后再各得 ¥10 通用 + ¥40 Gemini",
-      "remarks": "使用本页完整链接注册（保留 invite=kHMvnbfAoj7E）；注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到 ¥100；普通用户默认走 PenguinHarness（MMSP），Anthropic / OpenAI 直连协议需 VIP 或联系社群开通",
+      "remarks": "使用本页完整链接注册（保留 invite=eZkaA95nqQNU）；注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到 ¥100；普通用户默认走 PenguinHarness（MMSP），Anthropic / OpenAI 直连协议需 VIP 或联系社群开通",
       "recommended": false,
       "panel": "relay",
       "credits": {
@@ -374,7 +374,7 @@
         "unit": "cny",
         "note": "按收录申请（Issue #136），注册送 ¥10 通用额度 + ¥40 Gemini 专用额度（合计 ¥50），每日签到得 ¥100，首日合计按 ¥150 计；邀请好友双方同样各得 ¥10 通用 + ¥40 Gemini 专用额度，但站点前端规则写明需好友注册登录满 24 小时并经风控审核通过后发放（低风险满 48 小时复核，其余人工审核），未计入首日额度。实测 /api/session 返回人民币计价（displayCurrency=CNY，cnyPerUsd=7），按人民币原样登记、不计入美元合计。"
       },
-      "signupUrl": "https://go.penguin.ooo/?invite=kHMvnbfAoj7E",
+      "signupUrl": "https://go.penguin.ooo/?invite=eZkaA95nqQNU",
       "homeUrl": "https://go.penguin.ooo",
       "docsUrl": null,
       "statusApi": "https://go.penguin.ooo/api/health",
@@ -393,7 +393,7 @@
       "highlights": [
         "注册送 ¥10 通用额度 + ¥40 Gemini 专用额度（合计 ¥50），每天北京时间 00:00 刷新签到资格，每日签到再得 ¥100，首日共 ¥150",
         "Gemini 专用额度永久有效、适用于 Google 上游模型，调用时优先扣 Gemini 专用额度，不足部分再扣通用余额",
-        "使用本页完整邀请链接注册（保留 invite=kHMvnbfAoj7E），登录满 24 小时且通过自动审核后，邀请人与被邀请人各再得 ¥10 通用 + ¥40 Gemini 专用额度",
+        "使用本页完整邀请链接注册（保留 invite=eZkaA95nqQNU），登录满 24 小时且通过自动审核后，邀请人与被邀请人各再得 ¥10 通用 + ¥40 Gemini 专用额度",
         "登录经统一账号中心（qying.site），支持手机号 / 邮箱验证码、密码、GitHub 与观猹登录，无需手动填注册邀请码",
         "实测 Anthropic（/api/anthropic/v1/messages）与 OpenAI（/api/openai/chat/completions、/api/openai/responses）路由均在线，同时支持原生 MMSP（/api/v1）与 Google Gen AI（/api/google）；普通用户默认在 PenguinHarness 中使用，VIP 解锁全部协议直连"
       ],
@@ -410,7 +410,7 @@
         ],
         [
           "通过本页邀请链接注册，邀请奖励什么时候到账？",
-          "请直接打开本页完整邀请链接 https://go.penguin.ooo/?invite=kHMvnbfAoj7E 并点击登录注册，不要去掉 invite=kHMvnbfAoj7E。前端规则写明系统会在注册时锁定邀请关系：无风险邀请在注册登录满 24 小时后自动发放双方各 ¥10 通用 + ¥40 Gemini 专用额度，低风险邀请满 48 小时复核，其余进入人工审核，因此未计入首日即时额度。"
+          "请直接打开本页完整邀请链接 https://go.penguin.ooo/?invite=eZkaA95nqQNU 并点击登录注册，不要去掉 invite=eZkaA95nqQNU。前端规则写明系统会在注册时锁定邀请关系：无风险邀请在注册登录满 24 小时后自动发放双方各 ¥10 通用 + ¥40 Gemini 专用额度，低风险邀请满 48 小时复核，其余进入人工审核，因此未计入首日即时额度。"
         ],
         [
           "普通用户可以直接用 Claude Code / Codex 连 Anthropic 或 OpenAI 接口吗？",
@@ -429,7 +429,7 @@
           "账号密码"
         ],
         "requirements": [
-          "务必从本页完整邀请链接进入（保留 invite=kHMvnbfAoj7E），页面会自动把邀请参数带到 /api/auth/oauth/login，站点没有单独的手动邀请码输入框",
+          "务必从本页完整邀请链接进入（保留 invite=eZkaA95nqQNU），页面会自动把邀请参数带到 /api/auth/oauth/login，站点没有单独的手动邀请码输入框",
           "点击「登录 Penguin Go」后会跳转到统一账号中心（qying.site），支持手机号 / 邮箱验证码一键登录注册，也支持 GitHub、观猹或密码登录",
           "邀请奖励会在注册登录满 24 小时后进行风控审核发放（低风险满 48 小时复核，其余人工审核），请正常个人使用以免触发风控"
         ]
