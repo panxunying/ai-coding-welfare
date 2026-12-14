@@ -244,6 +244,13 @@
       "registration": "The referral link fills in the code for you. Choose a username and password, then enter the verification code sent to your email.",
       "notes": "Look for 福利组 in the model guide and check the site for current limits and dates. For Claude, select claude官转 when creating an API key. Usage is billed to your balance.",
       "remarks": "A user reports good response quality on the pay-as-you-go Claude relay."
+    },
+    "cscxigua": {
+      "summary": "Fruit AI Relay (水果 AI 中转站) is a Chinese AI API reseller: new users get CNY 1 of credit usable on every model, and one model (deepseek-v4.1-flash-eco) is permanently free and does not consume balance. A single key and endpoint cover Claude, GPT, Gemini and DeepSeek, with both Anthropic- and OpenAI-compatible protocols. No monthly fee, pay per use, credit does not expire.",
+      "registration": "Sign up at https://www.cscxigua.com/workbench.html with the 登录 / 注册 button in the top right corner, using email and password; a human-verification check may appear. The gateway's own public sign-up switch is off, so registration happens on the storefront workbench, which creates the account and a default API key automatically. CNY 1 of trial credit is granted at sign-up and works on all models; a zero or negative balance blocks calls, so keep it positive.",
+      "notes": "New users get CNY 1 of credit, valid on every model with no model restrictions (since 2026-12-10). One model is genuinely free: deepseek-v4.1-flash-eco does not consume balance, but calls are blocked once the balance reaches zero or goes negative. This page is denominated in CNY; USD 1 of credit = CNY 6.8.",
+      "remarks": "CNY 1 credit on every model; DeepSeek ultra-eco model free and does not consume balance; no monthly fee; balance does not expire. Operator submission, self-checked 2026-12-14, no independent testing yet; no online payment, top-ups go through customer service with a redeem code; upstream is a resale channel, not official direct access.",
+      "signupLabel": "Sign up and claim CNY 1"
     }
   }
 }

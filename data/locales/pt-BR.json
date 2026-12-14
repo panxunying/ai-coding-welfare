@@ -244,6 +244,13 @@
       "registration": "O link de convite preenche o código automaticamente. Escolha um nome de usuário e uma senha e informe o código de verificação recebido por e-mail.",
       "notes": "Na lista de modelos, procure o grupo 福利组. Consulte o site para ver a cota e o período da promoção. Para usar o Claude, selecione claude官转 ao criar a chave de API. O valor do uso é descontado do saldo.",
       "remarks": "Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso."
+    },
+    "cscxigua": {
+      "summary": "Fruit AI Relay (水果 AI 中转站) é um revendedor chinês de API de IA: novos usuários recebem CNY 1 de crédito válido para todos os modelos, e um modelo (deepseek-v4.1-flash-eco) é permanentemente gratuito e não consome saldo. Uma única chave e endpoint cobrem Claude, GPT, Gemini e DeepSeek, com protocolos compatíveis com Anthropic e com OpenAI. Sem mensalidade, cobrança por uso, o saldo não expira.",
+      "registration": "Cadastre-se em https://www.cscxigua.com/workbench.html pelo botão «登录 / 注册» no canto superior direito, com e-mail e senha; pode aparecer uma verificação humana. O cadastro público do gateway está desativado, então o registro acontece na workbench da loja, que cria a conta e uma chave de API padrão automaticamente. No cadastro são creditados CNY 1 de teste, válidos para todos os modelos; saldo zero ou negativo bloqueia as chamadas, então mantenha-o positivo.",
+      "notes": "Novos usuários recebem CNY 1 de crédito, válido em todos os modelos sem restrição (desde 2026-12-10). Um modelo é realmente gratuito: o deepseek-v4.1-flash-eco não consome saldo, mas as chamadas são bloqueadas quando o saldo chega a zero ou fica negativo. Esta página é registrada em CNY; USD 1 de crédito = CNY 6,8.",
+      "remarks": "CNY 1 de crédito em todos os modelos; modelo ultraeconômico DeepSeek grátis e sem consumo de saldo; sem mensalidade; o saldo não expira. Enviado pelo operador, verificado por conta própria em 2026-12-14, sem teste independente; não há pagamento online, a recarga é feita pelo atendimento com código de resgate; o upstream é um canal de revenda, não acesso oficial direto.",
+      "signupLabel": "Cadastre-se e receba CNY 1"
     }
   }
 }

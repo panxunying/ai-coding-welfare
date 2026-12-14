@@ -244,6 +244,13 @@
       "registration": "Der Einladungslink trägt den Code automatisch ein. Wähle einen Benutzernamen und ein Passwort und gib den Bestätigungscode aus der E-Mail ein.",
       "notes": "Die Aktionsgruppe heißt im Modellverzeichnis 福利组. Laufzeit und Kontingent stehen auf der Website. Wähle für Claude beim Erstellen des API-Schlüssels die Gruppe claude官转. Die Kosten werden vom Guthaben abgezogen.",
       "remarks": "Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang."
+    },
+    "cscxigua": {
+      "summary": "Fruit AI Relay (水果 AI 中转站) ist ein chinesischer AI-API-Wiederverkäufer: Neukunden erhalten 1 CNY Guthaben für alle Modelle, und ein Modell (deepseek-v4.1-flash-eco) ist dauerhaft kostenlos und verbraucht kein Guthaben. Ein Schlüssel und ein Endpunkt decken Claude, GPT, Gemini und DeepSeek ab, mit Anthropic- und OpenAI-kompatiblen Protokollen. Keine Monatsgebühr, nutzungsbasierte Abrechnung, Guthaben verfällt nicht.",
+      "registration": "Registrierung unter https://www.cscxigua.com/workbench.html über die Schaltfläche „登录 / 注册“ oben rechts mit E-Mail und Passwort; gegebenenfalls erscheint eine Mensch-Verifizierung. Der öffentliche Registrierungsschalter des Gateways ist aus, die Registrierung läuft daher über die Storefront-Workbench, die das Konto und einen Standard-API-Schlüssel automatisch anlegt. Bei der Registrierung wird 1 CNY Testguthaben gutgeschrieben, gültig für alle Modelle; ein Guthaben von null oder darunter blockiert Aufrufe, halten Sie es daher positiv.",
+      "notes": "Neukunden erhalten 1 CNY Guthaben, gültig für alle Modelle ohne Einschränkung (seit 2026-12-10). Ein Modell ist wirklich kostenlos: deepseek-v4.1-flash-eco verbraucht kein Guthaben, Aufrufe werden jedoch blockiert, sobald das Guthaben null erreicht oder negativ wird. Diese Seite rechnet in CNY; 1 USD Guthaben = 6,8 CNY.",
+      "remarks": "1 CNY Guthaben für alle Modelle; DeepSeek-Sparmodell kostenlos und ohne Guthabenverbrauch; keine Monatsgebühr; Guthaben verfällt nicht. Betreiber-Einreichung, am 2026-12-14 selbst geprüft, keine unabhängigen Tests; keine Online-Zahlung, Aufladung über den Kundendienst mit Einlösecode; Upstream ist ein Wiederverkaufskanal, kein offizieller Direktzugang.",
+      "signupLabel": "Registrieren und 1 CNY erhalten"
     }
   }
 }

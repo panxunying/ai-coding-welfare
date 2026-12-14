@@ -2100,6 +2100,67 @@
       "earnMore": [],
       "caveats": [],
       "community": []
+    },
+    {
+      "id": "cscxigua",
+      "name": "水果 AI 中转站",
+      "subtitle": "注册送 ¥1 全模型体验额度 · DeepSeek 超省版免费不扣余额 · Anthropic + OpenAI 双协议 · 运营方自荐",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": 1,
+        "signupLabel": "注册即送，全模型可用",
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": "无签到，DeepSeek 超省版（deepseek-v4.1-flash-eco）调用不扣余额",
+        "approx": false,
+        "unit": "cny",
+        "note": "注册赠人民币 ¥1 体验额度，可用于全站所有模型，无模型限制（2026-12-10 起）。另有 deepseek-v4.1-flash-eco 一个型号完全免费、调用不扣余额，余额为 0 或为负时会被拦下。本页按人民币登记，1 美元额度 = ¥6.8。"
+      },
+      "signupUrl": "https://www.cscxigua.com/workbench.html",
+      "remarks": "注册送 ¥1 全模型额度；DeepSeek 超省版（deepseek-v4.1-flash-eco）免费、不扣余额；无月费、余额不过期。本条由运营方提交，2026-12-14 自行核对，第三方实测尚未进行；无在线支付，充值凭订单号找客服发卡密；上游为转售通道，非官方直连。",
+      "homeUrl": "https://www.cscxigua.com",
+      "docsUrl": "https://www.cscxigua.com/guides/free-deepseek.html",
+      "statusApi": "https://api.cscxigua.com/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": ["注册送额度", "免费型号", "Claude Code", "Codex", "Anthropic 兼容", "OpenAI 兼容", "无月费", "余额不过期"],
+      "highlights": [
+        "注册送 ¥1 体验额度，全站所有模型都能用、没有模型限制；没有月费，按实际用量扣费，余额不过期",
+        "有一个型号是真免费：deepseek-v4.1-flash-eco 调用不扣余额，注册后可以一直用它跑通链路，适合先验证再接客户端",
+        "Claude / GPT / Gemini / DeepSeek 四家同一个 Key、同一个地址，换模型只改模型名，地址和 Key 都不用动",
+        "Anthropic 与 OpenAI 两条协议都开：Claude Code 的 Base URL 填 https://api.cscxigua.com（末尾不要 /v1），Codex、Cursor 与 OpenAI SDK 用 https://api.cscxigua.com/v1",
+        "工作台「调用记录」按请求记录实际模型、输入输出 token、当时的分组倍率与耗时，可按模型筛选、可导出 CSV 自行核对——这类站最容易含糊的地方是暗中换模型，这里能逐条对账",
+        "价格公开在 https://www.cscxigua.com/pricing：Claude Sonnet 5.5 输出 $1.8/百万 token（官方 $10）、Opus 5.5 $2.398（官方 $20）、GPT 6.3 Astra $4.56（官方 $40），Gemini 4 Carbon 同样按官方价折扣计价",
+        "卡密分 5 档：¥6.8 = $1、¥34 = $5、¥68 = $10、¥136 = $20、¥340 = $50；没有在线支付，下单后凭订单号找客服付款发卡密"
+      ],
+      "endpoints": {
+        "anthropic": "https://api.cscxigua.com",
+        "openai": "https://api.cscxigua.com/v1"
+      },
+      "modelsSummary": "Claude / GPT / Gemini / DeepSeek / Qwen / GLM",
+      "modelsNote": "2026-12-14 按站内实际调用核对，在架并有用量的型号包括：claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5、claude-haiku-5-5、gpt-6.3-astra、gpt-6.2-sol、gpt-6.1-sol、gemini-4-carbon、gemini-4-neon、gemini-4-hydrogen、deepseek-v4.1-flash-eco（免费）、deepseek-v4.1-flash、deepseek-v4.1-flash-ultrafast、qwen4-35b-a3b、glm-5.3-flash-ultrafast，以及生图模型 gpt-image-2.6-sunburst / gpt-image-2.6-flare。模型与单价随上游调整，以 https://www.cscxigua.com/pricing 为准。",
+      "faq": [
+        ["水果 AI 中转站送多少额度？", "注册即送人民币 ¥1 体验额度，可用于全站所有模型，没有模型限制。另外 deepseek-v4.1-flash-eco 这个型号调用完全免费、不扣余额，可以一直用。"],
+        ["可以用 Claude Code 吗？", "可以。Claude Code 的 Base URL 填 https://api.cscxigua.com（注意末尾不要带 /v1），模型名选 claude-sonnet-5-5 或 claude-opus-5-5。用 OpenAI 兼容协议的客户端（Codex、Cursor、ChatBox、Cherry Studio）地址填 https://api.cscxigua.com/v1。"],
+        ["怎么充值？", "没有在线支付。在工作台下单后会生成订单号，凭订单号联系客服付款，客服发卡密，用卡密兑换额度。5 档：¥6.8=$1、¥34=$5、¥68=$10、¥136=$20、¥340=$50。"]
+      ],
+      "register": {
+        "methods": ["邮箱 + 密码"],
+        "requirements": ["注册走 https://www.cscxigua.com/workbench.html 右上角「登录 / 注册」，用邮箱注册", "网关的公开注册入口是关闭的（registration_enabled=false），统一从商城工作台注册，注册后自动开通并建好默认密钥", "特殊时期可能要求完成一次人机验证", "注册后余额为 ¥1，调用免费型号不扣这笔钱"]
+      },
+      "earnMore": [
+        "邀请返利：把工作台里的邀请链接发给别人，对方通过链接注册后，其后续充值按比例返利到你的账户（普通档 5%，可申请上调）",
+        "DeepSeek 超省版长期免费，适合当兜底型号"
+      ],
+      "caveats": [
+        "本条由运营方提交，2026-12-14 自行核对站点与接口，第三方实测尚未进行",
+        "免费型号 deepseek-v4.1-flash-eco 走的是低价通道，高峰期会排队变慢；余额为 0 或负数时会被拦下，需要保持余额为正才能继续调用免费型号",
+        "无在线支付，充值需要人工联系客服发卡密，非即时到账",
+        "上游为第三方通道，非官方直连；站内价格低于官方价，属于转售通道，稳定性以站内公示为准",
+        "生图模型按张计费，与文本模型分开计价"
+      ],
+      "community": []
     }
   ]
 }
