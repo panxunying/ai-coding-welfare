@@ -22,7 +22,7 @@ Gateways comunitários, créditos de API gratuitos e planos econômicos para Cla
 
 Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links de indicação são gerados a partir dos mesmos dados da edição chinesa. Comparações detalhadas, histórico, documentação dos provedores e algumas interfaces continuam em chinês.
 
-**Dados atualizados em:** 2026-12-13 21:41 UTC
+**Dados atualizados em:** 2026-12-14 04:21 UTC
 
 ## Visão geral
 
@@ -31,6 +31,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **DoCode** | Acessível | **300 unidades internas (não USD)** | Sorteio grátis + cupons de desconto para recarga | [Abrir serviço / cadastrar](https://docode.cc/register?aff=zMRe) | Entre no grupo do QQ para desbloquear muito mais benefícios |
 | **Redapi** | Acessível | **50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral** | Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo | [Abrir serviço / cadastrar](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ |
 | **星驰管家** | Acessível | **$1000** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro |
+| **贾维斯** | Acessível | **≈$300** | ≈$300/dia · Check-in diário | [Abrir serviço / cadastrar](https://jarvisai.to/register?aff=VY5F5SEBPTCT) | Cadastre-se pelo link completo, mantenha aff=VY5F5SEBPTCT, faça o check-in primeiro e use o endpoint OpenAI Responses https://jarvisai.to/v1 |
 | **Penguin Go** | Acessível | **¥150** | ¥100/dia · Check-in diário | [Abrir serviço / cadastrar](https://go.penguin.ooo/?invite=kHMvnbfAoj7E) | Cadastre-se por este link (mantenha invite=kHMvnbfAoj7E); ¥10 geral + ¥40 Gemini no cadastro e ¥100 no check-in diário; contas padrão usam PenguinHarness (MMSP), enquanto acesso direto Anthropic/OpenAI requer VIP ou aprovação dos administradores |
 | **KEY RUO** | Acessível | **200 pontos** | 100 pontos/dia · Check-in diário | [Abrir serviço / cadastrar](https://t.me/+D78ZY7g6x4MzNDBh) | Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换” |
 | **Muse** | Acessível | **1B tokens** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://muse.ai/join) | Agente pessoal de IA da Meta; resgate o código DFG0E3 em Settings em até 48 horas após entrar para receber 1 bilhão (1B) de Muse tokens cada |
@@ -46,7 +47,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **万家灯火** | Acessível | **50 unidades internas (não USD) + ¥2 crédito geral de teste** | Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário | [Abrir serviço / cadastrar](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral |
 | **Claude Agent** | Acessível | **Não divulgado publicamente** | Sem check-in | [Abrir serviço / cadastrar](https://claudeagent.com.cn/sign-up?aff=MW5x) | Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso. |
 
-**Créditos indicativos em USD no primeiro dia: $1470 em 7 serviços que aceitam novos usuários.**
+**Créditos indicativos em USD no primeiro dia: $1770 em 8 serviços que aceitam novos usuários.**
 
 Crédito no primeiro dia = cadastro + indicação + primeiro check-in (ou uma cota diária). São saldos separados em cada serviço, não dinheiro. Pontos, unidades internas, planos pagos, serviços arquivados e cadastros fechados ficam fora do total em USD. Condições e créditos recebidos podem variar.
 
@@ -70,7 +71,7 @@ Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólare
 - **Bônus de indicação**: 250 unidades internas (não USD)
 - **Créditos diários**: Sorteio grátis + cupons de desconto para recarga
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Entre no grupo do QQ para desbloquear muito mais benefícios
 
 
@@ -110,7 +111,7 @@ Gateway unificado de APIs de IA (exibido no site como 红联 API) para GPT, Clau
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral
 - **Créditos diários**: Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ
 
 
@@ -147,7 +148,7 @@ Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0
 - **Cadastre-se por este link de indicação**: $1000
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro
 
 
@@ -171,18 +172,55 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 Não divulgado publicamente
 
 [Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/xingchi/)
+## 贾维斯
+
+Gateway público focado em Codex. Cadastre-se pelo link de indicação e depois resgate cerca de US$ 300 por dia na página de check-in. O guia lista GPT-6.1 Sol, GPT-6.3 Astra e GPT-6 Astra.
+
+[Abrir serviço / cadastrar](https://jarvisai.to/register?aff=VY5F5SEBPTCT) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/jarvis/)
+
+
+- **Créditos no primeiro dia / plano**: ≈$300
+- **Créditos diários**: ≈$300/dia · Check-in diário
+- **Status**: Acessível
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
+- **Observações**: Cadastre-se pelo link completo, mantenha aff=VY5F5SEBPTCT, faça o check-in primeiro e use o endpoint OpenAI Responses https://jarvisai.to/v1
+
+
+### Requisitos de cadastro
+
+Abra o link completo https://jarvisai.to/register?aff=VY5F5SEBPTCT e mantenha aff=VY5F5SEBPTCT. O cadastro usa e-mail e senha, exige código de verificação por e-mail e Cloudflare Turnstile, e aceita apenas os domínios de e-mail listados na configuração pública. Novas contas começam com saldo zero: depois do cadastro, abra a página de check-in e suprimentos e então crie uma chave de API. OAuth de terceiros está desativado.
+
+### Recompensas, limites e cuidados importantes
+
+O valor aproximado de US$ 300 por dia vem do Issue #174 e não foi testado com uma conta autenticada. O guia público informa que a recompensa cresce com a sequência de check-ins e que o valor exato aparece na conta. Somente o protocolo OpenAI Responses com streaming é suportado, portanto Claude Code e clientes Chat Completions não funcionam. O endpoint público é https://jarvisai.to/v1. O Jarvis registra prompts, respostas dos modelos, dados da conta, uso e endereços IP para operação e melhoria dos modelos. Não envie segredos nem código sem autorização.
+
+### Configuração do cliente
+
+Crie uma chave de API no painel e use apenas um modelo disponível para sua conta. URLs base Anthropic não incluem /v1; as compatíveis com OpenAI geralmente incluem. Um endpoint de protocolo não garante suporte a todos os modelos ou clientes.
+
+- OpenAI Base URL: `https://jarvisai.to/v1`
+- [Documentação do provedor (pode estar em chinês)](https://jarvisai.to/guide/)
+
+### Dados públicos dos modelos
+
+Somente modelos retornados pelos dados públicos são listados; a ausência de dados não significa ausência de modelos. Confirme preços atuais, grupos da conta e disponibilidade no painel. Preços por requisição não são preços por token.
+
+Não divulgado publicamente
+
+[Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/jarvis/)
 ## Penguin Go
 
 Gateway oficial de modelos do PenguinHarness (penguin): o cadastro concede ¥10 de saldo geral + ¥40 de crédito exclusivo Gemini (¥50 no total), o check-in diário dá ¥100 e a indicação concede mais ¥10 geral + ¥40 Gemini para ambos após verificação de 24h.
 
 [Abrir serviço / cadastrar](https://go.penguin.ooo/?invite=kHMvnbfAoj7E) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/penguin/)
 
+> A verificação automática foi bloqueada pela proteção antibot. O último status bem-sucedido foi mantido; o site ainda pode funcionar no seu navegador.
 
 - **Créditos no primeiro dia / plano**: ¥150
 - **Cadastro**: ¥50
 - **Créditos diários**: ¥100/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Cadastre-se por este link (mantenha invite=kHMvnbfAoj7E); ¥10 geral + ¥40 Gemini no cadastro e ¥100 no check-in diário; contas padrão usam PenguinHarness (MMSP), enquanto acesso direto Anthropic/OpenAI requer VIP ou aprovação dos administradores
 
 
@@ -219,7 +257,7 @@ Relay comunitário Sub2API (keyruo): entre no grupo do Telegram “keyruo公益�
 - **Código de resgate do grupo do Telegram**: 100 pontos
 - **Créditos diários**: 100 pontos/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换”
 
 
@@ -256,7 +294,7 @@ Agente pessoal de IA da Meta (Web, iOS e Android): entre por https://muse.ai/joi
 - **Resgatar código DFG0E3 em Settings em até 48 horas**: 1B tokens
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Agente pessoal de IA da Meta; resgate o código DFG0E3 em Settings em até 48 horas após entrar para receber 1 bilhão (1B) de Muse tokens cada
 
 
@@ -293,7 +331,7 @@ Estação comunitária para Codex (GPT): resgate uma vez por dia depois da 0h no
 - **Créditos no primeiro dia / plano**: 200 unidades internas (não USD)
 - **Créditos diários**: 200 unidades internas (não USD)/dia · Cota diária (reinicia; não acumula)
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Zera à 0h no horário de Pequim: “每日领取” completa o saldo até a cota do dia (pelo menos 200 unidades internas, sem acumular); códigos bônus às 16:00 e 20:00 em https://t.me/openminds_one
 
 
@@ -376,7 +414,7 @@ Ambiente multiagente para programação. As faixas de indicação somam até 300
 - **Bônus de indicação**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2
 
 
@@ -414,7 +452,7 @@ Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas A
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: O cadastro exige uma conta LinuxDO de nível 2
 
 
@@ -451,7 +489,7 @@ Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite
 - **Bônus de indicação**: 800 unidades internas (não USD)
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido
 
 
@@ -487,7 +525,7 @@ Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 3677
 - **Cadastro**: $100
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários
 
 
@@ -523,7 +561,7 @@ O Prime Relay oferece $20 em créditos no primeiro dia de cadastro e permite che
 - **Cadastro**: $20
 - **Créditos diários**: Check-in diário disponível
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: É necessário entrar no grupo do QQ 239561070
 
 
@@ -559,7 +597,7 @@ Cadastre-se no Codex Relay para receber US$ 10 em créditos de API.
 - **Cadastro**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 
 
 ### Requisitos de cadastro
@@ -594,7 +632,7 @@ Gateway compatível com OpenAI e loja de apps com pontos internos, indicações 
 - **Bônus de indicação**: 600 pontos
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 
 
 ### Requisitos de cadastro
@@ -630,7 +668,7 @@ Entre no grupo QQ 1064350952 e vincule suas contas QQ e do site para receber 50 
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + ¥2 crédito geral de teste
 - **Créditos diários**: Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral
 
 
@@ -666,7 +704,7 @@ O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Sem check-in
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-13 21:41 UTC
+- **Dados atualizados em**: 2026-12-14 04:21 UTC
 - **Observações**: Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso.
 
 

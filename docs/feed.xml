@@ -5,8 +5,16 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-13T21:41:24.945Z</updated>
+  <updated>2026-12-14T04:21:24.487Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-14 · 1 项变动</title>
+    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-14"/>
+    <id>tag:panxunying.github.io,2026-12-14:changelog</id>
+    <updated>2026-12-14T04:21:24.487Z</updated>
+    <summary>新收录 贾维斯：每日签到 $300</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 贾维斯：每日签到 $300&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-12 · 3 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-12"/>
@@ -318,13 +326,5 @@
     <updated>2026-09-20T20:51:43.605Z</updated>
     <summary>GoRouter 探测不到了：注册页与公开接口都没响应（另有 3 项变动）</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🟢 GoRouter 恢复在线&lt;/li&gt;&lt;li&gt;🔴 TaBiAI 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-09-19 · 2 项变动</title>
-    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-09-19"/>
-    <id>tag:panxunying.github.io,2026-09-19:changelog</id>
-    <updated>2026-09-19T11:02:18.376Z</updated>
-    <summary>GoRouter 恢复在线（另有 1 项变动）</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🟢 GoRouter 恢复在线&lt;/li&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
