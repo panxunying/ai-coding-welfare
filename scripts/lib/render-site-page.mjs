@@ -66,7 +66,8 @@ function configBlocks(site, snap) {
   const anth = site.endpoints?.anthropic;
   const oai = site.endpoints?.openai;
   const cm = snap?.defaults?.claude ?? '<登录后台查看可用模型名>';
-  const om = snap?.defaults?.openai ?? '<登录后台查看可用模型名>';
+  const om = snap?.defaults?.openai ?? site.defaultModel ?? '<登录后台查看可用模型名>';
+  const responses = site.openaiWireApi === 'responses';
   const out = [];
 
   if (anth) {
@@ -81,7 +82,7 @@ function configBlocks(site, snap) {
       )}</code></pre><button class="copy" type="button">复制配置</button>`);
   }
   if (oai) {
-    out.push(`<h3>Codex CLI（写入 <code>~/.codex/config.toml</code>）</h3>
+    out.push(`<h3>Codex CLI（${responses ? 'OpenAI Responses' : 'OpenAI 兼容'}，写入 <code>~/.codex/config.toml</code>）</h3>
       <pre><code>${esc(
         [
           `model = "${om}"`,
@@ -91,11 +92,12 @@ function configBlocks(site, snap) {
           `name = "${site.name}"`,
           `base_url = "${oai}"`,
           `env_key = "${site.id.toUpperCase()}_API_KEY"`,
-          'wire_api = "chat"',
+          `wire_api = "${responses ? 'responses' : 'chat'}"`,
+          ...(site.openaiAuthRequired ? ['requires_openai_auth = true'] : []),
         ].join('\n'),
       )}</code></pre><button class="copy" type="button">复制配置</button>
-      <h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3>
-      <p class="hint">只需两项：Base URL = <code>${esc(oai)}</code>，API Key = 站点后台创建的 Key。</p>`);
+      <h3>${responses ? 'OpenAI Responses SDK / Codex 等客户端' : '通用客户端（Cherry Studio / Cursor / OpenAI SDK）'}</h3>
+      <p class="hint">${responses ? 'Responses 接口必须开启流式输出。' : '只需两项。'} Base URL = <code>${esc(oai)}</code>，API Key = 站点后台创建的 Key。</p>`);
   }
   if (!anth && !oai) {
     const s = site.setup ?? {};
@@ -147,13 +149,15 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
   const route = signupRoute(snap);
   const shut = route.state === 'closed';
   const url = `${meta.pagesUrl}sites/${site.id}/`;
+  const clientLabel = [site.endpoints?.anthropic && 'Claude Code', site.endpoints?.openai && 'Codex']
+    .filter(Boolean).join(' / ') || site.setup?.client || '客户端';
   // 站名后面跟的是搜索联想里最常见的问法：「xx 注册」「xx 官网入口」「xx 邀请码」「xx 免费额度」
-  const title = sub ? `${site.name} ${sub.label} / 套餐用量 / 邀请链接 — ${meta.title}` : `${site.name} 注册入口 / 邀请码 / 免费额度 / Claude Code 配置 — ${meta.title}`;
+  const title = sub ? `${site.name} ${sub.label} / 套餐用量 / 邀请链接 — ${meta.title}` : `${site.name} 注册入口 / 邀请码 / 免费额度 / ${clientLabel} 配置 — ${meta.title}`;
   // 副标题自带句号时去掉，后面每个分支都会自己补「。」，否则搜索结果摘要里会出现「。。」
   const lead = String(site.subtitle ?? '').replace(/[。.]\s*$/, '');
   const desc = `${site.name}：${lead}${
     shut ? '。⚠ 站点接口自报已暂停新用户注册' : p.firstDay != null ? `。首日可得 ${firstDayLabel(p)}${breakdown(p) ? `（${breakdown(p)}）` : ''}` : ''
-  }。含实时在线状态、模型价格、Claude Code / Codex 接入配置与踩坑清单，数据快照 ${fmt(snap?.checkedAt)}。`;
+  }。含实时在线状态、模型价格、${clientLabel}接入配置与使用说明，数据快照 ${fmt(snap?.checkedAt)}。`;
 
   const faq = site.faq ?? [
     [`${site.name} 注册完为什么看不到额度？`, '公益站额度多在登录时结算，退出登录再重新登录一次通常就到账；余额短暂显示 $0 属于前端展示问题，稍后刷新即可。'],

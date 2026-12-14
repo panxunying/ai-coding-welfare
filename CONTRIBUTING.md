@@ -42,6 +42,9 @@
     "anthropic": "https://example.com",     // Claude Code 用，末尾不要 /v1
     "openai": "https://example.com/v1"      // Codex / SDK 用
   },
+  "openaiWireApi": "responses",              // 可选，默认 chat；仅支持 Responses 的站点填写 responses
+  "openaiAuthRequired": true,                 // 可选，生成 Codex 配置 requires_openai_auth = true
+  "defaultModel": "gpt-6.1-sol",             // 可选，公开教程给出默认模型时填写
   // endpoints 都是 null（Base URL 要登录后台才下发）时，用 setup 写清怎么接入，
   // 页面会用它替换掉示例配置代码块——不要凭猜测填一个 Base URL 上去
   "setup": {

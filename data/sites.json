@@ -281,6 +281,84 @@
       "community": []
     },
     {
+      "id": "jarvis",
+      "name": "贾维斯",
+      "subtitle": "Codex 专用公益站 · 通过邀请链接注册后每日签到约 $300，支持 GPT-6.1 Sol / GPT-6.3 Astra",
+      "remarks": "使用本页完整邀请链接（保留 aff=VY5F5SEBPTCT）；仅支持 Codex Responses，注册后先到「签到 · 战甲补给」签到",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": 300,
+        "approx": true,
+        "unit": "usd",
+        "note": "注册初始余额为 0。收录申请称通过本页邀请链接每日签到约 $300；站点公开教程写明连签越久越多，具体金额以登录后的签到页为准。"
+      },
+      "signupUrl": "https://jarvisai.to/register?aff=VY5F5SEBPTCT",
+      "homeUrl": "https://jarvisai.to",
+      "docsUrl": "https://jarvisai.to/guide/",
+      "statusApi": "https://jarvisai.to/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "公益站",
+        "每日签到",
+        "Codex",
+        "OpenAI Responses",
+        "GPT-6.1 Sol",
+        "GPT-6.3 Astra",
+        "GPT-6 Astra"
+      ],
+      "highlights": [
+        "通过本页完整邀请链接注册（保留 aff=VY5F5SEBPTCT）；注册初始余额为 0，先在「签到 · 战甲补给」签到领取额度",
+        "收录申请称每日签到约 $300，站点公示连签越久越多，实际数额以登录后的签到页为准",
+        "公开教程列出 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra，API 地址为 https://jarvisai.to/v1",
+        "仅支持 OpenAI Responses 协议且必须流式输出，Claude Code 和走 Chat Completions 的客户端不可用",
+        "当天每用满 $100 返 $50，最多 10 次；当天用满 $50 / $200 / $500 可解锁补给箱"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": "https://jarvisai.to/v1"
+      },
+      "openaiWireApi": "responses",
+      "openaiAuthRequired": true,
+      "defaultModel": "gpt-6.1-sol",
+      "modelsSummary": "gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra",
+      "modelsNote": "公开教程列出 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra；公开 settings 接口不含模型与价格快照，当前可用模型、额度与价格以登录控制台和签到页为准。",
+      "faq": [
+        ["贾维斯新用户能拿多少额度？", "注册后初始余额为 0。收录申请称通过本页邀请链接每日签到约 $300，站点公开教程写明额度随连签增加，具体金额以登录后的「签到 · 战甲补给」页面为准。"],
+        ["贾维斯怎么接 Codex？", "注册后在控制台创建 API 密钥，OpenAI Base URL 填 https://jarvisai.to/v1，协议使用 Responses 并开启流式输出；公开教程列出的模型包括 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra。"],
+        ["能用 Claude Code 或 Chat Completions 吗？", "不能。站点教程明确写明仅支持 Codex 的 OpenAI Responses 接口，并要求流式输出。"]
+      ],
+      "register": {
+        "methods": ["邮箱 + 密码"],
+        "requirements": [
+          "使用本页完整邀请链接，保留 aff=VY5F5SEBPTCT；站点开启 affiliate，邀请参数用于绑定推荐关系",
+          "注册需要邮箱验证码，邮箱后缀需在站点白名单内（Gmail、QQ、163、126、Foxmail、Outlook、Hotmail、Live、iCloud、Yahoo、Proton、Sina、Aliyun 等）",
+          "注册页启用 Cloudflare Turnstile，并需要勾选站点用户协议与隐私说明；公开配置未开启第三方 OAuth",
+          "注册完成后先打开「签到 · 战甲补给」领取额度，再在「API 密钥」创建 Key"
+        ]
+      },
+      "earnMore": [
+        "每日签到：连签越久额度越多，具体金额以签到页显示为准",
+        "多用返还：当天每用满 $100 返 $50，最多 10 次",
+        "补给箱：当天用满 $50 / $200 / $500 各得一箱，站点公示最高可开出 $2000",
+        "邀请朋友：对方注册并使用本站后，邀请人得 $200 和一个 Mark II 补给箱；这是邀请人奖励，不计入新用户首日额度"
+      ],
+      "caveats": [
+        "每日约 $300 的数字来自收录申请（Issue #174），未登录实测；公开教程只承诺签到额度随连签增加，具体额度和活动规则以签到页为准",
+        "注册初始余额为 0，需要先签到才能拿到额度；活动可能随时调整、暂停或结束",
+        "仅支持 OpenAI Responses 协议且必须开启流式输出，Claude Code 和走 Chat Completions 的客户端不可用",
+        "站点会记录请求内容、模型回复、注册邮箱、调用时间、额度消耗和访问 IP，用于运营及模型改进；不要提交密码、密钥、证件号或未获授权的代码",
+        "禁止转卖、出租、分享 Key，也禁止脚本或多账号刷签到、补给箱和邀请，违规会封号并收回额度"
+      ],
+      "community": [
+        "Telegram 交流群：https://t.me/jarvisai_do_group",
+        "Telegram 频道：https://t.me/jarvisai_do"
+      ]
+    },
+    {
       "id": "penguin",
       "name": "Penguin Go",
       "subtitle": "PenguinHarness 官方模型网关（penguin）· 注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到领 ¥100，邀新审核通过后再各得 ¥10 通用 + ¥40 Gemini",
