@@ -1,6 +1,6 @@
 # AI Coding 福利站导航
 
-> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 18 个在架站点，数据更新于 2026-12-14 14:11 UTC。
+> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 19 个在架站点，数据更新于 2026-12-15 13:54 UTC。
 
 汇总能免费领取额度的 Claude Code / Codex API 中转站与公益站：注册赠送、邀请额度、每日签到、可用模型、在线状态与接入配置，由脚本每 6 小时抓取各站公开接口自动更新。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。
 
@@ -8,6 +8,7 @@
 
 - [DoCode](https://panxunying.github.io/ai-coding-welfare/sites/docode/): New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上
 - [Redapi](https://panxunying.github.io/ai-coding-welfare/sites/redapi/): 进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议
+- [ChatflowsAI](https://panxunying.github.io/ai-coding-welfare/sites/chatflowsai/): GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换
 - [星驰管家](https://panxunying.github.io/ai-coding-welfare/sites/xingchi/): 通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足
 - [贾维斯](https://panxunying.github.io/ai-coding-welfare/sites/jarvis/): Codex 专用公益站 · 通过邀请链接注册后每日签到约 $300，支持 GPT-6.1 Sol / GPT-6.3 Astra
 - [Penguin Go](https://panxunying.github.io/ai-coding-welfare/sites/penguin/): PenguinHarness 官方模型网关（penguin）· 注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到领 ¥100，邀新审核通过后再各得 ¥10 通用 + ¥40 Gemini

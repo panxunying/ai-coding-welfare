@@ -5,15 +5,16 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-18%20%E4%B8%AA-blue" alt="收录站点">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-18%2F18-brightgreen" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-19%20%E4%B8%AA-blue" alt="收录站点">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-19%2F19-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--14%2014.11%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--15%2013.54%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
   <a href="https://docode.cc/register?aff=zMRe"><b>DoCode 注册</b></a> ·
   <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi 注册</b></a> ·
+  <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI 注册</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 注册</b></a> ·
   <a href="https://jarvisai.to/register?aff=VY5F5SEBPTCT"><b>贾维斯 注册</b></a> ·
   <a href="https://go.penguin.ooo/?invite=eZkaA95nqQNU"><b>Penguin Go 注册</b></a> ·
@@ -61,6 +62,7 @@
 | :-- | :--: | :--: | :-- | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 注册 50 站内刀 + 本页邀请 250 站内刀 | 免费抽奖+充值优惠券 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://docode.cc/register?aff=zMRe) | `zMRe` | 加qq群可以解锁超多福利 |
 | **Redapi** | 🟢 在线 | **50 站内刀 + 0.5 站内刀 通用余额** | 进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额<br>订阅额度在「我的订阅」中查看 | QQ 群内可 /签到，奖励与条件以群内为准 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | 注册链接中已自带 | QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次 |
+| **ChatflowsAI** | 🟢 在线 | **50 站内刀** | 首签 50 站内刀 | 50 站内刀/天 | 控制台内查看 | **GPT-6.2 系列** | [点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | 注册链接中已自带 | 注册邀请码要在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里用 LDC 兑换，本页链接的 aff 只绑定推荐人；每天北京时间 12:00 起可签到领 50 站内刀；Telegram 群：https://t.me/+FSgo-MTBEN5hNGY0 |
 | **星驰管家** | 🟢 在线 | **$1000** | 通过本页邀请链接注册 $1000 | — | 机器人内查看 | **GPT6a** | [点此注册 →](https://t.me/xingchi66bot?start=inv_8111640723) | 注册链接中已自带 | 倍率 0.25，可用 GPT6a，额度充足；通过本页邀请链接注册领取 |
 | **贾维斯** | 🟢 在线 | **≈$300** | 首签 ≈$300 | ≈$300/天 | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [点此注册 →](https://jarvisai.to/register?aff=VY5F5SEBPTCT) | 注册链接中已自带 | 使用本页完整邀请链接（保留 aff=VY5F5SEBPTCT）；仅支持 Codex Responses，注册后先到「签到 · 战甲补给」签到 |
 | **Penguin Go** | 🟢 在线 | **¥150** | 注册 ¥50 + 首签 ¥100<br>¥10 通用额度 + ¥40 Gemini 专用额度；邀请满 24h 审核通过后双方再各得 ¥50（¥10 通用 + ¥40 Gemini） | ¥100/天 | Anthropic + OpenAI | **Google（Gemini / NanoBanana） / DeepSeek** | [点此注册 →](https://go.penguin.ooo/?invite=eZkaA95nqQNU) | 注册链接中已自带 | 使用本页完整链接注册（保留 invite=eZkaA95nqQNU）；注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到 ¥100；普通用户默认走 PenguinHarness（MMSP），Anthropic / OpenAI 直连协议需 VIP 或联系社群开通 |
@@ -78,11 +80,11 @@
 | **万家灯火** | 🟢 在线 | **50 站内刀 + ¥2 通用体验额度** | 进群绑定 QQ 后领取 50 站内刀 + ¥2 通用体验额度<br>GPT 订阅可在「我的订阅」中查看 | 充值 ¥10 后可签到，每日随机领 ¥0.1～1 通用余额 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | 注册链接中已自带 | QQ 群 1064350952；50 站内刀仅限 GPT「不降智」分组（1 个月）；体验与签到额度为通用余额 |
 | **Claude Agent** | 🟢 在线 | 限时福利组开放指定 Flash 模型，活动期限和可用额度以站内公告为准。 | — | 无签到 | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [点此注册 →](https://claudeagent.com.cn/sign-up?aff=MW5x) | 注册链接中已自带 | Claude 官转按量计费，有用户反馈回答质量好。 |
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-14 14:11 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-15 13:54 UTC`。
 >
 > 「邀请码」列写了码的站（DoCode `zMRe`、Muse `DFG0E3`），注册表单里有一栏要**自己填**（或在加入后的设置页按时限兑换，详见备注与站点详情），漏填或超时就拿不到邀请额度、事后补不上；其余站写「注册链接中已自带」，请使用本页完整注册链接，邀请奖励与条件请看站点详情。
 >
-> 8 个有明确美元额度、且还收新用户的站全注册一遍，第一天手上大约有 **$1770** 额度可用；DoCode 另发 300 站内刀，Redapi 另发 50 站内刀 + 0.5 站内刀 通用余额（进群绑定 QQ 后领取），Penguin Go 另发 ¥150，KEY RUO 另发 200 积分（进群领兑换码），Muse 另发 1B tokens（48 小时内在设置兑换邀请码），OpenMinds 另发 200 站内刀，OmniAI 另发 800 站内刀，Matrix 另发 600 积分，万家灯火 另发 50 站内刀 + ¥2 通用体验额度（进群绑定 QQ 后领取），都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
+> 8 个有明确美元额度、且还收新用户的站全注册一遍，第一天手上大约有 **$1770** 额度可用；DoCode 另发 300 站内刀，Redapi 另发 50 站内刀 + 0.5 站内刀 通用余额（进群绑定 QQ 后领取），ChatflowsAI 另发 50 站内刀，Penguin Go 另发 ¥150，KEY RUO 另发 200 积分（进群领兑换码），Muse 另发 1B tokens（48 小时内在设置兑换邀请码），OpenMinds 另发 200 站内刀，OmniAI 另发 800 站内刀，Matrix 另发 600 积分，万家灯火 另发 50 站内刀 + ¥2 通用体验额度（进群绑定 QQ 后领取），都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
 >
 > 🟡 有 1 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
 
@@ -134,7 +136,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：669 ms
+- 接口延迟：739 ms
 
 **镜像 / 备用入口**
 
@@ -259,10 +261,10 @@ curl -s https://docode.cc/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**红联 API**
-- 面板版本：`2.29.1`
+- 面板版本：`2.29.5`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：569 ms
+- 接口延迟：650 ms
 
 > 2026-12-04 核对公开模型广场 https://redapi.vip/model-plaza：共 32 个分组，覆盖 GPT、Claude、Gemini、Grok，以及 DeepSeek、GLM、Kimi、Qwen、MiniMax 等国产模型；分组倍率 0.01～3.2 不等，同一模型在不同分组价格不同。新人订阅适用的分组以「我的订阅」显示为准，模型 ID、倍率和单价以模型广场最新公示为准。
 
@@ -355,6 +357,75 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 ---
 
+### 🟢 ChatflowsAI
+
+> GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换
+
+<a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-ChatflowsAI-brightgreen?style=for-the-badge" alt="注册 ChatflowsAI"></a>
+
+**为什么值得注册**
+
+- 每天签到领 50 站内刀：控制台左侧「每日签到」（https://ai.chatflowsai.com/checkin/）每天北京时间 12:00 开放新一轮，每轮可签一次，额度直接进余额
+- 运营方在 LINUX DO 发帖称提供 gpt-6.2-astra、gpt-6.2-sol 两个 GPT-6.2 系列模型
+- 有注册邀请码就能直接用邮箱注册：公开配置没有开启邮箱验证码和人机验证，也不限邮箱后缀
+- 运营方不定期在 LINUX DO CDK 上架余额兑换码，领到后在控制台「兑换」页使用
+
+**能拿多少额度**
+
+- 每日签到：**50 站内刀/天**（长期续命的关键）
+- 首日合计：**50 站内刀**
+
+**实时数据**（自动抓取站点公开接口）
+
+- 站点名称：**ChatflowsAI**
+- 面板版本：`0.2.18`
+- 开放注册：✅
+- 登录方式：LinuxDO / 账号密码
+- 接口延迟：608 ms
+
+> 站点没有开放公开模型广场。运营方 2026-11-26 在 LINUX DO 帖子里列出 gpt-6.2-astra、gpt-6.2-sol 两个模型，2026-12-04 有回帖说 gpt-6.2-astra 已经没有了；可用模型、分组和倍率以登录后控制台显示为准。
+
+**注册要求**
+
+- 需要注册邀请码：运营方在 LINUX DO 帖子 https://linux.do/t/topic/3249865 里通过 LINUX DO CDK 发放，帖子写 5 LDC 一个、库存有限；兑换需要 LINUX DO 账号，并满足 CDK 页面的领取条件
+- 使用本页完整邀请链接，保留 aff=6M92RZJQCP93，再填写邮箱、密码和注册邀请码；aff 推荐码只绑定推荐人，不能当注册邀请码用
+- 公开配置没有开启邮箱验证码和人机验证，也不限邮箱后缀
+- 登录页另有 Telegram 与 LINUX DO 登录；帖子回复建议新用户直接用邮箱注册，注册后再绑定 LINUX DO
+- 公开配置未开启找回密码，注册后请保存好密码
+
+**接入配置**
+
+> 站点公开配置没有下发 API 接入地址，也没有开放模型广场；登录后在控制台查看接入地址、可用分组和模型。
+
+1. 在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里打开 LINUX DO CDK 链接，用 LDC 兑换注册邀请码
+2. 打开本页完整邀请链接（保留 aff=6M92RZJQCP93），填写邮箱、密码和注册邀请码完成注册
+3. 登录后在左侧「每日签到」领 50 站内刀，再到「API 密钥」创建 Key，按控制台显示的接入地址和模型配置客户端
+
+控制台入口：<https://ai.chatflowsai.com>
+
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
+
+**如何继续拿额度**
+
+- 每日签到：每天北京时间 12:00 开放新一轮，每轮领 50 站内刀
+- 邀请奖励：在控制台「邀请奖励」页复制自己的邀请链接，好友通过链接注册或 Telegram 登录即绑定你；好友累计消耗满 30 额度后，你得 66 额度，直接到账余额，每名有效用户只发一次
+- 运营方不定期在 LINUX DO CDK 上架余额兑换码，领到后在控制台「兑换」页使用
+
+**⚠️ 使用前必读**
+
+- 注册邀请码和推荐码是两回事：2026-12-07 用站点的邀请码校验接口核对，推荐码 6M92RZJQCP93 不是有效的注册邀请码；没有注册邀请码就无法完成邮箱注册
+- 注册邀请码要在 LINUX DO CDK 用 LDC 兑换，库存有限；帖子回复里也有人反映兑换到的码无效或已被使用
+- 2026-12-04～12-07 的帖子回复里有人反映注册不了、访问返回 403，也有已注册的账号登录时提示未注册（回帖称账号可能被清理）；公开配置开启了风控
+- 站点没有开放充值，签到和邀请奖励都是站内额度；本页按站内刀登记，不计入跨站美元合计
+- 2026-12-07 核对了公开配置、签到页、维护者账号的邀请奖励页和运营方 LINUX DO 帖子；签到到账和模型调用没有实测
+
+**官方渠道**
+
+- LINUX DO 帖子（注册邀请码、余额兑换码）：https://linux.do/t/topic/3249865
+- Telegram 群（群名「King-AI 公益站」）：https://t.me/+FSgo-MTBEN5hNGY0
+
+---
+
 ### 🟢 星驰管家
 
 > 通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足
@@ -374,7 +445,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：575 ms
+- 接口延迟：805 ms
 
 > 按维护者提供的信息，支持 GPT6a，倍率 0.25。完整模型清单、实际调用名称与当前价格请在机器人内查看。
 
@@ -420,7 +491,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：451 ms
+- 接口延迟：648 ms
 
 > 公开教程列出 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra；公开 settings 接口不含模型与价格快照，当前可用模型、额度与价格以登录控制台和签到页为准。
 
@@ -518,7 +589,7 @@ curl -s https://jarvisai.to/v1/responses \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：996 ms
+- 接口延迟：1160 ms
 
 > 站点没有开放公开模型定价接口（/api/v1/models 与 /api/openai/models 均需 API Key 鉴权）。2026-12-12 核对前端代码，平台模型上游为 Google（Gemini / NanoBanana / Embedding 等）与 DeepSeek（如 deepseek-v4-flash、DeepSeek-4.1F-1017 等），支持 DeepSeek 峰谷计费与活动折扣；完整可用模型 ID、实时价格与协议权限以登录后控制台为准。
 
@@ -636,7 +707,7 @@ curl -s https://go.penguin.ooo/api/openai/chat/completions \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：LinuxDO / 账号密码
-- 接口延迟：1372 ms
+- 接口延迟：1132 ms
 
 > 站点没有开放模型广场，公开配置也不含模型清单和价格。收录申请勾选了 Anthropic 兼容（Claude Code 可直连）和 OpenAI 兼容（Codex / Cursor / SDK 可直连）；2026-12-09 实测 https://api.keyruo.com 的 /v1/messages、/v1/chat/completions、/v1/responses 都在（不带 Key 返回 401），具体可用模型以登录后控制台为准。
 
@@ -747,7 +818,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：560 ms
+- 接口延迟：940 ms
 
 > Muse 是 Meta 的独立个人 AI 智能体产品（并非开放给 Claude Code / Codex 直连的中转 API），其专用 Muse tokens 用于驱动智能体在专属云端虚拟机与已连接应用中执行任务；免费档与付费方案的具体用量规则以登录后的 Muse 账号设置页为准。
 
@@ -812,7 +883,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：687 ms
+- 接口延迟：895 ms
 
 > 站点没有开放公开模型广场。TG 频道简介写「GPT 全系列」，2026-12-07～12-08 的模型状态播报只列出 gpt-6.1-sol 和 gpt-6-astra 两个模型；可用模型以登录后控制台和左侧「渠道状态」为准。
 
@@ -878,12 +949,12 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 1967 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
+- ⚠ 接口已连续 1991 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：325 ms
+- 接口延迟：298 ms
 
 **镜像 / 备用入口**
 
@@ -1018,7 +1089,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1908 ms
+- 接口延迟：3262 ms
 
 > 额度通用所有模型（1 额度 = $1），按各模型倍率扣费。官网定价页按同样 $10 可得的 token 量对比 Cursor / OpenCode：GPT-6.2 Astra / Sol 限时 10 倍，Claude Opus / Sonnet / Haiku 5.5 为 2 倍，Claude Fable 5.2 为 1.4 倍。限时价会调整，完整清单与每 1M tokens 扣费见 https://mirasim.ai/models。
 
@@ -1084,7 +1155,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：216 ms
+- 接口延迟：177 ms
 
 > 整站（含 `/api/status`、`/api/pricing`、robots.txt 与注册页）都挂在 JS 人机挑战后面，返回的是 `var arg1=...` 的挑战页而不是 JSON，公开接口读不到模型清单，本页不列模型表。站内公示的计价口径是输入 $5 / 百万 tokens、输出 $25 / 百万 tokens，并公示支持 GPT-5.6 Sol，注册后在控制台「模型价格」页确认实际清单与倍率。
 
@@ -1196,7 +1267,7 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - 面板版本：`0.2.18`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1560 ms
+- 接口延迟：2132 ms
 
 > 支持 GPT-6 系列模型，登录控制台查看可用模型与接入说明。
 
@@ -1258,7 +1329,7 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - 面板版本：`0.0.156`
 - 开放注册：✅
 - 登录方式：OIDC（NodeLoc） / 账号密码
-- 接口延迟：1670 ms
+- 接口延迟：2277 ms
 
 > 可用模型、价格与接入地址请在登录后的控制台查看。
 
@@ -1303,7 +1374,7 @@ curl -s https://anyrouter.top/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1553 ms
+- 接口延迟：2166 ms
 
 > 官网模型广场公开展示模型与价格；实际调用名称、分组与可用范围请在站内确认。公开配置给出的 API Base URL 为 https://primerelay.online/v1。
 
@@ -1388,7 +1459,7 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2018 ms
+- 接口延迟：2536 ms
 
 > 可用模型、价格和实际调用名称请在控制台查看。
 
@@ -1429,7 +1500,7 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2581 ms
+- 接口延迟：3235 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1495,10 +1566,10 @@ curl -s https://primerelay.online/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**万家灯火**
-- 面板版本：`v2.28.5`
+- 面板版本：`2.29.4`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2017 ms
+- 接口延迟：3048 ms
 
 > 运营方在 Issue #46 中列出 GPT、Claude、Gemini、Grok，以及 GLM、DeepSeek、Kimi、MiniMax 等国产模型，并声明支持 Anthropic 与 OpenAI 兼容协议。具体模型 ID、可用分组、倍率和缓存价格请在站内模型广场或控制台核对；公开设置接口不提供模型清单或价格。
 
@@ -1608,11 +1679,11 @@ curl -s https://wjapi.vip/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**Claude Agent**
-- 面板版本：`v1.0.0-rc.21-rentals-v91-20261207`
+- 面板版本：`v1.0.0-rc.21-rentals-v92-20261215`
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2000 ms
+- 接口延迟：3245 ms
 
 > Claude 官转分组可用 claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5 等型号（2026-12-05 按站方公开定价接口核对），按量计费；福利组提供 DeepSeek、GLM 和 MiniMax 的 Flash 模型。具体型号和对应分组可查阅站方模型表。
 
@@ -1695,7 +1766,6 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 这些站已反馈不可用，保留名称与归档原因，不再推荐注册、展示额度或进行定时探测。历史记录仍可在[变动日志](https://panxunying.github.io/ai-coding-welfare/changelog/)中查看；确认恢复可用后可人工重新收录。
 
-- **ChatflowsAI**（`2026-12-12` 归档） — 2026-12-11 23:10 起定时刷新与 2026-12-12 03:50 死链巡检（Issue #134）连续报 HTTP 401；2026-12-12 13:33 刷新与人工复查首页、注册页、公开状态接口均变为 Cloudflare HTTP 522（源站连接超时），且 LINUX DO 原帖未公告新域名，暂移历史区，确认恢复后可重新收录
 - **KKtoken AI**（`2026-11-15` 归档） — 按维护者要求下架，移入历史区，不再推荐注册
 - **NOFX**（`2026-11-15` 归档） — 按维护者要求下架，移入历史区，不再推荐注册
 - **JustDoWork**（`2026-11-03` 归档） — 2026-11-02 巡检发现首页与注册链接 HTTP 522；2026-11-03 复查首页、注册和控制台仍返回 HTTP 522（源站连接超时），公开状态接口可达但网页不可用，暂移历史区，确认恢复后可重新收录
@@ -1712,7 +1782,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 422 个样本、覆盖约 115.2 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 423 个样本、覆盖约 116.2 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 - 订阅 [Atom feed](https://panxunying.github.io/ai-coding-welfare/feed.xml)：RSS 阅读器 / Feedly / Telegram 机器人都能读
@@ -1720,12 +1790,12 @@ CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目�
 
 最近几条：
 
+- `2026-12-15` 🆕 新收录 ChatflowsAI：每日签到 50 站内刀
 - `2026-12-14` 🆕 新收录 贾维斯：每日签到 $300
 - `2026-12-12` 🗑️ 移入历史区 ChatflowsAI：2026-12-11 23:10 起定时刷新与 2026-12-12 03:50 死链巡检（Issue #134）连续报 HTTP 401；2026-12-12 13:33 刷新与人工复查首页、注册页、公开状态接口均变为 Cloudflare HTTP 522（源站连接超时），且 LINUX DO 原帖未公告新域名，暂移历史区，确认恢复后可重新收录
 - `2026-12-12` 📢 DoCode 发了公告：gpt-6.3-astra已上，欢迎大家使用
 - `2026-12-12` 🆕 新收录 Penguin Go：注册送 ¥50，每日签到 ¥100
 - `2026-12-11` 🔴 ChatflowsAI 探测不到了：注册页与公开接口都没响应
-- `2026-12-11` 🆕 新收录 Muse：注册送 1B tokens
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
