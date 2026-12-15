@@ -1625,19 +1625,20 @@ for (const locale of TRANSLATED_LANGUAGES) {
   });
 }
 const CHATFLOWSAI = CATALOG.find((s) => s.id === 'chatflowsai');
-// ChatflowsAI（sub2api）开了邀请码注册：注册邀请码由运营方在 LINUX DO CDK 用 LDC 兑换，
+// ChatflowsAI（sub2api）开了邀请码注册：注册邀请码需加入 TG 群（https://t.me/+FSgo-MTBEN5hNGY0）私聊群机器人获取，
+// 进群私聊机器人还可领新人额度与每小时签到（3 额度/小时、一天 24 次）；
 // 本页链接的 aff 只绑定推荐人（2026-12-07 / 2026-12-15 用 /api/v1/auth/validate-invitation-code 核对，推荐码不是有效注册邀请码）。
-// 公开写明的额度只有签到页的每轮 50「额度」；站点不开放充值、没有美元换算，按站内刀登记。
-test('ChatflowsAI 恢复在架排第三：每日签到 50 站内刀不计入美元合计，aff 链接自带、注册邀请码另去 LINUX DO 兑换', () => {
+// 公开写明的额度口径沿用站内签到页的每轮 50「额度」；站点不开放充值、没有美元换算，按站内刀登记。
+test('ChatflowsAI 恢复在架排第三：每日签到 50 站内刀不计入美元合计，aff 链接自带、注册邀请码进 TG 群私聊机器人领', () => {
   assert.equal(isArchived(CHATFLOWSAI), false);
   assert.equal(CHATFLOWSAI.signupUrl, 'https://ai.chatflowsai.com/register?aff=6M92RZJQCP93');
   assert.equal(CHATFLOWSAI.homeUrl, 'https://ai.chatflowsai.com');
   assert.equal(CHATFLOWSAI.panel, 'sub2api');
   assert.equal(CHATFLOWSAI.statusApi, 'https://ai.chatflowsai.com/api/v1/settings/public');
   assert.equal(signupProbeUrl(CHATFLOWSAI), CHATFLOWSAI.signupUrl);
-  assert.equal(CHATFLOWSAI.inviteCode, undefined, '推荐码在链接里自带；注册邀请码要另外兑换，不能登记成手填邀请码');
+  assert.equal(CHATFLOWSAI.inviteCode, undefined, '推荐码在链接里自带；注册邀请码要进 TG 群找机器人领，不能登记成手填邀请码');
   assert.deepEqual(CHATFLOWSAI.endpoints, { anthropic: null, openai: null }, '公开配置没下发 Base URL，不凭猜测填');
-  assert.ok(CHATFLOWSAI.setup.steps.some((step) => step.includes('https://linux.do/t/topic/3249865')));
+  assert.ok(CHATFLOWSAI.setup.steps.some((step) => step.includes('https://t.me/+FSgo-MTBEN5hNGY0') && step.includes('机器人')));
   const plan = creditPlan(CHATFLOWSAI);
   assert.equal(plan.unit, 'site-usd');
   assert.equal(plan.signup, null, '注册赠额未公示，不编数字');
@@ -1657,7 +1658,7 @@ test('ChatflowsAI 恢复在架排第三：每日签到 50 站内刀不计入美�
   const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: CHATFLOWSAI.id }] }, [CHATFLOWSAI]);
   assert.equal(event.text, '新收录 ChatflowsAI：每日签到 50 站内刀');
 });
-test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀显示签到额度，并写明注册邀请码去哪换', () => {
+test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀显示签到额度，并写明加 TG 群私聊机器人领注册邀请码与签到', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
@@ -1666,13 +1667,13 @@ test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀�
   assert.ok(row.includes('**50 站内刀**') && row.includes('50 站内刀/天'));
   assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
-  assert.ok(row.includes('https://linux.do/t/topic/3249865'), '备注列要说明注册邀请码去哪换');
-  assert.ok(row.includes('https://t.me/+FSgo-MTBEN5hNGY0'), '备注列给出 Telegram 群');
+  assert.ok(row.includes('https://t.me/+FSgo-MTBEN5hNGY0'), '备注列给出 Telegram 群链接');
+  assert.ok(row.includes('私聊群机器人') && row.includes('3 额度/小时'), '备注列说明进群私聊机器人领邀请码与每小时签到');
   assert.ok(!row.includes('$50'), '站内刀不能写成美元');
   const args = { meta: META, sites: [CHATFLOWSAI], live: LIVE, css: '', groups: [], history: HIST };
   const site = renderSitePage({ ...args, site: CHATFLOWSAI });
   for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('50 站内刀'));
-  assert.ok(site.includes('LINUX DO CDK'));
+  assert.ok(site.includes('私聊群机器人') && site.includes('3 额度/小时'));
   assert.ok(site.includes('https://t.me/+FSgo-MTBEN5hNGY0'), '官方渠道列出 Telegram 群');
   assert.ok(site.includes('不能当注册邀请码用'));
   assert.ok(!site.replaceAll('而不是 $50', '').includes('$50'), '除了 FAQ 解释「为什么不是 $50」，详情页不能出现 $50');
@@ -1681,7 +1682,7 @@ test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀�
 });
 for (const locale of TRANSLATED_LANGUAGES) {
   const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
-  test(`${locale.id}：ChatflowsAI 签到额度按站内单位显示，译文写明注册邀请码去 LINUX DO 帖子兑换`, () => {
+  test(`${locale.id}：ChatflowsAI 签到额度按站内单位显示，译文写明加 TG 群私聊机器人领注册邀请码与签到`, () => {
     const args = { meta: META, sites: [CHATFLOWSAI], site: CHATFLOWSAI, live: { sites: [] }, css: '', catalog };
     const copy = catalog.sites.chatflowsai;
     for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
@@ -1689,8 +1690,8 @@ for (const locale of TRANSLATED_LANGUAGES) {
       assert.ok(output.includes('https://ai.chatflowsai.com/register?aff=6M92RZJQCP93'));
       assert.ok(!output.includes('$50'));
     }
-    for (const text of [copy.registration, copy.remarks]) assert.ok(text.includes('https://linux.do/t/topic/3249865'));
-    assert.ok(copy.remarks.includes('https://t.me/+FSgo-MTBEN5hNGY0'));
+    for (const text of [copy.registration, copy.notes, copy.remarks]) assert.ok(text.includes('https://t.me/+FSgo-MTBEN5hNGY0'));
+    assert.ok(copy.remarks.includes('24'), '各语言备注写明每小时定时签到（一天 24 次）');
     assert.ok(renderLocalizedReadme(args).includes('https://t.me/+FSgo-MTBEN5hNGY0'), '各语言总表备注都给出 Telegram 群');
   });
 }
