@@ -2524,11 +2524,11 @@ test('QQ 群与 Telegram 群组同时渲染进多语言 README 和首页横幅�
   };
   const zhMd = communityReadme(withTg).join('\n');
   assert.ok(zhMd.includes('1121553067'), 'README 应包含 QQ 群号');
-  assert.ok(zhMd.includes('https://qm.qq.com/q/wPrVbwIKs2'), 'README 应包含 QQ 加群链接');
+  assert.ok(zhMd.includes('**[加入 QQ 群 →](https://qm.qq.com/q/wPrVbwIKs2)**'), 'README 应包含 QQ 加群链接');
   assert.ok(zhMd.includes('**[加入 Telegram 群组 →](https://t.me/+a05bP3puptUwN2E1)**'), 'README 应与 QQ 群并排展示 Telegram 群组');
 
   const zhHtml = communityBanner(withTg);
-  assert.ok(zhHtml.includes('class="btn community-join"'), '首页横幅应包含 QQ 群按钮');
+  assert.ok(zhHtml.includes('class="btn community-join" href="https://qm.qq.com/q/wPrVbwIKs2"'), '首页横幅应包含 QQ 群按钮');
   assert.ok(zhHtml.includes('class="btn community-telegram" href="https://t.me/+a05bP3puptUwN2E1"'), '首页横幅应与 QQ 群按钮并排展示 Telegram 群组按钮');
   assert.ok(zhHtml.includes('class="community-qr-caption">QQ 群二维码</span>'), '二维码下方应注明是 QQ 群二维码，避免与 Telegram 混淆');
 
@@ -2542,8 +2542,8 @@ test('QQ 群与 Telegram 群组同时渲染进多语言 README 和首页横幅�
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const fullMd = renderReadme({ meta: REAL.meta, sites: [SITE], live, groups: [], history: HIST });
   const fullHtml = renderHtml({ meta: REAL.meta, sites: [SITE], live, css: '', groups: [], history: HIST });
-  assert.ok(fullMd.includes('https://t.me/+a05bP3puptUwN2E1'), '线上配置生成的 README 应包含 Telegram 群组');
-  assert.ok(fullHtml.includes('https://t.me/+a05bP3puptUwN2E1'), '线上配置生成的中文首页应包含 Telegram 群组');
+  assert.ok(fullMd.includes('**[加入 Telegram 群组 →](https://t.me/+a05bP3puptUwN2E1)**'), '线上配置生成的 README 应包含 Telegram 群组');
+  assert.ok(fullHtml.includes('href="https://t.me/+a05bP3puptUwN2E1"'), '线上配置生成的中文首页应包含 Telegram 群组');
 
   for (const catalog of COMMUNITY_LOCALES) {
     const locMd = communityReadme(REAL.meta, catalog.ui).join('\n');
