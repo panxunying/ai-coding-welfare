@@ -28,6 +28,7 @@ import { telegramText } from './lib/telegram.mjs';
 import { subscriptionPlan, renderSubscription } from './lib/subscription.mjs';
 import { LANGUAGES, TRANSLATED_LANGUAGES, language, languageNav } from './lib/locales.mjs';
 import { validateCatalog, interpolate, renderLocalizedReadme, renderLocalizedHome, renderLocalizedSite } from './lib/render-localized.mjs';
+import { communityReadme, communityBanner } from './lib/community.mjs';
 import {
   DUPLICATE_MUSE_COMMENT,
   REDACT_TITLE,
@@ -2497,6 +2498,59 @@ test('生态联动信息同时渲染进 README、首页与支持自动签到的�
 
   const plainHtml = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
   assert.ok(!plainHtml.includes('id="checkin-plugin"'), '未配置生态字段时应安静降级不渲染空区块');
+});
+
+console.log('社群入口：QQ 群与 Telegram 群组同屏展示');
+const COMMUNITY_LOCALES = await Promise.all(
+  TRANSLATED_LANGUAGES.map(async (l) => JSON.parse(await readFile(new URL(`../data/locales/${l.id}.json`, import.meta.url), 'utf8'))),
+);
+test('QQ 群与 Telegram 群组同时渲染进多语言 README 和首页横幅，缺省 Telegram 时安静省略', () => {
+  const withTg = {
+    ...META,
+    community: {
+      qqGroup: '1121553067',
+      joinUrl: 'https://qm.qq.com/q/wPrVbwIKs2',
+      qrPath: 'assets/qq-group.svg',
+      telegramUrl: 'https://t.me/+a05bP3puptUwN2E1',
+    },
+  };
+  const qqOnly = {
+    ...META,
+    community: {
+      qqGroup: '1121553067',
+      joinUrl: 'https://qm.qq.com/q/wPrVbwIKs2',
+      qrPath: 'assets/qq-group.svg',
+    },
+  };
+  const zhMd = communityReadme(withTg).join('\n');
+  assert.ok(zhMd.includes('1121553067'), 'README 应包含 QQ 群号');
+  assert.ok(zhMd.includes('**[加入 QQ 群 →](https://qm.qq.com/q/wPrVbwIKs2)**'), 'README 应包含 QQ 加群链接');
+  assert.ok(zhMd.includes('**[加入 Telegram 群组 →](https://t.me/+a05bP3puptUwN2E1)**'), 'README 应与 QQ 群并排展示 Telegram 群组');
+
+  const zhHtml = communityBanner(withTg);
+  assert.ok(zhHtml.includes('class="btn community-join" href="https://qm.qq.com/q/wPrVbwIKs2"'), '首页横幅应包含 QQ 群按钮');
+  assert.ok(zhHtml.includes('class="btn community-telegram" href="https://t.me/+a05bP3puptUwN2E1"'), '首页横幅应与 QQ 群按钮并排展示 Telegram 群组按钮');
+  assert.ok(zhHtml.includes('class="community-qr-caption">QQ 群二维码</span>'), '二维码下方应注明是 QQ 群二维码，避免与 Telegram 混淆');
+
+  const qqOnlyMd = communityReadme(qqOnly).join('\n');
+  assert.ok(!qqOnlyMd.includes('Telegram'), '未配置 telegramUrl 时 README 不渲染 Telegram 链接');
+  assert.ok(!communityBanner(qqOnly).includes('community-telegram'), '未配置 telegramUrl 时首页横幅不渲染 Telegram 按钮');
+
+  assert.equal(REAL.meta.community.qqGroup, '1121553067');
+  assert.equal(REAL.meta.community.telegramUrl, 'https://t.me/+a05bP3puptUwN2E1');
+
+  const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
+  const fullMd = renderReadme({ meta: REAL.meta, sites: [SITE], live, groups: [], history: HIST });
+  const fullHtml = renderHtml({ meta: REAL.meta, sites: [SITE], live, css: '', groups: [], history: HIST });
+  assert.ok(fullMd.includes('**[加入 Telegram 群组 →](https://t.me/+a05bP3puptUwN2E1)**'), '线上配置生成的 README 应包含 Telegram 群组');
+  assert.ok(fullHtml.includes('href="https://t.me/+a05bP3puptUwN2E1"'), '线上配置生成的中文首页应包含 Telegram 群组');
+
+  for (const catalog of COMMUNITY_LOCALES) {
+    const locMd = communityReadme(REAL.meta, catalog.ui).join('\n');
+    const locHtml = communityBanner(REAL.meta, catalog.ui, '../');
+    assert.ok(locMd.includes(`**[${catalog.ui.communityTelegram} →](https://t.me/+a05bP3puptUwN2E1)**`), `${catalog.locale} README 应包含本地化的 Telegram 群组入口`);
+    assert.ok(locHtml.includes(`${catalog.ui.communityTelegram} ↗</a>`), `${catalog.locale} 首页横幅应包含本地化的 Telegram 群组按钮`);
+  }
 });
 
 console.log('issue-guard：反刷屏与已收录站点重复邀请码拦截');
