@@ -5,21 +5,30 @@ const ZH = {
   communityText: '交流 Claude Code / Codex 配置、额度使用和站点动态，分享 AI 编程实践与项目体验。',
   communityGroup: 'QQ 群号',
   communityJoin: '加入 QQ 群',
-  communityQr: '入群二维码',
+  communityTelegram: '加入 Telegram 群组',
+  communityQr: 'QQ 群二维码',
   communityHint: 'QQ 搜索群号，或扫码加入',
 };
 
-/** The group belongs to this directory, separate from the listed providers. */
+/** The QQ and Telegram groups belong to this directory, separate from the listed providers. */
 export function communityReadme(meta, copy = ZH) {
   const group = meta.community;
   if (!group) return [];
+  const tgLabel = copy.communityTelegram ?? ZH.communityTelegram;
+  const heading = group.qqGroup
+    ? `> **💬 ${esc(copy.communityTitle)} · ${esc(copy.communityGroup)}：${esc(group.qqGroup)}**`
+    : `> **💬 ${esc(copy.communityTitle)}**`;
+  const links = [
+    group.joinUrl ? `**[${esc(copy.communityJoin)} →](${group.joinUrl})**` : null,
+    group.qrPath ? `[${esc(copy.communityQr)}](docs/${group.qrPath})` : null,
+    group.telegramUrl ? `**[${esc(tgLabel)} →](${group.telegramUrl})**` : null,
+  ].filter(Boolean);
   return [
     '> [!TIP]',
-    `> **💬 ${esc(copy.communityTitle)} · ${esc(copy.communityGroup)}：${esc(group.qqGroup)}**`,
+    heading,
     '>',
     `> ${esc(copy.communityText)}`,
-    '>',
-    `> **[${esc(copy.communityJoin)} →](${group.joinUrl})** · [${esc(copy.communityQr)}](docs/${group.qrPath})`,
+    ...(links.length ? ['>', `> ${links.join(' · ')}`] : []),
     '',
   ];
 }
@@ -27,19 +36,31 @@ export function communityReadme(meta, copy = ZH) {
 export function communityBanner(meta, copy = ZH, base = '') {
   const group = meta.community;
   if (!group) return '';
-  const qrAlt = `${copy.communityQr} · ${group.qqGroup}`;
+  const tgLabel = copy.communityTelegram ?? ZH.communityTelegram;
+  const qrAlt = group.qqGroup ? `${copy.communityQr} · ${group.qqGroup}` : copy.communityQr;
+  const actions = [
+    group.joinUrl
+      ? `<a class="btn community-join" href="${esc(group.joinUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy.communityJoin)} ↗</a>`
+      : '',
+    group.telegramUrl
+      ? `<a class="btn community-telegram" href="${esc(group.telegramUrl)}" target="_blank" rel="noopener noreferrer">${esc(tgLabel)} ↗</a>`
+      : '',
+  ].filter(Boolean).join('\n          ');
+  const qrBlock = group.qrPath
+    ? `\n      <div class="community-qr-box">
+        <a class="community-qr" href="${esc(`${base}${group.qrPath}`)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(qrAlt)}">
+          <img src="${esc(`${base}${group.qrPath}`)}" width="128" height="128" alt="${esc(qrAlt)}">
+        </a>
+        <span class="community-qr-caption">${esc(copy.communityQr)}</span>
+      </div>`
+    : '';
   return `<aside class="community-banner" aria-label="${esc(copy.communityTitle)}">
       <div class="community-copy">
         <p class="community-title">💬 ${esc(copy.communityTitle)}</p>
         <p class="community-description">${esc(copy.communityText)}</p>
-        <p class="community-group">${esc(copy.communityGroup)} <strong>${esc(group.qqGroup)}</strong></p>
-        <div class="community-actions">
-          <a class="btn community-join" href="${esc(group.joinUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy.communityJoin)} ↗</a>
-          <span>${esc(copy.communityHint)}</span>
-        </div>
-      </div>
-      <a class="community-qr" href="${esc(`${base}${group.qrPath}`)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(qrAlt)}">
-        <img src="${esc(`${base}${group.qrPath}`)}" width="128" height="128" alt="${esc(qrAlt)}">
-      </a>
+        ${group.qqGroup ? `<p class="community-group">${esc(copy.communityGroup)} <strong>${esc(group.qqGroup)}</strong></p>` : ''}
+        ${actions ? `<div class="community-actions">\n          ${actions}\n        </div>` : ''}
+        ${group.qqGroup ? `<p class="community-hint">${esc(copy.communityHint)}</p>` : ''}
+      </div>${qrBlock}
     </aside>`;
 }
