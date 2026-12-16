@@ -22,7 +22,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 
 Übersetzter Leitfaden zu den aufgeführten Diensten. Beträge, Modell-IDs, Preise und Empfehlungslinks stammen aus denselben Daten wie die chinesische Ausgabe. Ausführliche Vergleiche, Verlauf, Anbieterdokumentation und manche Benutzeroberflächen bleiben auf Chinesisch.
 
-**Datenstand:** 2026-12-16 08:36 UTC
+**Datenstand:** 2026-12-16 08:51 UTC
 
 ## Anbieterübersicht
 
@@ -31,6 +31,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 | **DoCode** | Erreichbar | **300 interne Einheiten (keine USD)** | Kostenlose Verlosung + Rabattgutscheine für Aufladungen | [Dienst öffnen / registrieren](https://docode.cc/register?aff=zMRe) | Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten |
 | **Redapi** | Erreichbar | **50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben** | Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe | [Dienst öffnen / registrieren](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto |
 | **ChatflowsAI** | Erreichbar | **50 interne Einheiten (keine USD)** | 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten |
+| **OmniAI** | Erreichbar | **800 interne Einheiten (keine USD)** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben |
 | **星驰管家** | Erreichbar | **$1000** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus |
 | **贾维斯** | Erreichbar | **≈$300** | ≈$300/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden |
 | **Penguin Go** | Erreichbar | **¥150** | ¥100/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://go.penguin.ooo/?invite=eZkaA95nqQNU) | Über diesen Link registrieren (invite=eZkaA95nqQNU beibehalten); ¥10 allgemein + ¥40 Gemini bei Registrierung und ¥100 täglicher Check-in; Standardkonten nutzen standardmäßig PenguinHarness (MMSP), direkter Anthropic-/OpenAI-Zugang erfordert VIP oder Admin-Freigabe |
@@ -40,7 +41,6 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 | **AgentRouter** | Erreichbar | **$175** | $25/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://agentrouter.org/register?aff=szt3) | Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich |
 | **Mirasim** | Erreichbar | **$15** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://mirasim.ai/r/a-yajgc4p8) | Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung |
 | **AnyRouter** | Erreichbar | **$150** | $25/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://anyrouter.top/register?aff=Z24N) | Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich |
-| **OmniAI** | Erreichbar | **800 interne Einheiten (keine USD)** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben |
 | **Happy Code** | Erreichbar | **$100** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern |
 | **Prime Relay** | Erreichbar | **$20** | Tägliche Check-ins verfügbar | [Dienst öffnen / registrieren](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Beitritt zur QQ-Gruppe 239561070 erforderlich |
 | **Codex Relay** | Erreichbar | **$10** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://codex-relay.codes/register?aff=6jAq) | — |
@@ -72,7 +72,7 @@ New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten verge
 - **Empfehlungsbonus**: 250 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -112,7 +112,7 @@ Einheitliches KI-API-Gateway (auf der Website „红联 API“) für GPT, Claude
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben
 - **Tägliches Guthaben**: Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
 
 
@@ -148,7 +148,7 @@ Gemeinnützige GPT-6.2-Station: Tritt der Telegram-Gruppe bei und schreibe dem B
 - **Guthaben am ersten Tag / Tarif**: 50 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten
 
 
@@ -173,6 +173,42 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 Nicht öffentlich angegeben
 
 [Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/chatflowsai/)
+## OmniAI
+
+Kostenloser, unbegrenzter API-Zugriff auf GPT-6-Modelle. Den Registrierungs-Einladungscode gibt es über den Telegram-Bot; registriert wird über den Empfehlungslink dieser Seite.
+
+[Dienst öffnen / registrieren](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/omniai/)
+
+
+- **Guthaben am ersten Tag / Tarif**: 800 interne Einheiten (keine USD)
+- **Empfehlungsbonus**: 800 interne Einheiten (keine USD)
+- **Tägliches Guthaben**: Nicht öffentlich angegeben
+- **Status**: Erreichbar
+- **Datenstand**: 2026-12-16 08:51 UTC
+- **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
+
+
+### Voraussetzungen für die Registrierung
+
+Hole dir über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) einen Registrierungs-Einladungscode und öffne dann den vollständigen Empfehlungslink dieser Seite: Er trägt den Werbercode CWPJYJMPCYJ8 ein und sperrt das Feld. Gib E-Mail, Passwort und Einladungscode ein, um dich zu registrieren. Der Werbercode verknüpft dein Konto nur mit dem Werber und ersetzt den Einladungscode nicht.
+
+### Prämien, Einschränkungen und wichtige Hinweise
+
+OmniAI bietet kostenlose, unbegrenzte GPT-6-APIs. So können Entwickler sich auf Kreativität und Code konzentrieren, statt auf Tokenkosten. Konten, die über den Empfehlungslink dieser Seite registriert werden, erhalten nach dem ersten gültigen API-Aufruf (mit tatsächlich abgerechneten Kosten) 800 interne Einheiten Guthaben und weitere 1000, sobald die gültigen Ausgaben 500 erreichen. Es gelten die Regeln auf der Empfehlungsseite des Betreibers (geprüft am 2026-12-06); solange Empfehlungs- oder Nutzungsdaten geprüft werden, können Prämien eingefroren oder storniert werden. Das Guthaben wird in $ angezeigt, OmniAI nennt es jedoch internes API-Guthaben und bietet keine Aufladung an; daher wird es in internen Einheiten geführt und nicht zu den USD-Summen addiert. Verfügbare Modelle und API-Einrichtung stehen in der Konsole unter https://sub.omniai.cc; Updates gibt es in https://t.me/omniai_zh.
+
+### Client-Einrichtung
+
+Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
+
+- [Dashboard](https://sub.omniai.cc)
+
+### Öffentlicher Modell-Datenstand
+
+Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
+
+Nicht öffentlich angegeben
+
+[Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/omniai/)
 ## 星驰管家
 
 Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, einem Multiplikator von 0.25 und Zugang zu GPT6a.
@@ -184,7 +220,7 @@ Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, ei
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -218,7 +254,7 @@ Codex-orientiertes öffentliches Gateway. Über den Empfehlungslink registrieren
 - **Guthaben am ersten Tag / Tarif**: ≈$300
 - **Tägliches Guthaben**: ≈$300/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden
 
 
@@ -255,7 +291,7 @@ Offizielles Modell-Gateway für PenguinHarness (penguin): Bei Registrierung gibt
 - **Registrierung**: ¥50
 - **Tägliches Guthaben**: ¥100/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Über diesen Link registrieren (invite=eZkaA95nqQNU beibehalten); ¥10 allgemein + ¥40 Gemini bei Registrierung und ¥100 täglicher Check-in; Standardkonten nutzen standardmäßig PenguinHarness (MMSP), direkter Anthropic-/OpenAI-Zugang erfordert VIP oder Admin-Freigabe
 
 
@@ -292,7 +328,7 @@ Sub2API-Community-Relay (keyruo): Tritt der Telegram-Gruppe „keyruo公益“ b
 - **Einlösecode aus der Telegram-Gruppe**: 100 Punkte
 - **Tägliches Guthaben**: 100 Punkte/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen
 
 
@@ -329,7 +365,7 @@ Metas persönlicher KI-Agent (Web, iOS und Android): Über https://muse.ai/join 
 - **Code DFG0E3 binnen 48 Std. in den Einstellungen einlösen**: 1B tokens
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Metas persönlicher KI-Agent; Code DFG0E3 innerhalb von 48 Stunden in den Einstellungen (Settings) einlösen für je 1 Milliarde (1B) Muse-Tokens
 
 
@@ -366,7 +402,7 @@ Gemeinnützige Codex-(GPT-)Station: Nach 0:00 Uhr Pekinger Zeit einmal täglich 
 - **Guthaben am ersten Tag / Tarif**: 200 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 200 interne Einheiten (keine USD)/Tag · Tageskontingent (wird zurückgesetzt; kein Übertrag)
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one
 
 
@@ -449,7 +485,7 @@ Multi-Agent-Arbeitsumgebung fürs Programmieren. Empfehlungsstufen summieren sic
 - **Empfehlungsbonus**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
 
 
@@ -487,7 +523,7 @@ New-API-Gateway mit Registrierungs-/Empfehlungsprämien, täglichen Check-ins un
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -513,42 +549,6 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 Nicht öffentlich angegeben
 
 [Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/anyrouter/)
-## OmniAI
-
-Kostenloser, unbegrenzter API-Zugriff auf GPT-6-Modelle. Den Registrierungs-Einladungscode gibt es über den Telegram-Bot; registriert wird über den Empfehlungslink dieser Seite.
-
-[Dienst öffnen / registrieren](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/omniai/)
-
-
-- **Guthaben am ersten Tag / Tarif**: 800 interne Einheiten (keine USD)
-- **Empfehlungsbonus**: 800 interne Einheiten (keine USD)
-- **Tägliches Guthaben**: Nicht öffentlich angegeben
-- **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
-- **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
-
-
-### Voraussetzungen für die Registrierung
-
-Hole dir über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) einen Registrierungs-Einladungscode und öffne dann den vollständigen Empfehlungslink dieser Seite: Er trägt den Werbercode CWPJYJMPCYJ8 ein und sperrt das Feld. Gib E-Mail, Passwort und Einladungscode ein, um dich zu registrieren. Der Werbercode verknüpft dein Konto nur mit dem Werber und ersetzt den Einladungscode nicht.
-
-### Prämien, Einschränkungen und wichtige Hinweise
-
-OmniAI bietet kostenlose, unbegrenzte GPT-6-APIs. So können Entwickler sich auf Kreativität und Code konzentrieren, statt auf Tokenkosten. Konten, die über den Empfehlungslink dieser Seite registriert werden, erhalten nach dem ersten gültigen API-Aufruf (mit tatsächlich abgerechneten Kosten) 800 interne Einheiten Guthaben und weitere 1000, sobald die gültigen Ausgaben 500 erreichen. Es gelten die Regeln auf der Empfehlungsseite des Betreibers (geprüft am 2026-12-06); solange Empfehlungs- oder Nutzungsdaten geprüft werden, können Prämien eingefroren oder storniert werden. Das Guthaben wird in $ angezeigt, OmniAI nennt es jedoch internes API-Guthaben und bietet keine Aufladung an; daher wird es in internen Einheiten geführt und nicht zu den USD-Summen addiert. Verfügbare Modelle und API-Einrichtung stehen in der Konsole unter https://sub.omniai.cc; Updates gibt es in https://t.me/omniai_zh.
-
-### Client-Einrichtung
-
-Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
-
-- [Dashboard](https://sub.omniai.cc)
-
-### Öffentlicher Modell-Datenstand
-
-Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
-
-Nicht öffentlich angegeben
-
-[Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/omniai/)
 ## Happy Code
 
 Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 beitreten und den Gruppeninhaber nach dem Testpaket für Neukunden fragen.
@@ -560,7 +560,7 @@ Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 
 - **Registrierung**: $100
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -596,7 +596,7 @@ Prime Relay bietet am Registrierungstag $20 Guthaben und unterstützt tägliche 
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -632,7 +632,7 @@ Registriere dich bei Codex Relay und erhalte 10 US-Dollar API-Guthaben.
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -667,7 +667,7 @@ OpenAI-kompatibles Gateway und App-Store mit internen Punkten, Empfehlungsprämi
 - **Empfehlungsbonus**: 600 Punkte
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -703,7 +703,7 @@ Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben
 - **Tägliches Guthaben**: Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -739,7 +739,7 @@ Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Kein Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-16 08:36 UTC
+- **Datenstand**: 2026-12-16 08:51 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
