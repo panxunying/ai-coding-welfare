@@ -105,9 +105,9 @@
     },
     "jarvis": {
       "summary": "Codex-focused public relay. Register through the referral link, then claim about $300 per day from the check-in page. The guide lists GPT-6.1 Sol, GPT-6.3 Astra and GPT-6 Astra.",
-      "registration": "Open the full referral link https://jarvisai.to/register?aff=VY5F5SEBPTCT and keep aff=VY5F5SEBPTCT. Registration uses email and password, requires an email verification code and Cloudflare Turnstile, and accepts only the provider's listed email domains. New accounts start at zero: open the Check-in / Supply page after signing up, then create an API key. Third-party OAuth is disabled.",
+      "registration": "Open the full referral link https://jarvisai.to/register?aff=EAP5TEKHSWUR and keep aff=EAP5TEKHSWUR. Registration uses email and password, requires an email verification code and Cloudflare Turnstile, and accepts only the provider's listed email domains. New accounts start at zero: open the Check-in / Supply page after signing up, then create an API key. Third-party OAuth is disabled.",
       "notes": "The approximate $300 daily figure comes from Issue #174 and was not tested while signed in. The public guide says check-in rewards grow with the streak and that the exact amount is shown in the account. Only the OpenAI Responses protocol with streaming is supported, so Claude Code and Chat Completions clients do not work. The public endpoint is https://jarvisai.to/v1. Jarvis says it records prompts, model replies, account details, usage and IP addresses for operations and model improvement, so do not submit secrets or unauthorized code.",
-      "remarks": "Register through the full referral link, keep aff=VY5F5SEBPTCT, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1"
+      "remarks": "Register through the full referral link, keep aff=EAP5TEKHSWUR, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1"
     },
     "penguin": {
       "summary": "Official model gateway for PenguinHarness (penguin): signup grants ¥10 general balance + ¥40 Gemini-only credit (¥50 total), daily check-in grants ¥100, and referrals award both sides another ¥10 general + ¥40 Gemini credit after 24h verification.",

@@ -1374,7 +1374,7 @@ test('变动日志保留历史事件，但只给未归档站提供推荐详情�
 const CATALOG = JSON.parse(await readFile(new URL('../data/sites.json', import.meta.url), 'utf8')).sites;
 const JARVIS = CATALOG.find((s) => s.id === 'jarvis');
 test('贾维斯排在在架站点第 5 位，使用指定邀请链接并按 Responses 协议登记', () => {
-  assert.equal(JARVIS.signupUrl, 'https://jarvisai.to/register?aff=VY5F5SEBPTCT');
+  assert.equal(JARVIS.signupUrl, 'https://jarvisai.to/register?aff=EAP5TEKHSWUR');
   assert.equal(JARVIS.homeUrl, 'https://jarvisai.to');
   assert.equal(JARVIS.panel, 'sub2api');
   assert.equal(JARVIS.statusApi, 'https://jarvisai.to/api/v1/settings/public');
@@ -1397,7 +1397,7 @@ test('贾维斯排在在架站点第 5 位，使用指定邀请链接并按 Resp
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
   assert.equal(rows[4].split('|')[1].trim(), '**贾维斯**');
   assert.ok(rows[4].includes('**≈$300**') && rows[4].includes('≈$300/天'));
-  assert.ok(rows[4].includes('[点此注册 →](https://jarvisai.to/register?aff=VY5F5SEBPTCT)'));
+  assert.ok(rows[4].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
   assert.ok(rows[4].includes('OpenAI') && !rows[4].includes('Anthropic'));
   const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
   const jarvisMd = renderReadme(args);
@@ -1428,7 +1428,7 @@ for (const locale of TRANSLATED_LANGUAGES) {
       assert.ok(output.includes('≈$300'));
       assert.ok(output.includes(JARVIS.signupUrl));
     }
-    assert.ok(copy.registration.includes('aff=VY5F5SEBPTCT'));
+    assert.ok(copy.registration.includes('aff=EAP5TEKHSWUR'));
     assert.ok(copy.notes.includes('Responses'));
   });
 }
