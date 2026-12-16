@@ -378,7 +378,7 @@
       "id": "jarvis",
       "name": "贾维斯",
       "subtitle": "Codex 专用公益站 · 通过邀请链接注册后每日签到约 $300，支持 GPT-6.1 Sol / GPT-6.3 Astra",
-      "remarks": "使用本页完整邀请链接（保留 aff=VY5F5SEBPTCT）；仅支持 Codex Responses，注册后先到「签到 · 战甲补给」签到",
+      "remarks": "使用本页完整邀请链接（保留 aff=EAP5TEKHSWUR）；仅支持 Codex Responses，注册后先到「签到 · 战甲补给」签到",
       "recommended": false,
       "panel": "sub2api",
       "credits": {
@@ -389,7 +389,7 @@
         "unit": "usd",
         "note": "注册初始余额为 0。收录申请称通过本页邀请链接每日签到约 $300；站点公开教程写明连签越久越多，具体金额以登录后的签到页为准。"
       },
-      "signupUrl": "https://jarvisai.to/register?aff=VY5F5SEBPTCT",
+      "signupUrl": "https://jarvisai.to/register?aff=EAP5TEKHSWUR",
       "homeUrl": "https://jarvisai.to",
       "docsUrl": "https://jarvisai.to/guide/",
       "statusApi": "https://jarvisai.to/api/v1/settings/public",
@@ -405,7 +405,7 @@
         "GPT-6 Astra"
       ],
       "highlights": [
-        "通过本页完整邀请链接注册（保留 aff=VY5F5SEBPTCT）；注册初始余额为 0，先在「签到 · 战甲补给」签到领取额度",
+        "通过本页完整邀请链接注册（保留 aff=EAP5TEKHSWUR）；注册初始余额为 0，先在「签到 · 战甲补给」签到领取额度",
         "收录申请称每日签到约 $300，站点公示连签越久越多，实际数额以登录后的签到页为准",
         "公开教程列出 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra，API 地址为 https://jarvisai.to/v1",
         "仅支持 OpenAI Responses 协议且必须流式输出，Claude Code 和走 Chat Completions 的客户端不可用",
@@ -428,7 +428,7 @@
       "register": {
         "methods": ["邮箱 + 密码"],
         "requirements": [
-          "使用本页完整邀请链接，保留 aff=VY5F5SEBPTCT；站点开启 affiliate，邀请参数用于绑定推荐关系",
+          "使用本页完整邀请链接，保留 aff=EAP5TEKHSWUR；站点开启 affiliate，邀请参数用于绑定推荐关系",
           "注册需要邮箱验证码，邮箱后缀需在站点白名单内（Gmail、QQ、163、126、Foxmail、Outlook、Hotmail、Live、iCloud、Yahoo、Proton、Sina、Aliyun 等）",
           "注册页启用 Cloudflare Turnstile，并需要勾选站点用户协议与隐私说明；公开配置未开启第三方 OAuth",
           "注册完成后先打开「签到 · 战甲补给」领取额度，再在「API 密钥」创建 Key"

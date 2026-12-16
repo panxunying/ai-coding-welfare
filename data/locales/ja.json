@@ -105,9 +105,9 @@
     },
     "jarvis": {
       "summary": "Codex 向けの公益ゲートウェイ。招待リンクから登録し、チェックイン画面で 1 日約 $300 を受け取れます。ガイドには GPT-6.1 Sol、GPT-6.3 Astra、GPT-6 Astra が掲載されています。",
-      "registration": "完全な招待リンク https://jarvisai.to/register?aff=VY5F5SEBPTCT を開き、aff=VY5F5SEBPTCT を残してください。メールアドレスとパスワードで登録し、メール確認コードと Cloudflare Turnstile が必要です。利用できるメールドメインは公開設定のホワイトリストに限られます。新規アカウントの残高は 0 から始まるため、登録後にまず「签到 · 战甲补给」ページでチェックインし、その後 API キーを作成します。外部 OAuth は無効です。",
+      "registration": "完全な招待リンク https://jarvisai.to/register?aff=EAP5TEKHSWUR を開き、aff=EAP5TEKHSWUR を残してください。メールアドレスとパスワードで登録し、メール確認コードと Cloudflare Turnstile が必要です。利用できるメールドメインは公開設定のホワイトリストに限られます。新規アカウントの残高は 0 から始まるため、登録後にまず「签到 · 战甲补给」ページでチェックインし、その後 API キーを作成します。外部 OAuth は無効です。",
       "notes": "1 日約 $300 という数字は Issue #174 の投稿に基づくもので、ログイン後の実残高は確認していません。公開ガイドでは連続チェックインで報酬が増え、正確な金額はアカウント画面に表示されると説明されています。ストリーミング必須の OpenAI Responses プロトコルのみ対応しており、Claude Code と Chat Completions クライアントは利用できません。公開エンドポイントは https://jarvisai.to/v1 です。Jarvis は運用とモデル改善のためプロンプト、モデル応答、アカウント情報、利用量、IP アドレスを記録するため、秘密情報や許可のないコードを送信しないでください。",
-      "remarks": "完全な招待リンクで登録し、aff=VY5F5SEBPTCT を保持して先にチェックイン。OpenAI Responses のエンドポイント https://jarvisai.to/v1 を使用"
+      "remarks": "完全な招待リンクで登録し、aff=EAP5TEKHSWUR を保持して先にチェックイン。OpenAI Responses のエンドポイント https://jarvisai.to/v1 を使用"
     },
     "penguin": {
       "summary": "PenguinHarness 公式モデルゲートウェイ（penguin）。登録で ¥10 汎用残高＋¥40 Gemini 専用クレジット（計 ¥50）、毎日のチェックインで ¥100、招待は登録後 24 時間の審査通過で双方に ¥10 汎用＋¥40 Gemini を付与します。",
