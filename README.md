@@ -1913,3 +1913,13 @@ Claude Code 设置 `ANTHROPIC_BASE_URL`（站点地址，不带 `/v1`）和 `ANT
 <sub>关键词：Claude Code 免费额度 · Claude Code 中转站 · Claude Code 公益站 · Claude Code 免费 API · Claude Code 中转站配置 · Codex 免费额度 · Codex 中转站 · Codex 公益站 · Codex 中转站配置 · API 中转站推荐 · 免费 API 中转站 · AI 中转站导航 · 公益站汇总 · 公益站签到 · 免费大模型 API · 免费 Claude API · Claude Fable 5.2 中转 · Claude Opus 5.5 中转 · GPT-6 Astra 免费 · New API 中转站 · AnyRouter 签到 · AgentRouter 注册 · 星驰公益站 · Mirasim 邀请码 · free Claude Code · free Claude API credits · Codex free credits · free LLM API</sub>
 
 <!-- 本文件由 scripts/build.mjs 自动生成，请修改 data/sites.json 或 scripts/lib/render-readme.mjs -->
+
+## GrexLabs
+
+**Website:** [GrexLabs](https://grexlabs.in)  
+**GitHub:** [grexlabs/Grexlabs](https://github.com/grexlabs/Grexlabs)  
+**API:** https://api.grexlabs.in/v1  
+
+OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint.
+
+**Free Tier:** Unlimited | **21 free models** | No API key | No credit card
