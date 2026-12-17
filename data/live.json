@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T21:06:06.046Z",
+  "generatedAt": "2026-12-17T05:55:25.431Z",
   "sites": [
     {
       "id": "docode",
-      "checkedAt": "2026-12-16T21:05:53.329Z",
+      "checkedAt": "2026-12-17T05:55:12.960Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 583,
+      "latencyMs": 653,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -58,7 +58,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 458,
+        "ms": 518,
         "attempts": 1,
         "url": "https://docode.cc/register?aff=zMRe"
       },
@@ -76,13 +76,13 @@
     },
     {
       "id": "redapi",
-      "checkedAt": "2026-12-16T21:05:53.356Z",
+      "checkedAt": "2026-12-17T05:55:12.774Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 543,
+      "latencyMs": 445,
       "error": null,
       "systemName": "红联 API",
-      "version": "2.29.5",
+      "version": "2.29.6",
       "registerOpen": true,
       "passwordRegister": true,
       "checkinEnabled": null,
@@ -105,7 +105,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 654,
+        "ms": 629,
         "attempts": 1,
         "url": "https://redapi.vip/register?aff=KCKPKZ2GTFAU"
       },
@@ -118,10 +118,10 @@
     },
     {
       "id": "chatflowsai",
-      "checkedAt": "2026-12-16T21:05:53.273Z",
+      "checkedAt": "2026-12-17T05:55:12.884Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 473,
+      "latencyMs": 465,
       "error": null,
       "systemName": "ChatflowsAI",
       "version": "0.2.18",
@@ -148,7 +148,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 440,
+        "ms": 456,
         "attempts": 1,
         "url": "https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"
       },
@@ -161,10 +161,10 @@
     },
     {
       "id": "omniai",
-      "checkedAt": "2026-12-16T21:05:53.331Z",
+      "checkedAt": "2026-12-17T05:55:12.869Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 461,
+      "latencyMs": 457,
       "error": null,
       "systemName": "OmniAi",
       "version": "0.2.18",
@@ -190,7 +190,7 @@
       "signup": {
         "status": 403,
         "ok": false,
-        "ms": 459,
+        "ms": 515,
         "attempts": 1,
         "url": "https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"
       },
@@ -203,10 +203,10 @@
     },
     {
       "id": "xingchi",
-      "checkedAt": "2026-12-16T21:05:53.325Z",
+      "checkedAt": "2026-12-17T05:55:12.963Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 602,
+      "latencyMs": 662,
       "error": null,
       "systemName": null,
       "version": null,
@@ -230,7 +230,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 598,
+        "ms": 657,
         "attempts": 1,
         "url": "https://t.me/xingchi66bot?start=inv_8111640723"
       },
@@ -243,10 +243,10 @@
     },
     {
       "id": "jarvis",
-      "checkedAt": "2026-12-16T21:05:53.167Z",
+      "checkedAt": "2026-12-17T05:55:12.769Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 437,
+      "latencyMs": 457,
       "error": null,
       "systemName": "贾维斯公益站",
       "version": "0.2.29",
@@ -272,7 +272,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 667,
+        "ms": 447,
         "attempts": 1,
         "url": "https://jarvisai.to/register?aff=EAP5TEKHSWUR"
       },
@@ -285,10 +285,10 @@
     },
     {
       "id": "penguin",
-      "checkedAt": "2026-12-16T21:05:53.769Z",
+      "checkedAt": "2026-12-17T05:55:13.530Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1042,
+      "latencyMs": 1225,
       "error": null,
       "systemName": null,
       "version": null,
@@ -312,7 +312,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1045,
+        "ms": 1230,
         "attempts": 1,
         "url": "https://go.penguin.ooo/?invite=eZkaA95nqQNU"
       },
@@ -325,10 +325,10 @@
     },
     {
       "id": "keyruo",
-      "checkedAt": "2026-12-16T21:05:53.432Z",
+      "checkedAt": "2026-12-17T05:55:13.370Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 704,
+      "latencyMs": 1063,
       "error": null,
       "systemName": "KEY RUO",
       "version": "0.2.29",
@@ -355,7 +355,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 812,
+        "ms": 1013,
         "attempts": 1,
         "url": "https://t.me/+D78ZY7g6x4MzNDBh"
       },
@@ -368,10 +368,10 @@
     },
     {
       "id": "muse",
-      "checkedAt": "2026-12-16T21:05:53.578Z",
+      "checkedAt": "2026-12-17T05:55:13.277Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 850,
+      "latencyMs": 970,
       "error": null,
       "systemName": null,
       "version": null,
@@ -395,7 +395,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 895,
+        "ms": 925,
         "attempts": 1,
         "url": "https://muse.ai/sitemap.xml"
       },
@@ -408,10 +408,10 @@
     },
     {
       "id": "openminds",
-      "checkedAt": "2026-12-16T21:05:53.603Z",
+      "checkedAt": "2026-12-17T05:55:13.121Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 861,
+      "latencyMs": 807,
       "error": null,
       "systemName": "OpenMinds 公益站",
       "version": "0.2.29",
@@ -437,7 +437,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 794,
+        "ms": 804,
         "attempts": 1,
         "url": "https://openminds.one/register?aff=DH5NKGA3YEFR"
       },
@@ -450,9 +450,9 @@
     },
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-16T21:05:59.964Z",
+      "checkedAt": "2026-12-17T05:55:19.340Z",
       "online": true,
-      "latencyMs": 295,
+      "latencyMs": 304,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20260918-cbda758f",
@@ -580,7 +580,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 2059,
+        "ms": 1986,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=szt3"
       },
@@ -611,10 +611,10 @@
     },
     {
       "id": "mirasim",
-      "checkedAt": "2026-12-16T21:05:55.832Z",
+      "checkedAt": "2026-12-17T05:55:17.458Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 3100,
+      "latencyMs": 5147,
       "error": null,
       "systemName": null,
       "version": null,
@@ -638,7 +638,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3104,
+        "ms": 5165,
         "attempts": 1,
         "url": "https://mirasim.ai/pricing"
       },
@@ -651,7 +651,7 @@
     },
     {
       "id": "anyrouter",
-      "checkedAt": "2026-12-16T21:06:00.709Z",
+      "checkedAt": "2026-12-17T05:55:22.292Z",
       "apiOk": false,
       "pricingOk": false,
       "latencyMs": 200,
@@ -678,7 +678,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3062,
+        "ms": 5064,
         "attempts": 1,
         "url": "https://anyrouter.top/register?aff=Z24N"
       },
@@ -691,10 +691,10 @@
     },
     {
       "id": "happycode",
-      "checkedAt": "2026-12-16T21:05:55.740Z",
+      "checkedAt": "2026-12-17T05:55:17.078Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 2803,
+      "latencyMs": 4603,
       "error": null,
       "systemName": "Happy Code",
       "version": "0.0.156",
@@ -721,7 +721,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 2779,
+        "ms": 4725,
         "attempts": 1,
         "url": "https://happycodeai.com/register?aff=5KUZBJEE7FYT"
       },
@@ -734,10 +734,10 @@
     },
     {
       "id": "primerelay",
-      "checkedAt": "2026-12-16T21:05:55.393Z",
+      "checkedAt": "2026-12-17T05:55:16.962Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 2658,
+      "latencyMs": 4648,
       "error": null,
       "systemName": null,
       "version": null,
@@ -761,7 +761,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 2668,
+        "ms": 4643,
         "attempts": 1,
         "url": "https://www.primerelay.online/register?aff=2FXZ7SBATLN2"
       },
@@ -774,10 +774,10 @@
     },
     {
       "id": "codex-relay",
-      "checkedAt": "2026-12-16T21:05:55.599Z",
+      "checkedAt": "2026-12-17T05:55:17.245Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 2863,
+      "latencyMs": 4930,
       "error": null,
       "systemName": null,
       "version": null,
@@ -801,7 +801,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3257,
+        "ms": 4740,
         "attempts": 1,
         "url": "https://codex-relay.codes/register?aff=6jAq"
       },
@@ -814,10 +814,10 @@
     },
     {
       "id": "matrix",
-      "checkedAt": "2026-12-16T21:05:56.462Z",
+      "checkedAt": "2026-12-17T05:55:18.120Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 3724,
+      "latencyMs": 5804,
       "error": null,
       "systemName": null,
       "version": null,
@@ -841,7 +841,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3757,
+        "ms": 5847,
         "attempts": 1,
         "url": "https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"
       },
@@ -854,10 +854,10 @@
     },
     {
       "id": "wanjiadenghuo",
-      "checkedAt": "2026-12-16T21:05:56.035Z",
+      "checkedAt": "2026-12-17T05:55:17.781Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 3227,
+      "latencyMs": 5315,
       "error": null,
       "systemName": "万家灯火",
       "version": "2.29.5",
@@ -883,7 +883,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3310,
+        "ms": 5292,
         "attempts": 1,
         "url": "https://wjapi.vip/register?aff=H6QJLZT5GQHW"
       },
@@ -896,10 +896,10 @@
     },
     {
       "id": "claudeagent",
-      "checkedAt": "2026-12-16T21:05:55.959Z",
+      "checkedAt": "2026-12-17T05:55:17.583Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 3219,
+      "latencyMs": 5264,
       "error": null,
       "systemName": "Claude Agent",
       "version": "v1.0.0-rc.21-rentals-v92-20261215",
@@ -951,7 +951,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3203,
+        "ms": 5263,
         "attempts": 1,
         "url": "https://claudeagent.com.cn/sign-up?aff=MW5x"
       },
