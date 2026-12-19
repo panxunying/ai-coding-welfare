@@ -1978,7 +1978,7 @@ const ANTDIGITAL = CATALOG.find((s) => s.id === 'antdigital');
 // 蚂蚁数科MaaS（Issue #215，https://maas.antdigital.com）：Token Plan for Agent 免费版 1,000 积分 + 邀请绑定双方各得 2,000 积分（首日合计 3,000 积分）。
 // 站内按积分计价、不计入跨站美元合计；兼容 Anthropic（https://maas-api.antdigital.com）与 OpenAI（https://maas-api.antdigital.com/v1），定时探测走 /v1/models（401）。
 test('蚂蚁数科MaaS 排第五：免费版 1000 积分 + 本页邀请 2000 积分，按积分登记且不计入美元合计', () => {
-  assert.equal(ANTDIGITAL.signupUrl, 'https://maas.antdigital.com/invite/SY4GGS3S');
+  assert.equal(ANTDIGITAL.signupUrl, 'https://maas.antdigital.com/invite/UWZY33SG');
   assert.equal(signupProbeUrl(ANTDIGITAL), ANTDIGITAL.signupUrl);
   assert.equal(ANTDIGITAL.homeUrl, 'https://maas.antdigital.com');
   assert.equal(ANTDIGITAL.docsUrl, 'https://maas.antdigital.com/docs');
@@ -2013,7 +2013,7 @@ test('蚂蚁数科MaaS 在总表第五行，首页、详情和横评都写清 30
   assert.ok(row.includes('**3000 积分**'));
   assert.ok(row.includes('注册 1000 积分 + 本页邀请 2000 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
-  assert.ok(row.includes('[点此注册 →](https://maas.antdigital.com/invite/SY4GGS3S)'));
+  assert.ok(row.includes('[点此注册 →](https://maas.antdigital.com/invite/UWZY33SG)'));
   assert.ok(row.includes('注册链接中已自带'), '/invite/ 路径邀请码由链接自带');
   assert.ok(!row.includes('$'), '积分额度不能写成美元');
   const args = { meta: META, sites: [ANTDIGITAL], live: LIVE, css: '', groups: [], history: HIST };
@@ -2021,7 +2021,7 @@ test('蚂蚁数科MaaS 在总表第五行，首页、详情和横评都写清 30
   for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('3000 积分'));
   assert.ok(site.includes('export ANTHROPIC_BASE_URL=https://maas-api.antdigital.com'));
   assert.ok(site.includes('base_url = &quot;https://maas-api.antdigital.com/v1&quot;'));
-  assert.ok(site.includes('SY4GGS3S') && site.includes('Token Plan for Agent'));
+  assert.ok(site.includes('UWZY33SG') && site.includes('Token Plan for Agent'));
   const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
   assert.equal(faq.mainEntity.length, ANTDIGITAL.faq.length);
 });
@@ -2032,10 +2032,10 @@ for (const locale of TRANSLATED_LANGUAGES) {
     const copy = catalog.sites.antdigital;
     for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
       assert.ok(output.includes(`3000 ${catalog.ui.points}`));
-      assert.ok(output.includes('https://maas.antdigital.com/invite/SY4GGS3S'));
+      assert.ok(output.includes('https://maas.antdigital.com/invite/UWZY33SG'));
     }
-    assert.ok(copy.registration.includes('SY4GGS3S'));
-    assert.ok(copy.remarks.includes('SY4GGS3S'));
+    assert.ok(copy.registration.includes('UWZY33SG'));
+    assert.ok(copy.remarks.includes('UWZY33SG'));
     assert.ok(!copy.notes.includes('$'), '积分不能写成美元');
   });
 }

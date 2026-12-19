@@ -160,9 +160,9 @@
     },
     "antdigital": {
       "summary": "Ant Digital MaaS platform offering 1,000 free points on the Token Plan for Agent free tier plus 2,000 referral points for both sides, with Anthropic and OpenAI-compatible APIs.",
-      "registration": "Open the full referral link https://maas.antdigital.com/invite/SY4GGS3S to register (or enter referral code SY4GGS3S within 24 hours of signup to bind). Activate the free Token Plan for Agent package (1,000 points) and create a dedicated Token Plan for Agent API key in the console.",
+      "registration": "Open the full referral link https://maas.antdigital.com/invite/UWZY33SG to register (or enter referral code UWZY33SG within 24 hours of signup to bind). Activate the free Token Plan for Agent package (1,000 points) and create a dedicated Token Plan for Agent API key in the console.",
       "notes": "Balances are counted in platform Credits (points) and excluded from USD totals. Under the official rules (checked 2026-12-19), referral binding must be completed within 24 hours of registration, each referrer is capped at 10 valid referrals per day (excess bindings earn no reward for either party), referral points are valid for 30 days, and the campaign ends on 2026-12-31 23:59:59. Always use a Token Plan for Agent API key: pay-as-you-go keys do not draw from plan credits. Both https://maas-api.antdigital.com (Anthropic) and https://maas-api.antdigital.com/v1 (OpenAI chat) returned HTTP 401 without a key on 2026-12-19; check https://maas.antdigital.com/docs and the console for supported models.",
-      "remarks": "Sign up via https://maas.antdigital.com/invite/SY4GGS3S and bind within 24 hours for 2,000 points each; use a Token Plan for Agent API key to draw from plan points"
+      "remarks": "Sign up via https://maas.antdigital.com/invite/UWZY33SG and bind within 24 hours for 2,000 points each; use a Token Plan for Agent API key to draw from plan points"
     },
     "happycode": {
       "summary": "Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and ask the group owner for the newcomer trial pack.",

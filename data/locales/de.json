@@ -160,9 +160,9 @@
     },
     "antdigital": {
       "summary": "Ant Digital MaaS mit 1.000 kostenlosen Punkten im Token-Plan-for-Agent-Tarif Free plus 2.000 Empfehlungspunkten für beide Seiten, kompatibel mit Anthropic- und OpenAI-APIs.",
-      "registration": "Den vollständigen Empfehlungslink https://maas.antdigital.com/invite/SY4GGS3S öffnen und registrieren (oder den Code SY4GGS3S innerhalb von 24 Stunden nach der Registrierung manuell verknüpfen). Danach den kostenlosen Token Plan for Agent (1.000 Punkte) aktivieren und in der Konsole einen dedizierten Token-Plan-for-Agent-API-Schlüssel erstellen.",
+      "registration": "Den vollständigen Empfehlungslink https://maas.antdigital.com/invite/UWZY33SG öffnen und registrieren (oder den Code UWZY33SG innerhalb von 24 Stunden nach der Registrierung manuell verknüpfen). Danach den kostenlosen Token Plan for Agent (1.000 Punkte) aktivieren und in der Konsole einen dedizierten Token-Plan-for-Agent-API-Schlüssel erstellen.",
       "notes": "Das Guthaben wird in internen Credits (Punkten) geführt und nicht zu den USD-Summen addiert. Laut offiziellen Regeln (geprüft am 2026-12-19) muss die Verknüpfung binnen 24 Stunden erfolgen, jeder Werber ist auf 10 gültige Empfehlungen pro Tag begrenzt (darüber hinaus gibt es für keine Seite eine Prämie), die Prämienpunkte gelten 30 Tage und die Aktion läuft bis 2026-12-31 23:59:59. Unbedingt einen Token-Plan-for-Agent-API-Schlüssel verwenden, da Pay-as-you-go-Schlüssel kein Paketguthaben nutzen. Sowohl https://maas-api.antdigital.com (Anthropic) als auch https://maas-api.antdigital.com/v1 (OpenAI Chat) lieferten am 2026-12-19 ohne Schlüssel HTTP 401; verfügbare Modelle stehen in der Konsole und unter https://maas.antdigital.com/docs.",
-      "remarks": "Über https://maas.antdigital.com/invite/SY4GGS3S registrieren und binnen 24 Stunden verknüpfen (je 2.000 Punkte); für Paketpunkte einen Token-Plan-for-Agent-API-Schlüssel erstellen"
+      "remarks": "Über https://maas.antdigital.com/invite/UWZY33SG registrieren und binnen 24 Stunden verknüpfen (je 2.000 Punkte); für Paketpunkte einen Token-Plan-for-Agent-API-Schlüssel erstellen"
     },
     "happycode": {
       "summary": "Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 beitreten und den Gruppeninhaber nach dem Testpaket für Neukunden fragen.",

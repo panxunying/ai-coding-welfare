@@ -160,9 +160,9 @@
     },
     "antdigital": {
       "summary": "Ant Digital MaaS の Token Plan for Agent 無料版 1,000 ポイントに加え、紹介登録と紐付けで双方 2,000 ポイント。Anthropic / OpenAI 互換 API に対応します。",
-      "registration": "紹介リンク全体 https://maas.antdigital.com/invite/SY4GGS3S から登録してください（未適用の場合は登録後 24 時間以内に紹介コード SY4GGS3S を入力して紐付け）。その後 Token Plan for Agent 無料版（1,000 ポイント）を有効化し、コンソールで Token Plan for Agent 専用の API キーを作成します。",
+      "registration": "紹介リンク全体 https://maas.antdigital.com/invite/UWZY33SG から登録してください（未適用の場合は登録後 24 時間以内に紹介コード UWZY33SG を入力して紐付け）。その後 Token Plan for Agent 無料版（1,000 ポイント）を有効化し、コンソールで Token Plan for Agent 専用の API キーを作成します。",
       "notes": "残高はサイト内 Credits（ポイント）建てのため、米ドル合計には含めません。公式ルール（2026-12-19 確認）では、登録後 24 時間以内の紐付けが必要で、紹介者 1 人あたり 1 日 10 件まで有効（上限超過の紐付けは双方とも報酬対象外）、報酬の有効期限は 30 日間、キャンペーンは 2026-12-31 23:59:59 までです。従量課金用キーはプラン枠を消費しないため、必ず Token Plan for Agent タイプの API キーを使用してください。2026-12-19 の実測では https://maas-api.antdigital.com（Anthropic）と https://maas-api.antdigital.com/v1（OpenAI chat）の双方がキーなしで HTTP 401 を返しました。対応モデルはコンソールおよび https://maas.antdigital.com/docs を参照してください。",
-      "remarks": "https://maas.antdigital.com/invite/SY4GGS3S から登録し 24 時間以内に紐付けで双方 2,000 ポイント；プラン枠を使うには Token Plan for Agent 専用 API キーが必要"
+      "remarks": "https://maas.antdigital.com/invite/UWZY33SG から登録し 24 時間以内に紐付けで双方 2,000 ポイント；プラン枠を使うには Token Plan for Agent 専用 API キーが必要"
     },
     "happycode": {
       "summary": "Happy Code に登録すると $100 分のクレジットを受け取れます。QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください。",
