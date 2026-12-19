@@ -22,7 +22,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 
 Übersetzter Leitfaden zu den aufgeführten Diensten. Beträge, Modell-IDs, Preise und Empfehlungslinks stammen aus denselben Daten wie die chinesische Ausgabe. Ausführliche Vergleiche, Verlauf, Anbieterdokumentation und manche Benutzeroberflächen bleiben auf Chinesisch.
 
-**Datenstand:** 2026-12-19 17:09 UTC
+**Datenstand:** 2026-12-19 21:21 UTC
 
 ## Anbieterübersicht
 
@@ -73,7 +73,7 @@ Sub2API-Plattform mit 0,5 internen Einheiten bei Registrierung und 0,5 pro tägl
 - **Registrierung**: 0.5 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 0.5 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Vollständigen Link mit aff=DL3GJB6SVB nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt
 
 
@@ -111,7 +111,7 @@ New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten verge
 - **Empfehlungsbonus**: 250 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -151,7 +151,7 @@ Einheitliches KI-API-Gateway (auf der Website „红联 API“) für GPT, Claude
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben
 - **Tägliches Guthaben**: Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
 
 
@@ -187,7 +187,7 @@ Gemeinnützige GPT-6.2-Station: Tritt der Telegram-Gruppe bei und schreibe dem B
 - **Guthaben am ersten Tag / Tarif**: 50 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten
 
 
@@ -223,7 +223,7 @@ Kostenloser, unbegrenzter API-Zugriff auf GPT-6-Modelle. Den Registrierungs-Einl
 - **Empfehlungsbonus**: 800 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
 
 
@@ -260,7 +260,7 @@ Ant Digital MaaS mit 1.000 kostenlosen Punkten im Token-Plan-for-Agent-Tarif Fre
 - **Empfehlungsbonus**: 2000 Punkte
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Über https://maas.antdigital.com/invite/UWZY33SG registrieren und binnen 24 Stunden verknüpfen (je 2.000 Punkte); für Paketpunkte einen Token-Plan-for-Agent-API-Schlüssel erstellen
 
 
@@ -298,7 +298,7 @@ Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, ei
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -332,7 +332,7 @@ Codex-orientiertes öffentliches Gateway. Über den Empfehlungslink registrieren
 - **Guthaben am ersten Tag / Tarif**: ≈$300
 - **Tägliches Guthaben**: ≈$300/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden
 
 
@@ -369,7 +369,7 @@ Offizielles Modell-Gateway für PenguinHarness (penguin): Bei Registrierung gibt
 - **Registrierung**: ¥50
 - **Tägliches Guthaben**: ¥100/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Über diesen Link registrieren (invite=eZkaA95nqQNU beibehalten); ¥10 allgemein + ¥40 Gemini bei Registrierung und ¥100 täglicher Check-in; Standardkonten nutzen standardmäßig PenguinHarness (MMSP), direkter Anthropic-/OpenAI-Zugang erfordert VIP oder Admin-Freigabe
 
 
@@ -406,7 +406,7 @@ Sub2API-Community-Relay (keyruo): Tritt der Telegram-Gruppe „keyruo公益“ b
 - **Einlösecode aus der Telegram-Gruppe**: 100 Punkte
 - **Tägliches Guthaben**: 100 Punkte/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen
 
 
@@ -443,7 +443,7 @@ Metas persönlicher KI-Agent (Web, iOS und Android): Über https://muse.ai/join 
 - **Code DFG0E3 binnen 48 Std. in den Einstellungen einlösen**: 1B tokens
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Metas persönlicher KI-Agent; Code DFG0E3 innerhalb von 48 Stunden in den Einstellungen (Settings) einlösen für je 1 Milliarde (1B) Muse-Tokens
 
 
@@ -480,7 +480,7 @@ Gemeinnützige Codex-(GPT-)Station: Nach 0:00 Uhr Pekinger Zeit einmal täglich 
 - **Guthaben am ersten Tag / Tarif**: 200 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 200 interne Einheiten (keine USD)/Tag · Tageskontingent (wird zurückgesetzt; kein Übertrag)
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one
 
 
@@ -563,7 +563,7 @@ Multi-Agent-Arbeitsumgebung fürs Programmieren. Empfehlungsstufen summieren sic
 - **Empfehlungsbonus**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
 
 
@@ -601,7 +601,7 @@ New-API-Gateway mit Registrierungs-/Empfehlungsprämien, täglichen Check-ins un
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -638,7 +638,7 @@ Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 
 - **Registrierung**: $100
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -674,7 +674,7 @@ Prime Relay bietet am Registrierungstag $20 Guthaben und unterstützt tägliche 
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -710,7 +710,7 @@ Registriere dich bei Codex Relay und erhalte 10 US-Dollar API-Guthaben.
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -745,7 +745,7 @@ OpenAI-kompatibles Gateway und App-Store mit internen Punkten, Empfehlungsprämi
 - **Empfehlungsbonus**: 600 Punkte
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -781,7 +781,7 @@ Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben
 - **Tägliches Guthaben**: Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -817,7 +817,7 @@ Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Kein Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-19 17:08 UTC
+- **Datenstand**: 2026-12-19 21:21 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
