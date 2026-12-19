@@ -404,6 +404,83 @@
       ]
     },
     {
+      "id": "antdigital",
+      "name": "蚂蚁数科MaaS",
+      "subtitle": "Token Plan for Agent 免费版 1,000 积分 + 邀请绑定双方各得 2,000 积分 · 兼容 Anthropic / OpenAI 双协议",
+      "remarks": "通过本页邀请链接（https://maas.antdigital.com/invite/SY4GGS3S）注册并在 24 小时内完成绑定，双方各得 2,000 积分；需创建 Token Plan for Agent 专属 API Key 才会抵扣套餐积分",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 1000,
+        "invite": 2000,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "point",
+        "note": "官方 /api/v1/agent-credit/specs 公示 Token Plan for Agent 免费版（¥0）含 1,000 积分；通过本页邀请链接注册并在 24 小时内完成绑定，双方各得 2,000 积分（首日合计 3,000 积分）。站内按积分计价，不计入跨站美元合计。"
+      },
+      "signupUrl": "https://maas.antdigital.com/invite/SY4GGS3S",
+      "homeUrl": "https://maas.antdigital.com",
+      "docsUrl": "https://maas.antdigital.com/docs",
+      "statusApi": "https://maas-api.antdigital.com/v1/models",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "积分制",
+        "免费额度",
+        "Anthropic 兼容",
+        "OpenAI 兼容",
+        "Claude Code",
+        "Codex"
+      ],
+      "highlights": [
+        "Token Plan for Agent 免费版含 1,000 积分，通过本页邀请链接注册并在 24 小时内绑定再得 2,000 积分，合计 3,000 积分",
+        "同时提供 Anthropic 兼容（https://maas-api.antdigital.com）与 OpenAI 兼容（https://maas-api.antdigital.com/v1）接口，支持 Claude Code、Codex、OpenCode、Qwen Code、OpenClaw 等开发工具",
+        "模型广场已上线 DeepSeek、Qwen、GLM、Kimi、MiniMax、Ling 等多厂商模型（公开目录含 140+ 模型，以控制台套餐可用列表为准）",
+        "使用套餐积分前需在控制台创建 Token Plan for Agent 类型的专属 API Key，按量付费类型的 Key 不会抵扣套餐积分"
+      ],
+      "endpoints": {
+        "anthropic": "https://maas-api.antdigital.com",
+        "openai": "https://maas-api.antdigital.com/v1"
+      },
+      "modelsSummary": "DeepSeek / Qwen / GLM / Kimi / MiniMax / Ling 等",
+      "modelsNote": "2026-12-19 实测公开目录 /api/v1/model-service/public/page-list 收录 141 个模型，含 DeepSeek-V4.1-Flash、Qwen4-Max、GLM 5.4、Kimi K3.1 Pro、MiniMax M4、Ling 3.2 等；不同模型与思考/工具调用的积分消耗不同，Token Plan for Agent 实际可调用模型清单以登录后控制台为准。",
+      "faq": [
+        [
+          "蚂蚁数科MaaS 新用户能领多少免费额度？",
+          "按官方接口 /api/v1/agent-credit/specs 与前端活动规则（2026-12-19 核对），Token Plan for Agent 免费版（¥0）含 1,000 积分；通过本页邀请链接注册并在注册后 24 小时内完成绑定，双方各得 2,000 积分，首日合计 3,000 积分。积分与美元无公开换算关系，不计入跨站美元合计。"
+        ],
+        [
+          "通过本页邀请链接注册，邀请奖励有哪些限制？",
+          "打开本页完整邀请链接 https://maas.antdigital.com/invite/SY4GGS3S 注册（或在注册成功后 24 小时内手动补填推荐码 SY4GGS3S 完成绑定）。官网规则写明：每位推荐人每日限 10 名有效邀请，超额绑定不成立、双方均无奖励；绑定成功即发奖，奖励积分有效期 30 天；活动截至 2026 年 12 月 31 日 23:59:59。"
+        ],
+        [
+          "如何在 Claude Code / Codex / OpenCode 中接入？",
+          "先登录蚂蚁数科MaaS 控制台，开通免费版并创建「Token Plan for Agent」类型的专属 API Key（按量付费 Key 不扣套餐积分）。Claude Code 配置 ANTHROPIC_BASE_URL=https://maas-api.antdigital.com，Codex / OpenCode / OpenAI SDK 配置 base_url=https://maas-api.antdigital.com/v1（wire_api = chat），可用模型 ID 在控制台模型广场或接入文档（https://maas.antdigital.com/docs）确认。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "支付宝 / 蚂蚁数科账号登录注册"
+        ],
+        "requirements": [
+          "请从本页完整邀请链接 https://maas.antdigital.com/invite/SY4GGS3S 进入注册，确保在注册成功后 24 小时内完成推荐关系绑定（未自动带入时可在 24 小时内手动填写推荐码 SY4GGS3S）",
+          "登录后先开通 Token Plan for Agent 免费版（1,000 积分），并在控制台创建 Token Plan for Agent 类型的专属 API Key",
+          "推荐人每日有效邀请上限为 10 名；若当日名额已满，次日在仍处于注册后 24 小时内时可重新绑定"
+        ]
+      },
+      "earnMore": [
+        "邀请好友：在控制台获取自己的专属邀请链接分享给好友，好友注册并在 24 小时内完成绑定，双方各得 2,000 积分（每位推荐人每日限 10 名，奖励有效期 30 天，活动截至 2026-12-31 23:59:59）",
+        "官方另提供 Token Plan for Agent 付费套餐（探索版 / 构建版 / 进阶版等）与按量付费模式，免费积分用完后按需评估"
+      ],
+      "caveats": [
+        "站内额度按积分（Credits）计价，不计入跨站美元合计；不同模型、上下文长度及工具调用消耗积分不同，具体以控制台账单与定价页为准",
+        "邀请奖励有明确限制（2026-12-19 核对官网规则）：须在注册后 24 小时内绑定；每位推荐人每日上限 10 名有效邀请，超额绑定不成立且双方无奖励；奖励有效期 30 天；活动截至 2026 年 12 月 31 日 23:59:59",
+        "务必创建「Token Plan for Agent」类型的 API Key：官方引导明确提示其他类型（如按量付费）的 Key 不会使用套餐积分额度，误用可能产生后付费账单",
+        "实测 2026-12-19：https://maas.antdigital.com/invite/SY4GGS3S 返回 HTTP 200，https://maas-api.antdigital.com/v1/models 与 /v1/messages 未带 Key 返回 HTTP 401（双协议网关在线），/api/v1/agent-credit/specs 返回免费版 1,000 积分；实际发奖与模型调用以登录后台为准"
+      ],
+      "community": []
+    },
+    {
       "id": "xingchi",
       "name": "星驰管家",
       "subtitle": "通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足",
