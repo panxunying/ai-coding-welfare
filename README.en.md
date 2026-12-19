@@ -22,7 +22,7 @@ Community gateways, free API credits and low-cost plans for Claude Code, Codex a
 
 A translated guide to the listed services. Amounts, model IDs, prices and referral URLs are generated from the same data as the Chinese edition. Detailed comparison, history, upstream documentation and some service interfaces remain in Chinese.
 
-**Snapshot updated:** 2026-12-19 05:16 UTC
+**Snapshot updated:** 2026-12-19 12:13 UTC
 
 ## Site overview
 
@@ -73,7 +73,7 @@ Sub2API platform with 0.5 site units on signup and 0.5 site units via daily chec
 - **Signup**: 0.5 site units (not USD)
 - **Daily credits**: 0.5 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing
 
 
@@ -111,7 +111,7 @@ New API gateway with Claude and GPT services; bonuses use internal site units, n
 - **Referral bonus**: 250 site units (not USD)
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -151,7 +151,7 @@ Unified AI API gateway (shown on the site as 红联 API) for GPT, Claude, Gemini
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + 0.5 site units (not USD) general balance
 - **Daily credits**: Check in with /签到 in the QQ group; rewards and conditions follow the group's rules
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -187,7 +187,7 @@ GPT-6.2-series community relay: join the Telegram group and DM the bot for a reg
 - **First-day credits / plan**: 50 site units (not USD)
 - **Daily credits**: 50 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time
 
 
@@ -223,7 +223,7 @@ Free, unlimited GPT-6-series API access. Get a registration invitation code from
 - **Referral bonus**: 800 site units (not USD)
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -260,7 +260,7 @@ Ant Digital MaaS platform offering 1,000 free points on the Token Plan for Agent
 - **Referral bonus**: 2000 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Sign up via https://maas.antdigital.com/invite/UWZY33SG and bind within 24 hours for 2,000 points each; use a Token Plan for Agent API key to draw from plan points
 
 
@@ -298,7 +298,7 @@ Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a acce
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -332,7 +332,7 @@ Codex-focused public relay. Register through the referral link, then claim about
 - **First-day credits / plan**: ≈$300
 - **Daily credits**: ≈$300/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Register through the full referral link, keep aff=EAP5TEKHSWUR, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1
 
 
@@ -369,7 +369,7 @@ Official model gateway for PenguinHarness (penguin): signup grants ¥10 general 
 - **Signup**: ¥50
 - **Daily credits**: ¥100/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Register via this link (keep invite=eZkaA95nqQNU); ¥10 general + ¥40 Gemini on signup and ¥100 daily check-in; standard users default to PenguinHarness (MMSP), while direct Anthropic/OpenAI endpoints require VIP or admin approval
 
 
@@ -406,7 +406,7 @@ Sub2API community relay (keyruo): join the “keyruo公益” Telegram group and
 - **Redemption code from the Telegram group**: 100 points
 - **Daily credits**: 100 points/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -443,7 +443,7 @@ Meta's personal AI agent (Web, iOS and Android): join via https://muse.ai/join a
 - **Redeem code DFG0E3 in Settings within 48 hours**: 1B tokens
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Meta's personal AI agent; redeem code DFG0E3 in Settings within 48 hours of joining for 1 billion (1B) Muse tokens each
 
 
@@ -480,7 +480,7 @@ Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your 
 - **First-day credits / plan**: 200 site units (not USD)
 - **Daily credits**: 200 site units (not USD)/day · Daily pool (resets; no rollover)
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
@@ -563,7 +563,7 @@ Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = U
 - **Referral bonus**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -601,7 +601,7 @@ New API gateway with signup/referral credits, daily check-ins and Anthropic/Open
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -638,7 +638,7 @@ Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and
 - **Signup**: $100
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -674,7 +674,7 @@ Prime Relay offers $20 in credits on the first day of registration and supports 
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -710,7 +710,7 @@ Register with Codex Relay to receive $10 in API credits.
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 
 
 ### Registration requirements
@@ -745,7 +745,7 @@ OpenAI-compatible gateway and app store using internal points, with referral and
 - **Referral bonus**: 600 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 
 
 ### Registration requirements
@@ -781,7 +781,7 @@ Join QQ group 1064350952 and link your QQ and site accounts to receive 50 intern
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + ¥2 general trial credit
 - **Daily credits**: After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -817,7 +817,7 @@ The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax.
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: No check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Snapshot updated**: 2026-12-19 12:13 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 
