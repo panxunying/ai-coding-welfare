@@ -193,6 +193,12 @@
       "registration": "Use o link de indicação com GitHub ou LinuxDO. Contas GitHub devem ter pelo menos 1 ano. Saia e entre novamente se os créditos não aparecerem.",
       "notes": "Faça check-in no painel; eventos e indicações podem render mais créditos. Sem promessa de SLA ou recargas. O conteúdo das requisições é restrito a chinês, inglês, francês, alemão e russo: prompts em português, hindi ou japonês podem retornar HTTP 400. Esta tradução do diretório não altera essa restrição. Contas em massa, abuso e indicações falsas podem causar banimento."
     },
+    "wuxiankeneng": {
+      "summary": "Plataforma Sub2API com 0,5 unidade interna no cadastro e 0,5 no check-in diário, multiplicador padrão de 0,12x para texto, API OpenAI Responses e modelos de imagem.",
+      "registration": "Abra o link completo https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB mantendo aff=DL3GJB6SVB. Apenas e-mails @qq.com com código de verificação são aceitos (sem código de convite separado nem OAuth). Escolha o grupo de modelos correspondente no console antes de criar a chave de API.",
+      "notes": "O saldo usa unidades internas da plataforma (recarga ¥1 = 1 unidade, multiplicador de texto 0,12x com desconto em cache) e fica fora dos totais em USD. Os valores de 0,5 no cadastro e 0,5 no check-in diário vêm da submissão do operador (Issue #219) e não foram testados com conta autenticada. As configurações públicas (verificadas em 2026-12-19) mostram sub2api v0.2.27 com lista branca @qq.com e redefinição de senha desativada. Use https://api.wuxiankeneng.top/v1 com OpenAI Responses; consulte https://api.wuxiankeneng.top/first-request.html e https://api.wuxiankeneng.top/cost-estimate.html.",
+      "remarks": "Use o link completo (mantenha aff=DL3GJB6SVB); apenas e-mail @qq.com, recarga 1:1 em RMB e multiplicador de texto 0,12x com cobrança por cache"
+    },
     "docode": {
       "summary": "Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólares americanos.",
       "registration": "Somente e-mail e senha, com verificação por e-mail e Cloudflare Turnstile. Confira o código {inviteCode} no formulário antes de enviar; não é possível adicioná-lo depois. O domínio alternativo usa a mesma conta e saldo.",
