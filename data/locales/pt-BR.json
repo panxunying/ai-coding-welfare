@@ -160,9 +160,9 @@
     },
     "antdigital": {
       "summary": "Plataforma Ant Digital MaaS com 1.000 pontos no plano gratuito Token Plan for Agent mais 2.000 pontos de indicação para ambos, com APIs compatíveis com Anthropic e OpenAI.",
-      "registration": "Abra o link completo https://maas.antdigital.com/invite/SY4GGS3S para se cadastrar (ou informe o código SY4GGS3S em até 24 horas após o cadastro para vincular). Ative o plano gratuito Token Plan for Agent (1.000 pontos) e crie no console uma chave de API dedicada do tipo Token Plan for Agent.",
+      "registration": "Abra o link completo https://maas.antdigital.com/invite/UWZY33SG para se cadastrar (ou informe o código UWZY33SG em até 24 horas após o cadastro para vincular). Ative o plano gratuito Token Plan for Agent (1.000 pontos) e crie no console uma chave de API dedicada do tipo Token Plan for Agent.",
       "notes": "Os saldos são contabilizados em Credits (pontos) da plataforma e ficam fora dos totais em USD. Pelas regras oficiais (verificadas em 2026-12-19), o vínculo precisa ocorrer em até 24 horas após o cadastro, cada indicador tem limite de 10 indicações válidas por dia (vínculos excedentes não geram recompensa para nenhum lado), os pontos de bônus valem por 30 dias e a campanha vai até 2026-12-31 23:59:59. Use sempre uma chave de API do tipo Token Plan for Agent, pois chaves pré/pós-pagas por uso não consomem os créditos do plano. Em 2026-12-19, tanto https://maas-api.antdigital.com (Anthropic) quanto https://maas-api.antdigital.com/v1 (OpenAI chat) retornaram HTTP 401 sem chave; consulte o console e https://maas.antdigital.com/docs para ver os modelos suportados.",
-      "remarks": "Cadastre-se via https://maas.antdigital.com/invite/SY4GGS3S e vincule em até 24h para ganhar 2.000 pontos cada; crie uma chave Token Plan for Agent para usar os pontos do plano"
+      "remarks": "Cadastre-se via https://maas.antdigital.com/invite/UWZY33SG e vincule em até 24h para ganhar 2.000 pontos cada; crie uma chave Token Plan for Agent para usar os pontos do plano"
     },
     "happycode": {
       "summary": "Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários.",
