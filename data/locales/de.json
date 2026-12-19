@@ -193,6 +193,12 @@
       "registration": "Über den Empfehlungslink mit GitHub oder LinuxDO registrieren. GitHub-Konten müssen mindestens 1 Jahr alt sein. Falls Guthaben fehlt, abmelden und erneut anmelden.",
       "notes": "Check-in im Dashboard; Aktionen und Empfehlungen können weiteres Guthaben bringen. Keine SLA oder Aufladungen zugesagt. Anfrageinhalte sind auf Chinesisch, Englisch, Französisch, Deutsch und Russisch beschränkt: Hindi, Portugiesisch oder Japanisch können HTTP 400 auslösen. Die Übersetzung dieses Verzeichnisses ändert das nicht. Massenkonten, Missbrauch und fingierte Empfehlungen können zur Sperrung führen."
     },
+    "wuxiankeneng": {
+      "summary": "Sub2API-Plattform mit 0,5 internen Einheiten bei Registrierung und 0,5 pro täglichem Check-in, 0,12x Text-Multiplikator, OpenAI Responses API und Bildmodellen.",
+      "registration": "Den vollständigen Empfehlungslink https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB öffnen und aff=DL3GJB6SVB beibehalten. Es werden nur @qq.com-Adressen mit E-Mail-Bestätigung akzeptiert (kein Einladungscode und kein OAuth nötig). Vor dem Erstellen eines API-Schlüssels in der Konsole die passende Modellgruppe wählen.",
+      "notes": "Das Guthaben wird in internen Einheiten geführt (Aufladung ¥1 = 1 Guthabeneinheit, 0,12x Textgruppen-Multiplikator mit Cache-Rabatt) und nicht zu USD-Summen addiert. Die Angaben zu 0,5 Startguthaben und 0,5 täglichem Check-in stammen aus der Betreiber-Einreichung (Issue #219) und wurden nicht mit angemeldetem Konto getestet. Die öffentlichen Einstellungen (geprüft am 2026-12-19) zeigen sub2api v0.2.27 mit @qq.com-Whitelist und deaktiviertem Passwort-Reset. Endpunkt https://api.wuxiankeneng.top/v1 mit OpenAI Responses API nutzen; Anleitungen unter https://api.wuxiankeneng.top/first-request.html und https://api.wuxiankeneng.top/cost-estimate.html.",
+      "remarks": "Vollständigen Link mit aff=DL3GJB6SVB nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt"
+    },
     "docode": {
       "summary": "New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten vergeben, nicht in US-Dollar.",
       "registration": "Nur E-Mail und Passwort, mit E-Mail-Bestätigung und Cloudflare Turnstile. Vor dem Absenden den Empfehlungscode {inviteCode} im Formular prüfen; nachträgliches Eintragen ist nicht möglich. Die alternative Domain nutzt dasselbe Konto und Guthaben.",

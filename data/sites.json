@@ -64,6 +64,92 @@
   },
   "sites": [
     {
+      "id": "wuxiankeneng",
+      "name": "无限可能 API",
+      "subtitle": "Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图",
+      "remarks": "使用本页完整邀请链接（保留 aff=DL3GJB6SVB）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": 0.5,
+        "invite": null,
+        "dailyCheckin": 0.5,
+        "approx": false,
+        "unit": "site-usd",
+        "note": "注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验。站方费用估算页写明常规充值 ¥1 = 1 站内余额（人民币 1:1 到账），文本组默认倍率 0.12 且支持缓存读取优惠计价；因不是按美元汇率折算，按站内刀登记、不计入跨站美元合计。"
+      },
+      "signupUrl": "https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB",
+      "homeUrl": "https://api.wuxiankeneng.top",
+      "docsUrl": "https://api.wuxiankeneng.top/first-request.html",
+      "statusApi": "https://api.wuxiankeneng.top/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "Sub2API",
+        "每日签到",
+        "0.12 倍率",
+        "OpenAI Responses",
+        "Codex",
+        "GPT-6.3-Astra",
+        "AI 绘图"
+      ],
+      "highlights": [
+        "注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验",
+        "文本组默认倍率 0.12，人民币 1:1 充值到账，支持 95% 缓存命中优惠计费并在使用记录中展示缓存命中明细",
+        "公开模型广场已上线 GPT-6.3-Astra、GPT-6.2-Astra / Sol、GPT-6.1-Sol / Terra、GPT-6 / GPT-5.6 及 GPT Image / Gemini 绘图模型",
+        "支持 OpenAI Responses API（Base URL 为 https://api.wuxiankeneng.top/v1）、流式输出（SSE）与多档推理强度，适配 Codex、DeepSeek Harness（DSH）与 OpenAI 兼容客户端",
+        "内置新手接入教程（first-request.html）、同档费用估算工具（cost-estimate.html）与「星芽」AI 客服及工单支持"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": "https://api.wuxiankeneng.top/v1"
+      },
+      "openaiWireApi": "responses",
+      "openaiAuthRequired": true,
+      "defaultModel": "gpt-6.3-astra",
+      "modelsSummary": "GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 绘图",
+      "modelsNote": "2026-12-19 实测公开模型广场 /api/v1/model-plaza 开放 3 个分组：文本组（0.12 倍率）含 gpt-6.3-astra、gpt-6.2-astra、gpt-6.2-sol、gpt-6.1-sol、gpt-6.1-terra、gpt-6-astra、gpt-6-luna、gpt-5.6-sol 等；gpt图片分组（0.997 倍率）含 gpt-image-1/1.5/2/2.5/2.6 系列；大香蕉生图（1 倍率）含 gemini-3-pro-image、gemini-3.1-flash-image、gemini-nano-banana-2.1/3 等。具体可用模型与实时扣费请以站内模型广场和使用记录为准。",
+      "faq": [
+        [
+          "无限可能 API 新用户能拿多少免费额度？",
+          "按站长投稿（Issue #219），注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验。站点人民币充值比例为 1:1（¥1 到账 1 站内余额），文本组默认倍率 0.12 且支持缓存读取优惠计价，因不按美元折算，本页按站内刀登记、不计入跨站美元合计。"
+        ],
+        [
+          "注册需要邀请码或海外账号吗？",
+          "不需要注册邀请码，也无需 GitHub 或 LinuxDO 账号。打开本页完整邀请链接 https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB（保留 aff=DL3GJB6SVB）即可注册；目前仅支持 QQ 邮箱（@qq.com）并需要接收邮箱验证码。"
+        ],
+        [
+          "如何接入 Codex / OpenAI 兼容客户端？",
+          "登录后在控制台先选好对应分组（如 0.12 倍率文本组）再创建 API Key，客户端配置 Base URL 为 https://api.wuxiankeneng.top/v1，使用 OpenAI Responses 协议（wire_api = responses），详细示例见官方新手接入页 https://api.wuxiankeneng.top/first-request.html。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "QQ 邮箱 + 邮箱验证码 + 密码"
+        ],
+        "requirements": [
+          "打开本页完整邀请链接 https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB（保留 aff=DL3GJB6SVB）；站点开启 affiliate，无需单独填写注册邀请码",
+          "目前仅支持 @qq.com 邮箱注册并需完成邮箱验证码验证（2026-12-19 实测公开配置 registration_email_suffix_whitelist 为 [\"@qq.com\"]）",
+          "注册完成后先按目标模型选择对应分组（文本组 / gpt图片分组 / 大香蕉生图）再创建 API Key"
+        ]
+      },
+      "earnMore": [
+        "每日签到：站长投稿说明每日签到可得 0.5 站内刀，可与注册赠送的 0.5 站内刀叠加使用",
+        "邀请好友：站点已开启 affiliate 推广功能，登录后可在控制台查看专属推广链接与规则"
+      ],
+      "caveats": [
+        "仅支持 @qq.com 邮箱注册（需邮箱验证码），未开放第三方 OAuth 登录，且不支持密码找回（password_reset_enabled=false），请妥善保管账号密码",
+        "额度按站内余额计价（常规充值 ¥1 = 1 站内余额，文本组默认倍率 0.12），不计入跨站美元合计；实际扣费以控制台「使用记录」为准",
+        "官方新手接入页与投稿说明面向 OpenAI 兼容 / Responses API（Codex、DSH、OpenAI SDK），未登记 Anthropic 原生兼容协议",
+        "如需后续充值，官方接入页注明流程为支付宝付款后在站内提交付款信息并人工审核入账，并非付款秒到",
+        "实测 2026-12-19：/api/v1/settings/public 返回 200（sub2api v0.2.27、注册开放）、/api/v1/model-plaza 公开可读、/v1/models 未带 Key 返回 401；0.5 注册与 0.5 签到额度为站长投稿（Issue #219）提供，未经登录实测"
+      ],
+      "community": [
+        "新手接入教程：https://api.wuxiankeneng.top/first-request.html",
+        "费用估算工具：https://api.wuxiankeneng.top/cost-estimate.html"
+      ]
+    },
+    {
       "id": "docode",
       "name": "DoCode",
       "subtitle": "New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上",

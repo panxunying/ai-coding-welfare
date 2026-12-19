@@ -193,6 +193,12 @@
       "registration": "紹介リンクから GitHub または LinuxDO で登録します。GitHub アカウントは作成から 1 年以上が必要です。残高が表示されない場合は、一度ログアウトして再ログインしてください。",
       "notes": "管理画面でチェックインできます。イベントや紹介で追加特典が付く場合もあります。SLA やチャージ機能は保証しません。リクエスト内容は中国語・英語・フランス語・ドイツ語・ロシア語に限定され、日本語・ヒンディー語・ポルトガル語では HTTP 400 になる場合があります。この案内の翻訳によって制限が変わることはありません。大量アカウント、不正利用、架空の紹介は利用停止の対象です。"
     },
+    "wuxiankeneng": {
+      "summary": "Sub2API 基盤。登録で 0.5、毎日チェックインで 0.5 サイト内単位。テキストグループ既定 0.12 倍率、OpenAI Responses API と画像生成モデルに対応。",
+      "registration": "紹介リンク全体 https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB を開き、aff=DL3GJB6SVB を保持して登録してください。@qq.com メールアドレスとメール認証のみ対応（登録用招待コードや OAuth は不要）。コンソールで対応グループを選んでから API キーを作成します。",
+      "notes": "残高はサイト内単位建て（人民元チャージ 1:1 相当、テキストグループ既定 0.12 倍率・キャッシュヒット割引あり）のため米ドル合計には含めません。登録 0.5・毎日チェックイン 0.5 の数値は運営者の申請（Issue #219）に基づくもので、ログイン実測はしていません。公開設定（2026-12-19 確認）では sub2api v0.2.27、@qq.com ホワイトリスト、パスワード再設定無効を確認。エンドポイントは OpenAI Responses 互換の https://api.wuxiankeneng.top/v1、ガイドは https://api.wuxiankeneng.top/first-request.html と https://api.wuxiankeneng.top/cost-estimate.html を参照してください。",
+      "remarks": "完全な紹介リンク（aff=DL3GJB6SVB 保持）を使用；@qq.com 認証のみ、人民元 1:1・テキスト既定 0.12 倍率およびキャッシュヒット課金対応"
+    },
     "docode": {
       "summary": "Claude と GPT を扱う New API ゲートウェイ。特典は米ドルではなくサイト内単位です。",
       "registration": "メールとパスワードのみ。メール認証と Cloudflare Turnstile が必要です。送信前に紹介コード {inviteCode} が入力されているか確認してください。登録後の追加はできません。代替ドメインでも同じアカウントと残高を使います。",

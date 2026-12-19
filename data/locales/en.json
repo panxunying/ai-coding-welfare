@@ -193,6 +193,12 @@
       "registration": "Use the referral link with GitHub or LinuxDO. GitHub accounts must be at least 1 year old. Sign out and sign in again if awarded credits do not appear.",
       "notes": "Check in through the dashboard; provider events and referrals may offer more credits. No SLA or top-ups are promised. Request content is restricted to Chinese, English, French, German and Russian: Hindi, Portuguese or Japanese prompts may return HTTP 400. This translated directory does not change that restriction. Bulk accounts, abuse and fake referrals can lead to a ban."
     },
+    "wuxiankeneng": {
+      "summary": "Sub2API platform with 0.5 site units on signup and 0.5 site units via daily check-in, 0.12x default text-group multiplier, OpenAI Responses API and image models.",
+      "registration": "Open the full referral link https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB and keep aff=DL3GJB6SVB. Only @qq.com email addresses with email verification are accepted (no invitation code or third-party OAuth required). Choose the matching model group in the console before creating an API key.",
+      "notes": "Balances are tracked in internal site units (¥1 top-up equals 1 balance unit, 0.12x text-group multiplier with cached-input discounts) and excluded from USD totals. The 0.5 signup and 0.5 daily check-in figures come from the operator submission (Issue #219) and were not verified with a signed-in account. Public settings (checked 2026-12-19) show sub2api v0.2.27 with @qq.com whitelist and password reset disabled. Use https://api.wuxiankeneng.top/v1 with OpenAI Responses API; see https://api.wuxiankeneng.top/first-request.html and https://api.wuxiankeneng.top/cost-estimate.html for guides and estimates.",
+      "remarks": "Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing"
+    },
     "docode": {
       "summary": "New API gateway with Claude and GPT services; bonuses use internal site units, not US dollars.",
       "registration": "Email and password only, with email verification and Cloudflare Turnstile. Confirm referral code {inviteCode} in the signup form before submitting; a missing code cannot be added retroactively. The alternative domain uses the same account and balance.",
