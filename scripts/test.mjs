@@ -1570,7 +1570,7 @@ test('在架站点按目录排序，ChatflowsAI 排第三、OmniAI 第四、贾�
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
   const OMNIAI = CATALOG.find((s) => s.id === 'omniai');
-  assert.equal(OMNIAI.signupUrl, 'https://sub.omniai.cc/register?aff=B9383CWXD4JK');
+  assert.equal(OMNIAI.signupUrl, 'https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8');
   assert.equal(OMNIAI.homeUrl, 'https://sub.omniai.cc');
   assert.equal(OMNIAI.statusApi, 'https://sub.omniai.cc/api/v1/settings/public');
 });
@@ -1599,7 +1599,7 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
   assert.equal(rows[3].split('|')[1].trim(), '**OmniAI**');
   const row = rows[3];
-  assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=B9383CWXD4JK)'));
+  assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
   assert.ok(row.includes('本页邀请 800 站内刀'));
   assert.ok(row.includes('https://t.me/OmniAI_cc_Assistant_Bot'), '备注列要说明注册邀请码去哪领');
@@ -1613,7 +1613,7 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   const args = { meta: META, sites: [OMNIAI], live: LIVE, css: '', groups: [], history: HIST };
   for (const html of [renderHtml(args), renderSitePage({ ...args, site: OMNIAI })]) {
     assert.ok(html.includes('800 站内刀'));
-    assert.ok(html.includes('https://sub.omniai.cc/register?aff=B9383CWXD4JK'));
+    assert.ok(html.includes('https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8'));
   }
 });
 for (const locale of TRANSLATED_LANGUAGES) {
@@ -1623,7 +1623,7 @@ for (const locale of TRANSLATED_LANGUAGES) {
     assert.ok(!JSON.stringify(catalog.sites.omniai).includes('ref_8111640723'));
     for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
       assert.ok(output.includes(`800 ${catalog.ui.siteUnits}`));
-      assert.ok(output.includes('https://sub.omniai.cc/register?aff=B9383CWXD4JK'));
+      assert.ok(output.includes('https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8'));
     }
   });
 }
