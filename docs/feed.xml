@@ -5,8 +5,16 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-19T04:13:14.554Z</updated>
+  <updated>2026-12-19T04:17:24.890Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-19 · 1 项变动</title>
+    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-19"/>
+    <id>tag:panxunying.github.io,2026-12-19:changelog</id>
+    <updated>2026-12-19T04:17:24.890Z</updated>
+    <summary>新收录 蚂蚁数科MaaS：注册送 1000 积分，邀请再加 2000 积分</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 蚂蚁数科MaaS：注册送 1000 积分，邀请再加 2000 积分&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-16 · 1 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-16"/>
@@ -318,13 +326,5 @@
     <updated>2026-09-23T15:20:41.145Z</updated>
     <summary>Matrix 恢复在线（另有 8 项变动）</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;🟢 Matrix 恢复在线&lt;/li&gt;&lt;li&gt;➖ AgentRouter 下线模型：glm-5.3、gpt-5.6-sol&lt;/li&gt;&lt;li&gt;🏷️ AgentRouter claude-opus-5 价格 $8 入 / $40 出（每 1M） → $6 入 / $30 出（每 1M）&lt;/li&gt;&lt;li&gt;🏷️ AgentRouter gpt-6-astra 价格 $3 入 / $15 出（每 1M） → $4 入 / $20 出（每 1M）&lt;/li&gt;&lt;li&gt;🆕 新收录 Mirasim：自带 Key 免费；赠额未公示&lt;/li&gt;&lt;li&gt;🔴 Matrix 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🗑️ 移入历史区 GoRouter：用户反馈已无法使用，移入历史区，不再推荐注册&lt;/li&gt;&lt;li&gt;🗑️ 移入历史区 TaBiAI：用户反馈已无法使用，移入历史区，不再推荐注册&lt;/li&gt;&lt;li&gt;🗑️ 移入历史区 RawChat 公益站：用户反馈已无法使用，移入历史区，不再推荐注册&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-09-22 · 4 项变动</title>
-    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-09-22"/>
-    <id>tag:panxunying.github.io,2026-09-22:changelog</id>
-    <updated>2026-09-22T21:21:09.308Z</updated>
-    <summary>GoRouter 恢复在线（另有 3 项变动）</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🟢 GoRouter 恢复在线&lt;/li&gt;&lt;li&gt;🟢 CheapCodex 恢复在线&lt;/li&gt;&lt;li&gt;📢 DoCode 发了公告：中秋节活动预告：中秋节当天凡是 vip500，赠送 1500 额度；vip1000，赠送 3000 额度，；vip2000，赠送 5000 额度。中秋节三天，充值加赠 5-20%。&lt;/li&gt;&lt;li&gt;🔴 CheapCodex 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
