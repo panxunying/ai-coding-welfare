@@ -5,8 +5,16 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-20T21:39:05.188Z</updated>
+  <updated>2026-12-21T03:01:01.486Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-21 · 1 项变动</title>
+    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-21"/>
+    <id>tag:panxunying.github.io,2026-12-21:changelog</id>
+    <updated>2026-12-21T03:01:01.486Z</updated>
+    <summary>新收录 12ZX：邀请再加 300 站内刀，每日签到 100 站内刀</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 12ZX：邀请再加 300 站内刀，每日签到 100 站内刀&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-19 · 2 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-19"/>
@@ -318,13 +326,5 @@
     <updated>2026-09-24T01:53:46.983Z</updated>
     <summary>新收录 FlushAPI：每日签到开启；注册 / 邀请 / 签到额度数额站点未公示</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 FlushAPI：每日签到开启；注册 / 邀请 / 签到额度数额站点未公示&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-09-23 · 9 项变动</title>
-    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-09-23"/>
-    <id>tag:panxunying.github.io,2026-09-23:changelog</id>
-    <updated>2026-09-23T15:20:41.145Z</updated>
-    <summary>Matrix 恢复在线（另有 8 项变动）</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🟢 Matrix 恢复在线&lt;/li&gt;&lt;li&gt;➖ AgentRouter 下线模型：glm-5.3、gpt-5.6-sol&lt;/li&gt;&lt;li&gt;🏷️ AgentRouter claude-opus-5 价格 $8 入 / $40 出（每 1M） → $6 入 / $30 出（每 1M）&lt;/li&gt;&lt;li&gt;🏷️ AgentRouter gpt-6-astra 价格 $3 入 / $15 出（每 1M） → $4 入 / $20 出（每 1M）&lt;/li&gt;&lt;li&gt;🆕 新收录 Mirasim：自带 Key 免费；赠额未公示&lt;/li&gt;&lt;li&gt;🔴 Matrix 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🗑️ 移入历史区 GoRouter：用户反馈已无法使用，移入历史区，不再推荐注册&lt;/li&gt;&lt;li&gt;🗑️ 移入历史区 TaBiAI：用户反馈已无法使用，移入历史区，不再推荐注册&lt;/li&gt;&lt;li&gt;🗑️ 移入历史区 RawChat 公益站：用户反馈已无法使用，移入历史区，不再推荐注册&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
