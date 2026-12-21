@@ -2167,8 +2167,8 @@ test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内�
   const args = { meta: META, sites: [SITE_12ZX], live: LIVE, css: '', groups: [], history: HIST };
   const site = renderSitePage({ ...args, site: SITE_12ZX });
   for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('≈400 站内刀'));
-  assert.ok(site.includes('wire_api = &quot;responses&quot;') && site.includes('https://api.12zx.net/v1'));
-  assert.ok(site.includes('ref=2RC5XYZJ') && site.includes('https://t.me/GRP_12ZX') && site.includes('24 小时'));
+  assert.ok(site.includes('wire_api = &quot;responses&quot;') && site.includes('base_url = &quot;https://api.12zx.net/v1&quot;'));
+  assert.ok(site.includes('ref=2RC5XYZJ') && site.includes('<li>Telegram 公益中转交流群：https://t.me/GRP_12ZX</li>') && site.includes('24 小时'));
   assert.ok(!site.includes('QUTFJ4P2') && !site.includes('$300') && !site.includes('$400') && !site.includes('$1000'));
   const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
   assert.equal(faq.mainEntity.length, SITE_12ZX.faq.length);
