@@ -309,6 +309,93 @@
       ]
     },
     {
+      "id": "12zx",
+      "name": "12ZX",
+      "subtitle": "限编程用途公益中转 · OpenAI Responses 协议（GPT-6.3-Astra / 6.2 / 6.1）· 邀请注册送约 300 站内刀，主站每日签到领算力按 1:10 兑换（约 100–1,000 站内刀/天）",
+      "remarks": "使用本页完整链接（保留 ref=2RC5XYZJ）通过 12ZX 主站授权注册；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": null,
+        "invite": 300,
+        "dailyCheckin": 100,
+        "approx": true,
+        "unit": "site-usd",
+        "note": "主站兑换中心 /api/user/exchange 实测（2026-12-21）显示 1 算力 = 10 公益站 AI 代币。按收录投稿（Issue #184），内测期曾有 1,000 站内刀注册额度，通过邀请链接注册可额外获得约 300 站内刀（等值主站算力），主站每日签到可领 10–100 算力（社区 12-15 实测帖为每日 50–100 算力，连签递增最高 200），按 1:10 兑换约合 100–1,000 站内刀/天，首日保守按邀请 300 + 首签 ≈100 = ≈400 站内刀起计。公益站未开放现金充值且不可提现，按站内刀登记、不计入跨站美元合计；此外已兑换到公益站的代币默认 24 小时后过期，未兑换算力留在主站不过期。"
+      },
+      "signupUrl": "https://api.12zx.net/register?ref=2RC5XYZJ",
+      "homeUrl": "https://api.12zx.net",
+      "docsUrl": "https://api.12zx.net/docs",
+      "statusApi": "https://api.12zx.net/v1/models",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "公益站",
+        "OpenAI Responses",
+        "GPT-6.3-Astra",
+        "Codex",
+        "每日签到",
+        "算力兑换",
+        "限编程用途"
+      ],
+      "highlights": [
+        "通过本页完整链接（保留 ref=2RC5XYZJ）进入 12ZX 主站统一授权注册：按 Issue #184 投稿，邀请注册可额外获得约 300 站内刀；主站每日签到与社区任务领算力后，可在兑换中心（https://www.12zx.net/products/exchange）按 1 算力 = 10 AI 代币兑换（2026-12-21 实测 /api/user/exchange 返回 rate=10）",
+        "主站每日签到可领 10–100 算力（社区 12-15 实测帖为 50–100 算力、连签递增最高 200，另有发帖/回复与连签 7/30 天里程碑），折合每日约 100–1,000 站内刀，未用完的公益代币也可按当前比例兑回主站算力",
+        "模型广场公开目录（2026-12-21 核对）列有 GPT-6.3-Astra、GPT-6.2-Astra / Sol、GPT-6.1-Sol / Terra、GPT-6-Luna 等 46 个模型；社区实测 gpt-6.3-astra / gpt-6.2-astra / gpt-6.2-sol / gpt-6.1-sol 可通过 /v1/responses 调用",
+        "兼容 OpenAI Responses API（Base URL 为 https://api.12zx.net/v1，wire_api = \"responses\"），适合 Codex CLI 与支持 Responses 协议的 SDK"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": "https://api.12zx.net/v1"
+      },
+      "openaiWireApi": "responses",
+      "openaiAuthRequired": true,
+      "defaultModel": "gpt-6.3-astra",
+      "modelsSummary": "GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex",
+      "modelsNote": "robots.txt 限制抓取 /api/ 路径，本页不自动拉取模型表。2026-12-21 人工核对公开模型广场共列出 46 个模型（含 gpt-6.3-astra 倍率 4 / 补全倍率 5、gpt-6.2-astra 倍率 5、gpt-6.2-sol 与 gpt-6.1-sol 倍率 1、gpt-6.1-terra 与 gpt-6-luna 倍率 0.5 等）；但因 /v1/messages 与 /v1/chat/completions 已关闭，实际仅 OpenAI Responses（/v1/responses）路线可用，且部分模型或线路组可能受账号等级与策略限制，请以登录后控制台实测为准。",
+      "faq": [
+        [
+          "12ZX 公益站能领多少额度？为什么按「站内刀」且提示 24 小时过期？",
+          "按 Issue #184 投稿与 2026-12-21 实测主站 /api/user/exchange（rate=10），1 算力可兑换 10 公益站 AI 代币。邀请注册可额外获得约 300 站内刀（内测期曾有 1,000 站内刀注册额度），主站每日签到领 10–100 算力（社区 12-15 实测帖为 50–100 算力、连签递增），即每日约 100–1,000 站内刀；本站按站内刀登记且不计入美元合计。社区 2026-12-20～12-21 提醒：已兑换进公益站的 AI 代币默认 24 小时后过期，未兑换算力留在主站不过期，建议按需兑换并在到期前主动续期或兑回主站算力。"
+        ],
+        [
+          "注册怎么走？需要单独注册主站再绑定吗？",
+          "打开本页完整链接 https://api.12zx.net/register?ref=2RC5XYZJ 即可：api.12zx.net 已与主站 www.12zx.net 统一使用 OIDC 授权登录，页面会识别 8 位邀请码 2RC5XYZJ 并自动携带 ref=2RC5XYZJ 跳转到主站注册（需邮箱验证码与人机验证），完成后自动返回公益站，无需再手动创建两套账号绑定。之后每日签到在主站「个人成长中心」完成，再到 https://www.12zx.net/products/exchange 兑换。"
+        ],
+        [
+          "为什么调 /v1/chat/completions 或 /v1/messages 报 403？Codex CLI 怎么配置？",
+          "2026-12-21 实测确认，api.12zx.net 目前同时关闭了 /v1/messages（Anthropic 协议）和 /v1/chat/completions（返回 403 endpoint_disabled），仅开放 /v1/responses 与 /v1/models。另外公益站首页代码框仍遗留了付费站域名 ai.12zx.net 与 chat.completions 旧示例，请勿照抄；Codex CLI 等客户端需配置 base_url = \"https://api.12zx.net/v1\" 并使用 wire_api = \"responses\"。Lv.1–2 默认仅 1 并发，注意关闭激进重试与多子代理以减少 429 / 503。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "12ZX 主站统一账号 OIDC 授权（邮箱验证码 + 人机校验；注册后主站支持密码 / GitHub / Google 登录）"
+        ],
+        "requirements": [
+          "打开本页完整链接 https://api.12zx.net/register?ref=2RC5XYZJ（保留 ref=2RC5XYZJ）：公益站关闭了本地密码注册，开启了 12ZX 主站统一 OIDC 登录，页面识别 8 位邀请码后会携带 ref=2RC5XYZJ 跳转主站 www.12zx.net 注册并返回",
+          "主站注册需要邮箱验证码与人机验证；完成后在主站「个人成长中心」每日签到和做任务领算力，再到 https://www.12zx.net/products/exchange 按 1 算力 = 10 AI 代币兑换进公益站",
+          "登录后在控制台创建 API Key，客户端仅支持 OpenAI Responses（https://api.12zx.net/v1，wire_api = \"responses\"）"
+        ]
+      },
+      "earnMore": [
+        "主站每日签到与成长任务：在 12ZX 主站每日签到（Issue #184 口径 10–100 算力，社区 12-15 实测帖为 50–100 算力且连签递增最高 200）、发帖（+10/天）、回复（+5/条，每日 2 条）以及首次连签 7 天（+10 算力）/ 30 天（+30 算力）里程碑均可获取算力；Lv.1–2 为 1 并发，每升 3 级 +1 并发",
+        "邀请好友：在主站或公益站「钱包与推广」获取自己的 8 位主站邀请码，好友注册并激活公益站后可获得算力奖励"
+      ],
+      "caveats": [
+        "⚠️ 仅限编程与调试 + 默认收集调用数据（2026-12-21 核对站点 /api/notice 原文）：「本站仅面向开发者提供编程与调试用途，严禁用于角色扮演、写小说等无效请求」「本站会收集所有调用数据，使用即视为同意，介意者请勿使用！」「严禁传入任何重要数据、商业代码或个人隐私」。请勿发送任何敏感代码、密钥或隐私数据",
+        "⚠️ 仅开放 OpenAI Responses（/v1/responses）：2026-12-21 实测 POST /v1/messages 与 POST /v1/chat/completions 均返回 HTTP 403（接口已关闭），仅 /v1/models 与 /v1/responses 返回 HTTP 401（鉴权在线）；Claude Code 与仅支持 Chat Completions 的客户端无法直连。同时公益站首页示例代码框仍残留付费站 ai.12zx.net 与 chat.completions 写法，务必改用 https://api.12zx.net/v1 与 Responses 协议",
+        "⚠️ 已兑换的公益代币 24 小时过期：社区讨论（2026-12-20～12-21）显示兑换到公益站的 AI 代币默认 24 小时后过期，需在到期前主动续期或兑回主站算力；未兑换、留在主站成长中心的算力不会过期，建议按需随用随兑",
+        "并发与限流较严格：社区汇总规则为 Lv.1–2 仅 1 并发（Lv.3–5 为 2 并发、Lv.6–8 为 3 并发），且上游 Nginx 限流严格，请求间隔过密或并发调用容易触发 429 / 503；部分模型或线路组可能受会员或金主等级限制",
+        "额度按站内刀登记、不计入跨站美元合计（公益站在线充值全关，AI 代币不可提现或转入付费站 ai.12zx.net）；邀请约 300 站内刀与内测 1,000 刀等数字来自 Issue #184 投稿，未登录实测到账，请以主站个人中心与兑换页最新规则为准",
+        "api.12zx.net 的 robots.txt 允许根目录与 /docs/、禁止抓取 /api/，因此定时探测按 relay 面板仅请求 /v1/models（预期 HTTP 401 代表网关在线）及注册页；在线不代表模型调用无限流或邀请奖励已实测（2026-12-21 核对）"
+      ],
+      "community": [
+        "Telegram 公益中转交流群：https://t.me/GRP_12ZX",
+        "12ZX 主站算力兑换中心：https://www.12zx.net/products/exchange",
+        "12ZX 主站交流社区（公益站板块）：https://www.12zx.net/community"
+      ]
+    },
+    {
       "id": "chatflowsai",
       "name": "ChatflowsAI",
       "subtitle": "GPT-6.2 系列公益站 · 加 TG 群私聊机器人领注册邀请码、新人额度与定时签到（3 额度/小时，每天 24 次）· 站内每日 12:00 签到领 50 站内刀",
