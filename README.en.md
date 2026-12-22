@@ -22,7 +22,7 @@ Community gateways, free API credits and low-cost plans for Claude Code, Codex a
 
 A translated guide to the listed services. Amounts, model IDs, prices and referral URLs are generated from the same data as the Chinese edition. Detailed comparison, history, upstream documentation and some service interfaces remain in Chinese.
 
-**Snapshot updated:** 2026-12-22 00:38 UTC
+**Snapshot updated:** 2026-12-22 00:53 UTC
 
 ## Site overview
 
@@ -31,7 +31,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **无限可能 API** | Reachable | **1 site units (not USD)** | 0.5 site units (not USD)/day · Daily check-in | [Open service / register](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
 | **DoCode** | Reachable | **300 site units (not USD)** | Free prize draw + top-up discount coupons | [Open service / register](https://docode.cc/register?aff=zMRe) | Join the QQ group to unlock many more perks |
 | **Redapi** | Reachable | **50 site units (not USD) + 0.5 site units (not USD) general balance** | Check in with /签到 in the QQ group; rewards and conditions follow the group's rules | [Open service / register](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account |
-| **12ZX** | Reachable | **≈400 site units (not USD)** | ≈100 site units (not USD)/day · Daily check-in | [Open service / register](https://api.12zx.net/register?ref=2RC5XYZJ) | Register via https://api.12zx.net/register?ref=2RC5XYZJ (keep ref=2RC5XYZJ) through main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange |
+| **12ZX** | Reachable | **≈400 site units (not USD)** | ≈100 site units (not USD)/day · Daily check-in | [Open service / register](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Register via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange |
 | **ChatflowsAI** | Reachable | **50 site units (not USD)** | 50 site units (not USD)/day · Daily check-in | [Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time |
 | **OmniAI** | Reachable | **800 site units (not USD)** | Not publicly specified | [Open service / register](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending |
 | **星驰管家** | Reachable | **$1000** | Not publicly specified | [Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
@@ -73,7 +73,7 @@ Sub2API platform with 0.5 site units on signup and 0.5 site units via daily chec
 - **Signup**: 0.5 site units (not USD)
 - **Daily credits**: 0.5 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing
 
 
@@ -111,7 +111,7 @@ New API gateway with Claude and GPT services; bonuses use internal site units, n
 - **Referral bonus**: 250 site units (not USD)
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -151,7 +151,7 @@ Unified AI API gateway (shown on the site as 红联 API) for GPT, Claude, Gemini
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + 0.5 site units (not USD) general balance
 - **Daily credits**: Check in with /签到 in the QQ group; rewards and conditions follow the group's rules
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -181,24 +181,24 @@ Not publicly specified
 
 Coding-only public relay supporting OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): roughly 300 site units via referral signup plus main-site daily check-in points exchanged 1:10 into AI tokens (about 100–1,000 site units/day; conservative floor 400 site units on day 1).
 
-[Open service / register](https://api.12zx.net/register?ref=2RC5XYZJ) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/12zx/)
+[Open service / register](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/12zx/)
 
 
 - **First-day credits / plan**: ≈400 site units (not USD)
 - **Referral bonus**: 300 site units (not USD)
 - **Daily credits**: ≈100 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
-- **Remarks**: Register via https://api.12zx.net/register?ref=2RC5XYZJ (keep ref=2RC5XYZJ) through main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange
+- **Snapshot updated**: 2026-12-22 00:53 UTC
+- **Remarks**: Register via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange
 
 
 ### Registration requirements
 
-Open the full referral link https://api.12zx.net/register?ref=2RC5XYZJ and keep ref=2RC5XYZJ. Local password signup is disabled; api.12zx.net carries the 8-character code ref=2RC5XYZJ through OIDC SSO to the main site (www.12zx.net) for email-verified registration with captcha, then returns automatically. Earn compute points via daily check-ins and tasks on www.12zx.net and exchange them at https://www.12zx.net/products/exchange (1 point = 10 AI tokens).
+Open the full main-site referral link https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main and keep ref=2RC5XYZJ&via=main (the form binds referral 2RC5XYZJ automatically). Complete email-verified registration with captcha on www.12zx.net, then visit https://api.12zx.net and sign in via 12ZX main-site OIDC SSO (local password signup on api.12zx.net is disabled). Earn compute points via daily check-ins and tasks on www.12zx.net and exchange them at https://www.12zx.net/products/exchange (1 point = 10 AI tokens).
 
 ### Rewards, limits and important caveats
 
-Live checks on 2026-12-21 verified /api/user/exchange (rate=10), /v1/models and /v1/responses returning HTTP 401 (auth online), while /v1/messages and /v1/chat/completions return HTTP 403 (disabled), so Claude Code and Chat Completions clients do not work; use Base URL https://api.12zx.net/v1 with wire_api = "responses" (ignore stale ai.12zx.net / chat.completions snippets on the homepage). The 300 referral bonus (and 1,000 closed-beta signup note) plus 10–100 daily check-in points come from Issue #184 (12-15 community check-in reports cite 50–100 points/day), were not verified with a signed-in account, and are tracked in site units excluded from USD totals. The site notice explicitly restricts use to coding/debugging and states all request data is collected by default—never send sensitive code or secrets. Exchanged AI tokens expire after 24 hours unless renewed or swapped back to main-site points, and Lv.1–2 accounts have 1 concurrency with strict 429/503 rate limits.
+Live checks on 2026-12-21 verified /api/user/exchange (rate=10), /v1/models and /v1/responses returning HTTP 401 (auth online), while /v1/messages and /v1/chat/completions return HTTP 403 (disabled), so Claude Code and Chat Completions clients do not work; use Base URL https://api.12zx.net/v1 with wire_api = "responses" (ignore stale ai.12zx.net / chat.completions snippets on the homepage). The 300 referral bonus (and 1,000 closed-beta signup note) plus 10–100 daily check-in points come from Issue #184 (12-15 community check-in reports cite 50–100 points/day), were not verified with a signed-in account, and are tracked in site units excluded from USD totals. The site notice explicitly restricts use to coding/debugging and states all request data is collected by default—never send sensitive code or secrets. Exchanged AI tokens expire after 24 hours unless renewed or swapped back to main-site points, and Lv.1–2 accounts have 1 concurrency with strict 429/503 rate limits. Because www.12zx.net robots.txt disallows /auth/ and api.12zx.net disallows /api/, automated probes check https://api.12zx.net and /v1/models instead.
 
 ### Client setup
 
@@ -224,7 +224,7 @@ GPT-6.2-series community relay: join the Telegram group and DM the bot for a reg
 - **First-day credits / plan**: 50 site units (not USD)
 - **Daily credits**: 50 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time
 
 
@@ -260,7 +260,7 @@ Free, unlimited GPT-6-series API access. Get a registration invitation code from
 - **Referral bonus**: 800 site units (not USD)
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -296,7 +296,7 @@ Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a acce
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -330,7 +330,7 @@ Codex-focused public relay. Register through the referral link, then claim about
 - **First-day credits / plan**: ≈$300
 - **Daily credits**: ≈$300/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Register through the full referral link, keep aff=EAP5TEKHSWUR, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1
 
 
@@ -367,7 +367,7 @@ Official model gateway for PenguinHarness (penguin): signup grants ¥10 general 
 - **Signup**: ¥50
 - **Daily credits**: ¥100/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Register via this link (keep invite=eZkaA95nqQNU); ¥10 general + ¥40 Gemini on signup and ¥100 daily check-in; standard users default to PenguinHarness (MMSP), while direct Anthropic/OpenAI endpoints require VIP or admin approval
 
 
@@ -404,7 +404,7 @@ Sub2API community relay (keyruo): join the “keyruo公益” Telegram group and
 - **Redemption code from the Telegram group**: 100 points
 - **Daily credits**: 100 points/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -441,7 +441,7 @@ Meta's personal AI agent (Web, iOS and Android): join via https://muse.ai/join a
 - **Redeem code DFG0E3 in Settings within 48 hours**: 1B tokens
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Meta's personal AI agent; redeem code DFG0E3 in Settings within 48 hours of joining for 1 billion (1B) Muse tokens each
 
 
@@ -478,7 +478,7 @@ Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your 
 - **First-day credits / plan**: 200 site units (not USD)
 - **Daily credits**: 200 site units (not USD)/day · Daily pool (resets; no rollover)
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
@@ -561,7 +561,7 @@ Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = U
 - **Referral bonus**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -599,7 +599,7 @@ New API gateway with signup/referral credits, daily check-ins and Anthropic/Open
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -636,7 +636,7 @@ Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and
 - **Signup**: $100
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -672,7 +672,7 @@ Prime Relay offers $20 in credits on the first day of registration and supports 
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -708,7 +708,7 @@ Register with Codex Relay to receive $10 in API credits.
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 
 
 ### Registration requirements
@@ -743,7 +743,7 @@ OpenAI-compatible gateway and app store using internal points, with referral and
 - **Referral bonus**: 600 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 
 
 ### Registration requirements
@@ -779,7 +779,7 @@ Join QQ group 1064350952 and link your QQ and site accounts to receive 50 intern
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + ¥2 general trial credit
 - **Daily credits**: After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -815,7 +815,7 @@ The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax.
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: No check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 00:38 UTC
+- **Snapshot updated**: 2026-12-22 00:53 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 

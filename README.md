@@ -8,14 +8,14 @@
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-21%20%E4%B8%AA-blue" alt="收录站点">
   <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-21%2F21-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--22%2000.38%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--22%2000.53%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
   <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API 注册</b></a> ·
   <a href="https://docode.cc/register?aff=zMRe"><b>DoCode 注册</b></a> ·
   <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi 注册</b></a> ·
-  <a href="https://api.12zx.net/register?ref=2RC5XYZJ"><b>12ZX 注册</b></a> ·
+  <a href="https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main"><b>12ZX 注册</b></a> ·
   <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI 注册</b></a> ·
   <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI 注册</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 注册</b></a> ·
@@ -65,7 +65,7 @@
 | **无限可能 API** | 🟢 在线 | **1 站内刀** | 注册 0.5 站内刀 + 首签 0.5 站内刀 | 0.5 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 绘图** | [点此注册 →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | 注册链接中已自带 | 使用本页完整邀请链接（保留 aff=DL3GJB6SVB）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费 |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 注册 50 站内刀 + 本页邀请 250 站内刀 | 免费抽奖+充值优惠券 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://docode.cc/register?aff=zMRe) | `zMRe` | 加qq群可以解锁超多福利 |
 | **Redapi** | 🟢 在线 | **50 站内刀 + 0.5 站内刀 通用余额** | 进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额<br>订阅额度在「我的订阅」中查看 | QQ 群内可 /签到，奖励与条件以群内为准 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | 注册链接中已自带 | QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次 |
-| **12ZX** | 🟢 在线 | **≈400 站内刀** | 本页邀请 300 站内刀 + 首签 ≈100 站内刀 | ≈100 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [点此注册 →](https://api.12zx.net/register?ref=2RC5XYZJ) | 注册链接中已自带 | 使用本页完整链接（保留 ref=2RC5XYZJ）通过 12ZX 主站授权注册；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期 |
+| **12ZX** | 🟢 在线 | **≈400 站内刀** | 本页邀请 300 站内刀 + 首签 ≈100 站内刀 | ≈100 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [点此注册 →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | 注册链接中已自带 | 使用本页完整主站链接 https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main（保留 ref=2RC5XYZJ）注册后，前往 https://api.12zx.net 选择 12ZX 主站登录；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期 |
 | **ChatflowsAI** | 🟢 在线 | **50 站内刀** | 首签 50 站内刀 | 50 站内刀/天 | 控制台内查看 | **GPT-6.2 系列** | [点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | 注册链接中已自带 | 注册邀请码通过加入 TG 群 https://t.me/+FSgo-MTBEN5hNGY0 后私聊群机器人获取，本页链接的 aff 只绑定推荐人；进群私聊机器人还可「领取额度」（新人一键到账）与「立即签到」（3 额度/小时，一天可签 24 次，群里不刷屏），站内控制台每天北京时间 12:00 起亦可签到领 50 站内刀 |
 | **OmniAI** | 🟢 在线 | **800 站内刀** | 本页邀请 800 站内刀 | — | 控制台内查看 | **GPT-6 系列** | [点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | 注册链接中已自带 | 注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取；用本页链接注册，首次有效调用得 800 站内刀，累计有效消费满 500 站内刀再得 1000 站内刀 |
 | **星驰管家** | 🟢 在线 | **$1000** | 通过本页邀请链接注册 $1000 | — | 机器人内查看 | **GPT6a** | [点此注册 →](https://t.me/xingchi66bot?start=inv_8111640723) | 注册链接中已自带 | 倍率 0.25，可用 GPT6a，额度充足；通过本页邀请链接注册领取 |
@@ -84,7 +84,7 @@
 | **万家灯火** | 🟢 在线 | **50 站内刀 + ¥2 通用体验额度** | 进群绑定 QQ 后领取 50 站内刀 + ¥2 通用体验额度<br>GPT 订阅可在「我的订阅」中查看 | 充值 ¥10 后可签到，每日随机领 ¥0.1～1 通用余额 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | 注册链接中已自带 | QQ 群 1064350952；50 站内刀仅限 GPT「不降智」分组（1 个月）；体验与签到额度为通用余额 |
 | **Claude Agent** | 🟢 在线 | 限时福利组开放指定 Flash 模型，活动期限和可用额度以站内公告为准。 | — | 无签到 | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [点此注册 →](https://claudeagent.com.cn/sign-up?aff=MW5x) | 注册链接中已自带 | Claude 官转按量计费，有用户反馈回答质量好。 |
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-22 00:38 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-22 00:53 UTC`。
 >
 > 「邀请码」列写了码的站（DoCode `zMRe`、Muse `DFG0E3`），注册表单里有一栏要**自己填**（或在加入后的设置页按时限兑换，详见备注与站点详情），漏填或超时就拿不到邀请额度、事后补不上；其余站写「注册链接中已自带」，请使用本页完整注册链接，邀请奖励与条件请看站点详情。
 >
@@ -139,7 +139,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - 面板版本：`0.2.27`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1188 ms
+- 接口延迟：813 ms
 
 > 2026-12-19 实测公开模型广场 /api/v1/model-plaza 开放 3 个分组：文本组（0.12 倍率）含 gpt-6.3-astra、gpt-6.2-astra、gpt-6.2-sol、gpt-6.1-sol、gpt-6.1-terra、gpt-6-astra、gpt-6-luna、gpt-5.6-sol 等；gpt图片分组（0.997 倍率）含 gpt-image-1/1.5/2/2.5/2.6 系列；大香蕉生图（1 倍率）含 gemini-3-pro-image、gemini-3.1-flash-image、gemini-nano-banana-2.1/3 等。具体可用模型与实时扣费请以站内模型广场和使用记录为准。
 
@@ -239,7 +239,7 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1375 ms
+- 接口延迟：737 ms
 
 **镜像 / 备用入口**
 
@@ -367,7 +367,7 @@ curl -s https://docode.cc/v1/chat/completions \
 - 面板版本：`2.30.1`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1854 ms
+- 接口延迟：728 ms
 
 > 2026-12-04 核对公开模型广场 https://redapi.vip/model-plaza：共 32 个分组，覆盖 GPT、Claude、Gemini、Grok，以及 DeepSeek、GLM、Kimi、Qwen、MiniMax 等国产模型；分组倍率 0.01～3.2 不等，同一模型在不同分组价格不同。新人订阅适用的分组以「我的订阅」显示为准，模型 ID、倍率和单价以模型广场最新公示为准。
 
@@ -464,11 +464,11 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 > 限编程用途公益中转 · OpenAI Responses 协议（GPT-6.3-Astra / 6.2 / 6.1）· 邀请注册送约 300 站内刀，主站每日签到领算力按 1:10 兑换（约 100–1,000 站内刀/天）
 
-<a href="https://api.12zx.net/register?ref=2RC5XYZJ"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-12ZX-brightgreen?style=for-the-badge" alt="注册 12ZX"></a>
+<a href="https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-12ZX-brightgreen?style=for-the-badge" alt="注册 12ZX"></a>
 
 **为什么值得注册**
 
-- 通过本页完整链接（保留 ref=2RC5XYZJ）进入 12ZX 主站统一授权注册：按 Issue #184 投稿，邀请注册可额外获得约 300 站内刀；主站每日签到与社区任务领算力后，可在兑换中心（https://www.12zx.net/products/exchange）按 1 算力 = 10 AI 代币兑换（2026-12-21 实测 /api/user/exchange 返回 rate=10）
+- 通过本页完整主站链接 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main（保留 ref=2RC5XYZJ，页面会显示「已关联邀请 · 2RC5XYZJ」）注册 12ZX 主站账号，再到 https://api.12zx.net 一键授权登录：按 Issue #184 投稿，邀请注册可额外获得约 300 站内刀；主站每日签到与社区任务领算力后，可在兑换中心（https://www.12zx.net/products/exchange）按 1 算力 = 10 AI 代币兑换（2026-12-21 实测 /api/user/exchange 返回 rate=10）
 - 主站每日签到可领 10–100 算力（社区 12-15 实测帖为 50–100 算力、连签递增最高 200，另有发帖/回复与连签 7/30 天里程碑），折合每日约 100–1,000 站内刀，未用完的公益代币也可按当前比例兑回主站算力
 - 模型广场公开目录（2026-12-21 核对）列有 GPT-6.3-Astra、GPT-6.2-Astra / Sol、GPT-6.1-Sol / Terra、GPT-6-Luna 等 46 个模型；社区实测 gpt-6.3-astra / gpt-6.2-astra / gpt-6.2-sol / gpt-6.1-sol 可通过 /v1/responses 调用
 - 兼容 OpenAI Responses API（Base URL 为 https://api.12zx.net/v1，wire_api = "responses"），适合 Codex CLI 与支持 Responses 协议的 SDK
@@ -481,13 +481,13 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1667 ms
+- 接口延迟：764 ms
 
 > robots.txt 限制抓取 /api/ 路径，本页不自动拉取模型表。2026-12-21 人工核对公开模型广场共列出 46 个模型（含 gpt-6.3-astra 倍率 4 / 补全倍率 5、gpt-6.2-astra 倍率 5、gpt-6.2-sol 与 gpt-6.1-sol 倍率 1、gpt-6.1-terra 与 gpt-6-luna 倍率 0.5 等）；但因 /v1/messages 与 /v1/chat/completions 已关闭，实际仅 OpenAI Responses（/v1/responses）路线可用，且部分模型或线路组可能受账号等级与策略限制，请以登录后控制台实测为准。
 
 **注册要求**
 
-- 打开本页完整链接 https://api.12zx.net/register?ref=2RC5XYZJ（保留 ref=2RC5XYZJ）：公益站关闭了本地密码注册，开启了 12ZX 主站统一 OIDC 登录，页面识别 8 位邀请码后会携带 ref=2RC5XYZJ 跳转主站 www.12zx.net 注册并返回
+- 打开本页完整主站注册链接 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main（保留 ref=2RC5XYZJ&via=main，页面自动关联邀请码 2RC5XYZJ）；主站注册后前往 https://api.12zx.net 选择 12ZX 主站 OIDC 一键授权登录即可（公益站已关闭本地密码注册）
 - 主站注册需要邮箱验证码与人机验证；完成后在主站「个人成长中心」每日签到和做任务领算力，再到 https://www.12zx.net/products/exchange 按 1 算力 = 10 AI 代币兑换进公益站
 - 登录后在控制台创建 API Key，客户端仅支持 OpenAI Responses（https://api.12zx.net/v1，wire_api = "responses"）
 
@@ -546,7 +546,7 @@ curl -s https://api.12zx.net/v1/responses \
 - ⚠️ 已兑换的公益代币 24 小时过期：社区讨论（2026-12-20～12-21）显示兑换到公益站的 AI 代币默认 24 小时后过期，需在到期前主动续期或兑回主站算力；未兑换、留在主站成长中心的算力不会过期，建议按需随用随兑
 - 并发与限流较严格：社区汇总规则为 Lv.1–2 仅 1 并发（Lv.3–5 为 2 并发、Lv.6–8 为 3 并发），且上游 Nginx 限流严格，请求间隔过密或并发调用容易触发 429 / 503；部分模型或线路组可能受会员或金主等级限制
 - 额度按站内刀登记、不计入跨站美元合计（公益站在线充值全关，AI 代币不可提现或转入付费站 ai.12zx.net）；邀请约 300 站内刀与内测 1,000 刀等数字来自 Issue #184 投稿，未登录实测到账，请以主站个人中心与兑换页最新规则为准
-- api.12zx.net 的 robots.txt 允许根目录与 /docs/、禁止抓取 /api/，因此定时探测按 relay 面板仅请求 /v1/models（预期 HTTP 401 代表网关在线）及注册页；在线不代表模型调用无限流或邀请奖励已实测（2026-12-21 核对）
+- www.12zx.net 的 robots.txt 限制抓取 /auth/ 且 api.12zx.net 的 robots.txt 禁止抓取 /api/，因此定时探测按 relay 面板仅请求 /v1/models（预期 HTTP 401 代表网关在线）及允许抓取的公益站首页 https://api.12zx.net；在线不代表模型调用无限流或邀请奖励已实测（2026-12-22 核对）
 
 **官方渠道**
 
@@ -580,7 +580,7 @@ curl -s https://api.12zx.net/v1/responses \
 - 面板版本：`0.2.18`
 - 开放注册：✅
 - 登录方式：LinuxDO / 账号密码
-- 接口延迟：1403 ms
+- 接口延迟：782 ms
 
 > 站点没有开放公开模型广场。运营方 2026-11-26 在 LINUX DO 帖子里列出 gpt-6.2-astra、gpt-6.2-sol 两个模型，2026-12-04 有回帖说 gpt-6.2-astra 已经没有了；可用模型、分组和倍率以登录后控制台显示为准。
 
@@ -650,7 +650,7 @@ curl -s https://api.12zx.net/v1/responses \
 - 面板版本：`0.2.18-upstreamhdr`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1677 ms
+- 接口延迟：810 ms
 
 > 支持 GPT-6 系列模型，登录控制台查看可用模型与接入说明。
 
@@ -708,7 +708,7 @@ curl -s https://api.12zx.net/v1/responses \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1596 ms
+- 接口延迟：1184 ms
 
 > 按维护者提供的信息，支持 GPT6a，倍率 0.25。完整模型清单、实际调用名称与当前价格请在机器人内查看。
 
@@ -754,7 +754,7 @@ curl -s https://api.12zx.net/v1/responses \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1437 ms
+- 接口延迟：914 ms
 
 > 公开教程列出 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra；公开 settings 接口不含模型与价格快照，当前可用模型、额度与价格以登录控制台和签到页为准。
 
@@ -852,7 +852,7 @@ curl -s https://jarvisai.to/v1/responses \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1878 ms
+- 接口延迟：1222 ms
 
 > 站点没有开放公开模型定价接口（/api/v1/models 与 /api/openai/models 均需 API Key 鉴权）。2026-12-12 核对前端代码，平台模型上游为 Google（Gemini / NanoBanana / Embedding 等）与 DeepSeek（如 deepseek-v4-flash、DeepSeek-4.1F-1017 等），支持 DeepSeek 峰谷计费与活动折扣；完整可用模型 ID、实时价格与协议权限以登录后控制台为准。
 
@@ -970,7 +970,7 @@ curl -s https://go.penguin.ooo/api/openai/chat/completions \
 - 面板版本：`0.2.30`
 - 开放注册：✅
 - 登录方式：LinuxDO / 账号密码
-- 接口延迟：2057 ms
+- 接口延迟：1126 ms
 
 > 站点没有开放模型广场，公开配置也不含模型清单和价格。收录申请勾选了 Anthropic 兼容（Claude Code 可直连）和 OpenAI 兼容（Codex / Cursor / SDK 可直连）；2026-12-09 实测 https://api.keyruo.com 的 /v1/messages、/v1/chat/completions、/v1/responses 都在（不带 Key 返回 401），具体可用模型以登录后控制台为准。
 
@@ -1081,7 +1081,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1501 ms
+- 接口延迟：1107 ms
 
 > Muse 是 Meta 的独立个人 AI 智能体产品（并非开放给 Claude Code / Codex 直连的中转 API），其专用 Muse tokens 用于驱动智能体在专属云端虚拟机与已连接应用中执行任务；免费档与付费方案的具体用量规则以登录后的 Muse 账号设置页为准。
 
@@ -1146,7 +1146,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1800 ms
+- 接口延迟：1071 ms
 
 > 站点没有开放公开模型广场。TG 频道简介写「GPT 全系列」，2026-12-07～12-08 的模型状态播报只列出 gpt-6.1-sol 和 gpt-6-astra 两个模型；可用模型以登录后控制台和左侧「渠道状态」为准。
 
@@ -1217,7 +1217,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：317 ms
+- 接口延迟：234 ms
 
 **镜像 / 备用入口**
 
@@ -1352,7 +1352,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：4115 ms
+- 接口延迟：2761 ms
 
 > 额度通用所有模型（1 额度 = $1），按各模型倍率扣费。官网定价页按同样 $10 可得的 token 量对比 Cursor / OpenCode：GPT-6.2 Astra / Sol 限时 10 倍，Claude Opus / Sonnet / Haiku 5.5 为 2 倍，Claude Fable 5.2 为 1.4 倍。限时价会调整，完整清单与每 1M tokens 扣费见 https://mirasim.ai/models。
 
@@ -1418,7 +1418,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：185 ms
+- 接口延迟：150 ms
 
 > 整站（含 `/api/status`、`/api/pricing`、robots.txt 与注册页）都挂在 JS 人机挑战后面，返回的是 `var arg1=...` 的挑战页而不是 JSON，公开接口读不到模型清单，本页不列模型表。站内公示的计价口径是输入 $5 / 百万 tokens、输出 $25 / 百万 tokens，并公示支持 GPT-5.6 Sol，注册后在控制台「模型价格」页确认实际清单与倍率。
 
@@ -1529,7 +1529,7 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - 面板版本：`0.0.157`
 - 开放注册：✅
 - 登录方式：OIDC（NodeLoc） / 账号密码
-- 接口延迟：3280 ms
+- 接口延迟：2210 ms
 
 > 可用模型、价格与接入地址请在登录后的控制台查看。
 
@@ -1574,7 +1574,7 @@ curl -s https://anyrouter.top/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：3160 ms
+- 接口延迟：2155 ms
 
 > 官网模型广场公开展示模型与价格；实际调用名称、分组与可用范围请在站内确认。公开配置给出的 API Base URL 为 https://primerelay.online/v1。
 
@@ -1659,7 +1659,7 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：4036 ms
+- 接口延迟：2659 ms
 
 > 可用模型、价格和实际调用名称请在控制台查看。
 
@@ -1700,7 +1700,7 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：4391 ms
+- 接口延迟：2873 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1769,7 +1769,7 @@ curl -s https://primerelay.online/v1/chat/completions \
 - 面板版本：`2.29.5`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：4151 ms
+- 接口延迟：2496 ms
 
 > 运营方在 Issue #46 中列出 GPT、Claude、Gemini、Grok，以及 GLM、DeepSeek、Kimi、MiniMax 等国产模型，并声明支持 Anthropic 与 OpenAI 兼容协议。具体模型 ID、可用分组、倍率和缓存价格请在站内模型广场或控制台核对；公开设置接口不提供模型清单或价格。
 
@@ -1883,7 +1883,7 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：4098 ms
+- 接口延迟：2676 ms
 
 > Claude 官转分组可用 claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5 等型号（2026-12-05 按站方公开定价接口核对），按量计费；福利组提供 DeepSeek、GLM 和 MiniMax 的 Flash 模型。具体型号和对应分组可查阅站方模型表。
 
@@ -1982,7 +1982,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 453 个样本、覆盖约 122.7 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 454 个样本、覆盖约 122.7 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 - 订阅 [Atom feed](https://panxunying.github.io/ai-coding-welfare/feed.xml)：RSS 阅读器 / Feedly / Telegram 机器人都能读
