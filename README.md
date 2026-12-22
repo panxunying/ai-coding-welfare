@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API 注册</b></a> ·
-  <a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438"><b>OpenDesign Router 注册</b></a> ·
+  <a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router 注册</b></a> ·
   <a href="https://docode.cc/register?aff=zMRe"><b>DoCode 注册</b></a> ·
   <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi 注册</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main"><b>12ZX 注册</b></a> ·
@@ -64,7 +64,7 @@
 | 站点 | 状态 | 首日可得 | 额度构成 | 之后每天 | 兼容协议 | 模型 | 注册 | 邀请码 | 备注 |
 | :-- | :--: | :--: | :-- | :--: | :--: | :--: | :--: | :--: | :-- |
 | **无限可能 API** | 🟢 在线 | **1 站内刀** | 注册 0.5 站内刀 + 首签 0.5 站内刀 | 0.5 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 绘图** | [点此注册 →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | 注册链接中已自带 | 使用本页完整邀请链接（保留 aff=DL3GJB6SVB）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费 |
-| **OpenDesign Router** | 🟢 在线 | 通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。 | — | Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折 | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 等 100+ 模型** | [点此注册 →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) | 注册链接中已自带 | GitHub 100K+ Star 开源团队出品；本页链接首单送 1 张额度重置卡，支持 CC Switch 一键接入 Claude Code / Codex，支持支付宝与 Visa / Mastercard 信用卡 |
+| **OpenDesign Router** | 🟢 在线 | 通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。 | — | Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折 | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 等 100+ 模型** | [点此注册 →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | 注册链接中已自带 | GitHub 100K+ Star 开源团队出品；本页链接首单送 1 张额度重置卡，支持 CC Switch 一键接入 Claude Code / Codex，支持支付宝与 Visa / Mastercard 信用卡 |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 注册 50 站内刀 + 本页邀请 250 站内刀 | 免费抽奖+充值优惠券 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://docode.cc/register?aff=zMRe) | `zMRe` | 加qq群可以解锁超多福利 |
 | **Redapi** | 🟢 在线 | **50 站内刀 + 0.5 站内刀 通用余额** | 进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额<br>订阅额度在「我的订阅」中查看 | QQ 群内可 /签到，奖励与条件以群内为准 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | 注册链接中已自带 | QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次 |
 | **12ZX** | 🟢 在线 | **≈400 站内刀** | 本页邀请 300 站内刀 + 首签 ≈100 站内刀 | ≈100 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [点此注册 →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | 注册链接中已自带 | 使用本页完整主站链接 https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main（保留 ref=2RC5XYZJ）注册后，前往 https://api.12zx.net 选择 12ZX 主站登录；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期 |
@@ -218,7 +218,7 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 > GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折
 
-<a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenDesign%20Router-brightgreen?style=for-the-badge" alt="注册 OpenDesign Router"></a>
+<a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenDesign%20Router-brightgreen?style=for-the-badge" alt="注册 OpenDesign Router"></a>
 
 **为什么值得注册**
 
