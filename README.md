@@ -5,14 +5,15 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-21%20%E4%B8%AA-blue" alt="收录站点">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-21%2F21-brightgreen" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-22%20%E4%B8%AA-blue" alt="收录站点">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-22%2F22-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--22%2000.53%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
   <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API 注册</b></a> ·
+  <a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438"><b>OpenDesign Router 注册</b></a> ·
   <a href="https://docode.cc/register?aff=zMRe"><b>DoCode 注册</b></a> ·
   <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi 注册</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main"><b>12ZX 注册</b></a> ·
@@ -63,6 +64,7 @@
 | 站点 | 状态 | 首日可得 | 额度构成 | 之后每天 | 兼容协议 | 模型 | 注册 | 邀请码 | 备注 |
 | :-- | :--: | :--: | :-- | :--: | :--: | :--: | :--: | :--: | :-- |
 | **无限可能 API** | 🟢 在线 | **1 站内刀** | 注册 0.5 站内刀 + 首签 0.5 站内刀 | 0.5 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 绘图** | [点此注册 →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | 注册链接中已自带 | 使用本页完整邀请链接（保留 aff=DL3GJB6SVB）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费 |
+| **OpenDesign Router** | 🟢 在线 | 通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。 | — | Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折 | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 等 100+ 模型** | [点此注册 →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) | 注册链接中已自带 | GitHub 100K+ Star 开源团队出品；本页链接首单送 1 张额度重置卡，支持 CC Switch 一键接入 Claude Code / Codex，支持支付宝与 Visa / Mastercard 信用卡 |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 注册 50 站内刀 + 本页邀请 250 站内刀 | 免费抽奖+充值优惠券 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://docode.cc/register?aff=zMRe) | `zMRe` | 加qq群可以解锁超多福利 |
 | **Redapi** | 🟢 在线 | **50 站内刀 + 0.5 站内刀 通用余额** | 进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额<br>订阅额度在「我的订阅」中查看 | QQ 群内可 /签到，奖励与条件以群内为准 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | 注册链接中已自带 | QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次 |
 | **12ZX** | 🟢 在线 | **≈400 站内刀** | 本页邀请 300 站内刀 + 首签 ≈100 站内刀 | ≈100 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [点此注册 →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | 注册链接中已自带 | 使用本页完整主站链接 https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main（保留 ref=2RC5XYZJ）注册后，前往 https://api.12zx.net 选择 12ZX 主站登录；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期 |
@@ -209,6 +211,112 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 - 新手接入教程：https://api.wuxiankeneng.top/first-request.html
 - 费用估算工具：https://api.wuxiankeneng.top/cost-estimate.html
+
+---
+
+### 🟢 OpenDesign Router
+
+> GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折
+
+<a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenDesign%20Router-brightgreen?style=for-the-badge" alt="注册 OpenDesign Router"></a>
+
+**为什么值得注册**
+
+- GitHub 100K+ Star 开源项目 OpenDesign 官方推出的统一模型网关，稳定性高、新模型小时级上线
+- 一把 API Key 同时调用 100+ 文本、推理、代码、生图与视频模型（Claude Opus 5.5 / Sonnet 5.5、GPT、Gemini 3.8、DeepSeek V4.1、GLM 5.4、Seedance 等）
+- 原生兼容 Anthropic（https://amr-link.open-design.ai）与 OpenAI（https://amr-link.open-design.ai/v1，支持 Chat Completions 与 Responses）双协议，支持 CC Switch 一键接入 Claude Code / Codex
+- 通过本页专属链接完成首单付费额外赠送 1 张额度重置卡；Go 套餐首月 $8 起（每月最高 $220 Coding Plan 额度），独立 API 钱包余额永不过期，DeepSeek V4.1 Flash 按量输入 $0.06 / 输出 $0.24 每百万 Token（立省 80%）
+- 支持支付宝及 Visa / Mastercard 国际信用卡，企业与团队支持零数据留存（ZDR）等隐私控制策略
+
+**能拿多少额度**
+
+- 免费范围：通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。
+
+**实时数据**（自动抓取站点公开接口）
+
+- 站点名称：**OpenDesign Router**
+- 每日签到：❌
+- 开放注册：✅
+- 登录方式：邮箱 / Google / GitHub
+- 接口延迟：320 ms
+
+> 2026-12-22 实测 GET https://amr-link.open-design.ai/v1/models 共在架 82+ 个对话/代码模型，包含 claude-opus-5.5、claude-sonnet-5.5、claude-haiku-5.5、deepseek-v4.1-flash、deepseek-v4.1-flash-eco、gemini-3.8-flash、glm-5.4 等，另有独立多模态（图像/视频/音频/3D）API；具体实时折扣价请以官网模型目录为准。
+
+**注册要求**
+
+- 通过本页完整链接进入注册页（链接已自带 partner ref 参数，无需手填邀请码）
+- 登录后在 Cloud 控制台创建 API Key，按官方文档（https://router.open-design.ai/zh/docs/quickstart/）配置 Base URL 或通过 CC Switch 一键导入
+
+**接入配置**
+
+<details open><summary><b>Claude Code</b>（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
+export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key
+export ANTHROPIC_MODEL=<登录后台查看可用模型名>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://amr-link.open-design.ai"
+$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"
+$env:ANTHROPIC_MODEL = "<登录后台查看可用模型名>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+
+```toml
+model = "deepseek-v4.1-flash"
+model_provider = "opendesign-router"
+
+[model_providers.opendesign-router]
+name = "OpenDesign Router"
+base_url = "https://amr-link.open-design.ai/v1"
+env_key = "OPENDESIGN-ROUTER_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="你的 Key", base_url="https://amr-link.open-design.ai/v1")
+resp = client.chat.completions.create(model="deepseek-v4.1-flash", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+通用客户端只需填两项：**Base URL** = `https://amr-link.open-design.ai/v1`，**API Key** = 站点后台创建的 Key。
+
+</details>
+
+<details><summary><b>连通性自测</b></summary>
+
+```bash
+curl -s https://amr-link.open-design.ai/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"只回复 OK"}]}'
+```
+
+</details>
+
+**如何继续拿额度**
+
+- Go 订阅套餐按 5 小时 / 7 天滑动周期自动刷新额度
+- 按量 API 钱包余额永不过期，DeepSeek V4.1 Flash 立省 80%（输入 $0.06 / 输出 $0.24 每百万 Token）
+
+**⚠️ 使用前必读**
+
+- 本站为商业付费网关（非纯公益站）：Free 体验额度仅限 Web / 客户端内使用，外部 API 调用需订阅 Go 套餐（首月 $8 起）或向独立 API 钱包按量充值
+- 订阅套餐受 5 小时 / 7 天滑动窗口及并发上限约束（Go 10 / Plus 20 / Pro 30 / Max 50 并发）；高频批量任务建议使用无周期窗口限制的独立 API 按量钱包
 
 ---
 
@@ -1212,7 +1320,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2146 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
+- ⚠ 接口已连续 2158 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**

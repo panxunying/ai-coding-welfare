@@ -273,6 +273,13 @@
       "registration": "Der Einladungslink trägt den Code automatisch ein. Wähle einen Benutzernamen und ein Passwort und gib den Bestätigungscode aus der E-Mail ein.",
       "notes": "Die Aktionsgruppe heißt im Modellverzeichnis 福利组. Laufzeit und Kontingent stehen auf der Website. Wähle für Claude beim Erstellen des API-Schlüssels die Gruppe claude官转. Die Kosten werden vom Guthaben abgezogen.",
       "remarks": "Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang."
+    },
+    "opendesign-router": {
+      "summary": "Einheitliches Modell-Gateway des OpenDesign-Open-Source-Teams (100K+ GitHub-Stars): über 100 Text-, Coding-, Reasoning-, Bild- und Videomodelle mit einem Schlüssel; Go-Tarife ab $8 im ersten Monat, Pay-as-you-go DeepSeek V4.1 Flash 80 % günstiger.",
+      "registration": "Über den Link auf dieser Seite registrieren (Referral-Parameter sind automatisch enthalten, kein manueller Einladungscode nötig). API-Key im Dashboard erstellen oder per CC Switch importieren.",
+      "notes": "Kommerzielles Gateway: Kostenlose Testkontingente gelten nur für Web/App; externer API-Zugriff erfordert einen Go-Tarif (ab $8 im ersten Monat, inkl. 1 Bonus-Reset-Card bei Erstzahlung über diesen Link) oder Guthaben in der API-Wallet. Unterstützt Alipay sowie Visa/Mastercard.",
+      "dailyNote": "Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.",
+      "remarks": "Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard."
     }
   }
 }

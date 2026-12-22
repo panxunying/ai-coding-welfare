@@ -29,6 +29,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 | Anbieter | Status | Guthaben am ersten Tag / Tarif | Tägliches Guthaben | Registrierung | Hinweise |
 | --- | --- | --- | --- | --- | --- |
 | **无限可能 API** | Erreichbar | **1 interne Einheiten (keine USD)** | 0.5 interne Einheiten (keine USD)/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Vollständigen Link mit aff=DL3GJB6SVB nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt |
+| **OpenDesign Router** | Erreichbar | **Nicht öffentlich angegeben** | Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt. | [Dienst öffnen / registrieren](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) | Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay &amp; Visa/Mastercard. |
 | **DoCode** | Erreichbar | **300 interne Einheiten (keine USD)** | Kostenlose Verlosung + Rabattgutscheine für Aufladungen | [Dienst öffnen / registrieren](https://docode.cc/register?aff=zMRe) | Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten |
 | **Redapi** | Erreichbar | **50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben** | Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe | [Dienst öffnen / registrieren](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto |
 | **12ZX** | Erreichbar | **≈400 interne Einheiten (keine USD)** | ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Über https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (mit ref=2RC5XYZJ) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch |
@@ -99,6 +100,43 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 Nicht öffentlich angegeben
 
 [Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/wuxiankeneng/)
+## OpenDesign Router
+
+Einheitliches Modell-Gateway des OpenDesign-Open-Source-Teams (100K+ GitHub-Stars): über 100 Text-, Coding-, Reasoning-, Bild- und Videomodelle mit einem Schlüssel; Go-Tarife ab $8 im ersten Monat, Pay-as-you-go DeepSeek V4.1 Flash 80 % günstiger.
+
+[Dienst öffnen / registrieren](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/opendesign-router/)
+
+
+- **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
+- **Tägliches Guthaben**: Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.
+- **Status**: Erreichbar
+- **Datenstand**: 2026-12-22 12:35 UTC
+- **Hinweise**: Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard.
+
+
+### Voraussetzungen für die Registrierung
+
+Über den Link auf dieser Seite registrieren (Referral-Parameter sind automatisch enthalten, kein manueller Einladungscode nötig). API-Key im Dashboard erstellen oder per CC Switch importieren.
+
+### Prämien, Einschränkungen und wichtige Hinweise
+
+Kommerzielles Gateway: Kostenlose Testkontingente gelten nur für Web/App; externer API-Zugriff erfordert einen Go-Tarif (ab $8 im ersten Monat, inkl. 1 Bonus-Reset-Card bei Erstzahlung über diesen Link) oder Guthaben in der API-Wallet. Unterstützt Alipay sowie Visa/Mastercard.
+
+### Client-Einrichtung
+
+Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
+
+- Anthropic Base URL: `https://amr-link.open-design.ai`
+- OpenAI Base URL: `https://amr-link.open-design.ai/v1`
+- [Anbieterdokumentation (ggf. Chinesisch)](https://router.open-design.ai/zh/docs/quickstart/)
+
+### Öffentlicher Modell-Datenstand
+
+Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
+
+Nicht öffentlich angegeben
+
+[Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/opendesign-router/)
 ## DoCode
 
 New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten vergeben, nicht in US-Dollar.
