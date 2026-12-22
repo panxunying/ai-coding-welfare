@@ -44,50 +44,6 @@
       "staleFields": []
     },
     {
-      "id": "opendesign-router",
-      "checkedAt": "2026-12-22T12:35:00.000Z",
-      "apiOk": true,
-      "pricingOk": false,
-      "latencyMs": 320,
-      "error": null,
-      "systemName": "OpenDesign Router",
-      "version": null,
-      "registerOpen": true,
-      "passwordRegister": true,
-      "checkinEnabled": false,
-      "loginMethods": [
-        "邮箱",
-        "Google",
-        "GitHub"
-      ],
-      "githubMinAccountAgeDays": null,
-      "quotaPerUnit": null,
-      "inviteeBonusUsd": null,
-      "inviterBonusUsd": null,
-      "topupEnabled": true,
-      "services": [],
-      "announcements": [],
-      "models": [],
-      "modelsSource": "login-required",
-      "defaults": {
-        "claude": null,
-        "openai": null
-      },
-      "signup": {
-        "status": 200,
-        "ok": true,
-        "ms": 773,
-        "attempts": 1,
-        "url": "https://api.12zx.net"
-      },
-      "mirrors": [],
-      "probeBlocked": false,
-      "online": true,
-      "dataStale": false,
-      "staleFrom": null,
-      "staleFields": []
-    },
-    {
       "id": "docode",
       "checkedAt": "2026-12-22T00:53:20.214Z",
       "apiOk": true,

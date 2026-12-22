@@ -29,7 +29,6 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | Site | Status | First-day credits / plan | Daily credits | Signup | Remarks |
 | --- | --- | --- | --- | --- | --- |
 | **无限可能 API** | Reachable | **1 site units (not USD)** | 0.5 site units (not USD)/day · Daily check-in | [Open service / register](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
-| **OpenDesign Router** | Reachable | **Not publicly specified** | Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off. | [Open service / register](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) | Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay &amp; Visa/Mastercard supported. |
 | **DoCode** | Reachable | **300 site units (not USD)** | Free prize draw + top-up discount coupons | [Open service / register](https://docode.cc/register?aff=zMRe) | Join the QQ group to unlock many more perks |
 | **Redapi** | Reachable | **50 site units (not USD) + 0.5 site units (not USD) general balance** | Check in with /签到 in the QQ group; rewards and conditions follow the group's rules | [Open service / register](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account |
 | **12ZX** | Reachable | **≈400 site units (not USD)** | ≈100 site units (not USD)/day · Daily check-in | [Open service / register](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Register via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange |
@@ -100,43 +99,6 @@ Only models returned by the public snapshot are listed; missing data does not me
 Not publicly specified
 
 [Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/wuxiankeneng/)
-## OpenDesign Router
-
-Unified model gateway by the OpenDesign open-source team (100K+ GitHub stars): 100+ text, coding, reasoning, image, and video models via one key, with Go plans from $8/first month and 80% off pay-as-you-go DeepSeek V4.1 Flash.
-
-[Open service / register](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/opendesign-router/)
-
-
-- **First-day credits / plan**: Not publicly specified
-- **Daily credits**: Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.
-- **Status**: Reachable
-- **Snapshot updated**: 2026-12-22 12:35 UTC
-- **Remarks**: Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported.
-
-
-### Registration requirements
-
-Sign up via the link on this page (referral parameters are included automatically, no manual invite code needed). Create an API key in the dashboard or import via CC Switch.
-
-### Rewards, limits and important caveats
-
-Commercial gateway (not a free-only relay): Free trial credits are for web/app use only; external API access requires a Go plan (from $8 first month, with 1 bonus Reset Card on first paid order via this link) or pay-as-you-go API wallet top-up. Supports Alipay and Visa/Mastercard.
-
-### Client setup
-
-Create an API key in the service dashboard and use only a model listed for your account. Anthropic base URLs do not include /v1; OpenAI-compatible URLs usually do. A protocol endpoint does not guarantee access to every model or client.
-
-- Anthropic Base URL: `https://amr-link.open-design.ai`
-- OpenAI Base URL: `https://amr-link.open-design.ai/v1`
-- [Provider documentation (may be Chinese)](https://router.open-design.ai/zh/docs/quickstart/)
-
-### Public model snapshot
-
-Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.
-
-Not publicly specified
-
-[Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/opendesign-router/)
 ## DoCode
 
 New API gateway with Claude and GPT services; bonuses use internal site units, not US dollars.
