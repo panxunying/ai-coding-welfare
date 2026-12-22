@@ -2044,14 +2044,15 @@ for (const locale of TRANSLATED_LANGUAGES) {
   });
 }
 const SITE_12ZX = CATALOG.find((s) => s.id === '12zx');
-// 12ZX（Issue #184，https://api.12zx.net）：robots.txt 禁抓 /api/，定时探测按 relay 面板请求 /v1/models（401）。
-// 注册通过本页完整链接 https://api.12zx.net/register?ref=2RC5XYZJ 经 OIDC SSO 跳转主站完成，
+// 12ZX（Issue #184，https://api.12zx.net）：www.12zx.net robots.txt 禁抓 /auth/，api.12zx.net 禁抓 /api/，
+// 定时探测注册入口使用 signupProbeUrl = https://api.12zx.net，网关探测按 relay 面板请求 /v1/models（401）。
+// 注册通过主站完整链接 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main 完成，再到公益站 OIDC 登录；
 // 站内额度按「站内刀」登记（主站 /api/user/exchange 实测 1 算力 = 10 AI 代币），不计入跨站美元合计；
 // 仅开放 OpenAI Responses（/v1/responses），/v1/messages 与 /v1/chat/completions 均已关闭。
-test('12ZX 排第四：使用指定邀请链接、按站内刀登记（≈400 站内刀）且走 relay /v1/models 与 Responses 协议', async () => {
-  assert.equal(SITE_12ZX.signupUrl, 'https://api.12zx.net/register?ref=2RC5XYZJ');
+test('12ZX 排第四：使用指定主站邀请链接、按站内刀登记（≈400 站内刀）且尊重 robots 走 /v1/models 与 Responses 协议', async () => {
+  assert.equal(SITE_12ZX.signupUrl, 'https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main');
   assert.ok(!JSON.stringify(SITE_12ZX).includes('QUTFJ4P2'), '不能残留 Issue #184 的旧邀请码');
-  assert.equal(signupProbeUrl(SITE_12ZX), SITE_12ZX.signupUrl);
+  assert.equal(signupProbeUrl(SITE_12ZX), 'https://api.12zx.net');
   assert.equal(SITE_12ZX.homeUrl, 'https://api.12zx.net');
   assert.equal(SITE_12ZX.docsUrl, 'https://api.12zx.net/docs');
   assert.equal(SITE_12ZX.panel, 'relay');
@@ -2096,12 +2097,13 @@ test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内�
   assert.ok(row.includes('**≈400 站内刀**') && row.includes('≈100 站内刀/天'));
   assert.ok(row.includes('本页邀请 300 站内刀 + 首签 ≈100 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
-  assert.ok(row.includes('[点此注册 →](https://api.12zx.net/register?ref=2RC5XYZJ)'));
+  assert.ok(row.includes('[点此注册 →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main)'));
   assert.ok(row.includes('注册链接中已自带'), 'ref 参数由链接自带');
   assert.ok(!row.includes('$'), '站内刀不能写成美元');
   const args = { meta: META, sites: [SITE_12ZX], live: LIVE, css: '', groups: [], history: HIST };
   const site = renderSitePage({ ...args, site: SITE_12ZX });
   for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('≈400 站内刀'));
+  assert.ok(site.includes(`href="${SITE_12ZX.signupUrl.replace(/&/g, '&amp;')}"`));
   assert.ok(site.includes('wire_api = &quot;responses&quot;') && site.includes('base_url = &quot;https://api.12zx.net/v1&quot;'));
   assert.ok(site.includes('ref=2RC5XYZJ') && site.includes('<li>Telegram 公益中转交流群：https://t.me/GRP_12ZX</li>') && site.includes('24 小时'));
   assert.ok(!site.includes('QUTFJ4P2') && !site.includes('$300') && !site.includes('$400') && !site.includes('$1000'));
@@ -2113,9 +2115,13 @@ for (const locale of TRANSLATED_LANGUAGES) {
   test(`${locale.id}：12ZX 按 ≈400 站内单位显示，写明邀请链接、Responses 协议与 24 小时过期提醒`, () => {
     const args = { meta: META, sites: [SITE_12ZX], site: SITE_12ZX, live: { sites: [] }, css: '', catalog };
     const copy = catalog.sites['12zx'];
-    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
-      assert.ok(output.includes(`≈400 ${catalog.ui.siteUnits}`));
-      assert.ok(output.includes('https://api.12zx.net/register?ref=2RC5XYZJ'));
+    const md = renderLocalizedReadme(args);
+    assert.ok(md.includes(`≈400 ${catalog.ui.siteUnits}`));
+    assert.ok(md.includes(`(${SITE_12ZX.signupUrl})`));
+    const escapedHref = `href="${SITE_12ZX.signupUrl.replace(/&/g, '&amp;')}"`;
+    for (const html of [renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(html.includes(`≈400 ${catalog.ui.siteUnits}`));
+      assert.ok(html.includes(escapedHref));
     }
     assert.ok(copy.registration.includes('ref=2RC5XYZJ'));
     assert.ok(copy.remarks.includes('ref=2RC5XYZJ'));
