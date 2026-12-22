@@ -29,7 +29,7 @@ Claude Code、Codex などで使えるコミュニティ運営のゲートウェ
 | サービス | 状態 | 初日のクレジット / プラン | 毎日のクレジット | 登録特典 | 備考 |
 | --- | --- | --- | --- | --- | --- |
 | **无限可能 API** | 到達可能 | **1 サイト内単位（米ドルではありません）** | 0.5 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | [サービスを開く / 登録](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | 完全な紹介リンク（aff=DL3GJB6SVB 保持）を使用；@qq.com 認証のみ、人民元 1:1・テキスト既定 0.12 倍率およびキャッシュヒット課金対応 |
-| **OpenDesign Router** | 到達可能 | **公表されていません** | Go プランは 5 時間/7 日サイクルで自動更新、従量課金 DeepSeek V4.1 Flash は 80% オフ。 | [サービスを開く / 登録](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) | 100K+ Star の OpenDesign チーム製。初回決済でリセットカード 1 枚付与、CC Switch 対応、Alipay・Visa/Mastercard 対応。 |
+| **OpenDesign Router** | 到達可能 | **公表されていません** | Go プランは 5 時間/7 日サイクルで自動更新、従量課金 DeepSeek V4.1 Flash は 80% オフ。 | [サービスを開く / 登録](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | 100K+ Star の OpenDesign チーム製。初回決済でリセットカード 1 枚付与、CC Switch 対応、Alipay・Visa/Mastercard 対応。 |
 | **DoCode** | 到達可能 | **300 サイト内単位（米ドルではありません）** | 無料抽選＋チャージ割引クーポン | [サービスを開く / 登録](https://docode.cc/register?aff=zMRe) | QQグループに参加すると、さらに多くの特典を利用できます |
 | **Redapi** | 到達可能 | **50 サイト内単位（米ドルではありません） + 0.5 サイト内単位（米ドルではありません） 汎用残高** | QQ グループで /签到 によるチェックインが可能（報酬と条件はグループの案内に従う） | [サービスを開く / 登録](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ グループ 894796942 で「/绑定」と登録メールを送信して受け取り。サイトアカウント・QQ ごとに 1 回のみ |
 | **12ZX** | 到達可能 | **≈400 サイト内単位（米ドルではありません）** | ≈100 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | [サービスを開く / 登録](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main（ref=2RC5XYZJ 保持）で登録後、https://api.12zx.net で本体 OIDC ログイン；OpenAI /v1/responses のみ対応（/v1/messages・/v1/chat/completions 停止）；開発限定・呼び出しデータ収集あり・交換後 24 時間失効 |
@@ -104,7 +104,7 @@ Sub2API 基盤。登録で 0.5、毎日チェックインで 0.5 サイト内単
 
 GitHub 100K+ Star の OpenDesign チームが提供する統合モデルゲートウェイ。1 つの API キーで 100 以上のテキスト・コード・マルチモーダルモデルを利用でき、Go プランは初月 $8 から、従量課金 DeepSeek V4.1 Flash は 80% オフ。
 
-[サービスを開く / 登録](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/opendesign-router/)
+[サービスを開く / 登録](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/opendesign-router/)
 
 
 - **初日のクレジット / プラン**: 公表されていません

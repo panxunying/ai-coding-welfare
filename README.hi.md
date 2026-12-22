@@ -29,7 +29,7 @@ Claude Code, Codex और अन्य AI कोडिंग टूल के �
 | सेवा | स्थिति | पहले दिन के क्रेडिट / प्लान | दैनिक क्रेडिट | पंजीकरण | टिप्पणी |
 | --- | --- | --- | --- | --- | --- |
 | **无限可能 API** | पहुँच योग्य | **1 साइट की इकाइयाँ (USD नहीं)** | 0.5 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | [सेवा खोलें / पंजीकरण करें](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग |
-| **OpenDesign Router** | पहुँच योग्य | **सार्वजनिक रूप से नहीं बताया गया** | Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर। | [सेवा खोलें / पंजीकरण करें](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) | 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध। |
+| **OpenDesign Router** | पहुँच योग्य | **सार्वजनिक रूप से नहीं बताया गया** | Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर। | [सेवा खोलें / पंजीकरण करें](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध। |
 | **DoCode** | पहुँच योग्य | **300 साइट की इकाइयाँ (USD नहीं)** | मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन | [सेवा खोलें / पंजीकरण करें](https://docode.cc/register?aff=zMRe) | QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ |
 | **Redapi** | पहुँच योग्य | **50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस** | QQ समूह में /签到 से चेक-इन; इनाम और शर्तें समूह के अनुसार | [सेवा खोलें / पंजीकरण करें](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार |
 | **12ZX** | पहुँच योग्य | **≈400 साइट की इकाइयाँ (USD नहीं)** | ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | [सेवा खोलें / पंजीकरण करें](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (ref=2RC5XYZJ सहित) पर पंजीकरण कर https://api.12zx.net में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता |
@@ -104,7 +104,7 @@ Sub2API प्लेटफ़ॉर्म: पंजीकरण पर 0.5 औ�
 
 100K+ GitHub Star ओपन-सोर्स टीम OpenDesign का यूनिफाइड मॉडल गेटवे: एक API Key से 100+ टेक्स्ट, कोडिंग, रीज़निंग, इमेज और वीडियो मॉडल; Go प्लान पहले महीने $8 से शुरू और DeepSeek V4.1 Flash पे-ऐज़-यू-गो पर 80% छूट।
 
-[सेवा खोलें / पंजीकरण करें](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/opendesign-router/)
+[सेवा खोलें / पंजीकरण करें](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/opendesign-router/)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: सार्वजनिक रूप से नहीं बताया गया
