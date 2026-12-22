@@ -150,6 +150,84 @@
       ]
     },
     {
+      "id": "opendesign-router",
+      "name": "OpenDesign Router",
+      "subtitle": "GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折",
+      "remarks": "GitHub 100K+ Star 开源团队出品；本页链接首单送 1 张额度重置卡，支持 CC Switch 一键接入 Claude Code / Codex，支持支付宝与 Visa / Mastercard 信用卡",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyNote": "Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折",
+        "approx": false,
+        "unit": "usd",
+        "note": "通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。"
+      },
+      "signupUrl": "https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_136&ref=aca0b73b1f2446dd899e18a775142438",
+      "homeUrl": "https://router.open-design.ai",
+      "docsUrl": "https://router.open-design.ai/zh/docs/quickstart/",
+      "statusApi": "https://amr-link.open-design.ai/v1/models",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "100+ 模型",
+        "Anthropic 兼容",
+        "OpenAI 兼容",
+        "Claude Code",
+        "Codex",
+        "CC Switch",
+        "多模态"
+      ],
+      "highlights": [
+        "GitHub 100K+ Star 开源项目 OpenDesign 官方推出的统一模型网关，稳定性高、新模型小时级上线",
+        "一把 API Key 同时调用 100+ 文本、推理、代码、生图与视频模型（Claude Opus 5.5 / Sonnet 5.5、GPT、Gemini 3.8、DeepSeek V4.1、GLM 5.4、Seedance 等）",
+        "原生兼容 Anthropic（https://amr-link.open-design.ai）与 OpenAI（https://amr-link.open-design.ai/v1，支持 Chat Completions 与 Responses）双协议，支持 CC Switch 一键接入 Claude Code / Codex",
+        "通过本页专属链接完成首单付费额外赠送 1 张额度重置卡；Go 套餐首月 $8 起（每月最高 $220 Coding Plan 额度），独立 API 钱包余额永不过期，DeepSeek V4.1 Flash 按量输入 $0.06 / 输出 $0.24 每百万 Token（立省 80%）",
+        "支持支付宝及 Visa / Mastercard 国际信用卡，企业与团队支持零数据留存（ZDR）等隐私控制策略"
+      ],
+      "endpoints": {
+        "anthropic": "https://amr-link.open-design.ai",
+        "openai": "https://amr-link.open-design.ai/v1"
+      },
+      "defaultModel": "deepseek-v4.1-flash",
+      "modelsSummary": "Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 等 100+ 模型",
+      "modelsNote": "2026-12-22 实测 GET https://amr-link.open-design.ai/v1/models 共在架 82+ 个对话/代码模型，包含 claude-opus-5.5、claude-sonnet-5.5、claude-haiku-5.5、deepseek-v4.1-flash、deepseek-v4.1-flash-eco、gemini-3.8-flash、glm-5.4 等，另有独立多模态（图像/视频/音频/3D）API；具体实时折扣价请以官网模型目录为准。",
+      "faq": [
+        [
+          "通过本页链接注册有什么额外福利？",
+          "通过本页专属链接注册并完成首笔付费订单（订阅 Go 套餐或 API 钱包充值），可额外获赠 1 张额度重置卡；Go 套餐首月 $8 起，独立 API 钱包余额永不过期。"
+        ],
+        [
+          "支持哪些客户端和协议？",
+          "同时支持 Anthropic Messages（Base URL: https://amr-link.open-design.ai）与 OpenAI Chat Completions / Responses（Base URL: https://amr-link.open-design.ai/v1），并支持通过 CC Switch 一键接入 Claude Code、Codex 等主流 AI 编程工具。"
+        ],
+        [
+          "国内用户支持哪些支付方式？",
+          "支持支付宝以及 Visa / Mastercard 国际信用卡（Stripe）；不强制海外信用卡。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "邮箱 / Google / GitHub 登录注册"
+        ],
+        "requirements": [
+          "通过本页完整链接进入注册页（链接已自带 partner ref 参数，无需手填邀请码）",
+          "登录后在 Cloud 控制台创建 API Key，按官方文档（https://router.open-design.ai/zh/docs/quickstart/）配置 Base URL 或通过 CC Switch 一键导入"
+        ]
+      },
+      "earnMore": [
+        "Go 订阅套餐按 5 小时 / 7 天滑动周期自动刷新额度",
+        "按量 API 钱包余额永不过期，DeepSeek V4.1 Flash 立省 80%（输入 $0.06 / 输出 $0.24 每百万 Token）"
+      ],
+      "caveats": [
+        "本站为商业付费网关（非纯公益站）：Free 体验额度仅限 Web / 客户端内使用，外部 API 调用需订阅 Go 套餐（首月 $8 起）或向独立 API 钱包按量充值",
+        "订阅套餐受 5 小时 / 7 天滑动窗口及并发上限约束（Go 10 / Plus 20 / Pro 30 / Max 50 并发）；高频批量任务建议使用无周期窗口限制的独立 API 按量钱包"
+      ],
+      "community": []
+    },
+    {
       "id": "docode",
       "name": "DoCode",
       "subtitle": "New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上",

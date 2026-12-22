@@ -1396,10 +1396,10 @@ test('贾维斯排在在架站点第 6 位，使用指定邀请链接并按 Resp
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[7].split('|')[1].trim(), '**贾维斯**');
-  assert.ok(rows[7].includes('**≈$300**') && rows[7].includes('≈$300/天'));
-  assert.ok(rows[7].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
-  assert.ok(rows[7].includes('OpenAI') && !rows[7].includes('Anthropic'));
+  assert.equal(rows[8].split('|')[1].trim(), '**贾维斯**');
+  assert.ok(rows[8].includes('**≈$300**') && rows[8].includes('≈$300/天'));
+  assert.ok(rows[8].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
+  assert.ok(rows[8].includes('OpenAI') && !rows[8].includes('Anthropic'));
   const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
   const jarvisMd = renderReadme(args);
   const site = renderSitePage({ ...args, site: JARVIS });
@@ -1507,8 +1507,8 @@ test('Redapi 在总表第二行，首页、详情和横评都显示进群绑定�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[2].split('|')[1].trim(), '**Redapi**');
-  const row = rows[2];
+  assert.equal(rows[3].split('|')[1].trim(), '**Redapi**');
+  const row = rows[3];
   assert.ok(row.includes('进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额'));
   assert.ok(row.includes('[点此注册 →](https://redapi.vip/register?aff=KCKPKZ2GTFAU)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，不用手填邀请码');
@@ -1565,7 +1565,7 @@ const GO_SAMPLE = {
   ],
 };
 test('在架站点按目录排序，无限可能 API 排第一、12ZX 排第四、ChatflowsAI 第五、OmniAI 第六、蚂蚁数科MaaS 第七、贾维斯第九、Penguin Go 第十、KEY RUO 第十一、Muse 第十二、OpenMinds 第十三、Mirasim 第十五，Claude Agent 排末位，归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'docode', 'redapi', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'penguin', 'keyruo', 'muse', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'penguin', 'keyruo', 'muse', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1597,8 +1597,8 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[5].split('|')[1].trim(), '**OmniAI**');
-  const row = rows[5];
+  assert.equal(rows[6].split('|')[1].trim(), '**OmniAI**');
+  const row = rows[6];
   assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
   assert.ok(row.includes('本页邀请 800 站内刀'));
@@ -1665,8 +1665,8 @@ test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[4].split('|')[1].trim(), '**ChatflowsAI**');
-  const row = rows[4];
+  assert.equal(rows[5].split('|')[1].trim(), '**ChatflowsAI**');
+  const row = rows[5];
   assert.ok(row.includes('**50 站内刀**') && row.includes('50 站内刀/天'));
   assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
@@ -1732,8 +1732,8 @@ test('OpenMinds 在总表第十行，首页、详情和横评都写清每日补�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[11].split('|')[1].trim(), '**OpenMinds**');
-  const row = rows[11];
+  assert.equal(rows[12].split('|')[1].trim(), '**OpenMinds**');
+  const row = rows[12];
   assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
   assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
@@ -1799,8 +1799,8 @@ test('KEY RUO 在总表第八行，首页、详情和横评都写清进群领兑
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[9].split('|')[1].trim(), '**KEY RUO**');
-  const row = rows[9];
+  assert.equal(rows[10].split('|')[1].trim(), '**KEY RUO**');
+  const row = rows[10];
   assert.ok(row.includes('**200 积分**') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -1872,8 +1872,8 @@ test('Muse 在总表第九行，首页、详情和横评都写清 1B tokens、48
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[10].split('|')[1].trim(), '**Muse**');
-  const row = rows[10];
+  assert.equal(rows[11].split('|')[1].trim(), '**Muse**');
+  const row = rows[11];
   assert.ok(row.includes('**1B tokens**'));
   assert.ok(row.includes('48 小时内在设置兑换邀请码 1B tokens'));
   assert.ok(row.includes('[点此注册 →](https://muse.ai/join)'));
@@ -1942,8 +1942,8 @@ test('Penguin Go 在总表第七行，首页、详情和横评都写清人民币
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[8].split('|')[1].trim(), '**Penguin Go**');
-  const row = rows[8];
+  assert.equal(rows[9].split('|')[1].trim(), '**Penguin Go**');
+  const row = rows[9];
   assert.ok(row.includes('**¥150**') && row.includes('¥100/天'));
   assert.ok(row.includes('注册 ¥50 + 首签 ¥100'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -2092,8 +2092,8 @@ test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[3].split('|')[1].trim(), '**12ZX**');
-  const row = rows[3];
+  assert.equal(rows[4].split('|')[1].trim(), '**12ZX**');
+  const row = rows[4];
   assert.ok(row.includes('**≈400 站内刀**') && row.includes('≈100 站内刀/天'));
   assert.ok(row.includes('本页邀请 300 站内刀 + 首签 ≈100 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
@@ -2186,8 +2186,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 14).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**DoCode**', '**Redapi**', '**12ZX**', '**ChatflowsAI**', '**OmniAI**', '**星驰管家**', '**贾维斯**', '**Penguin Go**', '**KEY RUO**', '**Muse**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**']);
-  const row = rows[13];
+  assert.deepEqual(rows.slice(0, 15).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**12ZX**', '**ChatflowsAI**', '**OmniAI**', '**星驰管家**', '**贾维斯**', '**Penguin Go**', '**KEY RUO**', '**Muse**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**']);
+  const row = rows[14];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');

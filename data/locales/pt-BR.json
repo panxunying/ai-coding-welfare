@@ -273,6 +273,13 @@
       "registration": "O link de convite preenche o código automaticamente. Escolha um nome de usuário e uma senha e informe o código de verificação recebido por e-mail.",
       "notes": "Na lista de modelos, procure o grupo 福利组. Consulte o site para ver a cota e o período da promoção. Para usar o Claude, selecione claude官转 ao criar a chave de API. O valor do uso é descontado do saldo.",
       "remarks": "Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso."
+    },
+    "opendesign-router": {
+      "summary": "Gateway unificado de modelos da equipe open-source OpenDesign (100K+ estrelas no GitHub): mais de 100 modelos de texto, código, raciocínio, imagem e vídeo com uma chave; plano Go a partir de $8 no 1º mês e DeepSeek V4.1 Flash pay-as-you-go com 80% de desconto.",
+      "registration": "Cadastre-se pelo link desta página (os parâmetros de indicação já vão inclusos, sem precisar digitar código). Gere sua API Key no painel ou importe via CC Switch.",
+      "notes": "Gateway comercial: créditos gratuitos valem apenas no app/web; o acesso via API externa exige assinatura Go (a partir de $8 no 1º mês, com 1 Reset Card bônus na primeira compra por este link) ou recarga na carteira API. Aceita Alipay e Visa/Mastercard.",
+      "dailyNote": "Planos Go renovam em janelas de 5h/7d; DeepSeek V4.1 Flash pay-as-you-go com 80% de desconto.",
+      "remarks": "Da equipe OpenDesign (100K+ estrelas); Reset Card bônus na 1ª compra, integração via CC Switch, aceita Alipay e Visa/Mastercard."
     }
   }
 }

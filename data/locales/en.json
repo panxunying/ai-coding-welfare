@@ -273,6 +273,13 @@
       "registration": "The referral link fills in the code for you. Choose a username and password, then enter the verification code sent to your email.",
       "notes": "Look for 福利组 in the model guide and check the site for current limits and dates. For Claude, select claude官转 when creating an API key. Usage is billed to your balance.",
       "remarks": "A user reports good response quality on the pay-as-you-go Claude relay."
+    },
+    "opendesign-router": {
+      "summary": "Unified model gateway by the OpenDesign open-source team (100K+ GitHub stars): 100+ text, coding, reasoning, image, and video models via one key, with Go plans from $8/first month and 80% off pay-as-you-go DeepSeek V4.1 Flash.",
+      "registration": "Sign up via the link on this page (referral parameters are included automatically, no manual invite code needed). Create an API key in the dashboard or import via CC Switch.",
+      "notes": "Commercial gateway (not a free-only relay): Free trial credits are for web/app use only; external API access requires a Go plan (from $8 first month, with 1 bonus Reset Card on first paid order via this link) or pay-as-you-go API wallet top-up. Supports Alipay and Visa/Mastercard.",
+      "dailyNote": "Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.",
+      "remarks": "Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported."
     }
   }
 }
