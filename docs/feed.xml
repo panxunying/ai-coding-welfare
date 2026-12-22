@@ -5,8 +5,16 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-22T00:53:32.078Z</updated>
+  <updated>2026-12-22T13:06:38.388Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-22 · 2 项变动</title>
+    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-22"/>
+    <id>tag:panxunying.github.io,2026-12-22:changelog</id>
+    <updated>2026-12-22T13:06:38.388Z</updated>
+    <summary>新收录 OpenDesign Router：通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。（另有 1 项变动）</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 OpenDesign Router：通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。&lt;/li&gt;&lt;li&gt;📢 DoCode 发了公告：🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-21 · 2 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-21"/>
@@ -318,13 +326,5 @@
     <updated>2026-09-29T05:46:12.704Z</updated>
     <summary>FlushAPI 上线模型：claude-sonnet-5（另有 1 项变动）</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;➕ FlushAPI 上线模型：claude-sonnet-5&lt;/li&gt;&lt;li&gt;➖ FlushAPI 下线模型：auto、claude-fable-5.1、claude-opus-4-7、claude-opus-4.7 等 10 个&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-09-24 · 1 项变动</title>
-    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-09-24"/>
-    <id>tag:panxunying.github.io,2026-09-24:changelog</id>
-    <updated>2026-09-24T01:53:46.983Z</updated>
-    <summary>新收录 FlushAPI：每日签到开启；注册 / 邀请 / 签到额度数额站点未公示</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 FlushAPI：每日签到开启；注册 / 邀请 / 签到额度数额站点未公示&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

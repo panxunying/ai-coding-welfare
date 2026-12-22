@@ -6,6 +6,11 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-22
+
+- 🆕 新收录 OpenDesign Router：通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。 <sub>13:06 UTC</sub>
+- 📢 DoCode 发了公告：🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。 <sub>13:06 UTC</sub>
+
 ## 2026-12-21
 
 - 🗑️ 移除收录 antdigital <sub>04:21 UTC</sub>

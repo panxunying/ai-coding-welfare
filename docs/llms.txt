@@ -1,12 +1,13 @@
 # AI Coding 福利站导航
 
-> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 21 个在架站点，数据更新于 2026-12-22 00:53 UTC。
+> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 22 个在架站点，数据更新于 2026-12-22 13:06 UTC。
 
 汇总能免费领取额度的 Claude Code / Codex API 中转站与公益站：注册赠送、邀请额度、每日签到、可用模型、在线状态与接入配置，由脚本每 6 小时抓取各站公开接口自动更新。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。
 
 ## 站点
 
 - [无限可能 API](https://panxunying.github.io/ai-coding-welfare/sites/wuxiankeneng/): Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图
+- [OpenDesign Router](https://panxunying.github.io/ai-coding-welfare/sites/opendesign-router/): GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折
 - [DoCode](https://panxunying.github.io/ai-coding-welfare/sites/docode/): New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上
 - [Redapi](https://panxunying.github.io/ai-coding-welfare/sites/redapi/): 进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议
 - [12ZX](https://panxunying.github.io/ai-coding-welfare/sites/12zx/): 限编程用途公益中转 · OpenAI Responses 协议（GPT-6.3-Astra / 6.2 / 6.1）· 邀请注册送约 300 站内刀，主站每日签到领算力按 1:10 兑换（约 100–1,000 站内刀/天）
