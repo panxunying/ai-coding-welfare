@@ -3,6 +3,7 @@
   "ui": {
     "forum": "Tokenhub FREE Forum",
     "reviews": "Bewertungen und Diskussion",
+    "checkinPlugin": "Auto-Check-in-Erweiterung",
     "title": "Kostenlose API-Guthaben für AI Coding",
     "tagline": "Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Code, Codex und andere KI-Programmierwerkzeuge.",
     "language": "Sprache",
@@ -95,7 +96,7 @@
     "maintenance": "Mitwirken und Übersetzungen",
     "maintenanceNote": "Gemeinsame Fakten in data/sites.json, übersetzte Texte in data/locales/*.json bearbeiten; danach npm test und npm run build ausführen. README-Dateien und HTML-Seiten werden generiert, nicht direkt bearbeiten. Übersetzungsfehler bitte per Issue melden.",
     "selection": "Warum diese Sprachen?",
-    "selectionNote": "GitHub veröffentlicht keine offizielle Rangliste natürlicher Sprachen. Als Näherung für die Reichweite nutzt dieses Projekt die geografische Entwicklerverteilung aus Octoverse 2025: Englisch, Hindi, brasilianisches Portugiesisch, Japanisch und Deutsch zusätzlich zum bestehenden Chinesisch. Land und Sprache sind nicht gleichzusetzen; Indien ist mehrsprachig, Hindi repräsentiert nicht alle indischen Entwickler.",
+    "selectionNote": "GitHub veröffentlicht keine offizielle Rangliste natürlicher Sprachen. Aufbauend auf der geografischen Entwicklerverteilung aus Octoverse 2025 und weltweiter Community-Abdeckung pflegt dieses Projekt 16 Sprachausgaben: Vereinfachtes Chinesisch, Traditionelles Chinesisch, Englisch, Spanisch, brasilianisches Portugiesisch, Deutsch, Französisch, Japanisch, Koreanisch, Hindi, Arabisch, Russisch, Ukrainisch, Türkisch, Thailändisch und Indonesisch. Land und Sprache sind nicht gleichzusetzen; Indien ist mehrsprachig, Hindi repräsentiert nicht alle indischen Entwickler.",
     "report": "GitHub Octoverse 2025",
     "remarks": "Hinweise"
   },

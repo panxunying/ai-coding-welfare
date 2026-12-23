@@ -1,4 +1,5 @@
 import { esc } from './layout.mjs';
+import { forwardArrow } from './locales.mjs';
 
 const ZH = {
   communityTitle: 'AI Coding 项目交流群',
@@ -11,17 +12,18 @@ const ZH = {
 };
 
 /** The QQ and Telegram groups belong to this directory, separate from the listed providers. */
-export function communityReadme(meta, copy = ZH) {
+export function communityReadme(meta, copy = ZH, locale = 'zh-CN') {
   const group = meta.community;
   if (!group) return [];
   const tgLabel = copy.communityTelegram ?? ZH.communityTelegram;
+  const arrow = forwardArrow(locale);
   const heading = group.qqGroup
     ? `> **💬 ${esc(copy.communityTitle)} · ${esc(copy.communityGroup)}：${esc(group.qqGroup)}**`
     : `> **💬 ${esc(copy.communityTitle)}**`;
   const links = [
-    group.joinUrl ? `**[${esc(copy.communityJoin)} →](${group.joinUrl})**` : null,
+    group.joinUrl ? `**[${esc(copy.communityJoin)} ${arrow}](${group.joinUrl})**` : null,
     group.qrPath ? `[${esc(copy.communityQr)}](docs/${group.qrPath})` : null,
-    group.telegramUrl ? `**[${esc(tgLabel)} →](${group.telegramUrl})**` : null,
+    group.telegramUrl ? `**[${esc(tgLabel)} ${arrow}](${group.telegramUrl})**` : null,
   ].filter(Boolean);
   return [
     '> [!TIP]',

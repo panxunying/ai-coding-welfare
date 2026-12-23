@@ -1,0 +1,288 @@
+{
+  "locale": "fr",
+  "ui": {
+    "forum": "Forum Tokenhub FREE",
+    "reviews": "Avis et discussions",
+    "checkinPlugin": "Extension de check-in automatique",
+    "title": "Répertoire de crédits gratuits pour AI Coding",
+    "tagline": "Passerelles communautaires, crédits d'API gratuits et offres abordables pour Claude Code, Codex et d'autres outils de développement IA.",
+    "language": "Langue",
+    "overview": "Aperçu des sites",
+    "compareZh": "Comparatif des prix (chinois)",
+    "statusZh": "Historique de disponibilité (chinois)",
+    "historyZh": "Journal des modifications (chinois)",
+    "feedZh": "Flux Atom (chinois)",
+    "sourceZh": "Notes complètes de la source (chinois)",
+    "website": "Site web",
+    "repository": "Dépôt GitHub",
+    "communityTitle": "Communauté du projet AI Coding",
+    "communityText": "Échangez sur la configuration de Claude Code / Codex, les offres de crédits et l'actualité des services. Partagez vos workflows de codage IA et découvrez des projets communautaires.",
+    "communityGroup": "Groupe QQ",
+    "communityJoin": "Rejoindre le groupe QQ",
+    "communityTelegram": "Rejoindre le groupe Telegram",
+    "communityQr": "Code QR du groupe QQ",
+    "communityHint": "Recherchez le numéro du groupe dans QQ ou scannez pour rejoindre",
+    "submitTitle": "Partagez votre projet — les Issues sont un espace de promotion gratuit",
+    "submitText": "Vous avez trouvé un service utile ou vous en administrez un ? Ouvrez une Issue en incluant votre lien de parrainage. Les Issues sont publiques et aident d'autres personnes à découvrir votre projet. Je peux mettre en avant dans le répertoire principal les propositions particulièrement utiles et vérifiées ; soumettre une Issue ne garantit pas l'inclusion.",
+    "submit": "Soumettre une Issue",
+    "browse": "Parcourir les Issues",
+    "intro": "Guide traduit des services répertoriés. Les montants, identifiants de modèles, tarifs et liens de parrainage sont générés à partir des mêmes données que l'édition chinoise. Le comparatif détaillé, l'historique, la documentation source et certaines interfaces restent en chinois.",
+    "updated": "Instantané mis à jour",
+    "unknown": "Inconnu",
+    "site": "Site",
+    "state": "Statut",
+    "online": "Accessible",
+    "offline": "Sonde échouée",
+    "closed": "Inscriptions fermées",
+    "open": "Inscriptions ouvertes",
+    "oauth": "Inscription uniquement par OAuth : {providers}",
+    "firstDay": "Crédits du premier jour / forfait",
+    "daily": "Crédits quotidiens",
+    "signup": "Inscription",
+    "invite": "Bonus de parrainage",
+    "checkin": "Check-in quotidien",
+    "pool": "Quota quotidien (réinitialisé ; non cumulable)",
+    "checkinUnknown": "Check-in actif ; montant non communiqué",
+    "noCheckin": "Pas de check-in",
+    "unpublished": "Non précisé publiquement",
+    "points": "points",
+    "siteUnits": "unités internes (non USD)",
+    "perDay": "{amount}/jour",
+    "perMonth": "{amount}/mois",
+    "window": "Estimations par fenêtre de {hours} heures",
+    "requests": "≈{count} requêtes",
+    "planNote": "Forfait payant, exclu des totaux de crédits gratuits. Il s'agit d'estimations du fournisseur sur une enveloppe partagée : n'additionnez pas les volumes par modèle et ne les considérez pas comme des totaux journaliers ou mensuels garantis.",
+    "officialPricing": "Tarifs officiels",
+    "verified": "Vérifié manuellement",
+    "total": "Crédits indicatifs en USD le premier jour : {amount} sur {count} services acceptant de nouveaux utilisateurs.",
+    "totalsNote": "Crédit du premier jour = inscription + parrainage + premier check-in (ou un quota quotidien). Ce sont des soldes propres à chaque service, pas de l'argent réel. Les points, unités internes, forfaits payants, services archivés et inscriptions fermées sont exclus du total en USD. Les conditions et montants réels peuvent varier.",
+    "dataNote": "Les règles de crédit sont relevées manuellement d'après les annonces des fournisseurs ; les points d'accès publics ne les exposent pas toujours. Les modèles, tarifs et la disponibilité sont actualisés automatiquement lorsque c'est autorisé. L'accessibilité d'un site ne prouve pas que l'inscription ou l'accès aux modèles fonctionne.",
+    "details": "Détails",
+    "visit": "Ouvrir le service / s'inscrire",
+    "visitClosed": "Visiter le service (inscriptions fermées)",
+    "inviteCode": "Code de parrainage — à saisir lors de l'inscription ou à activer dans les paramètres selon le cas",
+    "requirements": "Conditions d'inscription",
+    "notes": "Récompenses, limites et remarques importantes",
+    "setup": "Configuration du client",
+    "setupNote": "Créez une clé API dans le tableau de bord du service et utilisez uniquement un modèle autorisé sur votre compte. Les URL de base Anthropic n'incluent pas /v1 ; celles compatibles OpenAI l'incluent généralement. La présence d'un endpoint de protocole ne garantit pas l'accès à tous les modèles ou clients.",
+    "dashboard": "Tableau de bord",
+    "docs": "Documentation du fournisseur (peut être en chinois)",
+    "mirrors": "Liens d'inscription alternatifs",
+    "models": "Instantané public des modèles",
+    "model": "Modèle",
+    "input": "Entrée / 1M tokens",
+    "output": "Sortie / 1M tokens",
+    "requestPrice": "Par requête",
+    "protocol": "Protocole",
+    "modelsNote": "Seuls les modèles renvoyés par l'instantané public sont listés ; l'absence de données ne signifie pas l'absence de modèles. Vérifiez les prix actuels, les groupes de votre compte et la disponibilité dans le tableau de bord. Les tarifs par requête ne sont pas des tarifs par token.",
+    "cached": "Données en cache : la dernière sonde n'a pas pu obtenir d'instantané récent. Dernier instantané réussi : {at}.",
+    "blocked": "La sonde automatique a été bloquée par une protection antibot. Le dernier statut valide est conservé ; le site peut néanmoins fonctionner dans votre navigateur.",
+    "quickstart": "Démarrage rapide",
+    "steps": [
+      "Ouvrez le lien de parrainage complet et vérifiez les conditions d'inscription ainsi que les critères de récompense.",
+      "Créez une clé dans le tableau de bord. Utilisez l'endpoint vérifié ci-dessous ou récupérez l'adresse actuelle auprès du fournisseur si aucune n'est publique.",
+      "Configurez un client compatible, faites un petit test et vérifiez la consommation réelle du solde avant de vous appuyer sur le service."
+    ],
+    "safety": "Sécurité et transparence",
+    "disclaimer": [
+      "Les liens peuvent contenir des codes de parrainage. Les récompenses et l'éligibilité sont définies par chaque fournisseur ; s'inscrire ne garantit pas l'obtention d'un bonus.",
+      "Ce répertoire est indépendant : il n'exploite aucun de ces services et ne garantit pas leur disponibilité. Les offres gratuites, tarifs et règles peuvent changer ou disparaître.",
+      "N'envoyez jamais de secrets de production, de données privées ni de code d'entreprise à des passerelles inconnues. Utilisez les API officielles pour les tâches importantes.",
+      "Respectez les conditions des fournisseurs et des services en amont. Ne créez pas de comptes en masse, n'abusez pas des promotions et ne revendez pas de crédits.",
+      "Les propositions dans les Issues proviennent de la communauté et peuvent ne pas être vérifiées. Évaluez-les par vous-même avant de vous inscrire."
+    ],
+    "archive": "Services archivés",
+    "archiveNote": "Ne sont plus recommandés pour l'inscription, inclus dans les totaux ni sondés. Les raisons d'origine et l'historique restent consultables dans l'édition chinoise.",
+    "maintenance": "Contributions et traductions",
+    "maintenanceNote": "Modifiez data/sites.json pour les données partagées et data/locales/*.json pour les textes traduits, puis exécutez npm test et npm run build. Les fichiers README et les pages HTML sont générés : ne les modifiez pas directement. Signalez les erreurs de traduction via les Issues.",
+    "selection": "Pourquoi ces langues ?",
+    "selectionNote": "GitHub ne publie pas de classement officiel des langues humaines. Ce projet s'appuie sur la répartition géographique des développeurs dans Octoverse 2025 comme indicateur de couverture et propose 16 langues : chinois simplifié, chinois traditionnel, anglais, espagnol, portugais brésilien, allemand, français, japonais, coréen, hindi, arabe, russe, ukrainien, turc, thaï et indonésien. Un pays ne se résume pas à une langue ; l'Inde est multilingue et l'hindi ne représente pas l'ensemble des développeurs indiens.",
+    "report": "GitHub Octoverse 2025",
+    "remarks": "Remarques"
+  },
+  "sites": {
+    "12zx": {
+      "summary": "Relais public réservé au codage prenant en charge OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1) : environ 300 unités internes à l'inscription par parrainage plus des points de check-in quotidien sur le site principal échangés à 1:10 en tokens IA (environ 100 à 1 000 unités internes/jour ; plancher prudent de 400 unités internes le premier jour).",
+      "registration": "Ouvrez le lien de parrainage complet du site principal https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main en conservant ref=2RC5XYZJ&via=main (le formulaire associe automatiquement le parrainage 2RC5XYZJ). Finalisez l'inscription avec vérification par e-mail et captcha sur www.12zx.net, puis rendez-vous sur https://api.12zx.net pour vous connecter via OIDC SSO du site principal 12ZX (l'inscription locale par mot de passe sur api.12zx.net est désactivée). Gagnez des points de calcul par check-in quotidien et tâches sur www.12zx.net, puis échangez-les sur https://www.12zx.net/products/exchange (1 point = 10 tokens IA).",
+      "notes": "Les vérifications en direct du 2026-12-21 ont confirmé que /api/user/exchange (rate=10), /v1/models et /v1/responses répondent HTTP 401 (authentification en ligne), tandis que /v1/messages et /v1/chat/completions renvoient HTTP 403 (désactivés) ; Claude Code et les clients Chat Completions ne fonctionnent donc pas. Utilisez la Base URL https://api.12zx.net/v1 avec wire_api = \"responses\" (ignorez les anciens exemples ai.12zx.net / chat.completions sur la page d'accueil). Le bonus de parrainage de 300 unités (et la mention de 1 000 en bêta fermée) ainsi que les 10 à 100 points de check-in quotidien proviennent de l'Issue #184 (des retours communautaires du 12-15 citent 50 à 100 points/jour), n'ont pas été testés avec un compte connecté et sont suivis en unités internes exclues des totaux en USD. L'avis du site limite explicitement l'usage au codage/débogage et précise que toutes les données de requête sont collectées par défaut : n'envoyez jamais de code sensible ni de secrets. Les tokens IA échangés expirent après 24 heures s'ils ne sont pas renouvelés ou reconvertis en points du site principal, et les comptes Lv.1–2 disposent d'une concurrence de 1 avec des limites strictes 429/503. Comme robots.txt interdit /auth/ sur www.12zx.net et /api/ sur api.12zx.net, les sondes automatiques vérifient https://api.12zx.net et /v1/models.",
+      "remarks": "Inscrivez-vous via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange"
+    },
+    "redapi": {
+      "summary": "Passerelle API IA unifiée (affichée sur le site sous le nom 红联 API) pour GPT, Claude, Gemini, Grok et des modèles chinois. Après inscription, rejoignez le groupe QQ 894796942 et envoyez « /绑定 » suivi de votre e-mail d'inscription dans le groupe pour recevoir 50 unités internes de crédit d'abonnement plus 0,5 unité interne de solde général. Aucun code d'invitation ni tâche requis ; endpoints compatibles Anthropic et OpenAI fournis.",
+      "registration": "Utilisez le lien de parrainage complet en conservant aff=KCKPKZ2GTFAU. Inscrivez-vous par e-mail et mot de passe ; un code de vérification par e-mail et un contrôle Cloudflare sont requis, sans restriction publique sur les domaines d'e-mail. Rejoignez ensuite le groupe QQ 894796942 et envoyez « /绑定 » suivi de votre e-mail d'inscription pour réclamer le crédit de bienvenue ; limité à une fois par compte du site et par compte QQ. Les inscriptions par IP sont limitées par le contrôle des risques du panneau. La réinitialisation du mot de passe est désactivée dans les paramètres publics : conservez-le précieusement.",
+      "notes": "L'offre de bienvenue, la remise de parrainage de 10 % et la prise en charge des protocoles proviennent de l'Issue #85 de l'opérateur. Le 2026-12-04, les paramètres publics, la page d'accueil, le catalogue de modèles et l'invite du groupe après inscription ont été vérifiés ; l'attribution effective du crédit et l'inférence n'ont pas été testées. Les soldes s'affichent avec $, mais l'opérateur précise que le crédit d'inscription n'est ni de l'argent réel ni équivalent à des dollars américains, et que les remises de parrainage passent à 1:1 du CNY au solde ; le crédit est donc suivi en unités internes exclues des totaux en USD. Les 50 unités correspondent à un abonnement affiché sous « 我的订阅 » (Mes abonnements) ; les groupes éligibles et la durée suivent l'affichage du site, tandis que les 0,5 unité vont dans le solde général. La commande de liaison est envoyée dans le chat du groupe, ce qui rend votre e-mail visible aux autres membres. Les multiplicateurs de groupe du catalogue public vont de 0,01 à 3,2, et les groupes économiques tels que « GPT 福利分组 » indiquent que la qualité n'est pas garantie. Les remises de parrainage et check-ins dans le groupe ne sont pas comptés dans le crédit du premier jour.",
+      "signupLabel": "À réclamer après avoir rejoint QQ et lié votre compte",
+      "remarks": "Groupe QQ 894796942 : envoyez « /绑定 » suivi de votre e-mail d'inscription pour réclamer ; une fois par compte du site et par compte QQ",
+      "dailyNote": "Check-in avec /签到 dans le groupe QQ ; récompenses et conditions selon les règles du groupe",
+      "signupExtraLabel": "solde général"
+    },
+    "xingchi": {
+      "summary": "Inscription par parrainage sur Telegram avec crédits généreux, multiplicateur 0.25 et accès à GPT6a.",
+      "registration": "Ouvrez le lien de parrainage complet dans Telegram, conservez start=inv_8111640723 et lancez @xingchi66bot avec Start. Suivez les instructions du bot pour vous inscrire et vérifiez votre solde crédité.",
+      "notes": "Les informations sur la récompense d'inscription, le multiplicateur et le modèle ont été fournies par le mainteneur. Vérifiez dans le bot votre solde réel, les tarifs actuels, la clé API, l'endpoint et l'identifiant exact du modèle.",
+      "signupLabel": "Inscrivez-vous via ce lien de parrainage",
+      "remarks": "Multiplicateur 0.25, GPT6a et crédits généreux ; utilisez ce lien de parrainage pour obtenir la récompense d'inscription"
+    },
+    "jarvis": {
+      "summary": "Relais public axé sur Codex. Inscrivez-vous via le lien de parrainage, puis réclamez environ $300 par jour sur la page de check-in. Le guide mentionne GPT-6.1 Sol, GPT-6.3 Astra et GPT-6 Astra.",
+      "registration": "Ouvrez le lien de parrainage complet https://jarvisai.to/register?aff=EAP5TEKHSWUR et conservez aff=EAP5TEKHSWUR. L'inscription se fait par e-mail et mot de passe, nécessite un code de vérification par e-mail et Cloudflare Turnstile, et n'accepte que les domaines d'e-mail listés par le fournisseur. Les nouveaux comptes démarrent à zéro : ouvrez la page Check-in / Approvisionnement après inscription, puis créez une clé API. L'OAuth tiers est désactivé.",
+      "notes": "Le montant approximatif de $300 par jour provient de l'Issue #174 et n'a pas été testé connecté. Le guide public indique que les récompenses de check-in augmentent avec la série de jours consécutifs et que le montant exact figure dans le compte. Seul le protocole OpenAI Responses avec streaming est pris en charge : Claude Code et les clients Chat Completions ne fonctionnent pas. L'endpoint public est https://jarvisai.to/v1. Jarvis indique enregistrer les prompts, réponses de modèles, détails du compte, usages et adresses IP pour l'exploitation et l'amélioration des modèles : n'envoyez aucun secret ni code non autorisé.",
+      "remarks": "Inscrivez-vous via le lien de parrainage complet, conservez aff=EAP5TEKHSWUR, faites le check-in d'abord et utilisez l'endpoint OpenAI Responses sur https://jarvisai.to/v1"
+    },
+    "penguin": {
+      "summary": "Passerelle de modèles officielle pour PenguinHarness (penguin) : l'inscription offre ¥10 de solde général + ¥40 de crédit exclusif Gemini (¥50 au total), le check-in quotidien donne ¥100 et le parrainage accorde aux deux parties ¥10 généraux + ¥40 Gemini supplémentaires après vérification de 24 h.",
+      "registration": "Ouvrez le lien de parrainage complet de cette page https://go.penguin.ooo/?invite=eZkaA95nqQNU en conservant invite=eZkaA95nqQNU : il n'y a pas de champ manuel pour saisir un code d'invitation ; le site transmet automatiquement le paramètre d'URL à /api/auth/oauth/login. La connexion redirige vers le centre d'authentification unifié (qying.site), qui accepte les codes par téléphone/e-mail, le mot de passe, GitHub OAuth et Watcha OAuth. Les récompenses de parrainage sont verrouillées à l'inscription et versées 24 heures plus tard si les contrôles automatiques réussissent (48 heures en examen faible risque, sinon examen manuel).",
+      "notes": "Les soldes et récompenses sont libellés en CNY (/api/session renvoie displayCurrency=CNY, cnyPerUsd=7) ; les crédits sont donc affichés en ¥ et exclus des totaux en USD. Le crédit exclusif Gemini de ¥40 n'expire jamais et est consommé en priorité sur les modèles Google avant le solde général ; le check-in quotidien se réinitialise à 00:00 heure de Pékin (la répartition exacte suit la bannière de la console). Les récompenses de parrainage (¥10 généraux + ¥40 Gemini chacun) exigent une revue après 24 h et ne sont pas incluses dans le crédit du premier jour. Les sondes en direct du 2026-12-12 ont vérifié /api/health (HTTP 200), /api/anthropic/v1/messages et /api/openai/* (routes d'authentification HTTP 401 en ligne) ; toutefois, la notice d'accès indique que les utilisateurs standard passent par défaut par PenguinHarness via MMSP (/api/v1), tandis que les comptes VIP débloquent les endpoints directs Google, OpenAI et Anthropic (les utilisateurs standard ayant besoin de clients tiers doivent contacter les administrateurs dans la communauté officielle). Les fournisseurs en amont affichés sur le frontend sont Google (Gemini / NanoBanana) et DeepSeek ; les montants proviennent de l'Issue #136 et n'ont pas été testés en direct.",
+      "remarks": "Inscrivez-vous via ce lien (conservez invite=eZkaA95nqQNU) ; ¥10 généraux + ¥40 Gemini à l'inscription et ¥100 par check-in quotidien ; les utilisateurs standard utilisent PenguinHarness (MMSP) par défaut, tandis que les endpoints directs Anthropic/OpenAI nécessitent un statut VIP ou l'accord d'un administrateur"
+    },
+    "keyruo": {
+      "summary": "Relais communautaire Sub2API (keyruo) : rejoignez le groupe Telegram « keyruo公益 » et écrivez en message privé à son bot pour recevoir un code d'échange de 100 points, puis faites un check-in quotidien pour +100 points (+300 par check-in dès 3 jours consécutifs). Aucun code d'invitation requis et connexion LINUX DO prise en charge.",
+      "registration": "Les crédits proviennent du groupe Telegram : ouvrez le lien de cette page https://t.me/+D78ZY7g6x4MzNDBh (lien d'invitation personnel au groupe, qui compte donc comme parrainage), rejoignez « keyruo公益 », puis envoyez un message privé au bot du groupe et appuyez sur le bouton pour obtenir un code d'échange de 100 points. Un compte Telegram est requis. L'inscription sur https://www.keyruo.com ne demande ni code d'invitation ni code de vérification par e-mail : créez un compte par e-mail et mot de passe, ou connectez-vous avec LINUX DO. Une fois connecté, activez le code sur la page « 兑换 » (Échanger) et créez une clé dans « API 密钥 » (Clés API). La réinitialisation du mot de passe est désactivée : gardez-le en sécurité.",
+      "notes": "Le check-in quotidien rapporte +100 points ; à partir d'une série de 3 jours, chaque check-in rapporte +300 points. Les parrains reçoivent 1 000 points par ami rejoignant le groupe via leur lien, plus 500 / 1 000 / 3 000 points bonus à 3 / 5 / 10 invitations valides ; ces récompenses vont au parrain et ne comptent pas dans votre crédit du premier jour. Le site ne publie aucun taux de conversion points/USD et ne propose pas de recharge : les crédits sont affichés en points et exclus des totaux en USD. Les paramètres publics indiquent https://api.keyruo.com comme base API : Claude Code se connecte via l'endpoint compatible Anthropic, tandis que Codex, Cursor et les SDK utilisent https://api.keyruo.com/v1. Il n'existe pas de liste publique de modèles : vérifiez les modèles disponibles dans la console. Vérifié le 2026-12-09 d'après les paramètres publics, les endpoints API et l'aperçu du groupe Telegram (environ 1 700 membres) ; les montants proviennent de la demande d'ajout (Issue #118) et l'échange ainsi que les appels modèles n'ont pas été testés.",
+      "signupLabel": "Code d'échange depuis le groupe Telegram",
+      "remarks": "Rejoignez le groupe Telegram « keyruo公益 » via le lien de cette page et contactez le bot en message privé pour un code de 100 points, puis inscrivez-vous sur https://www.keyruo.com (ou via LINUX DO) et activez-le sur la page « 兑换 »"
+    },
+    "muse": {
+      "summary": "Agent IA personnel de Meta (Web, iOS et Android) : inscrivez-vous sur https://muse.ai/join et activez le code de parrainage {inviteCode} dans les paramètres sous 48 heures pour que vous et votre parrain receviez chacun 1 milliard (1B) de tokens Muse.",
+      "registration": "Ouvrez https://muse.ai/join et choisissez Web, iOS ou Android pour vous inscrire avec un compte Meta, Facebook ou Instagram, ou avec un numéro de téléphone ou un e-mail. Dans les 48 heures suivant l'inscription, ouvrez les paramètres et saisissez le code de parrainage {inviteCode} afin que chaque partie reçoive 1 milliard (1B) de tokens Muse ; passé ce délai de 48 heures, le code ne peut plus être appliqué rétroactivement. Selon les Conditions supplémentaires de Muse (en vigueur depuis le 2026-11-17), il faut avoir au moins 18 ans (ou la majorité légale locale) et la création de comptes en masse ou automatisée est interdite. Des restrictions régionales, une vérification d'âge ou une liste d'attente peuvent s'appliquer.",
+      "notes": "Muse est l'agent IA personnel autonome de Meta — chaque utilisateur dispose d'une machine virtuelle Linux isolée dans le cloud (Muse Secure VM) avec navigateur, connecteurs d'applications et contrôles d'approbation — et non une passerelle relais tierce Anthropic/OpenAI ; aucune URL de base API générique n'est donc listée. La récompense de 1 milliard (1B) de tokens Muse constitue une enveloppe spécifique à Muse sans conversion officielle en USD et est exclue des totaux en USD. Comme le robots.txt de muse.ai n'autorise que /.well-known/ et /sitemap.xml aux robots génériques, les sondes automatiques interrogent /sitemap.xml ; l'accessibilité ne prouve ni la validité du code ni l'éligibilité régionale. Vérifié le 2026-12-11 d'après la page officielle, la page d'assistance et les conditions.",
+      "signupLabel": "Activer le code {inviteCode} dans les paramètres sous 48 heures",
+      "remarks": "Agent IA personnel de Meta ; activez le code {inviteCode} dans les paramètres dans les 48 heures suivant l'inscription pour recevoir 1 milliard (1B) de tokens Muse chacun"
+    },
+    "chatflowsai": {
+      "summary": "Relais communautaire de la série GPT-6.2 : rejoignez le groupe Telegram et contactez le bot en message privé pour obtenir un code d'invitation, un crédit de bienvenue et des check-ins horaires (3 unités/heure, jusqu'à 24 fois/jour), plus un check-in quotidien sur la console de 50 unités internes.",
+      "registration": "L'inscription nécessite un code d'invitation distinct. Rejoignez le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0 et contactez le bot du groupe en message privé pour obtenir un code d'invitation (ne spammez pas le groupe ; tous les avantages et actions se font en message privé). Ouvrez le lien de parrainage complet de cette page, conservez aff=6M92RZJQCP93 et saisissez votre e-mail, mot de passe et le code d'invitation. Le code aff lie uniquement votre compte au parrain et ne remplace pas le code d'invitation. Les paramètres publics n'exigent ni code de vérification par e-mail ni captcha humain, et ne limitent pas les domaines d'e-mail. La page de connexion propose aussi Telegram et LINUX DO, mais d'anciens retours conseillent de s'inscrire d'abord par e-mail puis de lier les comptes tiers. La réinitialisation du mot de passe est désactivée : conservez-le précieusement.",
+      "notes": "Après avoir rejoint le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0, écrivez en message privé au bot pour réclamer le crédit de bienvenue (« 领取额度 », attribution en un clic après adhésion, montant exact indiqué par le bot), effectuer les check-ins réguliers (« 立即签到 », 3 unités/heure, jusqu'à 24 fois/jour) et consulter votre solde (« 我的额度 ») ; ne spammez pas le groupe. Le check-in quotidien de la console (https://ai.chatflowsai.com/checkin/) ouvre également une nouvelle session chaque jour à 12:00 heure de Pékin pour 50 unités internes créditées directement sur votre solde. Les filleuls ne reçoivent pas de bonus supplémentaire : la récompense de parrainage (66 unités après 30 consommées par le filleul) revient uniquement au parrain. Le site appelle son solde « 额度 », ne propose pas de recharge et ne publie aucun taux en USD ; il est donc affiché en unités internes exclues des totaux en USD. Un fil LINUX DO antérieur de l'opérateur (https://linux.do/t/topic/3249865, 2026-11-26) listait gpt-6.2-astra et gpt-6.2-sol, mais une réponse du 2026-12-04 signalait le retrait de gpt-6.2-astra, et il n'y a pas de liste publique de modèles. Des réponses du 2026-12-04 au 12-07 ont aussi rapporté des échecs d'inscription, des erreurs HTTP 403 et des comptes ne pouvant plus se connecter. Vérifié le 2026-12-15 depuis les paramètres publics, la page de check-in et le guide du bot Telegram ; les crédits et appels modèles n'ont pas été testés.",
+      "remarks": "Obtenez le code d'invitation en rejoignant le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0 et en contactant le bot en message privé ; l'aff de cette page lie uniquement le parrain. Contactez le bot en privé pour le crédit de bienvenue et les check-ins horaires (3 unités/heure, 24 fois/jour ; sans spam dans le groupe) ; la console offre aussi 50 unités internes par jour dès 12:00 heure de Pékin"
+    },
+    "openminds": {
+      "summary": "Relais communautaire Codex (GPT) : réclamez une fois par jour après 00:00 heure de Pékin pour porter votre solde à au moins 200 unités internes. Aucun code d'invitation requis, et le canal Telegram distribue des codes bonus deux fois par jour.",
+      "registration": "Ouvrez le lien de parrainage complet de cette page et conservez aff=DH5NKGA3YEFR. Inscrivez-vous par e-mail et mot de passe : un code de vérification par e-mail et un contrôle Cloudflare sont obligatoires, et seules les adresses Gmail, QQ, 163, 126, yeah.net, Foxmail, Outlook, Hotmail, Live, iCloud, me.com, Yahoo, Proton (proton.me / protonmail.com), Sina et Aliyun sont acceptées. Vous devez accepter la politique de confidentialité et les conditions : usage personnel de codage avec Codex CLI, Claude Code ou Gemini CLI uniquement ; la revente, le partage de clés et l'usage en masse ou automatisé entraînent un bannissement, et les moins de 18 ans ne peuvent pas s'inscrire. Aucun code d'invitation requis. La réinitialisation du mot de passe est désactivée : gardez-le en sécurité.",
+      "notes": "La page « 每日领取 » (réclamation quotidienne) se réinitialise à 00:00 heure de Pékin ; la réclamation complète votre solde jusqu'au quota du jour, soit au moins 200 unités internes (le site écrit $200), parfois augmenté selon le compte. Le quota journalier inutilisé n'est pas reporté. Le canal Telegram https://t.me/openminds_one distribue des codes bonus à 16:00 et 20:00 heure de Pékin (environ 80 codes de 50 à 200 unités par session ; valables jusqu'au lendemain minuit, le solde crédité étant permanent). Les parrains reçoivent 30 unités par ami inscrit qui utilise le site sous 7 jours. L'utilisation de gpt-6.1-sol alimente aussi un solde Astra distinct sans expiration pour gpt-6-astra. Le site ne propose pas de recharge : les soldes sont donc listés en unités internes exclues des totaux en USD. La politique de confidentialité indique que les requêtes, réponses des modèles et adresses IP sont stockées et peuvent servir à évaluer et améliorer les modèles : n'incluez pas de secrets ni de code confidentiel dans vos prompts. Les statuts du canal au 2026-12-07 indiquaient 76 à 95 % de disponibilité pour gpt-6.1-sol et gpt-6-astra avec de fréquentes coupures brèves. Vérifié le 2026-12-08 depuis les paramètres publics, la page de réclamation et les publications du canal ; les crédits et appels modèles n'ont pas été testés.",
+      "remarks": "Réinitialisation à 00:00 heure de Pékin : « 每日领取 » complète le solde jusqu'au quota du jour (au moins 200 unités internes, sans report) ; codes bonus à 16:00 et 20:00 sur https://t.me/openminds_one"
+    },
+    "artbloom": {
+      "summary": "Service d'API compatible OpenAI offrant $100 de crédits dès le premier jour d'inscription, avec Opus 5.5 (claude-opus-5-5) présent sur sa page publique des modèles.",
+      "registration": "Utilisez le lien de parrainage complet et continuez avec GitHub. La page d'inscription annonce $100 de crédit immédiat sans carte bancaire. Créez une clé API dans le tableau de bord après connexion.",
+      "notes": "La page publique des modèles liste Opus 5.5 ainsi que d'autres modèles avec leurs tarifs. Vérifiez les prix actuels sur le service ainsi que votre solde et consommation réels dans le tableau de bord."
+    },
+    "codex-relay": {
+      "summary": "Inscrivez-vous sur Codex Relay pour recevoir $10 en crédits d'API.",
+      "registration": "Ouvrez le lien de parrainage complet, conservez aff=6jAq et suivez les instructions d'inscription. Connectez-vous pour consulter votre solde de $10 de crédit d'inscription.",
+      "notes": "Consultez la console pour voir les modèles disponibles, les tarifs, les clés API, les endpoints et les instructions de configuration du client."
+    },
+    "omniai": {
+      "summary": "Accès gratuit et illimité à l'API de la série GPT-6. Obtenez un code d'invitation via le bot Telegram, puis inscrivez-vous avec le lien de parrainage de cette page.",
+      "registration": "Obtenez un code d'invitation d'inscription auprès de @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot), puis ouvrez le lien de parrainage complet de cette page : il préremplit et verrouille le code de parrain CWPJYJMPCYJ8. Saisissez votre e-mail, mot de passe et le code d'invitation pour vous inscrire. Le code de parrain associe uniquement votre compte au parrain et ne remplace pas le code d'invitation.",
+      "notes": "OmniAI propose un accès gratuit et illimité à l'API de la série GPT-6. Le service indique vouloir permettre aux développeurs de se concentrer sur la créativité et le code plutôt que sur le coût des tokens. Les comptes inscrits via le lien de parrainage de cette page reçoivent 800 unités internes de solde après leur premier appel API valide (générant un débit réel), plus 1000 supplémentaires lorsque leurs dépenses valides atteignent 500. Les règles de la page de parrainage de l'opérateur s'appliquent (vérifiées le 2026-12-06), et les récompenses peuvent être gelées ou annulées pendant l'examen des historiques de parrainage ou d'usage. Les soldes s'affichent avec $, mais OmniAI les décrit comme solde interne API et ne propose pas de recharge ; ils sont donc suivis en unités internes exclues des totaux en USD. Consultez la console sur https://sub.omniai.cc pour les modèles disponibles et la configuration API, ou rejoignez https://t.me/omniai_zh pour les actualités.",
+      "remarks": "Code d'invitation via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) ; inscrivez-vous via le lien de cette page pour recevoir 800 unités internes après votre premier appel valide, plus 1000 après 500 de consommation valide"
+    },
+    "happycode": {
+      "summary": "Inscrivez-vous sur Happy Code pour recevoir $100 de crédits. Rejoignez le groupe QQ 367746547 et demandez au propriétaire du groupe le pack d'essai pour nouveaux utilisateurs.",
+      "registration": "Ouvrez le lien de parrainage complet et conservez aff=5KUZBJEE7FYT. Inscrivez-vous avec une adresse e-mail acceptée et un code de vérification, ou utilisez NodeLoc. Rejoignez ensuite le groupe QQ 367746547 et demandez au propriétaire du groupe le pack d'essai pour nouveaux utilisateurs.",
+      "notes": "Réclamez le pack d'essai de $100 pour nouveaux utilisateurs auprès du propriétaire du groupe après votre inscription. Vérifiez les modèles, tarifs, clés API et instructions de configuration dans le tableau de bord.",
+      "remarks": "Rejoignez le groupe QQ 367746547 et demandez au propriétaire du groupe le pack d'essai pour nouveaux utilisateurs"
+    },
+    "primerelay": {
+      "summary": "Prime Relay offre $20 de crédits le premier jour d'inscription et prend en charge les check-ins quotidiens.",
+      "registration": "Utilisez le lien de parrainage complet avec aff=2FXZ7SBATLN2. Les paramètres publics d'inscription exigent actuellement une adresse @qq.com avec vérification par e-mail. Connectez-vous pour consulter votre solde et l'accès au check-in.",
+      "notes": "L'offre de $20 à l'inscription et le check-in quotidien ont été signalés par le mainteneur. Le montant quotidien n'est pas précisé et n'est pas inclus dans le total du premier jour. Consultez le catalogue public des modèles pour les modèles et tarifs. D'autres promotions de parrainage peuvent demander de rejoindre le groupe QQ ; leurs récompenses ne sont pas ajoutées au total de $20. Groupe QQ officiel : 239561070.",
+      "dailyNote": "Check-in quotidien disponible",
+      "remarks": "Obligation de rejoindre le groupe QQ 239561070"
+    },
+    "omnirush": {
+      "summary": "GPT 6 Astra, GPT 6 Sol et GPT-5.6 Sol gratuits avec 50M de tokens chaque semaine ; inscrivez-vous via ce lien de parrainage pour 5M de tokens supplémentaires.",
+      "registration": "Ouvrez le lien de parrainage complet de la console, conservez ref=AXJFLFPA et suivez les instructions d'inscription. Vérifiez votre enveloppe hebdomadaire et votre bonus de parrainage dans la console.",
+      "notes": "L'offre de tokens et la liste de modèles ont été soumises par un contributeur ; les montants crédités n'ont pas été vérifiés connecté. Consultez la console pour l'éligibilité, les règles de réinitialisation ou de report, la fréquence des bonus et l'accès actuel aux modèles. Les tokens ne sont pas comptés dans les totaux en USD."
+    },
+    "conduit": {
+      "summary": "Inscrivez-vous via le bot Telegram Conduit pour recevoir $500 de crédits, avec GPT-6, Fable 5.1 et d'autres modèles disponibles.",
+      "registration": "Utilisez un compte Telegram pour ouvrir le lien de parrainage complet, appuyez sur Start et suivez les instructions d'inscription du bot. Conservez le paramètre de parrainage dans le lien.",
+      "notes": "Les informations sur le crédit d'inscription et les modèles ont été fournies par un contributeur. Vérifiez dans le bot votre solde réel, les modèles actuels, les prix et les instructions de configuration du client."
+    },
+    "agentrouter": {
+      "summary": "Passerelle communautaire avec crédits d'inscription, de parrainage et de check-in quotidien ; endpoints compatibles Anthropic et OpenAI.",
+      "remarks": "L'inscription exige un compte GitHub âgé d'au moins 1 an",
+      "registration": "Utilisez le lien de parrainage avec GitHub ou LinuxDO. Les comptes GitHub doivent avoir au moins 1 an d'ancienneté. Déconnectez-vous puis reconnectez-vous si les crédits attribués n'apparaissent pas.",
+      "notes": "Effectuez le check-in depuis le tableau de bord ; des événements du fournisseur et le parrainage peuvent accorder davantage de crédits. Aucun SLA ni recharge n'est garanti. Le contenu des requêtes est limité au chinois, à l'anglais, au français, à l'allemand et au russe : les prompts en hindi, portugais ou japonais peuvent renvoyer HTTP 400. Ce répertoire traduit ne modifie pas cette restriction. Les comptes en masse, les abus et les faux parrainages peuvent entraîner un bannissement."
+    },
+    "wuxiankeneng": {
+      "summary": "Plateforme Sub2API offrant 0,5 unité interne à l'inscription et 0,5 unité interne au check-in quotidien, multiplicateur texte par défaut de 0,12x, API OpenAI Responses et modèles d'image.",
+      "registration": "Ouvrez le lien de parrainage complet https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB et conservez aff=DL3GJB6SVB. Seules les adresses @qq.com avec vérification par e-mail sont acceptées (aucun code d'invitation ni OAuth tiers requis). Choisissez le groupe de modèles adapté dans la console avant de créer une clé API.",
+      "notes": "Les soldes sont suivis en unités internes du site (une recharge de ¥1 équivaut à 1 unité de solde, multiplicateur texte de 0,12x avec remises sur les entrées en cache) et exclus des totaux en USD. Les montants de 0,5 à l'inscription et 0,5 par check-in quotidien proviennent de la soumission de l'opérateur (Issue #219) et n'ont pas été vérifiés avec un compte connecté. Les paramètres publics (vérifiés le 2026-12-19) montrent sub2api v0.2.27 avec liste blanche @qq.com et réinitialisation de mot de passe désactivée. Utilisez https://api.wuxiankeneng.top/v1 avec OpenAI Responses API ; consultez https://api.wuxiankeneng.top/first-request.html et https://api.wuxiankeneng.top/cost-estimate.html pour les guides et estimations.",
+      "remarks": "Utilisez le lien de parrainage complet (conservez aff=DL3GJB6SVB) ; vérification par e-mail @qq.com uniquement, taux de recharge 1:1 en RMB et multiplicateur texte par défaut 0,12x avec facturation optimisée sur cache"
+    },
+    "docode": {
+      "summary": "Passerelle New API proposant Claude et GPT ; les bonus utilisent des unités internes du site et non des dollars américains.",
+      "registration": "E-mail et mot de passe uniquement, avec vérification par e-mail et Cloudflare Turnstile. Vérifiez la présence du code de parrainage {inviteCode} dans le formulaire avant de valider ; un code manquant ne peut pas être ajouté après coup. Le domaine alternatif partage le même compte et le même solde.",
+      "notes": "Pas de check-in quotidien. Les bonus proviennent d'annonces du fournisseur et non de champs de quota publics. Les unités internes ne doivent pas être ajoutées aux totaux en USD : le ratio de recharge observé était de 1 CNY pour 50 unités, une annonce mentionnant aussi 25. Les multiplicateurs de groupe et de sortie influent également sur la consommation. Les modèles et tarifs nécessitent d'être connecté. Il s'agit d'une passerelle payante une fois les crédits promotionnels épuisés ; des pannes amont et changements tarifaires restent possibles.",
+      "dailyNote": "Tirage au sort gratuit + coupons de réduction sur recharge",
+      "remarks": "Rejoignez le groupe QQ pour débloquer bien d'autres avantages"
+    },
+    "justdowork": {
+      "summary": "Passerelle New API avec connexion GitHub, check-ins quotidiens et interfaces image/tâches.",
+      "registration": "GitHub OAuth uniquement ; le compte GitHub doit avoir au moins 365 jours d'ancienneté. Cloudflare Turnstile doit se charger. Conservez l'URL de parrainage complète.",
+      "notes": "Les récompenses quotidiennes sont approximatives ; vérifiez le montant réel dans le tableau de bord. Les modèles et tarifs nécessitent d'être connecté. Les annonces du fournisseur peuvent inclure des codes promo. Les modèles amont, tarifs et disponibilités peuvent évoluer."
+    },
+    "mirasim": {
+      "summary": "Espace de codage multi-agents. Les paliers de parrainage montent jusqu'à 300 crédits (1 crédit = US$1) ; au tarif temporaire 10× tokens de GPT-6.2, cela correspond à environ US$3 000 d'usage GPT. Les nouveaux utilisateurs passant par ce lien peuvent recevoir jusqu'à 15 crédits.",
+      "registration": "Inscrivez-vous via le lien de parrainage complet avec Apple, GitHub, Google, X, une clé d'accès (passkey) ou un code par e-mail. Si vous vous êtes inscrit sans lien, vous pouvez ajouter un lien ou code de parrain une seule fois dans l'application sous 7 jours. Sous 30 jours, terminer Get started rapporte 5 crédits (valables 7 jours), et réaliser 2 tours de discussion avec votre propre compte agent ou clé API rapporte 10 crédits supplémentaires (valables 30 jours ; parrain requis). Seul le premier compte sur un appareil reçoit la récompense Get started, et les inscriptions par code e-mail depuis des domaines peu courants ne reçoivent pas de cadeau de bienvenue.",
+      "notes": "Le plafond de 300 crédits correspond à la récompense par paliers du parrain (1/3/5/10/20/50 parrainages réussis cumulent 5/15/25/50/110/300 crédits au total), et non à un bonus d'inscription. Votre propre lien d'invitation se débloque après 3 tours de discussion en 3 jours. Les récompenses expirent 90 jours après crédit et ne sont pas convertibles en espèces ; une croissance inhabituelle déclenche une revue manuelle et les récompenses liées à des filleuls suspendus sont retirées. L'estimation de US$3 000 s'appuie sur la comparaison temporaire 10× tokens de GPT-6.2 avec Cursor et OpenCode sur la page tarifaire ; les modèles Claude obtiennent environ 1,4 à 2×. Les règles de parrainage v9 sont entrées en vigueur le 2026-11-20 et peuvent évoluer. Les crédits s'utilisent dans le client Mirasim, y compris avec les agents Claude Code et Codex ; aucune URL de base relais générique n'est publiée. Le fichier robots autorise le sondage de la page tarifaire mais pas du chemin de parrainage ; le statut en ligne ne vérifie ni l'inscription, ni les crédits, ni l'inférence.",
+      "signupLabel": "Terminer Get started",
+      "remarks": "Les paliers de parrainage cumulent jusqu'à 300 crédits, soit environ US$3 000 d'usage GPT au tarif temporaire 10× tokens de GPT-6.2"
+    },
+    "flushapi": {
+      "summary": "Passerelle New API avec inscription GitHub, tarifs publics de modèles et soldes default / Super séparés.",
+      "registration": "GitHub OAuth uniquement ; l'inscription par e-mail/mot de passe est désactivée. Ni vérification par e-mail ni Turnstile n'étaient actifs dans la configuration vérifiée. Inscrivez-vous via l'URL de parrainage complète pour recevoir le bonus supplémentaire.",
+      "notes": "Les montants d'inscription et de parrainage suivent l'annonce du fournisseur du 2026-09-24 et non des champs publics de quota. Selon cet avis, le parrain reçoit aussi $7.5 par ami. Le check-in est actif sans montant publié. Le crédit d'inscription arrive sur le solde default ; les modèles phares Claude/Opus, Fable et GPT peuvent nécessiter le solde Super distinct. Vérifiez la catégorie avant usage. Service très récent sans historique de fiabilité à long terme ; propose des recharges payantes."
+    },
+    "kktoken": {
+      "summary": "Passerelle New API avec crédits de parrainage, check-ins quotidiens et facturation aux tokens.",
+      "registration": "GitHub OAuth uniquement, avec un compte âgé d'au moins 365 jours et Cloudflare Turnstile. Utilisez le lien de parrainage lors de l'inscription ; le bonus ne peut pas être ajouté ultérieurement.",
+      "notes": "Les montants de crédit et le tarif annoncé de $1 par million de tokens en entrée/sortie proviennent d'avis du fournisseur et non d'une grille publique vérifiée indépendamment. Les modèles et tarifs réels nécessitent une connexion. Effectuez le check-in depuis le tableau de bord. Relais payant après épuisement des crédits gratuits ; le blocage antibot des sondes automatiques ne signifie pas nécessairement que le site est hors service."
+    },
+    "matrix": {
+      "summary": "Passerelle compatible OpenAI et boutique d'applications à points internes, avec récompenses de parrainage et vérification d'identité facultative.",
+      "registration": "Utilisez l'URL d'invitation complète. Les méthodes de connexion incluent le SSO de Hangzhou Dianzi University, les codes par téléphone ou e-mail/mot de passe. Les récompenses de parrainage visent les nouveaux utilisateurs et n'exigent pas de vérification d'identité. Créez une clé mat- dans le tableau de bord ; elle n'est affichée qu'une fois, avec l'adresse actuelle de la passerelle.",
+      "notes": "Les points ne sont pas des USD. La vérification d'identité facultative offre 2 000 points une seule fois, mais requiert des données personnelles ; évaluez si le compromis vous convient. La campagne de croissance est annoncée jusqu'au 2026-12-31. Les points offerts ne fonctionnent que sur les services éligibles. Aucun endpoint natif Anthropic n'est documenté : Claude Code ne peut donc pas s'y connecter directement. Les conteneurs d'applications actifs continuent de consommer des crédits : arrêtez-les ou supprimez-les après usage. Les abonnements payants et recharges sont séparés."
+    },
+    "anyrouter": {
+      "summary": "Passerelle New API avec crédits d'inscription/parrainage, check-ins quotidiens et routes compatibles Anthropic/OpenAI.",
+      "remarks": "L'inscription exige un compte LinuxDO de niveau 2",
+      "registration": "Utilisez l'URL de parrainage. Les comptes GitHub doivent avoir au moins cinq ans ; sinon, utilisez un compte LinuxDO de niveau 2. Déconnectez-vous puis reconnectez-vous après le check-in pour actualiser le solde.",
+      "notes": "Les montants de crédit et les tarifs annoncés d'entrée/sortie de $5/$25 par million de tokens proviennent d'annonces du fournisseur. Des défis JavaScript empêchent la vérification automatique de l'API publique ; confirmez les modèles, tarifs et crédits effectifs dans le tableau de bord. Une page de défi ne prouve pas une panne."
+    },
+    "cheapcodex": {
+      "summary": "Passerelle IA avec crédits de parrainage, check-ins quotidiens et routes OpenAI, Anthropic et Responses.",
+      "registration": "Inscription par e-mail uniquement ; utilisez l'URL de parrainage complète car l'attribution a lieu à l'inscription. L'OAuth tiers était désactivé et Turnstile n'était pas activé dans la configuration vérifiée.",
+      "notes": "Les crédits et modèles annoncés proviennent d'avis du fournisseur. Le fichier robots interdit de sonder l'API du panneau ; seul /v1/models est testé pour l'accessibilité, pas pour l'inférence. Vérifiez les modèles et tarifs après connexion. Les abonnements payants sont distincts et le paiement peut passer par un domaine externe. Les récompenses de parrainage sur les domaines alternatifs n'ont pas été vérifiées."
+    },
+    "nofx": {
+      "summary": "Points API basés sur des tâches, connexion sans mot de passe, check-ins Discord et récompenses de parrainage ; les points ne sont pas des USD.",
+      "registration": "Conservez l'URL de parrainage complète. Connectez-vous par lien magique par e-mail ou via GitHub. Rejoignez Discord et sélectionnez /verify et /checkin dans le menu des commandes ; ces récompenses sont inaccessibles sans Discord. Récupérez la clé API et la véritable URL de base dans le tableau de bord authentifié.",
+      "notes": "Les points expirent après 30 jours ; une utilisation réelle de l'API réinitialise ce délai. Les check-ins sont suspendus au-dessus d'un solde de 50 points. La vérification Discord rapporte 5 points une fois (code valable 30 minutes), le parrainage 5 points par ami et une publication approuvée sur X 20 points une fois. La page d'accueil annonce 20 points à l'inscription alors que la règle de parrainage relevée en indique 10 : vérifiez le montant effectivement reçu. Aucune conversion publique points/USD n'existe. Le fichier robots n'autorise que les pages publiques ; les modèles et tarifs nécessitent une connexion."
+    },
+    "wanjiadenghuo": {
+      "summary": "Rejoignez le groupe QQ 1064350952 et liez vos comptes QQ et du site pour recevoir 50 unités internes d'abonnement GPT valables un mois plus 2 CNY de crédit général d'essai. Après une recharge de 10 CNY, les check-ins quotidiens rapportent 0,1 à 1 CNY ; les parrainages éligibles offrent 5 CNY à chaque participant.",
+      "registration": "Utilisez le lien de parrainage complet et conservez aff=H6QJLZT5GQHW. Une vérification par e-mail est requise ; les adresses QQ, 126, 163 et Gmail sont actuellement acceptées. Rejoignez le groupe QQ 1064350952 et liez vos comptes QQ et du site pour réclamer les deux crédits de bienvenue. L'abonnement de 50 unités apparaît dans « 我的订阅 » (Mes abonnements). Les check-ins exigent une recharge de 10 CNY. Les récompenses de parrainage demandent que le filleul s'inscrive, rejoigne le groupe, lie son compte et effectue un check-in ; les deux participants doivent lier leur compte.",
+      "notes": "L'offre de bienvenue et la condition de check-in ont été mises à jour le 2026-11-09. Les modèles mentionnés proviennent de l'Issue #46 de l'opérateur. Les paramètres publics et l'état de santé ont été vérifiés ; les attributions réelles et l'inférence n'ont pas été testées. L'abonnement de 50 unités n'a pas de plafond quotidien, expire après un mois et ne couvre que le groupe GPT désigné. Le crédit d'essai de 2 CNY et les récompenses de check-in/parrainage alimentent le solde général utilisable sur tous les groupes de modèles. 1 CNY achète 1 unité interne, mais ces soldes s'affichent séparément ; les $50 annoncés ne représentent pas des dollars en espèces et aucun de ces crédits n'est inclus dans les totaux en USD. Les check-ins nécessitent une recharge de 10 CNY, et les récompenses de check-in/parrainage sont exclues des crédits du premier jour. Les tarifs GPT démarrent à 0,06x sur un groupe spécifique ; vérifiez les modèles, groupes et tarifs actuels dans la console.",
+      "dailyNote": "Après recharge de 10 CNY : 0,1 à 1 CNY aléatoire en solde général par check-in quotidien",
+      "remarks": "Rejoignez le groupe QQ 1064350952 et liez QQ pour réclamer ; 50 unités couvrent uniquement le groupe GPT désigné pendant un mois, tandis que les crédits d'essai/check-in vont au solde général",
+      "signupLabel": "À réclamer après avoir rejoint QQ et lié votre compte",
+      "signupExtraLabel": "crédit général d'essai"
+    },
+    "claudeagent": {
+      "summary": "Le groupe promotionnel à durée limitée propose des modèles Flash de DeepSeek, GLM et MiniMax. Claude est accessible via un relais distinct facturé à l'usage (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).",
+      "registration": "Le lien de parrainage remplit automatiquement le code. Choisissez un nom d'utilisateur et un mot de passe, puis saisissez le code de vérification envoyé par e-mail.",
+      "notes": "Recherchez 福利组 dans le guide des modèles et consultez le site pour les limites et dates en cours. Pour Claude, sélectionnez claude官转 lors de la création d'une clé API. La consommation est déduite de votre solde.",
+      "remarks": "Un utilisateur signale une bonne qualité de réponse sur le relais Claude facturé à l'usage."
+    },
+    "opendesign-router": {
+      "summary": "Passerelle de modèles unifiée de l'équipe open source OpenDesign (plus de 100K étoiles sur GitHub) : plus de 100 modèles de texte, de code, de raisonnement, d'image et de vidéo avec une seule clé ; forfaits Go dès $8 le premier mois et DeepSeek V4.1 Flash à l'usage avec 80 % de remise.",
+      "registration": "Inscrivez-vous via le lien de cette page (les paramètres de parrainage sont inclus, aucun code à saisir). Créez une clé API dans le tableau de bord ou importez-la avec CC Switch.",
+      "notes": "Passerelle commerciale, pas uniquement gratuite : les crédits d'essai ne servent que dans l'application ou sur le site ; l'accès par API externe exige un forfait Go (dès $8 le premier mois, avec 1 carte de réinitialisation offerte à la première commande payante via ce lien) ou une recharge du portefeuille API à l'usage. Alipay et Visa/Mastercard acceptés.",
+      "dailyNote": "Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise.",
+      "remarks": "Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard."
+    }
+  }
+}

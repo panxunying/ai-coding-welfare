@@ -3,6 +3,7 @@
   "ui": {
     "forum": "Tokenhub FREE Forum",
     "reviews": "Reviews & discussion",
+    "checkinPlugin": "Auto Check-in Extension",
     "title": "AI Coding Free Credits Directory",
     "tagline": "Community gateways, free API credits and low-cost plans for Claude Code, Codex and other AI coding tools.",
     "language": "Language",
@@ -95,7 +96,7 @@
     "maintenance": "Contributing and translations",
     "maintenanceNote": "Edit data/sites.json for shared facts and data/locales/*.json for translated copy, then run npm test and npm run build. README files and HTML pages are generated; do not edit them directly. Report translation errors through Issues.",
     "selection": "Why these languages?",
-    "selectionNote": "GitHub does not publish an official ranking of human languages. This project uses the developer-population geography in Octoverse 2025 as a coverage proxy: English, Hindi, Brazilian Portuguese, Japanese and German, in addition to existing Chinese. Country is not language; India is multilingual and Hindi does not represent all Indian developers.",
+    "selectionNote": "GitHub does not publish an official ranking of human languages. Building on developer-population geography from Octoverse 2025 and global community coverage, this project maintains 16 editions: Simplified Chinese, Traditional Chinese, English, Spanish, Brazilian Portuguese, German, French, Japanese, Korean, Hindi, Arabic, Russian, Ukrainian, Turkish, Thai and Indonesian. Country is not language; India is multilingual and Hindi does not represent all Indian developers.",
     "report": "GitHub Octoverse 2025",
     "remarks": "Remarks"
   },
@@ -203,7 +204,7 @@
       "summary": "Community gateway with signup, referral and daily check-in credits; Anthropic and OpenAI-compatible endpoints.",
       "remarks": "Registration requires a GitHub account at least 1 year old",
       "registration": "Use the referral link with GitHub or LinuxDO. GitHub accounts must be at least 1 year old. Sign out and sign in again if awarded credits do not appear.",
-      "notes": "Check in through the dashboard; provider events and referrals may offer more credits. No SLA or top-ups are promised. Request content is restricted to Chinese, English, French, German and Russian: Hindi, Portuguese or Japanese prompts may return HTTP 400. This translated directory does not change that restriction. Bulk accounts, abuse and fake referrals can lead to a ban."
+      "notes": "Check in through the dashboard; provider events and referrals may offer more credits. No SLA or top-ups are promised. Request content is restricted to Chinese, English, French, German and Russian: prompts in other languages, such as Hindi, Spanish, Portuguese, Japanese or Korean, may return HTTP 400. This translated directory does not change that restriction. Bulk accounts, abuse and fake referrals can lead to a ban."
     },
     "wuxiankeneng": {
       "summary": "Sub2API platform with 0.5 site units on signup and 0.5 site units via daily check-in, 0.12x default text-group multiplier, OpenAI Responses API and image models.",

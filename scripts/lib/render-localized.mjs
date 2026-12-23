@@ -3,7 +3,7 @@ import { creditPlan, usdTotals, formatTokenCount } from './credits.mjs';
 import { activeSites, archivedSites, isArchived, archivedAt } from './archived.mjs';
 import { signupRoute, acceptsNew } from './signup.mjs';
 import { esc, fmt, pageShell, breadcrumb } from './layout.mjs';
-import { language, readmeLanguages } from './locales.mjs';
+import { language, readmeLanguages, forwardArrow } from './locales.mjs';
 import { communityReadme, communityBanner } from './community.mjs';
 
 export const OCTOVERSE_URL = 'https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/';
@@ -160,13 +160,18 @@ export function renderLocalizedReadme({ meta, sites, live, catalog }) {
     `[${md(v.shut ? ui.visitClosed : ui.visit)}](${v.site.signupUrl})`,
     ...(hasRemarks ? [md(v.site.remarks ? v.copy.remarks : '—')] : []),
   ]);
+  // GitHub detects direction per paragraph, but tables and lists need an RTL container.
+  // Tip boxes only render at the top level, so they stay outside of it.
+  const rtl = language(catalog.locale).dir === 'rtl';
+  const open = rtl ? ['<div dir="rtl">', ''] : [];
+  const close = rtl ? ['</div>', ''] : [];
   return [
-    `# ${ui.title}`, '', readmeLanguages(catalog.locale), '', ui.tagline, '',
+    ...open, `# ${ui.title}`, '', readmeLanguages(catalog.locale), '', ui.tagline, '',
     `[${ui.website}](${meta.pagesUrl}${language(catalog.locale).path}) · [${ui.repository}](${meta.repoUrl})${meta.forumUrl ? ` · [${ui.forum}](${meta.forumUrl})` : ''}`, '',
-    ...communityReadme(meta, ui),
+    ...close, ...communityReadme(meta, ui, catalog.locale),
     '> [!TIP]', `> **📣 ${ui.submitTitle}**`, '>', `> ${ui.submitText}`, '>',
     `> [${ui.submit}](${meta.repoUrl}/issues/new/choose) · [${ui.browse}](${meta.repoUrl}/issues)`, '',
-    ui.intro, '', `**${ui.updated}:** ${date(live?.generatedAt, ui)}`, '',
+    ...open, ui.intro, '', `**${ui.updated}:** ${date(live?.generatedAt, ui)}`, '',
     `## ${ui.overview}`, '', markdownTable([ui.site, ui.state, ui.firstDay, ui.daily, ui.signup, ...(hasRemarks ? [ui.remarks] : [])], rows), '',
     `**${totalsText(items, ui)}**`, '', ui.totalsNote, '', ui.dataNote, '',
     `## ${ui.quickstart}`, '', ...ui.steps.map((s, i) => `${i + 1}. ${s}`), '',
@@ -175,7 +180,7 @@ export function renderLocalizedReadme({ meta, sites, live, catalog }) {
     ...archivedSites(sites).map((s) => `- [${s.id}](${meta.pagesUrl}sites/${s.id}/) · ${s.archived.at ?? ''}`), '',
     `## ${ui.safety}`, '', ...ui.disclaimer.map((s) => `- ${s}`), '',
     `## ${ui.maintenance}`, '', ui.maintenanceNote, '',
-    `## ${ui.selection}`, '', ui.selectionNote, '', `[${ui.report}](${OCTOVERSE_URL})`, '',
+    `## ${ui.selection}`, '', ui.selectionNote, '', `[${ui.report}](${OCTOVERSE_URL})`, '', ...close,
   ].join('\n');
 }
 
@@ -190,8 +195,8 @@ function callout(meta, ui) {
   return `<aside class="announce"><strong>📣 ${esc(ui.submitTitle)}</strong><span>${esc(ui.submitText)}</span>
     ${link(`${meta.repoUrl}/issues/new/choose`, ui.submit)} ${link(`${meta.repoUrl}/issues`, ui.browse)}</aside>`;
 }
-function button(v, ui) {
-  return `<a class="btn btn-ghost" href="${esc(v.site.signupUrl)}">${esc(v.shut ? ui.visitClosed : ui.visit)} →</a>`;
+function button(v, ui, arrow) {
+  return `<a class="btn btn-ghost" href="${esc(v.site.signupUrl)}">${esc(v.shut ? ui.visitClosed : ui.visit)} ${arrow}</a>`;
 }
 function modelTable(v, ui) {
   const rows = modelRows(v);
@@ -204,6 +209,7 @@ export function renderLocalizedHome({ meta, sites, live, css, catalog }) {
   const ui = catalog.ui;
   const items = views(sites, live, catalog);
   const prefix = language(catalog.locale).path;
+  const arrow = forwardArrow(catalog.locale);
   const body = `<main class="localized">
     <header class="hero">${communityBanner(meta, ui, '../')}${callout(meta, ui)}<h1>${esc(ui.title)}</h1><p class="sub">${esc(ui.tagline)}</p>
     ${paragraph(ui.intro)}<p class="pill">${esc(ui.updated)}: ${esc(date(live?.generatedAt, ui))}</p>
@@ -213,7 +219,7 @@ export function renderLocalizedHome({ meta, sites, live, css, catalog }) {
       <div class="grid">${items.map((v) => `<article class="card${v.shut ? ' shut' : ''}" id="${esc(v.site.id)}">
         <h3>${link(`sites/${v.site.id}/`, v.site.name)}</h3><p class="desc">${esc(v.copy.summary)}</p>
         ${factsHtml(v)}${planHtml(v, ui)}${v.warnings.map((s) => paragraph(s, 'notice')).join('')}
-        <div class="cta-row mt-auto">${button(v, ui)}${link(`sites/${v.site.id}/`, `${ui.details} →`)}</div></article>`).join('')}</div>
+        <div class="cta-row mt-auto">${button(v, ui, arrow)}${link(`sites/${v.site.id}/`, `${ui.details} ${arrow}`)}</div></article>`).join('')}</div>
     </section>
     <section><h2>${esc(ui.quickstart)}</h2>${list(ui.steps, 'ol')}</section>
     <section><h2>${esc(ui.archive)}</h2>${paragraph(ui.archiveNote)}<ul>${archivedSites(sites).map((s) => `<li>${link(`../sites/${s.id}/`, s.id)} · ${esc(s.archived.at ?? '')}</li>`).join('')}</ul></section>
@@ -239,10 +245,11 @@ export function renderLocalizedSite({ meta, site, snap, live, css, catalog }) {
     <p>${esc(ui.archive)} · ${esc(archivedAt(site) ?? '')}</p></header>${paragraph(ui.archiveNote)}
     ${paragraphLink(`${meta.pagesUrl}sites/${site.id}/`, ui.sourceZh)}</main>` });
   const v = siteView(site, snap, catalog);
+  const arrow = forwardArrow(catalog.locale);
   const body = `<main class="localized">
     <header class="hero"><p class="crumb">${link('../../', ui.overview)} / ${esc(site.name)}</p>
-      <h1>${esc(site.name)}</h1><p class="sub">${esc(v.copy.summary)}</p>${button(v, ui)}
-      ${meta.forumUrl ? `<a class="btn btn-ghost" data-tokenhub="discussion" href="${esc(meta.forumUrl)}t/site-${esc(site.id)}">${esc(ui.reviews)} →</a>` : ''}
+      <h1>${esc(site.name)}</h1><p class="sub">${esc(v.copy.summary)}</p>${button(v, ui, arrow)}
+      ${meta.forumUrl ? `<a class="btn btn-ghost" data-tokenhub="discussion" href="${esc(meta.forumUrl)}t/site-${esc(site.id)}">${esc(ui.reviews)} ${arrow}</a>` : ''}
       ${v.warnings.map((s) => paragraph(s, 'notice')).join('')}</header>
     <section><h2>${esc(ui.firstDay)}</h2>${factsHtml(v)}${planHtml(v, ui)}${paragraph(ui.dataNote)}</section>
     <section><h2>${esc(ui.requirements)}</h2>${paragraph(v.copy.registration)}

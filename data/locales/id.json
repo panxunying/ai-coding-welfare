@@ -1,0 +1,288 @@
+{
+  "locale": "id",
+  "ui": {
+    "forum": "Forum Tokenhub FREE",
+    "reviews": "Ulasan & diskusi",
+    "checkinPlugin": "Ekstensi check-in otomatis",
+    "title": "Direktori Kredit Gratis AI Coding",
+    "tagline": "Gateway komunitas, kredit API gratis, dan paket berbiaya rendah untuk Claude Code, Codex, dan alat pemrograman AI lainnya.",
+    "language": "Bahasa",
+    "overview": "Ringkasan situs",
+    "compareZh": "Perbandingan harga (Mandarin)",
+    "statusZh": "Riwayat ketersediaan (Mandarin)",
+    "historyZh": "Catatan perubahan (Mandarin)",
+    "feedZh": "Feed Atom (Mandarin)",
+    "sourceZh": "Catatan sumber lengkap (Mandarin)",
+    "website": "Situs web",
+    "repository": "Repositori GitHub",
+    "communityTitle": "Komunitas proyek AI Coding",
+    "communityText": "Diskusikan pengaturan Claude Code / Codex, promo kredit, dan pembaruan layanan. Bagikan alur kerja AI coding dan coba proyek komunitas.",
+    "communityGroup": "Grup QQ",
+    "communityJoin": "Gabung grup QQ",
+    "communityTelegram": "Gabung grup Telegram",
+    "communityQr": "Kode QR grup QQ",
+    "communityHint": "Cari nomor grup di QQ, atau pindai untuk bergabung",
+    "submitTitle": "Bagikan proyek Anda — Issues adalah ruang promosi gratis",
+    "submitText": "Menemukan layanan berguna, atau mengoperasikan layanan sendiri? Buka Issue dan sertakan tautan referral Anda. Issues bersifat publik dan dapat membantu orang lain menemukan proyek Anda. Kiriman yang sangat bermanfaat dan terverifikasi dapat ditampilkan di direktori utama; pengiriman tidak menjamin pencantuman.",
+    "submit": "Kirim Issue",
+    "browse": "Lihat Issues",
+    "intro": "Panduan terjemahan untuk layanan yang tercantum. Jumlah kredit, ID model, harga, dan URL referral dihasilkan dari data yang sama dengan edisi Mandarin. Perbandingan terperinci, riwayat, dokumentasi hulu, dan sebagian antarmuka layanan tetap berbahasa Mandarin.",
+    "updated": "Snapshot diperbarui",
+    "unknown": "Tidak diketahui",
+    "site": "Situs",
+    "state": "Status",
+    "online": "Dapat diakses",
+    "offline": "Pemeriksaan gagal",
+    "closed": "Pendaftaran ditutup",
+    "open": "Pendaftaran dibuka",
+    "oauth": "Hanya pendaftaran OAuth: {providers}",
+    "firstDay": "Kredit hari pertama / paket",
+    "daily": "Kredit harian",
+    "signup": "Pendaftaran",
+    "invite": "Bonus referral",
+    "checkin": "Check-in harian",
+    "pool": "Kuota harian (reset tiap hari; tidak diakumulasi)",
+    "checkinUnknown": "Check-in aktif; nominal tidak dipublikasikan",
+    "noCheckin": "Tanpa check-in",
+    "unpublished": "Tidak diumumkan secara publik",
+    "points": "poin",
+    "siteUnits": "unit situs (bukan USD)",
+    "perDay": "{amount}/hari",
+    "perMonth": "{amount}/bulan",
+    "window": "Estimasi per jendela {hours} jam",
+    "requests": "≈{count} permintaan",
+    "planNote": "Paket berbayar, tidak dihitung dalam total kredit gratis. Angka ini adalah estimasi penyedia dari satu jatah bersama: jangan menjumlahkan angka antarmodel atau menganggapnya sebagai jaminan total harian/bulanan.",
+    "officialPricing": "Harga resmi",
+    "verified": "Diperiksa manual",
+    "total": "Perkiraan kredit USD hari pertama: {amount} di {count} layanan yang menerima pengguna baru.",
+    "totalsNote": "Kredit hari pertama = pendaftaran + referral + check-in pertama (atau satu kuota harian). Kredit adalah saldo terpisah di tiap layanan, bukan uang tunai. Poin, unit situs, paket berbayar, layanan arsip, dan pendaftaran tertutup tidak dihitung dalam total USD. Syarat dan nominal aktual dapat berbeda.",
+    "dataNote": "Kebijakan kredit dicatat secara manual dari pengumuman penyedia karena endpoint publik tidak selalu menampilkannya. Daftar model, harga, dan keterjangkauan diperbarui otomatis sejauh diizinkan. Keterjangkauan situs tidak menjamin pendaftaran berhasil atau akses model tersedia.",
+    "details": "Detail",
+    "visit": "Buka layanan / daftar",
+    "visitClosed": "Kunjungi layanan (pendaftaran ditutup)",
+    "inviteCode": "Kode referral — masukkan saat mendaftar atau tukarkan di Pengaturan sesuai ketentuan",
+    "requirements": "Persyaratan pendaftaran",
+    "notes": "Hadiah, batasan, dan catatan penting",
+    "setup": "Pengaturan klien",
+    "setupNote": "Buat API key di dasbor layanan dan gunakan hanya model yang tersedia untuk akun Anda. Base URL Anthropic tidak menyertakan /v1; URL kompatibel OpenAI biasanya menyertakannya. Ketersediaan endpoint protokol tidak menjamin akses ke semua model atau klien.",
+    "dashboard": "Dasbor",
+    "docs": "Dokumentasi penyedia (mungkin berbahasa Mandarin)",
+    "mirrors": "Tautan pendaftaran alternatif",
+    "models": "Snapshot model publik",
+    "model": "Model",
+    "input": "Input / 1M token",
+    "output": "Output / 1M token",
+    "requestPrice": "Per permintaan",
+    "protocol": "Protokol",
+    "modelsNote": "Hanya model yang dikembalikan oleh snapshot publik yang tercantum; tidak adanya data bukan berarti tidak ada model. Pastikan harga terbaru, grup akun, dan ketersediaan di dasbor. Harga per permintaan berbeda dengan harga per token.",
+    "cached": "Data cache: pemeriksaan terakhir gagal mengambil snapshot baru. Snapshot sukses terakhir: {at}.",
+    "blocked": "Pemeriksaan otomatis diblokir oleh layanan anti-bot. Status sukses terakhir dipertahankan; browser Anda mungkin tetap bisa mengaksesnya.",
+    "quickstart": "Memulai",
+    "steps": [
+      "Buka tautan referral lengkap dan periksa syarat pendaftaran serta ketentuan hadiah.",
+      "Buat kunci API di dasbor. Gunakan endpoint terverifikasi di bawah, atau dapatkan endpoint terbaru dari penyedia jika tidak dipublikasikan.",
+      "Konfigurasikan klien yang didukung, coba permintaan kecil terlebih dahulu, dan periksa pengurangan saldo aktual sebelum mengandalkan layanan."
+    ],
+    "safety": "Keamanan dan pengungkapan",
+    "disclaimer": [
+      "Tautan dapat berisi kode referral. Hadiah dan kelayakan ditentukan oleh masing-masing penyedia; sekadar mendaftar tidak menjamin hadiah.",
+      "Ini adalah direktori independen, bukan operator layanan maupun jaminan waktu aktif. Promo gratis, harga, dan kebijakan dapat berubah atau dihentikan.",
+      "Jangan mengirim rahasia produksi, data pribadi, atau kode perusahaan ke gateway yang tidak dikenal. Gunakan API resmi untuk pekerjaan penting.",
+      "Patuhi ketentuan penyedia dan layanan hulu. Jangan mendaftar akun massal, menyalahgunakan promo, atau menjual kembali kredit.",
+      "Kiriman Issue diposting oleh anggota komunitas dan mungkin belum diverifikasi. Evaluasi secara mandiri sebelum mendaftar."
+    ],
+    "archive": "Layanan yang diarsipkan",
+    "archiveNote": "Tidak lagi direkomendasikan untuk pendaftaran, tidak dihitung dalam total, dan tidak lagi dipantau. Alasan asli dan catatan historis tetap tersedia di edisi Mandarin.",
+    "maintenance": "Kontribusi dan terjemahan",
+    "maintenanceNote": "Edit data/sites.json untuk fakta bersama dan data/locales/*.json untuk teks terjemahan, lalu jalankan npm test dan npm run build. File README dan halaman HTML dibuat otomatis; jangan edit secara langsung. Laporkan kesalahan terjemahan melalui Issues.",
+    "selection": "Mengapa bahasa-bahasa ini?",
+    "selectionNote": "GitHub tidak memublikasikan peringkat resmi bahasa manusia. Proyek ini menggunakan sebaran geografis populasi pengembang dalam Octoverse 2025 sebagai acuan cakupan untuk 16 bahasa: Mandarin Sederhana, Mandarin Tradisional, Inggris, Spanyol, Portugis Brasil, Jerman, Prancis, Jepang, Korea, Hindi, Arab, Rusia, Ukraina, Turki, Thai, dan Bahasa Indonesia. Negara tidak sama dengan bahasa; India bersifat multibahasa dan bahasa Hindi tidak mewakili seluruh pengembang India.",
+    "report": "GitHub Octoverse 2025",
+    "remarks": "Catatan"
+  },
+  "sites": {
+    "12zx": {
+      "summary": "Relay publik khusus pemrograman yang mendukung OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): sekitar 300 unit situs melalui pendaftaran referral ditambah poin check-in harian di situs utama yang ditukar 1:10 menjadi token AI (sekitar 100–1.000 unit situs/hari; batas bawah konservatif 400 unit situs pada hari pertama).",
+      "registration": "Buka tautan referral lengkap situs utama https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main dan pertahankan ref=2RC5XYZJ&via=main (formulir otomatis menautkan referral 2RC5XYZJ). Selesaikan pendaftaran dengan verifikasi email dan captcha di www.12zx.net, lalu buka https://api.12zx.net dan masuk melalui 12ZX main-site OIDC SSO (pendaftaran kata sandi lokal di api.12zx.net dinonaktifkan). Kumpulkan poin komputasi lewat check-in harian dan tugas di www.12zx.net lalu tukarkan di https://www.12zx.net/products/exchange (1 poin = 10 token AI).",
+      "notes": "Pemeriksaan langsung pada 2026-12-21 memverifikasi /api/user/exchange (rate=10), /v1/models, dan /v1/responses mengembalikan HTTP 401 (autentikasi aktif), sedangkan /v1/messages dan /v1/chat/completions mengembalikan HTTP 403 (dinonaktifkan), sehingga klien Claude Code dan Chat Completions tidak berfungsi; gunakan Base URL https://api.12zx.net/v1 dengan wire_api = \"responses\" (abaikan cuplikan lama ai.12zx.net / chat.completions di halaman utama). Bonus referral 300 (serta catatan 1.000 saat closed-beta) dan 10–100 poin check-in harian berasal dari Issue #184 (laporan check-in komunitas 12-15 menyebut 50–100 poin/hari), belum diverifikasi dengan akun masuk, dan dicatat dalam unit situs di luar total USD. Pengumuman situs secara tegas membatasi penggunaan hanya untuk pemrograman/debugging serta menyatakan seluruh data permintaan dikumpulkan secara default—jangan pernah mengirim kode sensitif atau kredensial rahasia. Token AI hasil penukaran kedaluwarsa setelah 24 jam kecuali diperpanjang atau ditukar kembali ke poin situs utama, dan akun Lv.1–2 dibatasi 1 konkurensi dengan batas laju 429/503 yang ketat. Karena robots.txt www.12zx.net melarang /auth/ dan api.12zx.net melarang /api/, pemantauan otomatis memeriksa https://api.12zx.net dan /v1/models.",
+      "remarks": "Daftar lewat https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (pertahankan ref=2RC5XYZJ) lalu masuk di https://api.12zx.net via OIDC situs utama; hanya OpenAI /v1/responses (/v1/messages dan /v1/chat/completions nonaktif); khusus pemrograman dengan pengumpulan data default dan token kedaluwarsa 24 jam setelah penukaran"
+    },
+    "redapi": {
+      "summary": "Gateway AI API terpadu (ditampilkan di situs sebagai 红联 API) untuk GPT, Claude, Gemini, Grok, dan model Tiongkok. Setelah mendaftar, gabung grup QQ 894796942 dan kirim “/绑定” diikuti email pendaftaran Anda di grup untuk menerima 50 unit situs kredit langganan plus 0,5 unit situs saldo umum. Tidak perlu kode undangan atau tugas; tersedia endpoint kompatibel Anthropic dan OpenAI.",
+      "registration": "Gunakan tautan referral lengkap dan pertahankan aff=KCKPKZ2GTFAU. Daftar dengan email dan kata sandi; kode verifikasi email dan pemeriksaan Cloudflare diperlukan, dan pengaturan publik tidak membatasi domain email. Lalu gabung grup QQ 894796942 dan kirim “/绑定” diikuti email pendaftaran untuk mengklaim kredit pengguna baru; setiap akun situs dan akun QQ hanya bisa mengklaim sekali. Jumlah pendaftaran per IP dibatasi oleh kontrol risiko panel. Reset kata sandi dinonaktifkan di pengaturan publik, jadi simpan kata sandi Anda dengan aman.",
+      "notes": "Promo pengguna baru, rabat referral 10%, dan dukungan protokol berasal dari Issue #85 operator. Pada 2026-12-04 pengaturan publik, halaman utama, daftar model, dan perintah grup pascapendaftaran telah diperiksa; pengiriman kredit dan inferensi belum diuji. Saldo ditampilkan dengan simbol $, tetapi operator menyatakan kredit pendaftaran bukan uang tunai dan tidak setara dolar AS, serta rabat referral dikonversi 1:1 dari CNY ke saldo, sehingga kredit dicatat dalam unit situs dan tidak dihitung dalam total USD. 50 unit berupa langganan yang tampil di “我的订阅” (Langganan Saya); grup yang memenuhi syarat dan masa berlaku mengikuti tampilan situs, sementara 0,5 unit masuk ke saldo umum. Perintah tautan dikirim di obrolan grup sehingga anggota lain dapat melihat email Anda. Pengali grup di daftar model publik berkisar antara 0,01 hingga 3,2, dan grup murah seperti “GPT 福利分组” menyatakan kualitas tidak dijamin. Rabat referral dan check-in di grup tidak dihitung sebagai kredit hari pertama.",
+      "signupLabel": "Klaim setelah gabung QQ dan menautkan akun",
+      "remarks": "Grup QQ 894796942: kirim “/绑定” plus email pendaftaran untuk klaim; satu klaim per akun situs dan akun QQ",
+      "dailyNote": "Check-in dengan /签到 di grup QQ; hadiah dan ketentuan mengikuti aturan grup",
+      "signupExtraLabel": "saldo umum"
+    },
+    "xingchi": {
+      "summary": "Pendaftaran referral Telegram dengan kredit melimpah, pengali 0,25, dan akses GPT6a.",
+      "registration": "Buka tautan referral lengkap di Telegram, pertahankan start=inv_8111640723, lalu jalankan @xingchi66bot dengan Start. Ikuti instruksi pendaftaran dari bot dan periksa saldo kredit Anda.",
+      "notes": "Hadiah pendaftaran, pengali, dan informasi model diberikan oleh pengelola. Periksa bot untuk saldo aktual, harga terbaru, API key, endpoint, dan ID model yang tepat.",
+      "signupLabel": "Daftar melalui tautan referral ini",
+      "remarks": "Pengali 0,25, GPT6a, dan kredit melimpah; gunakan tautan referral ini untuk mengklaim hadiah pendaftaran"
+    },
+    "jarvis": {
+      "summary": "Relay publik yang berfokus pada Codex. Daftar melalui tautan referral, lalu klaim sekitar $300 per hari dari halaman check-in. Panduan mencantumkan GPT-6.1 Sol, GPT-6.3 Astra, dan GPT-6 Astra.",
+      "registration": "Buka tautan referral lengkap https://jarvisai.to/register?aff=EAP5TEKHSWUR dan pertahankan aff=EAP5TEKHSWUR. Pendaftaran menggunakan email dan kata sandi, memerlukan kode verifikasi email serta Cloudflare Turnstile, dan hanya menerima domain email yang tercantum oleh penyedia. Akun baru dimulai dari saldo nol: buka halaman Check-in / Supply setelah mendaftar, lalu buat API key. OAuth pihak ketiga dinonaktifkan.",
+      "notes": "Angka sekitar $300 per hari berasal dari Issue #174 dan belum diuji saat masuk. Panduan publik menyatakan hadiah check-in bertambah mengikuti rentetan hari berturut-turut dan nominal pastinya tampil di akun. Hanya protokol OpenAI Responses dengan streaming yang didukung, sehingga klien Claude Code dan Chat Completions tidak berfungsi. Endpoint publiknya adalah https://jarvisai.to/v1. Jarvis menyatakan pihaknya mencatat prompt, balasan model, detail akun, penggunaan, dan alamat IP untuk operasional serta peningkatan model, jadi jangan kirim rahasia atau kode tanpa izin.",
+      "remarks": "Daftar lewat tautan referral lengkap, pertahankan aff=EAP5TEKHSWUR, check-in terlebih dahulu, dan gunakan endpoint OpenAI Responses di https://jarvisai.to/v1"
+    },
+    "penguin": {
+      "summary": "Gateway model resmi untuk PenguinHarness (penguin): pendaftaran memberi saldo umum ¥10 + kredit khusus Gemini ¥40 (total ¥50), check-in harian memberi ¥100, dan referral memberi kedua pihak tambahan ¥10 saldo umum + ¥40 kredit Gemini setelah verifikasi 24 jam.",
+      "registration": "Buka tautan referral lengkap di halaman ini https://go.penguin.ooo/?invite=eZkaA95nqQNU dan pertahankan invite=eZkaA95nqQNU—tidak ada kolom input kode undangan manual; situs meneruskan parameter URL ke /api/auth/oauth/login secara otomatis. Proses masuk dialihkan ke pusat autentikasi terpadu (qying.site) yang mendukung kode verifikasi ponsel/email, login kata sandi, GitHub OAuth, dan Watcha OAuth. Hadiah referral dikunci saat mendaftar dan dicairkan 24 jam setelah pendaftaran jika lolos pemeriksaan risiko otomatis (48 jam untuk tinjauan risiko rendah, atau tinjauan manual untuk kasus lainnya).",
+      "notes": "Saldo dan hadiah menggunakan denominasi CNY (endpoint langsung /api/session mengembalikan displayCurrency=CNY, cnyPerUsd=7), sehingga kredit ditampilkan dalam ¥ dan tidak dihitung dalam total USD. Kredit khusus Gemini ¥40 tidak pernah kedaluwarsa dan dipakai lebih dulu untuk model hulu Google sebelum saldo umum; check-in harian direset pukul 00:00 waktu Beijing (pembagian dompet mengikuti spanduk di konsol). Hadiah referral (masing-masing ¥10 umum + ¥40 Gemini) memerlukan peninjauan 24 jam+ dan tidak dihitung dalam kredit hari pertama. Pemeriksaan langsung pada 2026-12-12 memverifikasi /api/health (HTTP 200), /api/anthropic/v1/messages, dan /api/openai/* (rute autentikasi HTTP 401 aktif); namun pengumuman akses layanan situs menyatakan pengguna standar secara default memakai PenguinHarness melalui MMSP (/api/v1), sementara akun VIP membuka endpoint langsung Google, OpenAI, dan Anthropic (pengguna standar yang membutuhkan klien pihak ketiga harus menghubungi admin di komunitas resmi). Model hulu yang tampil di frontend adalah Google (Gemini / NanoBanana) dan DeepSeek; angka kredit berasal dari Issue #136 dan belum diuji langsung.",
+      "remarks": "Daftar melalui tautan ini (pertahankan invite=eZkaA95nqQNU); ¥10 umum + ¥40 Gemini saat daftar dan ¥100 check-in harian; pengguna standar default ke PenguinHarness (MMSP), sementara endpoint langsung Anthropic/OpenAI memerlukan VIP atau persetujuan admin"
+    },
+    "keyruo": {
+      "summary": "Relay komunitas Sub2API (keyruo): gabung grup Telegram “keyruo公益” lalu kirim DM ke botnya untuk mendapatkan kode penukaran 100 poin, kemudian check-in harian untuk +100 poin (+300 per check-in setelah mencapai rentetan 3 hari). Tidak perlu kode undangan, dan login LINUX DO didukung.",
+      "registration": "Kredit diperoleh dari grup Telegram: buka tautan di halaman ini https://t.me/+D78ZY7g6x4MzNDBh (tautan undangan grup khusus anggota, sehingga bergabung lewat tautan ini terhitung referral), gabung “keyruo公益”, lalu kirim DM ke bot grup dan ketuk tombol untuk menerima kode penukaran 100 poin. Akun Telegram diperlukan. Pendaftaran di https://www.keyruo.com tidak memerlukan kode undangan maupun kode verifikasi email: daftar dengan email dan kata sandi, atau masuk dengan LINUX DO. Setelah masuk, tukarkan kode di halaman “兑换” (Tukar) dan buat kunci di “API 密钥” (API keys). Reset kata sandi dinonaktifkan, jadi simpan kata sandi Anda baik-baik.",
+      "notes": "Check-in harian memberi +100 poin; setelah mencapai rentetan 3 hari berturut-turut, tiap check-in memberi +300 poin. Pengundang menerima 1.000 poin untuk setiap teman yang bergabung ke grup lewat tautannya, plus bonus tambahan 500 / 1.000 / 3.000 poin pada 3 / 5 / 10 undangan valid; bonus ini diberikan ke pengundang dan tidak dihitung dalam kredit hari pertama Anda. Situs tidak mengumumkan kurs poin-ke-USD dan tidak menyediakan isi ulang, sehingga kredit ditampilkan dalam poin dan dikecualikan dari total USD. Pengaturan publik mencantumkan https://api.keyruo.com sebagai basis API: Claude Code terhubung melalui endpoint kompatibel Anthropic, sedangkan Codex, Cursor, dan SDK memakai https://api.keyruo.com/v1. Tidak ada daftar model publik, jadi periksa model yang tersedia di konsol. Diperiksa pada 2026-12-09 dari pengaturan publik, endpoint API, dan pratinjau grup Telegram (sekitar 1.700 anggota); nominal poin berasal dari pengajuan pencantuman (Issue #118), sementara penukaran kode dan pemanggilan model belum diuji.",
+      "signupLabel": "Kode penukaran dari grup Telegram",
+      "remarks": "Gabung grup Telegram “keyruo公益” lewat tautan halaman ini dan DM bot untuk kode penukaran 100 poin, lalu daftar di https://www.keyruo.com (atau masuk dengan LINUX DO) dan tukarkan di halaman “兑换”"
+    },
+    "muse": {
+      "summary": "Agen AI pribadi milik Meta (Web, iOS, dan Android): bergabung melalui https://muse.ai/join dan tukarkan kode referral {inviteCode} di Pengaturan dalam 48 jam agar Anda dan pengundang masing-masing menerima 1 miliar (1B) token Muse.",
+      "registration": "Buka https://muse.ai/join lalu pilih Web, iOS, atau Android untuk mendaftar dengan akun Meta, Facebook, atau Instagram, atau menggunakan nomor telepon maupun email. Dalam 48 jam setelah bergabung, buka Pengaturan (Settings) dan tukarkan kode referral {inviteCode} agar kedua pihak menerima 1 miliar (1B) token Muse; jika melewati batas 48 jam, kode tidak dapat ditukarkan secara surut. Berdasarkan Muse Supplemental Terms (berlaku 2026-11-17), pengguna minimal berusia 18 tahun (atau usia dewasa setempat), dan pembuatan akun massal atau otomatis dilarang. Ketersediaan wilayah, pemeriksaan usia, dan daftar tunggu mungkin berlaku.",
+      "notes": "Muse adalah agen AI pribadi mandiri dari Meta—setiap pengguna mendapatkan mesin virtual Linux cloud terisolasi (Muse Secure VM) lengkap dengan browser, konektor aplikasi, dan kontrol persetujuan—bukan gateway relay Anthropic/OpenAI pihak ketiga, sehingga tidak ada Base URL API umum yang dicantumkan. Hadiah 1 miliar (1B) token Muse adalah kuota token khusus Muse tanpa konversi USD resmi dan tidak dihitung dalam total USD. Karena robots.txt muse.ai hanya mengizinkan /.well-known/ dan /sitemap.xml bagi perayap umum, pemeriksaan otomatis mengecek /sitemap.xml; keterjangkauan tidak memverifikasi penukaran kode atau kelayakan wilayah. Diperiksa pada 2026-12-11 dari halaman arahan resmi, halaman dukungan, dan ketentuan layanan.",
+      "signupLabel": "Tukarkan kode {inviteCode} di Pengaturan dalam 48 jam",
+      "remarks": "Agen AI pribadi Meta; tukarkan kode {inviteCode} di Pengaturan dalam 48 jam setelah bergabung untuk masing-masing 1 miliar (1B) token Muse"
+    },
+    "chatflowsai": {
+      "summary": "Relay komunitas seri GPT-6.2: gabung grup Telegram lalu DM bot untuk mendapatkan kode undangan pendaftaran, kredit pengguna baru, dan check-in per jam (3 unit/jam, hingga 24 kali/hari), plus check-in harian konsol sebesar 50 unit situs.",
+      "registration": "Pendaftaran memerlukan kode undangan terpisah. Gabung grup Telegram https://t.me/+FSgo-MTBEN5hNGY0 lalu kirim DM ke bot grup untuk memperoleh kode undangan pendaftaran (jangan spam di grup; semua keuntungan dan perintah dilakukan lewat DM). Buka tautan referral lengkap halaman ini, pertahankan aff=6M92RZJQCP93, lalu masukkan email, kata sandi, dan kode undangan. Kode aff hanya menautkan akun ke pengundang dan tidak berfungsi sebagai kode undangan. Pengaturan publik tidak memerlukan kode verifikasi email atau verifikasi manusia serta tidak membatasi domain email. Halaman login juga menyediakan masuk lewat Telegram dan LINUX DO, namun balasan sebelumnya menyarankan mendaftar dengan email terlebih dahulu lalu menautkan akun pihak ketiga kemudian. Reset kata sandi dinonaktifkan, jadi simpan kata sandi Anda dengan aman.",
+      "notes": "Setelah bergabung ke grup Telegram https://t.me/+FSgo-MTBEN5hNGY0, kirim DM ke bot untuk kredit pengguna baru (“领取额度”, klaim sekali klik setelah bergabung, nominal pastinya ditampilkan oleh bot), check-in berkala (“立即签到”, 3 unit/jam, hingga 24 kali/hari), dan cek saldo (“我的额度”); jangan spam di grup. Check-in harian konsol (https://ai.chatflowsai.com/checkin/) juga membuka putaran baru setiap hari pukul 12:00 waktu Beijing sebesar 50 unit situs yang langsung masuk ke saldo. Pengguna yang diundang tidak mendapat bonus referral tambahan: hadiah referral (66 unit setelah terundang memakai 30) hanya untuk pengundang. Situs menyebut saldonya “额度”, tidak menyediakan isi ulang, dan tidak menerbitkan kurs USD, sehingga dicatat dalam unit situs dan dikecualikan dari total USD. Utas LINUX DO operator sebelumnya (https://linux.do/t/topic/3249865, 2026-11-26) mencantumkan gpt-6.2-astra dan gpt-6.2-sol, tetapi balasan pada 2026-12-04 menyatakan gpt-6.2-astra sudah dihapus dan tidak ada daftar model publik. Balasan pada 2026-12-04 hingga 12-07 juga melaporkan kegagalan pendaftaran, galat HTTP 403, dan akun yang tidak bisa lagi masuk. Diperiksa pada 2026-12-15 dari pengaturan publik, halaman check-in, dan panduan bot Telegram; pencairan dan pemanggilan model belum diuji.",
+      "remarks": "Dapatkan kode undangan pendaftaran dengan bergabung ke grup Telegram https://t.me/+FSgo-MTBEN5hNGY0 lalu DM bot; aff di halaman ini hanya menautkan pengundang. DM bot untuk kredit pengguna baru dan check-in tiap jam (3 unit/jam, 24 kali/hari; jangan spam grup); konsol juga menyediakan check-in harian 50 unit situs mulai 12:00 waktu Beijing"
+    },
+    "openminds": {
+      "summary": "Relay komunitas Codex (GPT): klaim sekali sehari setelah pukul 00:00 waktu Beijing dan saldo Anda akan diisi ulang hingga minimal 200 unit situs. Tidak perlu kode undangan, dan kanal Telegram membagikan kode bonus dua kali sehari.",
+      "registration": "Buka tautan referral lengkap halaman ini dan pertahankan aff=DH5NKGA3YEFR. Daftar dengan email dan kata sandi: kode verifikasi email dan pemeriksaan Cloudflare diperlukan, dan hanya alamat Gmail, QQ, 163, 126, yeah.net, Foxmail, Outlook, Hotmail, Live, iCloud, me.com, Yahoo, Proton (proton.me / protonmail.com), Sina, serta Aliyun yang diterima. Anda wajib menyetujui pemberitahuan privasi dan ketentuan: hanya untuk pemrograman pribadi menggunakan Codex CLI, Claude Code, atau Gemini CLI; penjualan kembali, berbagi kunci, serta penggunaan massal atau otomatis akan berujung pemblokiran, dan pengguna di bawah 18 tahun tidak boleh mendaftar. Tidak perlu kode undangan. Reset kata sandi dinonaktifkan, jadi simpan kata sandi Anda dengan aman.",
+      "notes": "Halaman “每日领取” (klaim harian) diperbarui pukul 00:00 waktu Beijing; klaim akan mengisi saldo Anda hingga mencapai kuota hari itu, minimal 200 unit situs (situs menulis $200), dan sewaktu-waktu dapat dinaikkan bergantung akun. Kuota harian yang tidak terpakai tidak diakumulasi. Kanal Telegram https://t.me/openminds_one membagikan kode bonus pukul 16:00 dan 20:00 waktu Beijing (sekitar 80 kode bernilai 50–200 unit per sesi; kode berlaku sampai tengah malam hari berikutnya dan kredit yang sudah ditukar bersifat permanen). Pengundang mendapat 30 unit untuk setiap teman yang mendaftar dan memakai situs dalam 7 hari. Penggunaan gpt-6.1-sol juga mengumpulkan saldo Astra terpisah yang tidak kedaluwarsa untuk gpt-6-astra. Situs tidak menyediakan isi ulang, sehingga saldo dicatat dalam unit situs dan dikecualikan dari total USD. Pemberitahuan privasi menyatakan permintaan, keluaran model, dan alamat IP disimpan serta dapat dipakai untuk mengevaluasi dan meningkatkan model, jadi jangan sertakan rahasia atau kode rahasia dalam prompt. Postingan status kanal pada 2026-12-07 menunjukkan ketersediaan 76–95% untuk gpt-6.1-sol dan gpt-6-astra dengan gangguan singkat yang cukup sering. Diperiksa pada 2026-12-08 dari pengaturan publik, halaman klaim harian, dan postingan kanal; pencairan dan pemanggilan model belum diuji.",
+      "remarks": "Diperbarui pukul 00:00 waktu Beijing: “每日领取” mengisi saldo hingga kuota harian (minimal 200 unit situs, tidak diakumulasi); kode bonus pukul 16:00 dan 20:00 di https://t.me/openminds_one"
+    },
+    "artbloom": {
+      "summary": "Layanan API kompatibel OpenAI yang menawarkan kredit $100 pada hari pertama pendaftaran, dengan Opus 5.5 (claude-opus-5-5) tercantum di halaman model publiknya.",
+      "registration": "Gunakan tautan referral lengkap lalu lanjutkan dengan GitHub. Halaman pendaftaran mengiklankan kredit instan $100 tanpa kartu kredit. Buat API key di dasbor setelah masuk.",
+      "notes": "Halaman model publik mencantumkan Opus 5.5 dan model lain beserta harganya. Periksa situs untuk harga model terbaru serta dasbor untuk saldo dan penggunaan aktual Anda."
+    },
+    "codex-relay": {
+      "summary": "Daftar di Codex Relay untuk menerima kredit API sebesar $10.",
+      "registration": "Buka tautan referral lengkap, pertahankan aff=6jAq, dan ikuti petunjuk pendaftaran. Masuk untuk melihat saldo kredit pendaftaran $10 Anda.",
+      "notes": "Periksa konsol untuk daftar model yang tersedia, harga, API key, endpoint, dan petunjuk pengaturan klien."
+    },
+    "omniai": {
+      "summary": "Akses API seri GPT-6 gratis tanpa batas. Dapatkan kode undangan pendaftaran dari bot Telegram, lalu daftar melalui tautan referral halaman ini.",
+      "registration": "Dapatkan kode undangan pendaftaran dari @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot), lalu buka tautan referral lengkap halaman ini: sistem otomatis mengisi dan mengunci kode pengundang CWPJYJMPCYJ8. Masukkan email, kata sandi, dan kode undangan untuk mendaftar. Kode pengundang hanya menautkan akun ke pengundang dan tidak menggantikan kode undangan.",
+      "notes": "OmniAI menawarkan akses API seri GPT-6 gratis tanpa batas. Layanan ini menyebutnya bertujuan agar pengembang fokus pada kreativitas dan kode alih-alih biaya token. Akun yang mendaftar lewat tautan referral halaman ini menerima saldo 800 unit situs setelah panggilan API valid pertama (yang menimbulkan biaya aktual), ditambah 1000 lagi setelah total pemakaian valid mencapai 500. Ketentuan di halaman referral operator berlaku (diperiksa 2026-12-06), dan hadiah dapat dibekukan atau dibatalkan saat catatan referral atau pemakaian sedang ditinjau. Saldo ditampilkan dalam $, tetapi OmniAI menyebutnya saldo API situs dan tidak menyediakan isi ulang, sehingga dicatat dalam unit situs dan dikecualikan dari total USD. Periksa konsol di https://sub.omniai.cc untuk model dan pengaturan API, atau gabung https://t.me/omniai_zh untuk pembaruan.",
+      "remarks": "Kode undangan dari @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); daftar lewat tautan halaman ini untuk memperoleh 800 unit situs setelah panggilan valid pertama, plus 1000 lagi setelah pemakaian valid mencapai 500"
+    },
+    "happycode": {
+      "summary": "Daftar di Happy Code untuk menerima kredit $100. Gabung grup QQ 367746547 dan minta paket uji coba pengguna baru kepada pemilik grup.",
+      "registration": "Buka tautan referral lengkap dan pertahankan aff=5KUZBJEE7FYT. Daftar dengan alamat email yang didukung beserta kode verifikasi, atau gunakan NodeLoc. Kemudian gabung grup QQ 367746547 dan minta paket uji coba pengguna baru dari pemilik grup.",
+      "notes": "Klaim paket uji coba pengguna baru $100 dari pemilik grup setelah mendaftar. Periksa dasbor untuk model, harga, API key, dan petunjuk pengaturan.",
+      "remarks": "Gabung grup QQ 367746547 dan minta paket uji coba pengguna baru kepada pemilik grup"
+    },
+    "primerelay": {
+      "summary": "Prime Relay menawarkan kredit $20 pada hari pertama pendaftaran dan mendukung check-in harian.",
+      "registration": "Gunakan tautan referral lengkap dengan aff=2FXZ7SBATLN2. Pengaturan pendaftaran publik saat ini mewajibkan alamat email @qq.com beserta verifikasi email. Masuk untuk melihat saldo kredit dan menu check-in Anda.",
+      "notes": "Promo pendaftaran $20 dan check-in harian diberikan oleh pengelola. Nominal hadiah harian tidak ditentukan sehingga tidak dimasukkan ke total hari pertama. Periksa daftar model publik untuk model dan harga. Promo referral terpisah mungkin mewajibkan bergabung ke grup QQ; hadiahnya tidak ditambahkan ke total $20. Grup QQ resmi: 239561070.",
+      "dailyNote": "Mendukung check-in harian",
+      "remarks": "Wajib bergabung ke grup QQ 239561070"
+    },
+    "omnirush": {
+      "summary": "GPT 6 Astra, GPT 6 Sol, dan GPT-5.6 Sol gratis dengan kuota 50M token setiap minggu; daftar lewat tautan referral ini untuk tambahan 5M token.",
+      "registration": "Buka tautan referral konsol lengkap, pertahankan ref=AXJFLFPA, lalu ikuti petunjuk pendaftaran. Periksa jatah mingguan dan hadiah referral Anda di konsol.",
+      "notes": "Promo token dan daftar model disampaikan oleh kontributor; jumlah kredit aktual belum diverifikasi saat masuk. Periksa konsol untuk kelayakan, aturan reset atau akumulasi, frekuensi bonus, dan akses model saat ini. Token tidak dihitung dalam total USD."
+    },
+    "conduit": {
+      "summary": "Daftar melalui bot Telegram Conduit untuk menerima kredit $500, dengan GPT-6, Fable 5.1, dan model lainnya tersedia.",
+      "registration": "Gunakan akun Telegram untuk membuka tautan referral lengkap, tekan Start, lalu ikuti petunjuk pendaftaran dari bot. Pertahankan parameter referral pada tautan.",
+      "notes": "Kredit pendaftaran dan informasi model disampaikan oleh kontributor. Periksa bot untuk saldo aktual, model terbaru, harga, dan petunjuk pengaturan klien."
+    },
+    "agentrouter": {
+      "summary": "Gateway komunitas dengan kredit pendaftaran, referral, dan check-in harian; menyediakan endpoint kompatibel Anthropic dan OpenAI.",
+      "remarks": "Pendaftaran memerlukan akun GitHub berusia minimal 1 tahun",
+      "registration": "Gunakan tautan referral bersama GitHub atau LinuxDO. Akun GitHub harus berusia minimal 1 tahun. Keluar lalu masuk kembali jika kredit hadiah belum muncul.",
+      "notes": "Lakukan check-in melalui dasbor; acara penyedia dan referral dapat memberi kredit tambahan. Tidak ada jaminan SLA atau isi ulang. Konten permintaan dibatasi hanya pada bahasa Mandarin, Inggris, Prancis, Jerman, dan Rusia: prompt berbahasa Indonesia, Hindi, Portugis, atau Jepang dapat mengembalikan HTTP 400. Direktori terjemahan ini tidak mengubah batasan tersebut. Akun massal, penyalahgunaan, dan referral palsu dapat berujung pemblokiran."
+    },
+    "wuxiankeneng": {
+      "summary": "Platform Sub2API dengan 0,5 unit situs saat mendaftar dan 0,5 unit situs lewat check-in harian, pengali grup teks default 0,12x, OpenAI Responses API, serta model gambar.",
+      "registration": "Buka tautan referral lengkap https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB dan pertahankan aff=DL3GJB6SVB. Hanya alamat email @qq.com dengan verifikasi email yang diterima (tidak perlu kode undangan atau OAuth pihak ketiga). Pilih grup model yang sesuai di konsol sebelum membuat API key.",
+      "notes": "Saldo dicatat dalam unit situs internal (isi ulang ¥1 setara 1 unit saldo, pengali grup teks 0,12x dengan diskon cached-input) dan dikecualikan dari total USD. Angka pendaftaran 0,5 dan check-in harian 0,5 berasal dari kiriman operator (Issue #219) dan belum diverifikasi dengan akun masuk. Pengaturan publik (diperiksa 2026-12-19) menunjukkan sub2api v0.2.27 dengan daftar putih @qq.com dan reset kata sandi dinonaktifkan. Gunakan https://api.wuxiankeneng.top/v1 bersama OpenAI Responses API; lihat https://api.wuxiankeneng.top/first-request.html dan https://api.wuxiankeneng.top/cost-estimate.html untuk panduan serta estimasi.",
+      "remarks": "Gunakan tautan referral lengkap (pertahankan aff=DL3GJB6SVB); khusus verifikasi email @qq.com, rasio isi ulang RMB 1:1, dan pengali teks default 0,12x dengan penagihan cache-hit"
+    },
+    "docode": {
+      "summary": "Gateway New API dengan layanan Claude dan GPT; bonus memakai unit situs internal, bukan dolar AS.",
+      "registration": "Hanya email dan kata sandi, dengan verifikasi email serta Cloudflare Turnstile. Pastikan kode referral {inviteCode} terisi di formulir pendaftaran sebelum mengirim; kode yang terlewat tidak dapat ditambahkan belakangan. Domain alternatif memakai akun dan saldo yang sama.",
+      "notes": "Tidak ada check-in harian. Informasi bonus berasal dari pengumuman penyedia, bukan bidang kuota publik. Unit situs tidak boleh ditambahkan ke total USD: rasio isi ulang yang teramati adalah CNY 1 untuk 50 unit, dengan pengumuman lain menyebut 25. Pengali grup dan output turut memengaruhi pemakaian. Daftar model dan harga memerlukan login. Setelah kredit promo habis, layanan ini adalah gateway berbayar; gangguan hulu dan perubahan harga mungkin terjadi.",
+      "dailyNote": "Undian hadiah gratis + kupon diskon isi ulang",
+      "remarks": "Gabung grup QQ untuk membuka berbagai keuntungan lainnya"
+    },
+    "justdowork": {
+      "summary": "Gateway New API dengan login GitHub, check-in harian, dan antarmuka gambar/tugas.",
+      "registration": "Hanya GitHub OAuth; akun GitHub harus berusia minimal 365 hari. Cloudflare Turnstile wajib termuat. Pertahankan URL referral lengkap.",
+      "notes": "Hadiah harian bersifat perkiraan; pastikan nominal aktual di dasbor. Model dan harga memerlukan login. Pengumuman penyedia dapat memuat kode promo. Model hulu, harga, dan ketersediaan dapat berubah."
+    },
+    "mirasim": {
+      "summary": "Ruang kerja pemrograman multi-agen. Tingkatan referral berjumlah hingga 300 kredit (1 kredit = US$1); dengan tarif promo terbatas GPT-6.2 sebesar 10× token, nilainya setara sekitar US$3.000 pemakaian GPT. Pengguna baru yang bergabung lewat tautan ini dapat menerima hingga 15 kredit.",
+      "registration": "Daftar melalui tautan referral lengkap dengan Apple, GitHub, Google, X, passkey, atau kode email. Jika Anda mendaftar tanpa tautan, Anda dapat menambahkan tautan atau kode pengundang satu kali di aplikasi dalam 7 hari. Dalam 30 hari, menyelesaikan Get started memberi 5 kredit (berlaku 7 hari), dan menyelesaikan 2 putaran obrolan menggunakan akun agen atau API key Anda sendiri memberi tambahan 10 kredit (berlaku 30 hari; memerlukan pengundang). Hanya akun pertama di sebuah perangkat yang mendapat hadiah Get started, dan pendaftaran kode email dari domain tidak umum tidak mendapat hadiah selamat datang.",
+      "notes": "Batas 300 kredit adalah hadiah bertingkat bagi pengundang (1/3/5/10/20/50 undangan sukses mencapai total 5/15/25/50/110/300 kredit), bukan bonus pendaftaran. Tautan undangan Anda sendiri terbuka setelah 3 putaran obrolan dalam 3 hari. Hadiah kedaluwarsa 90 hari setelah dikreditkan dan tidak dapat diuangkan; pertumbuhan tidak wajar memicu peninjauan manual, dan hadiah dari terundang yang ditangguhkan akan ditarik kembali. Estimasi US$3.000 mengacu pada perbandingan promo terbatas 10× token GPT-6.2 di halaman harga dibandingkan Cursor dan OpenCode; model Claude mendapat sekitar 1,4–2×. Aturan referral v9 berlaku sejak 2026-11-20 dan dapat berubah. Kredit digunakan di dalam klien Mirasim, termasuk agen Claude Code dan Codex; tidak ada Base URL relay umum yang dipublikasikan. Aturan robots mengizinkan pemeriksaan halaman harga, bukan jalur referral; status daring tidak memverifikasi pendaftaran, kredit, atau inferensi.",
+      "signupLabel": "Selesaikan Get started",
+      "remarks": "Tingkatan referral mencapai total 300 kredit, sekitar US$3.000 pemakaian GPT pada tarif promo terbatas 10× token GPT-6.2"
+    },
+    "flushapi": {
+      "summary": "Gateway New API dengan pendaftaran GitHub, harga model publik, dan saldo default / Super yang terpisah.",
+      "registration": "Hanya GitHub OAuth; pendaftaran email/kata sandi dinonaktifkan. Tidak ada verifikasi email atau Turnstile yang aktif pada konfigurasi yang diperiksa. Daftar melalui URL referral lengkap untuk memperoleh bonus tambahan.",
+      "notes": "Jumlah kredit pendaftaran dan referral mengikuti pengumuman penyedia tanggal 2026-09-24, bukan bidang kuota publik. Pengundang juga menerima $7,5 per teman menurut pengumuman tersebut. Check-in aktif tetapi nominalnya tidak dipublikasikan. Kredit pendaftaran masuk ke saldo default; model unggulan Claude/Opus, Fable, dan GPT mungkin memerlukan saldo Super terpisah. Periksa tingkatannya sebelum digunakan. Layanan yang sangat baru tanpa rekam jejak keandalan jangka panjang; tersedia isi ulang berbayar."
+    },
+    "kktoken": {
+      "summary": "Gateway New API dengan kredit referral, check-in harian, dan penagihan berbasis token.",
+      "registration": "Hanya GitHub OAuth, dengan akun berusia minimal 365 hari dan Cloudflare Turnstile. Gunakan tautan referral saat mendaftar; bonus tidak dapat ditambahkan kemudian.",
+      "notes": "Nominal kredit dan harga yang diiklankan sebesar $1 per juta token input/output berasal dari pengumuman penyedia, bukan harga publik yang diverifikasi independen. Model dan harga aktual memerlukan login. Check-in dilakukan melalui dasbor. Setelah kredit gratis habis, layanan ini adalah relay berbayar; pemblokiran anti-bot terhadap pemeriksaan otomatis belum tentu berarti situs sedang mati."
+    },
+    "matrix": {
+      "summary": "Gateway kompatibel OpenAI dan toko aplikasi yang memakai poin internal, dengan hadiah referral dan verifikasi identitas opsional.",
+      "registration": "Gunakan URL undangan lengkap. Opsi login mencakup Hangzhou Dianzi University SSO, kode ponsel, atau email/kata sandi. Hadiah referral ditujukan bagi pengguna baru dan tidak memerlukan verifikasi identitas. Buat kunci mat- di dasbor; kunci hanya ditampilkan sekali bersama alamat gateway saat ini.",
+      "notes": "Poin bukan USD. Verifikasi identitas opsional memberi 2.000 poin satu kali, namun memerlukan data identitas pribadi; pertimbangkan apakah sepadan. Kampanye pertumbuhan dinyatakan berlangsung hingga 2026-12-31. Poin hadiah hanya berlaku untuk layanan yang memenuhi syarat. Tidak ada dokumentasi endpoint Anthropic asli, sehingga Claude Code tidak dapat terhubung langsung. Kontainer aplikasi yang tetap berjalan terus memotong kredit: hentikan atau hapus setelah selesai digunakan. Langganan berbayar dan isi ulang terpisah."
+    },
+    "anyrouter": {
+      "summary": "Gateway New API dengan kredit pendaftaran/referral, check-in harian, serta rute kompatibel Anthropic/OpenAI.",
+      "remarks": "Pendaftaran memerlukan akun LinuxDO level 2",
+      "registration": "Gunakan URL referral. Akun GitHub harus berusia minimal lima tahun; sebagai alternatif, gunakan akun LinuxDO level 2. Keluar lalu masuk kembali setelah check-in untuk menyegarkan saldo.",
+      "notes": "Nominal kredit dan harga input/output yang diiklankan sebesar $5/$25 per juta token berasal dari pengumuman penyedia. Tantangan JavaScript mencegah verifikasi API publik otomatis, jadi pastikan model, harga, dan hadiah aktual di dasbor. Halaman tantangan bukan bukti gangguan layanan."
+    },
+    "cheapcodex": {
+      "summary": "Gateway AI dengan kredit referral, check-in harian, serta rute OpenAI, Anthropic, dan Responses.",
+      "registration": "Hanya pendaftaran email; gunakan URL referral lengkap karena atribusi terjadi saat pendaftaran. OAuth pihak ketiga dinonaktifkan, dan Turnstile tidak aktif pada konfigurasi yang diperiksa.",
+      "notes": "Klaim kredit dan model berasal dari pengumuman penyedia. Aturan robots melarang pemeriksaan API panel; hanya /v1/models yang diperiksa keterjangkauannya, bukan keberhasilan inferensi. Pastikan model dan harga setelah masuk. Langganan berbayar terpisah dan pembayaran mungkin memakai domain eksternal. Hadiah referral di domain alternatif belum diverifikasi."
+    },
+    "nofx": {
+      "summary": "Poin API berbasis tugas dengan login tanpa kata sandi, check-in Discord, dan hadiah referral; poin bukan USD.",
+      "registration": "Pertahankan URL referral lengkap. Masuk melalui tautan ajaib email atau GitHub. Gabung Discord lalu pilih /verify dan /checkin dari menu perintah; hadiah tersebut tidak dapat diklaim tanpa Discord. Ambil API key dan Base URL aktual dari dasbor setelah masuk.",
+      "notes": "Poin kedaluwarsa setelah 30 hari; pemakaian API nyata mereset periode tersebut. Check-in dijeda jika saldo melebihi 50 poin. Verifikasi Discord memberi 5 poin satu kali (kode berlaku 30 menit), referral memberi 5 poin per teman, dan unggahan X yang disetujui memberi 20 poin satu kali. Halaman arahan mengiklankan 20 poin pendaftaran sedangkan aturan referral tercatat memberi 10: periksa hadiah aktualnya. Tidak ada konversi publik poin-ke-USD. Aturan robots hanya mengizinkan pengecekan halaman publik; model dan harga memerlukan login."
+    },
+    "wanjiadenghuo": {
+      "summary": "Gabung grup QQ 1064350952 dan tautkan akun QQ serta akun situs Anda untuk menerima 50 unit internal langganan GPT selama satu bulan plus kredit uji coba umum CNY 2. Setelah isi ulang CNY 10, check-in harian memberi CNY 0,1–1; referral yang memenuhi syarat memberi CNY 5 bagi masing-masing pihak.",
+      "registration": "Gunakan tautan referral lengkap dan pertahankan aff=H6QJLZT5GQHW. Verifikasi email diperlukan; saat ini alamat QQ, 126, 163, dan Gmail diterima. Gabung grup QQ 1064350952 lalu tautkan akun QQ dan akun situs Anda untuk mengklaim kedua kredit pengguna baru. Langganan 50 unit tercantum di “我的订阅” (Langganan Saya). Check-in memerlukan isi ulang CNY 10. Hadiah referral mengharuskan terundang mendaftar, gabung grup, menautkan akun, dan menyelesaikan check-in; kedua pihak wajib menautkan akun.",
+      "notes": "Promo pengguna baru dan syarat check-in diperbarui pada 2026-11-09. Klaim model berasal dari Issue #46 operator. Pengaturan publik dan kesehatan sistem telah diperiksa; hadiah aktual dan inferensi belum diuji. Langganan 50 unit tidak memiliki batas harian, kedaluwarsa setelah satu bulan, dan hanya berlaku untuk grup GPT yang ditentukan. Kredit uji coba CNY 2 serta hadiah check-in/referral adalah saldo umum yang dapat dipakai di berbagai grup model. CNY 1 membeli 1 unit internal, tetapi saldo ini ditampilkan terpisah; $50 yang diiklankan bukan uang tunai USD dan tidak satu pun kredit dimasukkan ke total USD. Check-in memerlukan isi ulang CNY 10, dan hadiah check-in/referral tidak termasuk kredit hari pertama. Harga GPT mulai dari 0,06x untuk grup tertentu; pastikan model, grup, dan tarif terbaru di konsol.",
+      "dailyNote": "Setelah isi ulang CNY 10: acak CNY 0,1–1 ke saldo umum per check-in harian",
+      "remarks": "Gabung grup QQ 1064350952 dan tautkan QQ untuk klaim; 50 unit hanya berlaku untuk grup GPT tertentu selama 1 bulan, sedangkan kredit uji coba/check-in berupa saldo umum",
+      "signupLabel": "Klaim setelah gabung QQ dan menautkan akun",
+      "signupExtraLabel": "kredit uji coba umum"
+    },
+    "claudeagent": {
+      "summary": "Grup promo terbatas menawarkan model Flash dari DeepSeek, GLM, dan MiniMax. Claude tersedia melalui relay bayar-sesuai-pakai terpisah (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).",
+      "registration": "Tautan referral akan mengisi kode secara otomatis. Pilih nama pengguna dan kata sandi, lalu masukkan kode verifikasi yang dikirim ke email Anda.",
+      "notes": "Cari 福利组 di panduan model dan periksa batasan serta tanggal terbaru di situs. Untuk Claude, pilih claude官转 saat membuat API key. Pemakaian ditagihkan ke saldo Anda.",
+      "remarks": "Pengguna melaporkan kualitas respons yang baik pada relay Claude bayar-sesuai-pakai."
+    },
+    "opendesign-router": {
+      "summary": "Gateway model terpadu dari tim open source OpenDesign (100K+ bintang GitHub): lebih dari 100 model teks, coding, penalaran, gambar, dan video dengan satu kunci; paket Go mulai $8 untuk bulan pertama dan diskon 80% untuk DeepSeek V4.1 Flash bayar sesuai pemakaian.",
+      "registration": "Daftar melalui tautan di halaman ini (parameter referral sudah disertakan, tidak perlu mengisi kode undangan). Buat API key di dasbor atau impor melalui CC Switch.",
+      "notes": "Gateway komersial, bukan layanan yang sepenuhnya gratis: kredit uji coba gratis hanya berlaku di web/aplikasi; akses API eksternal memerlukan paket Go (mulai $8 untuk bulan pertama, dengan bonus 1 kartu reset pada pesanan berbayar pertama lewat tautan ini) atau isi ulang dompet API bayar sesuai pemakaian. Mendukung Alipay dan Visa/Mastercard.",
+      "dailyNote": "Kuota paket Go diperbarui dalam jendela bergulir 5h/7d; DeepSeek V4.1 Flash bayar sesuai pemakaian diskon 80%.",
+      "remarks": "Dibuat oleh tim OpenDesign dengan 100K+ bintang; bonus kartu reset pada pesanan berbayar pertama, penyiapan sekali klik lewat CC Switch, serta dukungan Alipay dan Visa/Mastercard."
+    }
+  }
+}

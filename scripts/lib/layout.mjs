@@ -83,7 +83,7 @@ export function pageShell({ meta, css, title, desc, canonical, base = '', curren
   const feed = `${meta.pagesUrl}feed.xml`;
   const ogImage = `${(meta.pagesUrl ?? '').replace(/\/?$/, '/')}${OG_IMAGE.path}`;
   return `<!doctype html>
-<html lang="${locale}">
+<html lang="${locale}"${lang.dir === 'rtl' ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
