@@ -22,7 +22,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 
 Übersetzter Leitfaden zu den aufgeführten Diensten. Beträge, Modell-IDs, Preise und Empfehlungslinks stammen aus denselben Daten wie die chinesische Ausgabe. Ausführliche Vergleiche, Verlauf, Anbieterdokumentation und manche Benutzeroberflächen bleiben auf Chinesisch.
 
-**Datenstand:** 2026-12-23 06:03 UTC
+**Datenstand:** 2026-12-23 06:25 UTC
 
 ## Anbieterübersicht
 
@@ -37,9 +37,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 | **OmniAI** | Erreichbar | **800 interne Einheiten (keine USD)** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben |
 | **星驰管家** | Erreichbar | **$1000** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus |
 | **贾维斯** | Erreichbar | **≈$300** | ≈$300/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden |
-| **Penguin Go** | Erreichbar | **¥150** | ¥100/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://go.penguin.ooo/?invite=eZkaA95nqQNU) | Über diesen Link registrieren (invite=eZkaA95nqQNU beibehalten); ¥10 allgemein + ¥40 Gemini bei Registrierung und ¥100 täglicher Check-in; Standardkonten nutzen standardmäßig PenguinHarness (MMSP), direkter Anthropic-/OpenAI-Zugang erfordert VIP oder Admin-Freigabe |
 | **KEY RUO** | Erreichbar | **200 Punkte** | 100 Punkte/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://t.me/+D78ZY7g6x4MzNDBh) | Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen |
-| **Muse** | Erreichbar | **1B tokens** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://muse.ai/join) | Metas persönlicher KI-Agent; Code DFG0E3 innerhalb von 48 Stunden in den Einstellungen (Settings) einlösen für je 1 Milliarde (1B) Muse-Tokens |
 | **OpenMinds** | Erreichbar | **200 interne Einheiten (keine USD)** | 200 interne Einheiten (keine USD)/Tag · Tageskontingent (wird zurückgesetzt; kein Übertrag) | [Dienst öffnen / registrieren](https://openminds.one/register?aff=DH5NKGA3YEFR) | Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one |
 | **AgentRouter** | Erreichbar | **$175** | $25/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://agentrouter.org/register?aff=szt3) | Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich |
 | **Mirasim** | Erreichbar | **$15** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://mirasim.ai/r/a-yajgc4p8) | Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung |
@@ -74,7 +72,7 @@ Sub2API-Plattform mit 0,5 internen Einheiten bei Registrierung und 0,5 pro tägl
 - **Registrierung**: 0.5 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 0.5 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Vollständigen Link mit aff=DL3GJB6SVB nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt
 
 
@@ -110,7 +108,7 @@ Einheitliches Modell-Gateway des OpenDesign-Open-Source-Teams (100K+ GitHub-Star
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard.
 
 
@@ -149,7 +147,7 @@ New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten verge
 - **Empfehlungsbonus**: 250 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -189,7 +187,7 @@ Einheitliches KI-API-Gateway (auf der Website „红联 API“) für GPT, Claude
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben
 - **Tägliches Guthaben**: Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
 
 
@@ -226,7 +224,7 @@ Nur für Programmierung gedachtes Community-Relay mit OpenAI Responses (GPT-6.3-
 - **Empfehlungsbonus**: 300 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Über https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (mit ref=2RC5XYZJ) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch
 
 
@@ -262,7 +260,7 @@ Gemeinnützige GPT-6.2-Station: Tritt der Telegram-Gruppe bei und schreibe dem B
 - **Guthaben am ersten Tag / Tarif**: 50 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten
 
 
@@ -298,7 +296,7 @@ Kostenloser, unbegrenzter API-Zugriff auf GPT-6-Modelle. Den Registrierungs-Einl
 - **Empfehlungsbonus**: 800 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
 
 
@@ -334,7 +332,7 @@ Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, ei
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -368,7 +366,7 @@ Codex-orientiertes öffentliches Gateway. Über den Empfehlungslink registrieren
 - **Guthaben am ersten Tag / Tarif**: ≈$300
 - **Tägliches Guthaben**: ≈$300/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden
 
 
@@ -394,43 +392,6 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 Nicht öffentlich angegeben
 
 [Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/jarvis/)
-## Penguin Go
-
-Offizielles Modell-Gateway für PenguinHarness (penguin): Bei Registrierung gibt es ¥10 allgemeines Guthaben + ¥40 Gemini-Guthaben (¥50 gesamt), beim täglichen Check-in ¥100 und nach 24-stündiger Empfehlungsprüfung nochmals ¥10 allgemein + ¥40 Gemini für beide Seiten.
-
-[Dienst öffnen / registrieren](https://go.penguin.ooo/?invite=eZkaA95nqQNU) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/penguin/)
-
-
-- **Guthaben am ersten Tag / Tarif**: ¥150
-- **Registrierung**: ¥50
-- **Tägliches Guthaben**: ¥100/Tag · Täglicher Check-in
-- **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
-- **Hinweise**: Über diesen Link registrieren (invite=eZkaA95nqQNU beibehalten); ¥10 allgemein + ¥40 Gemini bei Registrierung und ¥100 täglicher Check-in; Standardkonten nutzen standardmäßig PenguinHarness (MMSP), direkter Anthropic-/OpenAI-Zugang erfordert VIP oder Admin-Freigabe
-
-
-### Voraussetzungen für die Registrierung
-
-Öffne den vollständigen Empfehlungslink dieser Seite https://go.penguin.ooo/?invite=eZkaA95nqQNU und behalte invite=eZkaA95nqQNU bei – es gibt kein separates Eingabefeld für Einladungscodes, der Parameter wird automatisch an /api/auth/oauth/login weitergereicht. Die Anmeldung leitet zum zentralen Auth-Center (qying.site) weiter und unterstützt Mobilnummer-/E-Mail-Bestätigungscode, Passwort, GitHub OAuth und Watcha OAuth. Empfehlungsprämien werden bei der Registrierung vorgemerkt und 24 Stunden nach Anmeldung bei bestandener Prüfung gutgeschrieben (48 Stunden bei Nachprüfung, sonst manuell).
-
-### Prämien, Einschränkungen und wichtige Hinweise
-
-Guthaben und Prämien werden in CNY abgerechnet (/api/session liefert displayCurrency=CNY, cnyPerUsd=7), daher werden Beträge in ¥ angezeigt und nicht in USD-Summen eingerechnet. Das Gemini-Guthaben über ¥40 gilt dauerhaft für Google-Modelle und wird vor dem allgemeinen Guthaben verbraucht; der tägliche Check-in wird um 00:00 Uhr Pekinger Zeit zurückgesetzt. Empfehlungsprämien (je ¥10 allgemein + ¥40 Gemini) erfordern eine Prüfung nach 24 Stunden und zählen nicht zum Ersttagesguthaben. Live-Tests am 2026-12-12 bestätigten /api/health (HTTP 200) sowie /api/anthropic/v1/messages und /api/openai/* (HTTP 401); laut Plattformhinweis nutzen Standardkonten jedoch standardmäßig PenguinHarness per MMSP (/api/v1), während direkte Google-, OpenAI- und Anthropic-Endpunkte VIP-Konten vorbehalten sind (bei Bedarf an Drittanbieter-Clients hilft der Community-Admin). Im Frontend sichtbare Modellfamilien sind Google (Gemini / NanoBanana) und DeepSeek; die Guthabenbeträge stammen aus Issue #136 und wurden nicht live getestet.
-
-### Client-Einrichtung
-
-Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
-
-- Anthropic Base URL: `https://go.penguin.ooo/api/anthropic`
-- OpenAI Base URL: `https://go.penguin.ooo/api/openai`
-
-### Öffentlicher Modell-Datenstand
-
-Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
-
-Nicht öffentlich angegeben
-
-[Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/penguin/)
 ## KEY RUO
 
 Sub2API-Community-Relay (keyruo): Tritt der Telegram-Gruppe „keyruo公益“ bei und schreib ihrem Bot per DM, um einen Einlösecode über 100 Punkte zu erhalten; der tägliche Check-in bringt +100 Punkte (ab einer Serie von 3 Tagen +300 pro Check-in). Kein Einladungscode nötig, Anmeldung per LINUX DO möglich.
@@ -442,7 +403,7 @@ Sub2API-Community-Relay (keyruo): Tritt der Telegram-Gruppe „keyruo公益“ b
 - **Einlösecode aus der Telegram-Gruppe**: 100 Punkte
 - **Tägliches Guthaben**: 100 Punkte/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen
 
 
@@ -468,44 +429,6 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 Nicht öffentlich angegeben
 
 [Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/keyruo/)
-## Muse
-
-Metas persönlicher KI-Agent (Web, iOS und Android): Über https://muse.ai/join beitreten und innerhalb von 48 Stunden in den Einstellungen (Settings) den Empfehlungscode DFG0E3 einlösen – beide Seiten erhalten jeweils 1 Milliarde (1B) Muse-Tokens.
-
-[Dienst öffnen / registrieren](https://muse.ai/join) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/muse/)
-
-
-- **Guthaben am ersten Tag / Tarif**: 1B tokens
-- **Code DFG0E3 binnen 48 Std. in den Einstellungen einlösen**: 1B tokens
-- **Tägliches Guthaben**: Nicht öffentlich angegeben
-- **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
-- **Hinweise**: Metas persönlicher KI-Agent; Code DFG0E3 innerhalb von 48 Stunden in den Einstellungen (Settings) einlösen für je 1 Milliarde (1B) Muse-Tokens
-
-
-### Voraussetzungen für die Registrierung
-
-Öffne https://muse.ai/join und wähle Web, iOS oder Android, um dich mit einem Meta-, Facebook- oder Instagram-Konto bzw. mit Mobilnummer oder E-Mail anzumelden. Löse innerhalb von 48 Stunden nach dem Beitritt in den Einstellungen (Settings) den Empfehlungscode DFG0E3 ein, damit beide Seiten jeweils 1 Milliarde (1B) Muse-Tokens erhalten; nach Ablauf der 48 Stunden ist keine nachträgliche Einlösung mehr möglich. Laut den ergänzenden Nutzungsbedingungen von Muse (gültig ab 2026-11-17) müssen Nutzer mindestens 18 Jahre alt sein (oder das höhere lokale Volljährigkeitsalter erreichen), und massenhafte oder automatisierte Kontoerstellungen sind untersagt. Regionale Verfügbarkeit, Altersprüfungen und Wartelisten können gelten.
-
-**Empfehlungscode — je nach Dienst bei der Registrierung eingeben oder in den Einstellungen einlösen: `DFG0E3`**
-
-### Prämien, Einschränkungen und wichtige Hinweise
-
-Muse ist Metas eigenständiger persönlicher KI-Agent – jeder Nutzer erhält eine isolierte Cloud-Linux-VM (Muse Secure VM) mit Browser, App-Verknüpfungen und Freigabekontrollen – und kein Drittanbieter-Anthropic-/OpenAI-Relay, weshalb keine allgemeine API-Basis-URL angegeben wird. Die Prämie von 1 Milliarde (1B) Muse-Tokens ist ein produktspezifisches Token-Kontingent ohne öffentlichen USD-Umrechnungskurs und zählt nicht zu den USD-Summen. Da die robots.txt von muse.ai für allgemeine Crawler nur /.well-known/ und /sitemap.xml erlaubt, prüfen automatische Checks /sitemap.xml; Erreichbarkeit belegt weder eine erfolgreiche Code-Einlösung noch regionale Verfügbarkeit. Geprüft am 2026-12-11 anhand der offiziellen Startseite, Support-Seite und Nutzungsbedingungen.
-
-### Client-Einrichtung
-
-Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
-
-- [Dashboard](https://muse.ai)
-
-### Öffentlicher Modell-Datenstand
-
-Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
-
-Nicht öffentlich angegeben
-
-[Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/muse/)
 ## OpenMinds
 
 Gemeinnützige Codex-(GPT-)Station: Nach 0:00 Uhr Pekinger Zeit einmal täglich abholen, dann wird das Guthaben auf mindestens 200 interne Einheiten aufgefüllt. Kein Einladungscode nötig; der Telegram-Kanal verteilt zweimal täglich Bonuscodes.
@@ -516,7 +439,7 @@ Gemeinnützige Codex-(GPT-)Station: Nach 0:00 Uhr Pekinger Zeit einmal täglich 
 - **Guthaben am ersten Tag / Tarif**: 200 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 200 interne Einheiten (keine USD)/Tag · Tageskontingent (wird zurückgesetzt; kein Übertrag)
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one
 
 
@@ -599,7 +522,7 @@ Multi-Agent-Arbeitsumgebung fürs Programmieren. Empfehlungsstufen summieren sic
 - **Empfehlungsbonus**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:25 UTC
 - **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
 
 
@@ -637,7 +560,7 @@ New-API-Gateway mit Registrierungs-/Empfehlungsprämien, täglichen Check-ins un
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:25 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -674,7 +597,7 @@ Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 
 - **Registrierung**: $100
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -710,7 +633,7 @@ Prime Relay bietet am Registrierungstag $20 Guthaben und unterstützt tägliche 
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -746,7 +669,7 @@ Registriere dich bei Codex Relay und erhalte 10 US-Dollar API-Guthaben.
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:25 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -781,7 +704,7 @@ OpenAI-kompatibles Gateway und App-Store mit internen Punkten, Empfehlungsprämi
 - **Empfehlungsbonus**: 600 Punkte
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:25 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -817,7 +740,7 @@ Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben
 - **Tägliches Guthaben**: Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -853,7 +776,7 @@ Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Kein Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-23 06:03 UTC
+- **Datenstand**: 2026-12-23 06:24 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
@@ -885,6 +808,8 @@ Nicht öffentlich angegeben
 
 Keine Registrierungsempfehlung, keine Einbeziehung in Summen und keine weiteren automatischen Prüfungen. Ursprüngliche Gründe und Verlauf stehen in der chinesischen Ausgabe.
 
+- [penguin](https://panxunying.github.io/ai-coding-welfare/sites/penguin/) · 2026-12-23
+- [muse](https://panxunying.github.io/ai-coding-welfare/sites/muse/) · 2026-12-23
 - [kktoken](https://panxunying.github.io/ai-coding-welfare/sites/kktoken/) · 2026-11-15
 - [nofx](https://panxunying.github.io/ai-coding-welfare/sites/nofx/) · 2026-11-15
 - [justdowork](https://panxunying.github.io/ai-coding-welfare/sites/justdowork/) · 2026-11-03

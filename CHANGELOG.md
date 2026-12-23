@@ -6,6 +6,11 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-23
+
+- 🗑️ 移入历史区 Penguin Go：按维护者要求下架，移入历史区，不再推荐注册 <sub>06:25 UTC</sub>
+- 🗑️ 移入历史区 Muse：按维护者要求下架，移入历史区，不再推荐注册 <sub>06:25 UTC</sub>
+
 ## 2026-12-22
 
 - 🆕 新收录 OpenDesign Router：通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。 <sub>13:06 UTC</sub>
@@ -314,20 +319,5 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 ## 2026-08-23
 
 - 🔴 RawChat 公益站 探测不到了：注册页与公开接口都没响应 <sub>18:49 UTC</sub>
-
-## 2026-08-21
-
-- 🟢 RawChat 公益站 恢复在线 <sub>14:59 UTC</sub>
-- 🔴 RawChat 公益站 探测不到了：注册页与公开接口都没响应 <sub>14:51 UTC</sub>
-- 🆕 新收录 RawChat 公益站：每日额度池 $50 <sub>14:49 UTC</sub>
-- 🟢 AgentRouter 恢复在线 <sub>09:14 UTC</sub>
-- 📢 AgentRouter 发了公告：📢 备用域名正式上线 为进一步提升服务可用性，本站现已推出备用域名：🔗 https://ps.air-outer.com 访问不了原域名的中国大陆用户可使用此域名，备用域名支持 API 接口调用 与 官网访问，与原域名功能完全一致。 原域名 https://agentrout <sub>09:14 UTC</sub>
-- 📢 AgentRouter 发了公告：🎁 官方社区平台汇总 欢迎加入或关注以下官方渠道，获取最新动态与支持： 📱 QQ 群 · 1群：1054950616 · 2群：1091388133 · 3群：700583832 💬 Discord https://discord.gg/SXEhNMXsn 🐦 X（Twi <sub>09:14 UTC</sub>
-- 📢 AgentRouter 发了公告：📢 不当使用行为封禁说明 为维护服务公平，平台禁止以下不当行为： · 批量注册/获取额度 · 自动化刷量套利 · 转售、共享账号及额度 · 虚假邀请欺诈 · 恶意绕过限制、干扰服务 违规账号将封禁，名单见 Discord 🚫blocked-history 频道。 申诉请联系： <sub>09:14 UTC</sub>
-- 📢 AgentRouter 发了公告：因受到恶意举报影响，近期服务稳定性遇到巨大挑战，导致Claude系列模型大规模停用。 为保障后续提升服务质量、及时同步信息，我们已启用新的官方 Discord，并在新的官方X更新动态。 为避免走失，请大家有序移步： 新的 Discord： 👉 https://discord.g <sub>09:14 UTC</sub>
-- 📢 AgentRouter 发了公告：English Announcement see in <b style="color: blue;text-decoration: underline;">[Discord](https://discord.gg/V6kaP6Rg44)<b> <sub>09:14 UTC</sub>
-- 🔴 AgentRouter 探测不到了：注册页与公开接口都没响应 <sub>09:00 UTC</sub>
-- 🆕 新收录 AgentRouter：注册送 $100，邀请再加 $50，每日签到 $25 <sub>08:46 UTC</sub>
-- 🆕 新收录 JustDoWork：注册送 $70，每日签到 $22 <sub>08:46 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
