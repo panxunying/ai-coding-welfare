@@ -22,26 +22,26 @@ Passerelles communautaires, crédits d'API gratuits et offres abordables pour Cl
 
 Guide traduit des services répertoriés. Les montants, identifiants de modèles, tarifs et liens de parrainage sont générés à partir des mêmes données que l'édition chinoise. Le comparatif détaillé, l'historique, la documentation source et certaines interfaces restent en chinois.
 
-**Instantané mis à jour:** 2026-12-23 17:02 UTC
+**Instantané mis à jour:** 2026-12-23 22:59 UTC
 
 ## Aperçu des sites
 
 | Site | Statut | Note | Crédits du premier jour / forfait | Crédits quotidiens | Inscription | Remarques |
 | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 unités internes (non USD)** | 0.5 unités internes (non USD)/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Utilisez le lien de parrainage complet (conservez aff=DL3GJB6SVB) ; vérification par e-mail @qq.com uniquement, taux de recharge 1:1 en RMB et multiplicateur texte par défaut 0,12x avec facturation optimisée sur cache |
+| **无限可能 API** | Accessible | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 unités internes (non USD)** | 0.5 unités internes (non USD)/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Utilisez le lien de parrainage complet (conservez aff=DL3GJB6SVB) ; vérification par e-mail @qq.com uniquement, taux de recharge 1:1 en RMB et multiplicateur texte par défaut 0,12x avec facturation optimisée sur cache |
 | **OpenDesign Router** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-opendesign-router) | **Non précisé publiquement** | Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise. | [Ouvrir le service / s'inscrire](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard. |
 | **DoCode** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-docode) | **300 unités internes (non USD)** | Tirage au sort gratuit + coupons de réduction sur recharge | [Ouvrir le service / s'inscrire](https://docode.cc/register?aff=zMRe) | Rejoignez le groupe QQ pour débloquer bien d'autres avantages |
 | **Redapi** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-redapi) | **50 unités internes (non USD) + 0.5 unités internes (non USD) solde général** | Check-in avec /签到 dans le groupe QQ ; récompenses et conditions selon les règles du groupe | [Ouvrir le service / s'inscrire](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | Groupe QQ 894796942 : envoyez « /绑定 » suivi de votre e-mail d'inscription pour réclamer ; une fois par compte du site et par compte QQ |
 | **12ZX** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-12zx) | **≈400 unités internes (non USD)** | ≈100 unités internes (non USD)/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Inscrivez-vous via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange |
 | **ChatflowsAI** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-chatflowsai) | **50 unités internes (non USD)** | 50 unités internes (non USD)/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Obtenez le code d'invitation en rejoignant le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0 et en contactant le bot en message privé ; l'aff de cette page lie uniquement le parrain. Contactez le bot en privé pour le crédit de bienvenue et les check-ins horaires (3 unités/heure, 24 fois/jour ; sans spam dans le groupe) ; la console offre aussi 50 unités internes par jour dès 12:00 heure de Pékin |
-| **OmniAI** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-omniai) | **800 unités internes (non USD)** | Non précisé publiquement | [Ouvrir le service / s'inscrire](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Code d'invitation via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) ; inscrivez-vous via le lien de cette page pour recevoir 800 unités internes après votre premier appel valide, plus 1000 après 500 de consommation valide |
-| **星驰管家** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Non précisé publiquement | [Ouvrir le service / s'inscrire](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplicateur 0.25, GPT6a et crédits généreux ; utilisez ce lien de parrainage pour obtenir la récompense d'inscription |
+| **OmniAI** | Accessible | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 unités internes (non USD)** | Non précisé publiquement | [Ouvrir le service / s'inscrire](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Code d'invitation via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) ; inscrivez-vous via le lien de cette page pour recevoir 800 unités internes après votre premier appel valide, plus 1000 après 500 de consommation valide |
+| **星驰管家** | Accessible | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Non précisé publiquement | [Ouvrir le service / s'inscrire](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplicateur 0.25, GPT6a et crédits généreux ; utilisez ce lien de parrainage pour obtenir la récompense d'inscription |
 | **贾维斯** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | ≈$300/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Inscrivez-vous via le lien de parrainage complet, conservez aff=EAP5TEKHSWUR, faites le check-in d'abord et utilisez l'endpoint OpenAI Responses sur https://jarvisai.to/v1 |
 | **KEY RUO** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-keyruo) | **200 points** | 100 points/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://t.me/+D78ZY7g6x4MzNDBh) | Rejoignez le groupe Telegram « keyruo公益 » via le lien de cette page et contactez le bot en message privé pour un code de 100 points, puis inscrivez-vous sur https://www.keyruo.com (ou via LINUX DO) et activez-le sur la page « 兑换 » |
 | **OpenMinds** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-openminds) | **200 unités internes (non USD)** | 200 unités internes (non USD)/jour · Quota quotidien (réinitialisé ; non cumulable) | [Ouvrir le service / s'inscrire](https://openminds.one/register?aff=DH5NKGA3YEFR) | Réinitialisation à 00:00 heure de Pékin : « 每日领取 » complète le solde jusqu'au quota du jour (au moins 200 unités internes, sans report) ; codes bonus à 16:00 et 20:00 sur https://t.me/openminds_one |
-| **AgentRouter** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | $25/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://agentrouter.org/register?aff=szt3) | L'inscription exige un compte GitHub âgé d'au moins 1 an |
+| **AgentRouter** | Accessible | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | $25/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://agentrouter.org/register?aff=szt3) | L'inscription exige un compte GitHub âgé d'au moins 1 an |
 | **Mirasim** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Non précisé publiquement | [Ouvrir le service / s'inscrire](https://mirasim.ai/r/a-yajgc4p8) | Les paliers de parrainage cumulent jusqu'à 300 crédits, soit environ US$3 000 d'usage GPT au tarif temporaire 10× tokens de GPT-6.2 |
-| **AnyRouter** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | $25/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://anyrouter.top/register?aff=Z24N) | L'inscription exige un compte LinuxDO de niveau 2 |
+| **AnyRouter** | Accessible | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | $25/jour · Check-in quotidien | [Ouvrir le service / s'inscrire](https://anyrouter.top/register?aff=Z24N) | L'inscription exige un compte LinuxDO de niveau 2 |
 | **Happy Code** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-happycode) | **$100** | Non précisé publiquement | [Ouvrir le service / s'inscrire](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Rejoignez le groupe QQ 367746547 et demandez au propriétaire du groupe le pack d'essai pour nouveaux utilisateurs |
 | **Prime Relay** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Check-in quotidien disponible | [Ouvrir le service / s'inscrire](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Obligation de rejoindre le groupe QQ 239561070 |
 | **Codex Relay** | Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Non précisé publiquement | [Ouvrir le service / s'inscrire](https://codex-relay.codes/register?aff=6jAq) | — |
@@ -69,11 +69,11 @@ Plateforme Sub2API offrant 0,5 unité interne à l'inscription et 0,5 unité int
 
 
 - **Crédits du premier jour / forfait**: 1 unités internes (non USD)
-- **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-wuxiankeneng)
+- **Note**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Inscription**: 0.5 unités internes (non USD)
 - **Crédits quotidiens**: 0.5 unités internes (non USD)/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Utilisez le lien de parrainage complet (conservez aff=DL3GJB6SVB) ; vérification par e-mail @qq.com uniquement, taux de recharge 1:1 en RMB et multiplicateur texte par défaut 0,12x avec facturation optimisée sur cache
 
 
@@ -110,7 +110,7 @@ Passerelle de modèles unifiée de l'équipe open source OpenDesign (plus de 100
 - **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Crédits quotidiens**: Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise.
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard.
 
 
@@ -150,7 +150,7 @@ Passerelle New API proposant Claude et GPT ; les bonus utilisent des unités int
 - **Bonus de parrainage**: 250 unités internes (non USD)
 - **Crédits quotidiens**: Tirage au sort gratuit + coupons de réduction sur recharge
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Rejoignez le groupe QQ pour débloquer bien d'autres avantages
 
 
@@ -191,7 +191,7 @@ Passerelle API IA unifiée (affichée sur le site sous le nom 红联 API) pour G
 - **À réclamer après avoir rejoint QQ et lié votre compte**: 50 unités internes (non USD) + 0.5 unités internes (non USD) solde général
 - **Crédits quotidiens**: Check-in avec /签到 dans le groupe QQ ; récompenses et conditions selon les règles du groupe
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Groupe QQ 894796942 : envoyez « /绑定 » suivi de votre e-mail d'inscription pour réclamer ; une fois par compte du site et par compte QQ
 
 
@@ -229,7 +229,7 @@ Relais public réservé au codage prenant en charge OpenAI Responses (GPT-6.3-As
 - **Bonus de parrainage**: 300 unités internes (non USD)
 - **Crédits quotidiens**: ≈100 unités internes (non USD)/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Inscrivez-vous via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange
 
 
@@ -266,7 +266,7 @@ Relais communautaire de la série GPT-6.2 : rejoignez le groupe Telegram et cont
 - **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-chatflowsai)
 - **Crédits quotidiens**: 50 unités internes (non USD)/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Obtenez le code d'invitation en rejoignant le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0 et en contactant le bot en message privé ; l'aff de cette page lie uniquement le parrain. Contactez le bot en privé pour le crédit de bienvenue et les check-ins horaires (3 unités/heure, 24 fois/jour ; sans spam dans le groupe) ; la console offre aussi 50 unités internes par jour dès 12:00 heure de Pékin
 
 
@@ -299,11 +299,11 @@ Accès gratuit et illimité à l'API de la série GPT-6. Obtenez un code d'invit
 
 
 - **Crédits du premier jour / forfait**: 800 unités internes (non USD)
-- **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-omniai)
+- **Note**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai)
 - **Bonus de parrainage**: 800 unités internes (non USD)
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Code d'invitation via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) ; inscrivez-vous via le lien de cette page pour recevoir 800 unités internes après votre premier appel valide, plus 1000 après 500 de consommation valide
 
 
@@ -336,11 +336,11 @@ Inscription par parrainage sur Telegram avec crédits généreux, multiplicateur
 
 
 - **Crédits du premier jour / forfait**: $1000
-- **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-xingchi)
+- **Note**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi)
 - **Inscrivez-vous via ce lien de parrainage**: $1000
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Multiplicateur 0.25, GPT6a et crédits généreux ; utilisez ce lien de parrainage pour obtenir la récompense d'inscription
 
 
@@ -375,7 +375,7 @@ Relais public axé sur Codex. Inscrivez-vous via le lien de parrainage, puis ré
 - **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-jarvis)
 - **Crédits quotidiens**: ≈$300/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Inscrivez-vous via le lien de parrainage complet, conservez aff=EAP5TEKHSWUR, faites le check-in d'abord et utilisez l'endpoint OpenAI Responses sur https://jarvisai.to/v1
 
 
@@ -413,7 +413,7 @@ Relais communautaire Sub2API (keyruo) : rejoignez le groupe Telegram « keyruo�
 - **Code d'échange depuis le groupe Telegram**: 100 points
 - **Crédits quotidiens**: 100 points/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Rejoignez le groupe Telegram « keyruo公益 » via le lien de cette page et contactez le bot en message privé pour un code de 100 points, puis inscrivez-vous sur https://www.keyruo.com (ou via LINUX DO) et activez-le sur la page « 兑换 »
 
 
@@ -450,7 +450,7 @@ Relais communautaire Codex (GPT) : réclamez une fois par jour après 00:00 heur
 - **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-openminds)
 - **Crédits quotidiens**: 200 unités internes (non USD)/jour · Quota quotidien (réinitialisé ; non cumulable)
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Réinitialisation à 00:00 heure de Pékin : « 每日领取 » complète le solde jusqu'au quota du jour (au moins 200 unités internes, sans report) ; codes bonus à 16:00 et 20:00 sur https://t.me/openminds_one
 
 
@@ -484,7 +484,7 @@ Passerelle communautaire avec crédits d'inscription, de parrainage et de check-
 > Données en cache : la dernière sonde n'a pas pu obtenir d'instantané récent. Dernier instantané réussi : 2026-09-23 14:55 UTC.
 
 - **Crédits du premier jour / forfait**: $175
-- **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-agentrouter)
+- **Note**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter)
 - **Inscription**: $100
 - **Bonus de parrainage**: $50
 - **Crédits quotidiens**: $25/jour · Check-in quotidien
@@ -535,7 +535,7 @@ Espace de codage multi-agents. Les paliers de parrainage montent jusqu'à 300 cr
 - **Bonus de parrainage**: $10
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Les paliers de parrainage cumulent jusqu'à 300 crédits, soit environ US$3 000 d'usage GPT au tarif temporaire 10× tokens de GPT-6.2
 
 
@@ -569,12 +569,12 @@ Passerelle New API avec crédits d'inscription/parrainage, check-ins quotidiens 
 
 
 - **Crédits du premier jour / forfait**: $150
-- **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-anyrouter)
+- **Note**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter)
 - **Inscription**: $75
 - **Bonus de parrainage**: $50
 - **Crédits quotidiens**: $25/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: L'inscription exige un compte LinuxDO de niveau 2
 
 
@@ -612,7 +612,7 @@ Inscrivez-vous sur Happy Code pour recevoir $100 de crédits. Rejoignez le group
 - **Inscription**: $100
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Rejoignez le groupe QQ 367746547 et demandez au propriétaire du groupe le pack d'essai pour nouveaux utilisateurs
 
 
@@ -649,7 +649,7 @@ Prime Relay offre $20 de crédits le premier jour d'inscription et prend en char
 - **Inscription**: $20
 - **Crédits quotidiens**: Check-in quotidien disponible
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Obligation de rejoindre le groupe QQ 239561070
 
 
@@ -686,7 +686,7 @@ Inscrivez-vous sur Codex Relay pour recevoir $10 en crédits d'API.
 - **Inscription**: $10
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 
 
 ### Conditions d'inscription
@@ -722,7 +722,7 @@ Passerelle compatible OpenAI et boutique d'applications à points internes, avec
 - **Bonus de parrainage**: 600 points
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 
 
 ### Conditions d'inscription
@@ -759,7 +759,7 @@ Rejoignez le groupe QQ 1064350952 et liez vos comptes QQ et du site pour recevoi
 - **À réclamer après avoir rejoint QQ et lié votre compte**: 50 unités internes (non USD) + ¥2 crédit général d'essai
 - **Crédits quotidiens**: Après recharge de 10 CNY : 0,1 à 1 CNY aléatoire en solde général par check-in quotidien
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Rejoignez le groupe QQ 1064350952 et liez QQ pour réclamer ; 50 unités couvrent uniquement le groupe GPT désigné pendant un mois, tandis que les crédits d'essai/check-in vont au solde général
 
 
@@ -796,7 +796,7 @@ Le groupe promotionnel à durée limitée propose des modèles Flash de DeepSeek
 - **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-claudeagent)
 - **Crédits quotidiens**: Pas de check-in
 - **Statut**: Accessible
-- **Instantané mis à jour**: 2026-12-23 17:02 UTC
+- **Instantané mis à jour**: 2026-12-23 22:59 UTC
 - **Remarques**: Un utilisateur signale une bonne qualité de réponse sur le relais Claude facturé à l'usage.
 
 
