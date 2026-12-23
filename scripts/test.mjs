@@ -2385,11 +2385,54 @@ const I18N_LIVE = { generatedAt: '2026-09-24T04:00:00Z', sites: activeSites(CATA
   id: s.id, online: true, registerOpen: true, checkinEnabled: true, checkedAt: '2026-09-24T04:00:00Z',
 })) };
 
-test('保留中文并新增五种语种，不把国别推断当成官方语种榜', () => {
-  assert.deepEqual(LANGUAGES.map((l) => l.id), ['zh-CN', 'en', 'hi', 'pt-BR', 'ja', 'de']);
+test('保留简体中文并覆盖全部 16 种语种，不把国别推断当成官方语种榜', () => {
+  assert.deepEqual(LANGUAGES.map((l) => l.id), ['zh-CN', 'zh-TW', 'en', 'es', 'pt-BR', 'de', 'fr', 'ja', 'ko', 'hi', 'ar', 'ru', 'uk', 'tr', 'th', 'id']);
   assert.match(ENGLISH.ui.selectionNote, /does not publish an official ranking/);
   assert.match(ENGLISH.ui.selectionNote, /India is multilingual/);
   assert.throws(() => language('xx'), /Unsupported locale/);
+});
+test('README 语言切换列出全部 16 种语言：主 README 居中，译文各自加粗当前语言', () => {
+  const md = renderReadme({ meta: META, sites: CATALOG, live: I18N_LIVE, groups: [], history: HIST });
+  const nav = md.split('\n').find((l) => l.includes('<b>简体中文</b>'));
+  assert.ok(nav.startsWith('<p align="center">'));
+  for (const l of TRANSLATED_LANGUAGES) assert.ok(nav.includes(`<a href="${l.readme}">${l.label}</a>`), l.id);
+  for (const catalog of TRANSLATIONS) {
+    const own = language(catalog.locale);
+    const line = renderLocalizedReadme({ meta: META, sites: CATALOG, live: I18N_LIVE, catalog }).split('\n').find((l) => l.includes(`**${own.label}**`));
+    for (const l of LANGUAGES) if (l.id !== own.id) assert.ok(line.includes(`[${l.label}](${l.readme})`), `${own.id} → ${l.id}`);
+  }
+});
+test('阿拉伯语从右往左排：页面与 README 都声明方向，箭头朝左，提示框留在容器外', () => {
+  assert.deepEqual(LANGUAGES.filter((l) => l.dir === 'rtl').map((l) => l.id), ['ar']);
+  const args = { meta: META, sites: CATALOG, live: I18N_LIVE, css: '' };
+  for (const catalog of TRANSLATIONS) {
+    const rtl = catalog.locale === 'ar';
+    const pages = [renderLocalizedHome({ ...args, catalog }), renderLocalizedSite({ ...args, catalog, site: activeSites(CATALOG)[0] })];
+    for (const html of pages) {
+      assert.equal(html.includes(' dir="rtl"'), rtl, catalog.locale);
+      assert.equal(html.includes(`${catalog.ui.visit} ${rtl ? '←' : '→'}`), true, catalog.locale);
+    }
+    const md = renderLocalizedReadme({ ...args, catalog });
+    assert.equal((md.match(/^<div dir="rtl">$/gm) ?? []).length, rtl ? 2 : 0, catalog.locale);
+    assert.equal((md.match(/^<\/div>$/gm) ?? []).length, rtl ? 2 : 0, catalog.locale);
+    // GitHub 只渲染顶层的 > [!TIP]，包进 div 会退化成普通引用
+    let depth = 0;
+    for (const line of md.split('\n')) {
+      if (line === '<div dir="rtl">') depth += 1;
+      if (line === '</div>') depth -= 1;
+      if (line.startsWith('> [!')) assert.equal(depth, 0, catalog.locale);
+    }
+    assert.equal(depth, 0, catalog.locale);
+  }
+});
+test('译文页的导航与页脚不残留英文或中文的插件入口', () => {
+  for (const catalog of TRANSLATIONS) {
+    const meta = { ...META, checkinPlugin: { repoUrl: 'https://github.com/panxunying/anyrouter-auto-checkin' } };
+    const html = renderLocalizedHome({ meta, sites: CATALOG, live: I18N_LIVE, css: '', catalog });
+    assert.equal(html.split(`>${catalog.ui.checkinPlugin}</a>`).length - 1, 2, catalog.locale);
+    if (catalog.locale !== 'en') assert.ok(!html.includes('Auto Check-in Extension'), catalog.locale);
+    assert.ok(!html.includes('自动签到插件'), catalog.locale);
+  }
 });
 test('缺翻译、少占位符和新增站没翻译时失败，不静默回退', () => {
   const missing = structuredClone(ENGLISH);
@@ -2403,7 +2446,7 @@ test('缺翻译、少占位符和新增站没翻译时失败，不静默回退',
 });
 test('语言切换是原生链接，当前语言及目标页明确', () => {
   const nav = languageNav({ locale: 'de', base: '../../../', path: 'sites/flushapi/' });
-  assert.equal((nav.match(/<a /g) ?? []).length, 6);
+  assert.equal((nav.match(/<a /g) ?? []).length, 16);
   assert.equal((nav.match(/aria-current="page"/g) ?? []).length, 1);
   for (const l of LANGUAGES) assert.ok(nav.includes(`href="../../../${l.path}sites/flushapi/"`));
 });
@@ -2415,11 +2458,11 @@ for (const catalog of TRANSLATIONS) {
   const readme = renderLocalizedReadme(args);
   test(`${locale.id}：翻译完整，语言元数据和首页 canonical 独立`, () => {
     validateCatalog(catalog, ENGLISH, CATALOG);
-    assert.ok(homepage.includes(`<html lang="${locale.id}">`));
+    assert.ok(homepage.includes(locale.dir === 'rtl' ? `<html lang="${locale.id}" dir="rtl">` : `<html lang="${locale.id}">`));
     assert.ok(homepage.includes(`<meta property="og:locale" content="${locale.og}">`));
     assert.ok(homepage.includes(`<meta property="og:image" content="${META.pagesUrl}assets/og.png">`));
     assert.ok(homepage.includes(`rel="canonical" href="${META.pagesUrl}${locale.path}"`));
-    assert.equal((homepage.match(/<link rel="alternate" hreflang=/g) ?? []).length, 7);
+    assert.equal((homepage.match(/<link rel="alternate" hreflang=/g) ?? []).length, 17);
     assert.ok(!/\{(?:providers|count|amount|inviteCode|hours|at)\}/.test(readme + homepage));
     assert.ok(readme.includes('README.md') && readme.includes('> [!TIP]'));
     assert.ok(homepage.indexOf(catalog.ui.submitTitle) < homepage.indexOf(`<h1>`));
@@ -2452,7 +2495,7 @@ for (const catalog of TRANSLATIONS) {
     assert.ok(oauth.includes(interpolate(catalog.ui.oauth, { providers: 'GitHub' })));
     assert.ok(oauth.includes(catalog.ui.checkinUnknown) && !oauth.includes('class="struck"'));
   });
-  test(`${locale.id}：订阅窗口与模型数量动态生成，变化不用改五份译文`, () => {
+  test(`${locale.id}：订阅窗口与模型数量动态生成，变化不用改十五份译文`, () => {
     const edited = structuredClone(GO_SAMPLE);
     edited.subscription.monthlyUsd = 2;
     edited.subscription.windowHours = 7;

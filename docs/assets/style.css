@@ -34,7 +34,9 @@ body {
 /* ---------- hero ---------- */
 header.hero { padding: 84px 0 56px; text-align: center; }
 .hero h1 {
-  margin: 0 0 14px;
+  /* 渐变字只画在盒子以内：上下各撑一点，天城文、泰文的附加符号才不会被裁；负外边距抵消掉，排版不变 */
+  padding-block: 0.12em;
+  margin: -0.12em 0 calc(14px - 0.12em);
   font-size: clamp(30px, 5.6vw, 52px);
   line-height: 1.15;
   letter-spacing: -0.02em;
@@ -51,7 +53,7 @@ header.hero:has(.community-banner) { padding-top: 24px; }
   display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px;
   max-width: 860px; margin: 0 auto 24px; padding: 24px;
   border: 1px solid var(--accent-2); border-radius: var(--radius);
-  background: var(--bg-soft); text-align: left;
+  background: var(--bg-soft); text-align: start;
 }
 .community-title { margin: 0 0 8px; color: var(--fg); font-size: 20px; font-weight: 700; line-height: 1.4; }
 .community-description { margin: 0; color: var(--fg-dim); font-size: 14px; line-height: 1.6; }
@@ -144,7 +146,7 @@ h2 + .hint { margin: 0 0 26px; color: var(--fg-dim); font-size: 14px; }
 .subscription-note a { color: var(--accent-2); }
 section > .subscription { margin: 16px 0; }
 
-ul.hl, ol.hl { margin: 0; padding-left: 18px; font-size: 14px; color: var(--fg-dim); }
+ul.hl, ol.hl { margin: 0; padding-inline-start: 18px; font-size: 14px; color: var(--fg-dim); }
 ul.hl li, ol.hl li { margin-bottom: 5px; }
 ul.hl li::marker, ol.hl li::marker { color: var(--accent); }
 
@@ -166,12 +168,12 @@ details p { color: var(--fg-dim); margin: 10px 0 0; font-size: 14px; }
 
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
 table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 560px; }
-table th, table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+table th, table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: start; }
 table th { color: var(--fg-dim); font-weight: 600; }
 table code { color: var(--accent-2); }
 
 footer { padding: 40px 0 64px; border-top: 1px solid var(--line); color: var(--fg-dim); font-size: 13px; }
-footer ul { padding-left: 18px; }
+footer ul { padding-inline-start: 18px; }
 footer a { color: var(--accent-2); }
 
 /* ---------- 站内导航（多页之后加的） ---------- */
@@ -194,8 +196,18 @@ footer a { color: var(--accent-2); }
 }
 .languages a:hover, .languages a[aria-current="page"] { color: var(--fg); background: var(--bg-soft); }
 .languages a[aria-current="page"] { border-color: var(--accent-2); font-weight: 650; }
+/* 16 种语言在手机上会折成五行，把正文挤出首屏：改成单行横滑，当前语言排最前 */
+@media (max-width: 640px) {
+  .languages { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .languages a { flex: none; }
+  .languages a[aria-current="page"] { order: -1; }
+}
 .localized-nav .navrow { flex-wrap: nowrap; overflow-x: auto; }
 .localized-nav .navlink { flex-shrink: 0; }
+/* 译文的导航名称普遍更长：桌面上换行显示完整，窄屏仍横向滑动 */
+@media (min-width: 900px) {
+  .localized-nav .navrow { flex-wrap: wrap; overflow-x: visible; }
+}
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
@@ -203,7 +215,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
+.localized .hero > .btn { margin: 4px; }
 .localized .section-copy { color: var(--fg-dim); }
+/* 阿拉伯语页面从右往左排；代码、地址仍从左往右。字距会拆开阿拉伯字母的连写，标题要清零 */
+[dir="rtl"] pre, [dir="rtl"] code { direction: ltr; unicode-bidi: isolate; text-align: left; }
+[dir="rtl"] .hero h1 { letter-spacing: 0; }
+/* 同一个汉字在繁体、日文里字形不同，Windows 上要先于微软雅黑选到对应字体 */
+body:lang(zh-TW) { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif; }
+body:lang(ja) { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Yu Gothic UI", Meiryo, sans-serif; }
+body:lang(ko) { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; }
 @media (max-width: 480px) {
   .localized .kv { grid-template-columns: minmax(0, 1fr); }
   .localized .kv dd { margin-bottom: 8px; }
@@ -251,8 +271,9 @@ tr.shut td { color: var(--fg-dim); }
 .notice {
   margin: 0;
   padding: 9px 12px;
-  border-left: 3px solid #fbbf24;
-  border-radius: 0 8px 8px 0;
+  border-inline-start: 3px solid #fbbf24;
+  border-start-end-radius: 8px;
+  border-end-end-radius: 8px;
   background: rgba(251, 191, 36, 0.08);
   color: #f3d38a;
   font-size: 13px;

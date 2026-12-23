@@ -87,7 +87,7 @@ export function navEcosystemLinks(meta, base = '', copy = null) {
   if (meta?.checkinPlugin?.repoUrl) {
     const href = copy ? meta.checkinPlugin.repoUrl : `${base}#checkin-plugin`;
     const attrs = copy ? ' target="_blank" rel="noopener noreferrer"' : '';
-    out.push(`<a class="navlink" href="${esc(href)}"${attrs}>${esc(copy ? 'Auto Check-in' : '自动签到插件')}</a>`);
+    out.push(`<a class="navlink" href="${esc(href)}"${attrs}>${esc(copy?.checkinPlugin ?? '自动签到插件')}</a>`);
   }
   if (meta?.bilibili?.spaceUrl) {
     out.push(`<a class="navlink" href="${esc(meta.bilibili.spaceUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy ? 'Bilibili' : 'B 站')}</a>`);
@@ -104,7 +104,7 @@ export function footerEcosystemLinks(meta, copy = null) {
     out.push(`<a href="${esc(meta.mirrorUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy ? 'CN Mirror' : '国内直连镜像')}</a>`);
   }
   if (meta?.checkinPlugin?.repoUrl) {
-    out.push(`<a href="${esc(meta.checkinPlugin.repoUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy ? 'Auto Check-in Extension' : '自动签到插件')}</a>`);
+    out.push(`<a href="${esc(meta.checkinPlugin.repoUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy?.checkinPlugin ?? '自动签到插件')}</a>`);
   }
   if (meta?.bilibili?.spaceUrl) {
     out.push(`<a href="${esc(meta.bilibili.spaceUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy ? 'Bilibili' : 'B 站频道')}</a>`);
