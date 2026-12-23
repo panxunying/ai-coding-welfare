@@ -25,11 +25,21 @@
 <link rel="canonical" href="https://panxunying.github.io/ai-coding-welfare/en/sites/12zx/">
 <link rel="alternate" type="application/atom+xml" title="Changelog (Chinese)" href="https://panxunying.github.io/ai-coding-welfare/feed.xml">
 <link rel="alternate" hreflang="zh-CN" href="https://panxunying.github.io/ai-coding-welfare/sites/12zx/">
+<link rel="alternate" hreflang="zh-TW" href="https://panxunying.github.io/ai-coding-welfare/zh-TW/sites/12zx/">
 <link rel="alternate" hreflang="en" href="https://panxunying.github.io/ai-coding-welfare/en/sites/12zx/">
-<link rel="alternate" hreflang="hi" href="https://panxunying.github.io/ai-coding-welfare/hi/sites/12zx/">
+<link rel="alternate" hreflang="es" href="https://panxunying.github.io/ai-coding-welfare/es/sites/12zx/">
 <link rel="alternate" hreflang="pt-BR" href="https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/12zx/">
-<link rel="alternate" hreflang="ja" href="https://panxunying.github.io/ai-coding-welfare/ja/sites/12zx/">
 <link rel="alternate" hreflang="de" href="https://panxunying.github.io/ai-coding-welfare/de/sites/12zx/">
+<link rel="alternate" hreflang="fr" href="https://panxunying.github.io/ai-coding-welfare/fr/sites/12zx/">
+<link rel="alternate" hreflang="ja" href="https://panxunying.github.io/ai-coding-welfare/ja/sites/12zx/">
+<link rel="alternate" hreflang="ko" href="https://panxunying.github.io/ai-coding-welfare/ko/sites/12zx/">
+<link rel="alternate" hreflang="hi" href="https://panxunying.github.io/ai-coding-welfare/hi/sites/12zx/">
+<link rel="alternate" hreflang="ar" href="https://panxunying.github.io/ai-coding-welfare/ar/sites/12zx/">
+<link rel="alternate" hreflang="ru" href="https://panxunying.github.io/ai-coding-welfare/ru/sites/12zx/">
+<link rel="alternate" hreflang="uk" href="https://panxunying.github.io/ai-coding-welfare/uk/sites/12zx/">
+<link rel="alternate" hreflang="tr" href="https://panxunying.github.io/ai-coding-welfare/tr/sites/12zx/">
+<link rel="alternate" hreflang="th" href="https://panxunying.github.io/ai-coding-welfare/th/sites/12zx/">
+<link rel="alternate" hreflang="id" href="https://panxunying.github.io/ai-coding-welfare/id/sites/12zx/">
 <link rel="alternate" hreflang="x-default" href="https://panxunying.github.io/ai-coding-welfare/sites/12zx/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Coding Free Credits Directory","item":"https://panxunying.github.io/ai-coding-welfare/en/"},{"@type":"ListItem","position":2,"name":"12ZX","item":"https://panxunying.github.io/ai-coding-welfare/en/sites/12zx/"}]}</script>
 <style>
@@ -69,7 +79,9 @@ body {
 /* ---------- hero ---------- */
 header.hero { padding: 84px 0 56px; text-align: center; }
 .hero h1 {
-  margin: 0 0 14px;
+  /* 渐变字只画在盒子以内：上下各撑一点，天城文、泰文的附加符号才不会被裁；负外边距抵消掉，排版不变 */
+  padding-block: 0.12em;
+  margin: -0.12em 0 calc(14px - 0.12em);
   font-size: clamp(30px, 5.6vw, 52px);
   line-height: 1.15;
   letter-spacing: -0.02em;
@@ -86,7 +98,7 @@ header.hero:has(.community-banner) { padding-top: 24px; }
   display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px;
   max-width: 860px; margin: 0 auto 24px; padding: 24px;
   border: 1px solid var(--accent-2); border-radius: var(--radius);
-  background: var(--bg-soft); text-align: left;
+  background: var(--bg-soft); text-align: start;
 }
 .community-title { margin: 0 0 8px; color: var(--fg); font-size: 20px; font-weight: 700; line-height: 1.4; }
 .community-description { margin: 0; color: var(--fg-dim); font-size: 14px; line-height: 1.6; }
@@ -179,7 +191,7 @@ h2 + .hint { margin: 0 0 26px; color: var(--fg-dim); font-size: 14px; }
 .subscription-note a { color: var(--accent-2); }
 section > .subscription { margin: 16px 0; }
 
-ul.hl, ol.hl { margin: 0; padding-left: 18px; font-size: 14px; color: var(--fg-dim); }
+ul.hl, ol.hl { margin: 0; padding-inline-start: 18px; font-size: 14px; color: var(--fg-dim); }
 ul.hl li, ol.hl li { margin-bottom: 5px; }
 ul.hl li::marker, ol.hl li::marker { color: var(--accent); }
 
@@ -201,12 +213,12 @@ details p { color: var(--fg-dim); margin: 10px 0 0; font-size: 14px; }
 
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
 table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 560px; }
-table th, table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+table th, table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: start; }
 table th { color: var(--fg-dim); font-weight: 600; }
 table code { color: var(--accent-2); }
 
 footer { padding: 40px 0 64px; border-top: 1px solid var(--line); color: var(--fg-dim); font-size: 13px; }
-footer ul { padding-left: 18px; }
+footer ul { padding-inline-start: 18px; }
 footer a { color: var(--accent-2); }
 
 /* ---------- 站内导航（多页之后加的） ---------- */
@@ -229,8 +241,18 @@ footer a { color: var(--accent-2); }
 }
 .languages a:hover, .languages a[aria-current="page"] { color: var(--fg); background: var(--bg-soft); }
 .languages a[aria-current="page"] { border-color: var(--accent-2); font-weight: 650; }
+/* 16 种语言在手机上会折成五行，把正文挤出首屏：改成单行横滑，当前语言排最前 */
+@media (max-width: 640px) {
+  .languages { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .languages a { flex: none; }
+  .languages a[aria-current="page"] { order: -1; }
+}
 .localized-nav .navrow { flex-wrap: nowrap; overflow-x: auto; }
 .localized-nav .navlink { flex-shrink: 0; }
+/* 译文的导航名称普遍更长：桌面上换行显示完整，窄屏仍横向滑动 */
+@media (min-width: 900px) {
+  .localized-nav .navrow { flex-wrap: wrap; overflow-x: visible; }
+}
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
@@ -238,7 +260,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
+.localized .hero > .btn { margin: 4px; }
 .localized .section-copy { color: var(--fg-dim); }
+/* 阿拉伯语页面从右往左排；代码、地址仍从左往右。字距会拆开阿拉伯字母的连写，标题要清零 */
+[dir="rtl"] pre, [dir="rtl"] code { direction: ltr; unicode-bidi: isolate; text-align: left; }
+[dir="rtl"] .hero h1 { letter-spacing: 0; }
+/* 同一个汉字在繁体、日文里字形不同，Windows 上要先于微软雅黑选到对应字体 */
+body:lang(zh-TW) { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif; }
+body:lang(ja) { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Yu Gothic UI", Meiryo, sans-serif; }
+body:lang(ko) { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; }
 @media (max-width: 480px) {
   .localized .kv { grid-template-columns: minmax(0, 1fr); }
   .localized .kv dd { margin-bottom: 8px; }
@@ -286,8 +316,9 @@ tr.shut td { color: var(--fg-dim); }
 .notice {
   margin: 0;
   padding: 9px 12px;
-  border-left: 3px solid #fbbf24;
-  border-radius: 0 8px 8px 0;
+  border-inline-start: 3px solid #fbbf24;
+  border-start-end-radius: 8px;
+  border-end-end-radius: 8px;
   background: rgba(251, 191, 36, 0.08);
   color: #f3d38a;
   font-size: 13px;
@@ -350,15 +381,15 @@ section.ecosystem { padding: 18px 0 12px; }
 </style>
 </head>
 <body>
-<nav class="nav localized-nav"><div class="wrap navrow"><a class="navlink active" href="../../../en/">Site overview</a><a class="navlink" data-tokenhub="home" href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a><a class="navlink" href="../../../compare/">Price comparison (Chinese)</a><a class="navlink" href="../../../status/">Availability history (Chinese)</a><a class="navlink" href="../../../changelog/">Changelog (Chinese)</a><span class="navspace"></span><a class="navlink" href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a><a class="navlink" href="../../../feed.xml">Atom feed (Chinese)</a></div></nav>
+<nav class="nav localized-nav"><div class="wrap navrow"><a class="navlink active" href="../../../en/">Site overview</a><a class="navlink" data-tokenhub="home" href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a><a class="navlink" href="../../../compare/">Price comparison (Chinese)</a><a class="navlink" href="../../../status/">Availability history (Chinese)</a><a class="navlink" href="../../../changelog/">Changelog (Chinese)</a><span class="navspace"></span><a class="navlink" href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in Extension</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a><a class="navlink" href="../../../feed.xml">Atom feed (Chinese)</a></div></nav>
 <div class="wrap">
-<nav class="languages" aria-label="Language"><a href="../../../sites/12zx/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../../../en/sites/12zx/" lang="en" hreflang="en" aria-current="page">English</a><a href="../../../hi/sites/12zx/" lang="hi" hreflang="hi">हिन्दी</a><a href="../../../pt-BR/sites/12zx/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../../../ja/sites/12zx/" lang="ja" hreflang="ja">日本語</a><a href="../../../de/sites/12zx/" lang="de" hreflang="de">Deutsch</a></nav>
+<nav class="languages" aria-label="Language"><a href="../../../sites/12zx/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../../../zh-TW/sites/12zx/" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="../../../en/sites/12zx/" lang="en" hreflang="en" aria-current="page">English</a><a href="../../../es/sites/12zx/" lang="es" hreflang="es">Español</a><a href="../../../pt-BR/sites/12zx/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../../../de/sites/12zx/" lang="de" hreflang="de">Deutsch</a><a href="../../../fr/sites/12zx/" lang="fr" hreflang="fr">Français</a><a href="../../../ja/sites/12zx/" lang="ja" hreflang="ja">日本語</a><a href="../../../ko/sites/12zx/" lang="ko" hreflang="ko">한국어</a><a href="../../../hi/sites/12zx/" lang="hi" hreflang="hi">हिन्दी</a><a href="../../../ar/sites/12zx/" lang="ar" hreflang="ar">العربية</a><a href="../../../ru/sites/12zx/" lang="ru" hreflang="ru">Русский</a><a href="../../../uk/sites/12zx/" lang="uk" hreflang="uk">Українська</a><a href="../../../tr/sites/12zx/" lang="tr" hreflang="tr">Türkçe</a><a href="../../../th/sites/12zx/" lang="th" hreflang="th">ภาษาไทย</a><a href="../../../id/sites/12zx/" lang="id" hreflang="id">Bahasa Indonesia</a></nav>
 <main class="localized">
     <header class="hero"><p class="crumb"><a href="../../">Site overview</a> / 12ZX</p>
       <h1>12ZX</h1><p class="sub">Coding-only public relay supporting OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): roughly 300 site units via referral signup plus main-site daily check-in points exchanged 1:10 into AI tokens (about 100–1,000 site units/day; conservative floor 400 site units on day 1).</p><a class="btn btn-ghost" href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main">Open service / register →</a>
       <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-12zx">Reviews &amp; discussion →</a>
       </header>
-    <section><h2>First-day credits / plan</h2><dl class="kv"><dt>First-day credits / plan</dt><dd><b>≈400 site units (not USD)</b></dd><dt>Referral bonus</dt><dd>300 site units (not USD)</dd><dt>Daily credits</dt><dd>≈100 site units (not USD)/day · Daily check-in</dd><dt>Status</dt><dd>Reachable</dd><dt>Snapshot updated</dt><dd>2026-12-23 06:24 UTC</dd><dt>Remarks</dt><dd>Register via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange</dd></dl><p class="section-copy">Credit policies are manually recorded from provider notices; public endpoints do not always expose them. Models, pricing and reachability are refreshed automatically where permitted. Reachability does not prove successful signup or model access.</p></section>
+    <section><h2>First-day credits / plan</h2><dl class="kv"><dt>First-day credits / plan</dt><dd><b>≈400 site units (not USD)</b></dd><dt>Referral bonus</dt><dd>300 site units (not USD)</dd><dt>Daily credits</dt><dd>≈100 site units (not USD)/day · Daily check-in</dd><dt>Status</dt><dd>Reachable</dd><dt>Snapshot updated</dt><dd>2026-12-23 13:48 UTC</dd><dt>Remarks</dt><dd>Register via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange</dd></dl><p class="section-copy">Credit policies are manually recorded from provider notices; public endpoints do not always expose them. Models, pricing and reachability are refreshed automatically where permitted. Reachability does not prove successful signup or model access.</p></section>
     <section><h2>Registration requirements</h2><p class="section-copy">Open the full main-site referral link https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main and keep ref=2RC5XYZJ&amp;via=main (the form binds referral 2RC5XYZJ automatically). Complete email-verified registration with captcha on www.12zx.net, then visit https://api.12zx.net and sign in via 12ZX main-site OIDC SSO (local password signup on api.12zx.net is disabled). Earn compute points via daily check-ins and tasks on www.12zx.net and exchange them at https://www.12zx.net/products/exchange (1 point = 10 AI tokens).</p>
       </section>
     <section><h2>Rewards, limits and important caveats</h2><p class="section-copy">Live checks on 2026-12-21 verified /api/user/exchange (rate=10), /v1/models and /v1/responses returning HTTP 401 (auth online), while /v1/messages and /v1/chat/completions return HTTP 403 (disabled), so Claude Code and Chat Completions clients do not work; use Base URL https://api.12zx.net/v1 with wire_api = &quot;responses&quot; (ignore stale ai.12zx.net / chat.completions snippets on the homepage). The 300 referral bonus (and 1,000 closed-beta signup note) plus 10–100 daily check-in points come from Issue #184 (12-15 community check-in reports cite 50–100 points/day), were not verified with a signed-in account, and are tracked in site units excluded from USD totals. The site notice explicitly restricts use to coding/debugging and states all request data is collected by default—never send sensitive code or secrets. Exchanged AI tokens expire after 24 hours unless renewed or swapped back to main-site points, and Lv.1–2 accounts have 1 concurrency with strict 429/503 rate limits. Because www.12zx.net robots.txt disallows /auth/ and api.12zx.net disallows /api/, automated probes check https://api.12zx.net and /v1/models instead.</p></section>
@@ -373,7 +404,7 @@ section.ecosystem { padding: 18px 0 12px; }
     <a href="https://github.com/panxunying/ai-coding-welfare/issues/new/choose">Submit an Issue</a> <a href="https://github.com/panxunying/ai-coding-welfare/issues">Browse Issues</a></aside></main>
   <footer>
     <h2>Safety and disclosure</h2><ul><li>Links may contain referral codes. Rewards and eligibility are set by each provider; signup alone does not guarantee a reward.</li><li>This is an independent directory, not a service operator or a guarantee of uptime. Free offers, prices and policies can change or disappear.</li><li>Do not send production secrets, private data or company code to unknown gateways. Use official APIs for important work.</li><li>Follow provider and upstream terms. Do not mass-register accounts, abuse promotions or resell credits.</li><li>Issue submissions are posted by community members and may be unverified. Assess them independently before registering.</li></ul>
-    <p>Snapshot updated: 2026-12-23 06:25 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub repository</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in Extension</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom feed (Chinese)</a></p>
+    <p>Snapshot updated: 2026-12-23 13:48 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub repository</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in Extension</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom feed (Chinese)</a></p>
   </footer>
 </div>
 </body>
