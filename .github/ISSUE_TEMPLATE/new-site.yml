@@ -1,12 +1,28 @@
-name: 投稿新的福利站
-description: 推荐一个能免费领额度的中转站 / 公益站
+name: 收录申请
+description: 论坛介绍帖已有 3 位以上会员实测？填这张表申请收录
 title: '[收录] 站点名称'
 labels: [new-site]
 body:
   - type: markdown
     attributes:
       value: |
-        > **投稿须知**：请先确认 [主站清单](https://panxunying.github.io/ai-coding-welfare/) 尚未收录该站点。已收录站点（如 Muse 等）的个人邀请码重复投稿将被自动关闭；高频刷屏账号将被直接锁定并清理。
+        **先在论坛介绍，再来这里申请。**
+
+        1. 站长先在 [Tokenhub FREE 论坛](https://ai.6659993.xyz/t/listing) 完成站长认证，再到「站长专区」发介绍帖。不是站长的，在「免费福利」板块推荐。
+        2. 帖子下面有 3 位以上已验证会员回复实测结果后，把帖子链接填在下面。
+
+        *Introduce the service on the [forum](https://ai.6659993.xyz/t/listing?lang=en) first. Once at least 3 verified members have posted test results there, put the topic link below.*
+
+        > 请先确认 [主站清单](https://panxunying.github.io/ai-coding-welfare/) 尚未收录该站点。只贴个人邀请码的不收，已收录站点的重复投稿会被自动关闭；高频刷屏账号会被直接锁定并清理。
+
+  - type: input
+    id: topic
+    attributes:
+      label: 论坛介绍帖链接
+      description: 帖子下面至少要有 3 位已验证会员的实测回复 / Topic with at least 3 test reports
+      placeholder: https://ai.6659993.xyz/t/xxxx
+    validations:
+      required: true
 
   - type: input
     id: name
@@ -78,6 +94,8 @@ body:
     attributes:
       label: 确认
       options:
+        - label: 介绍帖下面已有 3 位以上会员的实测回复，没有用小号冒充
+          required: true
         - label: 我确认该站点当前可以免费拿到额度，且注册流程没有强制付费
           required: true
         - label: 我知道收录后仓库会自动定时探测该站点的公开接口

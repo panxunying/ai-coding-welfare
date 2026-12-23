@@ -15,6 +15,7 @@ import { subscriptionPlan, renderSubscription } from './subscription.mjs';
 import { communityBanner } from './community.mjs';
 import { supportsAutoCheckin, ecosystemSectionHtml } from './ecosystem.mjs';
 import { SEARCH_FAQ, plainFaq, faqHtml } from './faq.mjs';
+import { reviewOf } from './ratings.mjs';
 
 function claudeSnippet(site, snap) {
   const model = snap?.defaults?.claude ?? '在站内模型列表中选择';
@@ -39,7 +40,8 @@ function accessBlock(site, snap) {
   }`;
 }
 
-function siteCard(site, snap, meta) {
+function siteCard(site, snap, meta, live) {
+  const review = reviewOf(meta, live, site.id);
   const sub = subscriptionPlan(site);
   const up = Boolean(snap?.online);
   const p = creditPlan(site, snap);
@@ -54,6 +56,7 @@ function siteCard(site, snap, meta) {
           }`,
         ]
       : p.note ? ['免费范围', esc(p.note)] : null,
+    review ? ['用户评分', `<a href="${esc(review.url)}">${review.count ? `⭐ <b>${review.stars}</b>（${review.count} 人）` : '还没有评分，来写第一条 →'}</a>`] : null,
     p.daily != null
       ? ['之后每天', p.resets ? `重置额度池 ${usd(p.daily, p.approx, p.unit)}（不累积）` : `签到 ${usd(p.daily, p.approx, p.unit)}`]
       : p.dailyNote ? ['之后每天', esc(p.dailyNote)]
@@ -219,8 +222,9 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
   const body = `  <header class="hero">
     ${communityBanner(meta)}
     <p class="announce">
-      <span>📣 <b>欢迎投稿</b>：Issue 区就是你的免费推广位，邀请链接可以直接贴，特别优质的会收录进本站</span>
-      <a href="${esc(`${meta.repoUrl}/issues/new/choose`)}" target="_blank" rel="noopener">提交 Issue →</a>
+      <span>📣 <b>欢迎投稿</b>：${meta.forumUrl ? '论坛就是你的免费推广位，先发介绍帖，有 3 位会员实测后收录进本站' : '填写收录申请，核对后收录进本站'}</span>
+      ${meta.forumUrl ? `<a href="${esc(`${meta.forumUrl}t/listing`)}">收录步骤 →</a>` : ''}
+      <a href="${esc(`${meta.repoUrl}/issues/new?template=new-site.yml`)}" target="_blank" rel="noopener">收录申请</a>
       <a href="${esc(`${meta.repoUrl}/issues`)}" target="_blank" rel="noopener">逛逛 Issue 区</a>
     </p>
     <h1>${esc(meta.title)}</h1>
@@ -258,7 +262,7 @@ ${ecosystemSectionHtml(meta, '')}
         : ''
     }
     ${extra ? `<p class="hint">${esc(extra)}——各站自有计量单位与美元没有公开换算关系，未计入上面的美元合计。</p>` : ''}
-    <div class="grid">${sites.map((s) => siteCard(s, byId.get(s.id), meta)).join('')}
+    <div class="grid">${sites.map((s) => siteCard(s, byId.get(s.id), meta, live)).join('')}
     </div>
   </section>
 ${modelsTable(sites, byId)}

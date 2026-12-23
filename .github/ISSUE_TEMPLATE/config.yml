@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 怎样让你的站被收录 / How to get listed
+    url: https://ai.6659993.xyz/t/listing
+    about: 先在论坛发介绍帖，有 3 位以上会员实测后再填收录申请。
+  - name: 站点评价、使用问题：到论坛讨论
+    url: https://ai.6659993.xyz/
+    about: 看看别人怎么评价一个站，或者写下你自己的体验。
   - name: 查看主站已收录站点清单（投稿前请先核对）
     url: https://panxunying.github.io/ai-coding-welfare/
     about: 已收录站点的个人邀请码重复投稿会被自动关闭；仅受理主站尚未收录的新站点。
