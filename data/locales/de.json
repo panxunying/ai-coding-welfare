@@ -282,6 +282,9 @@
       "notes": "Kommerzielles Gateway: Kostenlose Testkontingente gelten nur für Web/App; externer API-Zugriff erfordert einen Go-Tarif (ab $8 im ersten Monat, inkl. 1 Bonus-Reset-Card bei Erstzahlung über diesen Link) oder Guthaben in der API-Wallet. Unterstützt Alipay sowie Visa/Mastercard.",
       "dailyNote": "Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.",
       "remarks": "Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard."
+    },
+    "martllm": {
+      "summary": "Gehosteter MCP-Server und OpenAI-kompatible API für über 340 Bild-, Video-, Musik-, Sprach- und Textmodelle. Kostenpflichtig ohne Gratis-Tarif: Guthaben wird ab 5 $ vorausbezahlt, ein quote-Aufruf nennt vorab den Höchstpreis der nächsten Anfrage, und max_cost kann den Aufruf über einer Obergrenze ablehnen. Medienjobs sind asynchron, ihre Links verfallen."
     }
   }
 }

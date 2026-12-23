@@ -48,6 +48,7 @@ Claude Code、Codex などで使えるコミュニティ運営のゲートウェ
 | **Matrix** | 到達可能 | **600 ポイント** | 公表されていません | [サービスを開く / 登録](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | — |
 | **万家灯火** | 到達可能 | **50 サイト内単位（米ドルではありません） + ¥2 汎用体験クレジット** | CNY 10 チャージ後、毎日のチェックインで通常残高 CNY 0.1～1 をランダム付与 | [サービスを開く / 登録](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | QQ グループ 1064350952 への参加・QQ 連携で受け取り。50 単位は指定 GPT グループ専用で 1 か月有効、体験・チェックイン枠は通常残高 |
 | **Claude Agent** | 到達可能 | **公表されていません** | チェックインなし | [サービスを開く / 登録](https://claudeagent.com.cn/sign-up?aff=MW5x) | 従量課金の Claude 中継について、回答の質が良いという利用者の声があります。 |
+| **MartLLM** | 不明 | **公表されていません** |  | [サービスを開く / 登録](https://martllm.com/register) | — |
 
 **初日の米ドル建てクレジット目安：新規登録を受け付ける 8 サービスで計 $1770。**
 
@@ -803,6 +804,41 @@ QQ グループ 1064350952 に参加し、QQ とサイトアカウントを連�
 公表されていません
 
 [詳細な原文（中国語）](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
+## MartLLM
+
+340 以上の画像・動画・音楽・音声・テキストモデルに対応するホスト型 MCP サーバー兼 OpenAI 互換 API。有料で無料枠はなし。クレジットは 5 ドルから前払い、quote が次のリクエストの上限価格を事前に返し、max_cost で上限超過の呼び出しを拒否できる。
+
+[サービスを開く / 登録](https://martllm.com/register) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/martllm/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-martllm)
+
+
+- **初日のクレジット / プラン**: 公表されていません
+- **毎日のクレジット**: undefined
+- **状態**: 不明
+- **データ更新日時**: 不明
+
+
+### 登録条件
+
+
+
+### 特典・制限・注意事項
+
+
+
+### クライアント設定
+
+管理画面で API キーを作成し、自分のアカウントで利用可能なモデルを選んでください。Anthropic の Base URL には /v1 を付けません。OpenAI 互換 URL には通常 /v1 を付けます。プロトコルの入口があっても、すべてのモデルやクライアントに対応するとは限りません。
+
+- OpenAI Base URL: `https://api.martllm.com/v1`
+- [提供元ドキュメント（中国語の場合あり）](https://martllm.com/docs/mcp)
+
+### 公開モデルデータ
+
+公開データに含まれるモデルのみを表示しています。データがないことはモデルがないことを意味しません。最新の料金、アカウントグループ、利用可否は管理画面で確認してください。リクエスト単価とトークン単価は別物です。
+
+公表されていません
+
+[詳細な原文（中国語）](https://panxunying.github.io/ai-coding-welfare/sites/martllm/)
 
 ## アーカイブ済みサービス
 

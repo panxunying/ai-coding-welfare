@@ -282,6 +282,9 @@
       "notes": "Commercial gateway (not a free-only relay): Free trial credits are for web/app use only; external API access requires a Go plan (from $8 first month, with 1 bonus Reset Card on first paid order via this link) or pay-as-you-go API wallet top-up. Supports Alipay and Visa/Mastercard.",
       "dailyNote": "Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.",
       "remarks": "Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported."
+    },
+    "martllm": {
+      "summary": "Hosted MCP server and OpenAI-compatible API over 340+ image, video, music, speech and text models. Paid, no free tier: credit is prepaid from $5, a quote call returns the maximum price of the next request before it runs, and max_cost can refuse a call over a ceiling. Media jobs are async and their links expire."
     }
   }
 }

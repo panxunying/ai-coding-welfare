@@ -5,8 +5,8 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-20%20%E4%B8%AA-blue" alt="收录站点">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-20%2F20-brightgreen" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-21%20%E4%B8%AA-blue" alt="收录站点">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-20%2F21-orange" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--23%2006.25%20UTC-informational" alt="数据更新">
 </p>
@@ -31,7 +31,8 @@
   <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay 注册</b></a> ·
   <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix 注册</b></a> ·
   <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 注册</b></a> ·
-  <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent 注册</b></a>
+  <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent 注册</b></a> ·
+  <a href="https://martllm.com/register"><b>MartLLM 注册</b></a>
 </p>
 
 <p align="center"><a href="https://ai.6659993.xyz/">💬 Tokenhub FREE 社区</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自动签到插件</a> · <a href="https://space.bilibili.com/430355212">📺 B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 可用性历史</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 变动日志</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 订阅</a></p>
@@ -82,6 +83,7 @@
 | **Matrix** | 🟢 在线 | **600 积分** | 本页邀请 600 积分 | — | OpenAI 兼容 | 需登录查看 | [点此注册 →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | 注册链接中已自带 | — |
 | **万家灯火** | 🟢 在线 | **50 站内刀 + ¥2 通用体验额度** | 进群绑定 QQ 后领取 50 站内刀 + ¥2 通用体验额度<br>GPT 订阅可在「我的订阅」中查看 | 充值 ¥10 后可签到，每日随机领 ¥0.1～1 通用余额 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | 注册链接中已自带 | QQ 群 1064350952；50 站内刀仅限 GPT「不降智」分组（1 个月）；体验与签到额度为通用余额 |
 | **Claude Agent** | 🟢 在线 | 限时福利组开放指定 Flash 模型，活动期限和可用额度以站内公告为准。 | — | 无签到 | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [点此注册 →](https://claudeagent.com.cn/sign-up?aff=MW5x) | 注册链接中已自带 | Claude 官转按量计费，有用户反馈回答质量好。 |
+| **MartLLM** | 🔴 异常 | 站内公示 | — | 无每日签到，按量扣预付余额 | OpenAI | 需登录查看 | [点此注册 →](https://martllm.com/register) | — | — |
 
 > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-23 06:25 UTC`。
 >
@@ -1162,7 +1164,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2177 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
+- ⚠ 接口已连续 2178 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**
@@ -1925,6 +1927,78 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 - `2026-11-15` ## ✅ Claude 官转已恢复，并已设为默认分组 **Claude 官转**（真实号池 + 美国家宽，支持粘性缓存与 `claude-opus-5-5`）已恢复，并切换为全站**默认分组（`default`）**，倍率 **0.8**（实付 **¥0.80 / $1**）。 - **新令牌**：默认分组或 `claude官转` 直连官转 - **存量 Key**：原 `default` 存量已迁至 **`kiro pro`**（保留
 
 </details>
+
+---
+
+### 🔴 MartLLM
+
+> OpenAI 兼容 + 托管 MCP · 340+ 图像、视频、音乐、语音与文本模型 · 调用前先 quote 报价，可设上限拒绝超预算
+
+<a href="https://martllm.com/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-MartLLM-brightgreen?style=for-the-badge" alt="注册 MartLLM"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-martllm)
+
+**为什么值得注册**
+
+- 调用前 quote 返回本次最高价格，max_cost 超预算直接拒绝
+- 媒体链接会过期（视频约 3 小时、图片约 15 分钟），成品须自行下载
+- 模型由第三方卖家提供，可能下架
+
+**实时数据**（自动抓取站点公开接口）
+
+_暂无实时数据_
+
+> 模型清单公开可查：https://api.martllm.com/v1/models
+
+**注册要求**
+
+- 无免费额度：需先充值 $5 起才能调用
+- 有 MCP 托管服务：https://api.martllm.com/mcp（Bearer key）
+
+**接入配置**
+
+<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+
+```toml
+model = "<登录后台查看可用模型名>"
+model_provider = "martllm"
+
+[model_providers.martllm]
+name = "MartLLM"
+base_url = "https://api.martllm.com/v1"
+env_key = "MARTLLM_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="你的 Key", base_url="https://api.martllm.com/v1")
+resp = client.chat.completions.create(model="<登录后台查看可用模型名>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+通用客户端只需填两项：**Base URL** = `https://api.martllm.com/v1`，**API Key** = 站点后台创建的 Key。
+
+</details>
+
+<details><summary><b>连通性自测</b></summary>
+
+```bash
+curl -s https://api.martllm.com/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<登录后台查看可用模型名>","messages":[{"role":"user","content":"只回复 OK"}]}'
+```
+
+</details>
+
+**⚠️ 使用前必读**
+
+- 预付制、无免费额度，不适合只想白嫖的用法
 
 ---
 

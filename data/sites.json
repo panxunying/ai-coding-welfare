@@ -2647,6 +2647,53 @@
       "earnMore": [],
       "caveats": [],
       "community": []
+    },
+    {
+      "id": "martllm",
+      "name": "MartLLM",
+      "subtitle": "OpenAI 兼容 + 托管 MCP · 340+ 图像、视频、音乐、语音与文本模型 · 调用前先 quote 报价，可设上限拒绝超预算",
+      "recommended": false,
+      "panel": "other",
+      "credits": {
+        "signup": null,
+        "signupLabel": "无免费额度，预付 $5 起",
+        "dailyNote": "无每日签到，按量扣预付余额",
+        "approx": false,
+        "unit": "usd"
+      },
+      "signupUrl": "https://martllm.com/register",
+      "homeUrl": "https://martllm.com",
+      "docsUrl": "https://martllm.com/docs/mcp",
+      "statusApi": null,
+      "pricingApi": null,
+      "tags": [
+        "付费",
+        "托管 MCP",
+        "无免费额度"
+      ],
+      "highlights": [
+        "调用前 quote 返回本次最高价格，max_cost 超预算直接拒绝",
+        "媒体链接会过期（视频约 3 小时、图片约 15 分钟），成品须自行下载",
+        "模型由第三方卖家提供，可能下架"
+      ],
+      "endpoints": {
+        "openai": "https://api.martllm.com/v1"
+      },
+      "modelsNote": "模型清单公开可查：https://api.martllm.com/v1/models",
+      "register": {
+        "methods": [
+          "邮箱 + 密码"
+        ],
+        "requirements": [
+          "无免费额度：需先充值 $5 起才能调用",
+          "有 MCP 托管服务：https://api.martllm.com/mcp（Bearer key）"
+        ]
+      },
+      "earnMore": [],
+      "caveats": [
+        "预付制、无免费额度，不适合只想白嫖的用法"
+      ],
+      "community": []
     }
   ]
 }

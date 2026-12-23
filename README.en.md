@@ -48,6 +48,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **Matrix** | Reachable | **600 points** | Not publicly specified | [Open service / register](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | — |
 | **万家灯火** | Reachable | **50 site units (not USD) + ¥2 general trial credit** | After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in | [Open service / register](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance |
 | **Claude Agent** | Reachable | **Not publicly specified** | No check-in | [Open service / register](https://claudeagent.com.cn/sign-up?aff=MW5x) | A user reports good response quality on the pay-as-you-go Claude relay. |
+| **MartLLM** | Unknown | **Not publicly specified** |  | [Open service / register](https://martllm.com/register) | — |
 
 **Indicative first-day USD credits: $1770 across 8 services accepting new users.**
 
@@ -803,6 +804,41 @@ Only models returned by the public snapshot are listed; missing data does not me
 Not publicly specified
 
 [Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
+## MartLLM
+
+Hosted MCP server and OpenAI-compatible API over 340+ image, video, music, speech and text models. Paid, no free tier: credit is prepaid from $5, a quote call returns the maximum price of the next request before it runs, and max_cost can refuse a call over a ceiling. Media jobs are async and their links expire.
+
+[Open service / register](https://martllm.com/register) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/martllm/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-martllm)
+
+
+- **First-day credits / plan**: Not publicly specified
+- **Daily credits**: undefined
+- **Status**: Unknown
+- **Snapshot updated**: Unknown
+
+
+### Registration requirements
+
+
+
+### Rewards, limits and important caveats
+
+
+
+### Client setup
+
+Create an API key in the service dashboard and use only a model listed for your account. Anthropic base URLs do not include /v1; OpenAI-compatible URLs usually do. A protocol endpoint does not guarantee access to every model or client.
+
+- OpenAI Base URL: `https://api.martllm.com/v1`
+- [Provider documentation (may be Chinese)](https://martllm.com/docs/mcp)
+
+### Public model snapshot
+
+Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.
+
+Not publicly specified
+
+[Full source notes (Chinese)](https://panxunying.github.io/ai-coding-welfare/sites/martllm/)
 
 ## Archived services
 

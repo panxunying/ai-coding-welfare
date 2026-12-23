@@ -282,6 +282,9 @@
       "notes": "Gateway comercial: créditos gratuitos valem apenas no app/web; o acesso via API externa exige assinatura Go (a partir de $8 no 1º mês, com 1 Reset Card bônus na primeira compra por este link) ou recarga na carteira API. Aceita Alipay e Visa/Mastercard.",
       "dailyNote": "Planos Go renovam em janelas de 5h/7d; DeepSeek V4.1 Flash pay-as-you-go com 80% de desconto.",
       "remarks": "Da equipe OpenDesign (100K+ estrelas); Reset Card bônus na 1ª compra, integração via CC Switch, aceita Alipay e Visa/Mastercard."
+    },
+    "martllm": {
+      "summary": "Servidor MCP hospedado e API compatível com OpenAI sobre mais de 340 modelos de imagem, vídeo, música, fala e texto. Pago, sem nível gratuito: o crédito é pré-pago a partir de US$ 5, a chamada quote informa antes o preço máximo da próxima requisição e max_cost pode recusar a chamada acima do teto."
     }
   }
 }

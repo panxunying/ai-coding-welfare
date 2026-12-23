@@ -48,6 +48,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **Matrix** | Acessível | **600 pontos** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | — |
 | **万家灯火** | Acessível | **50 unidades internas (não USD) + ¥2 crédito geral de teste** | Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário | [Abrir serviço / cadastrar](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral |
 | **Claude Agent** | Acessível | **Não divulgado publicamente** | Sem check-in | [Abrir serviço / cadastrar](https://claudeagent.com.cn/sign-up?aff=MW5x) | Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso. |
+| **MartLLM** | Desconhecido | **Não divulgado publicamente** |  | [Abrir serviço / cadastrar](https://martllm.com/register) | — |
 
 **Créditos indicativos em USD no primeiro dia: $1770 em 8 serviços que aceitam novos usuários.**
 
@@ -803,6 +804,41 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 Não divulgado publicamente
 
 [Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
+## MartLLM
+
+Servidor MCP hospedado e API compatível com OpenAI sobre mais de 340 modelos de imagem, vídeo, música, fala e texto. Pago, sem nível gratuito: o crédito é pré-pago a partir de US$ 5, a chamada quote informa antes o preço máximo da próxima requisição e max_cost pode recusar a chamada acima do teto.
+
+[Abrir serviço / cadastrar](https://martllm.com/register) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/martllm/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-martllm)
+
+
+- **Créditos no primeiro dia / plano**: Não divulgado publicamente
+- **Créditos diários**: undefined
+- **Status**: Desconhecido
+- **Dados atualizados em**: Desconhecido
+
+
+### Requisitos de cadastro
+
+
+
+### Recompensas, limites e cuidados importantes
+
+
+
+### Configuração do cliente
+
+Crie uma chave de API no painel e use apenas um modelo disponível para sua conta. URLs base Anthropic não incluem /v1; as compatíveis com OpenAI geralmente incluem. Um endpoint de protocolo não garante suporte a todos os modelos ou clientes.
+
+- OpenAI Base URL: `https://api.martllm.com/v1`
+- [Documentação do provedor (pode estar em chinês)](https://martllm.com/docs/mcp)
+
+### Dados públicos dos modelos
+
+Somente modelos retornados pelos dados públicos são listados; a ausência de dados não significa ausência de modelos. Confirme preços atuais, grupos da conta e disponibilidade no painel. Preços por requisição não são preços por token.
+
+Não divulgado publicamente
+
+[Notas completas da fonte (chinês)](https://panxunying.github.io/ai-coding-welfare/sites/martllm/)
 
 ## Serviços arquivados
 

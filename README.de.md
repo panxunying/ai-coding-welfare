@@ -48,6 +48,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 | **Matrix** | Erreichbar | **600 Punkte** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | — |
 | **万家灯火** | Erreichbar | **50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben** | Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in | [Dienst öffnen / registrieren](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben |
 | **Claude Agent** | Erreichbar | **Nicht öffentlich angegeben** | Kein Check-in | [Dienst öffnen / registrieren](https://claudeagent.com.cn/sign-up?aff=MW5x) | Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang. |
+| **MartLLM** | Unbekannt | **Nicht öffentlich angegeben** |  | [Dienst öffnen / registrieren](https://martllm.com/register) | — |
 
 **Ungefähres USD-Guthaben am ersten Tag: $1770 bei 8 Diensten, die neue Nutzer aufnehmen.**
 
@@ -803,6 +804,41 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 Nicht öffentlich angegeben
 
 [Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
+## MartLLM
+
+Gehosteter MCP-Server und OpenAI-kompatible API für über 340 Bild-, Video-, Musik-, Sprach- und Textmodelle. Kostenpflichtig ohne Gratis-Tarif: Guthaben wird ab 5 $ vorausbezahlt, ein quote-Aufruf nennt vorab den Höchstpreis der nächsten Anfrage, und max_cost kann den Aufruf über einer Obergrenze ablehnen. Medienjobs sind asynchron, ihre Links verfallen.
+
+[Dienst öffnen / registrieren](https://martllm.com/register) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/martllm/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-martllm)
+
+
+- **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
+- **Tägliches Guthaben**: undefined
+- **Status**: Unbekannt
+- **Datenstand**: Unbekannt
+
+
+### Voraussetzungen für die Registrierung
+
+
+
+### Prämien, Einschränkungen und wichtige Hinweise
+
+
+
+### Client-Einrichtung
+
+Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
+
+- OpenAI Base URL: `https://api.martllm.com/v1`
+- [Anbieterdokumentation (ggf. Chinesisch)](https://martllm.com/docs/mcp)
+
+### Öffentlicher Modell-Datenstand
+
+Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
+
+Nicht öffentlich angegeben
+
+[Vollständige Quellnotizen (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/sites/martllm/)
 
 ## Archivierte Dienste
 
