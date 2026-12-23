@@ -2522,7 +2522,7 @@ for (const catalog of TRANSLATIONS) {
     assert.ok(home.includes(`<dt>${catalog.ui.rating}</dt><dd><a href="${url(first)}">⭐ 4.5 (12)</a></dd>`));
     assert.ok(home.includes(`<a href="${url(second)}">${catalog.ui.rate}</a>`));
     assert.match(renderLocalizedSite({ meta, site: first, live, css: '', catalog }), /data-tokenhub="discussion"[^>]*>⭐ 4\.5 \(12\) · /);
-    for (const output of [md, home]) assert.ok(output.includes('https://forum.test/t/listing'));
+    assert.ok(md.includes('](https://forum.test/t/listing)') && home.includes('href="https://forum.test/t/listing"'));
     const rows = md.slice(md.indexOf(`| ${catalog.ui.site} |`)).split('\n\n')[0].split('\n');
     assert.equal(new Set(rows.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, '主表每行列数一致');
     assert.ok(!readme.includes(`| ${catalog.ui.rating} |`), '没有配置论坛就没有这一列');
