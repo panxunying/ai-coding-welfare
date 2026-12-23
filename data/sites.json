@@ -837,6 +837,10 @@
       "subtitle": "PenguinHarness 官方模型网关（penguin）· 注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到领 ¥100，邀新审核通过后再各得 ¥10 通用 + ¥40 Gemini",
       "remarks": "使用本页完整链接注册（保留 invite=eZkaA95nqQNU）；注册送 ¥10 通用 + ¥40 Gemini 专用额度，每日签到 ¥100；普通用户默认走 PenguinHarness（MMSP），Anthropic / OpenAI 直连协议需 VIP 或联系社群开通",
       "recommended": false,
+      "archived": {
+        "at": "2026-12-23",
+        "reason": "按维护者要求下架，移入历史区，不再推荐注册"
+      },
       "panel": "relay",
       "credits": {
         "signup": 50,
@@ -1020,6 +1024,10 @@
       "subtitle": "Meta 个人 AI 智能体（Web / iOS / Android）· 加入后 48 小时内在 Settings 兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens",
       "remarks": "Meta 个人 AI 智能体；加入后 48 小时内在 Settings（设置）兑换邀请码 DFG0E3，双方各得 10 亿（1B）Muse tokens",
       "recommended": false,
+      "archived": {
+        "at": "2026-12-23",
+        "reason": "按维护者要求下架，移入历史区，不再推荐注册"
+      },
       "panel": "relay",
       "credits": {
         "signup": 1000000000,
