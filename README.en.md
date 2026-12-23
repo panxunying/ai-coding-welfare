@@ -14,40 +14,40 @@ Community gateways, free API credits and low-cost plans for Claude Code, Codex a
 > **[Join the QQ group →](https://qm.qq.com/q/wPrVbwIKs2)** · [QQ group QR code](docs/assets/qq-group.svg) · **[Join the Telegram group →](https://t.me/+a05bP3puptUwN2E1)**
 
 > [!TIP]
-> **📣 Share your project — Issues are a free promotion space**
+> **📣 Running a service? The forum is your free promotion space**
 >
-> Found a useful service, or running one yourself? Open an Issue and include your referral link. Issues are public and can help others discover your project. I may feature particularly useful, verified submissions in the main directory; submission does not guarantee inclusion.
+> Get verified as an operator on the forum and introduce your service under “Operators”. Once at least 3 verified members have posted real test results there, send the topic link through the listing form, and I will check it for the directory. Found a good service run by someone else? Recommend it under “Free perks”. Posts that only share a personal referral code are not accepted.
 >
-> [Submit an Issue](https://github.com/panxunying/ai-coding-welfare/issues/new/choose) · [Browse Issues](https://github.com/panxunying/ai-coding-welfare/issues)
+> **[How to get listed](https://ai.6659993.xyz/t/listing)** · [Listing form](https://github.com/panxunying/ai-coding-welfare/issues/new?template=new-site.yml) · [Browse Issues](https://github.com/panxunying/ai-coding-welfare/issues)
 
 A translated guide to the listed services. Amounts, model IDs, prices and referral URLs are generated from the same data as the Chinese edition. Detailed comparison, history, upstream documentation and some service interfaces remain in Chinese.
 
-**Snapshot updated:** 2026-12-23 14:03 UTC
+**Snapshot updated:** 2026-12-23 17:02 UTC
 
 ## Site overview
 
-| Site | Status | First-day credits / plan | Daily credits | Signup | Remarks |
-| --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | Reachable | **1 site units (not USD)** | 0.5 site units (not USD)/day · Daily check-in | [Open service / register](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
-| **OpenDesign Router** | Reachable | **Not publicly specified** | Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off. | [Open service / register](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay &amp; Visa/Mastercard supported. |
-| **DoCode** | Reachable | **300 site units (not USD)** | Free prize draw + top-up discount coupons | [Open service / register](https://docode.cc/register?aff=zMRe) | Join the QQ group to unlock many more perks |
-| **Redapi** | Reachable | **50 site units (not USD) + 0.5 site units (not USD) general balance** | Check in with /签到 in the QQ group; rewards and conditions follow the group's rules | [Open service / register](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account |
-| **12ZX** | Reachable | **≈400 site units (not USD)** | ≈100 site units (not USD)/day · Daily check-in | [Open service / register](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Register via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange |
-| **ChatflowsAI** | Reachable | **50 site units (not USD)** | 50 site units (not USD)/day · Daily check-in | [Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time |
-| **OmniAI** | Reachable | **800 site units (not USD)** | Not publicly specified | [Open service / register](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending |
-| **星驰管家** | Reachable | **$1000** | Not publicly specified | [Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
-| **贾维斯** | Reachable | **≈$300** | ≈$300/day · Daily check-in | [Open service / register](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Register through the full referral link, keep aff=EAP5TEKHSWUR, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1 |
-| **KEY RUO** | Reachable | **200 points** | 100 points/day · Daily check-in | [Open service / register](https://t.me/+D78ZY7g6x4MzNDBh) | Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page |
-| **OpenMinds** | Reachable | **200 site units (not USD)** | 200 site units (not USD)/day · Daily pool (resets; no rollover) | [Open service / register](https://openminds.one/register?aff=DH5NKGA3YEFR) | Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one |
-| **AgentRouter** | Reachable | **$175** | $25/day · Daily check-in | [Open service / register](https://agentrouter.org/register?aff=szt3) | Registration requires a GitHub account at least 1 year old |
-| **Mirasim** | Reachable | **$15** | Not publicly specified | [Open service / register](https://mirasim.ai/r/a-yajgc4p8) | Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate |
-| **AnyRouter** | Reachable | **$150** | $25/day · Daily check-in | [Open service / register](https://anyrouter.top/register?aff=Z24N) | Registration requires a level 2 LinuxDO account |
-| **Happy Code** | Reachable | **$100** | Not publicly specified | [Open service / register](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Join QQ group 367746547 and ask the group owner for the newcomer trial pack |
-| **Prime Relay** | Reachable | **$20** | Daily check-ins supported | [Open service / register](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Must join QQ group 239561070 |
-| **Codex Relay** | Reachable | **$10** | Not publicly specified | [Open service / register](https://codex-relay.codes/register?aff=6jAq) | — |
-| **Matrix** | Reachable | **600 points** | Not publicly specified | [Open service / register](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | — |
-| **万家灯火** | Reachable | **50 site units (not USD) + ¥2 general trial credit** | After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in | [Open service / register](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance |
-| **Claude Agent** | Reachable | **Not publicly specified** | No check-in | [Open service / register](https://claudeagent.com.cn/sign-up?aff=MW5x) | A user reports good response quality on the pay-as-you-go Claude relay. |
+| Site | Status | User rating | First-day credits / plan | Daily credits | Signup | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+| **无限可能 API** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site units (not USD)** | 0.5 site units (not USD)/day · Daily check-in | [Open service / register](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
+| **OpenDesign Router** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-opendesign-router) | **Not publicly specified** | Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off. | [Open service / register](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay &amp; Visa/Mastercard supported. |
+| **DoCode** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-docode) | **300 site units (not USD)** | Free prize draw + top-up discount coupons | [Open service / register](https://docode.cc/register?aff=zMRe) | Join the QQ group to unlock many more perks |
+| **Redapi** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-redapi) | **50 site units (not USD) + 0.5 site units (not USD) general balance** | Check in with /签到 in the QQ group; rewards and conditions follow the group's rules | [Open service / register](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account |
+| **12ZX** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-12zx) | **≈400 site units (not USD)** | ≈100 site units (not USD)/day · Daily check-in | [Open service / register](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Register via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange |
+| **ChatflowsAI** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-chatflowsai) | **50 site units (not USD)** | 50 site units (not USD)/day · Daily check-in | [Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time |
+| **OmniAI** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-omniai) | **800 site units (not USD)** | Not publicly specified | [Open service / register](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending |
+| **星驰管家** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Not publicly specified | [Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
+| **贾维斯** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | ≈$300/day · Daily check-in | [Open service / register](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Register through the full referral link, keep aff=EAP5TEKHSWUR, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1 |
+| **KEY RUO** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-keyruo) | **200 points** | 100 points/day · Daily check-in | [Open service / register](https://t.me/+D78ZY7g6x4MzNDBh) | Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page |
+| **OpenMinds** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-openminds) | **200 site units (not USD)** | 200 site units (not USD)/day · Daily pool (resets; no rollover) | [Open service / register](https://openminds.one/register?aff=DH5NKGA3YEFR) | Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one |
+| **AgentRouter** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | $25/day · Daily check-in | [Open service / register](https://agentrouter.org/register?aff=szt3) | Registration requires a GitHub account at least 1 year old |
+| **Mirasim** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Not publicly specified | [Open service / register](https://mirasim.ai/r/a-yajgc4p8) | Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate |
+| **AnyRouter** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | $25/day · Daily check-in | [Open service / register](https://anyrouter.top/register?aff=Z24N) | Registration requires a level 2 LinuxDO account |
+| **Happy Code** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-happycode) | **$100** | Not publicly specified | [Open service / register](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Join QQ group 367746547 and ask the group owner for the newcomer trial pack |
+| **Prime Relay** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Daily check-ins supported | [Open service / register](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Must join QQ group 239561070 |
+| **Codex Relay** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Not publicly specified | [Open service / register](https://codex-relay.codes/register?aff=6jAq) | — |
+| **Matrix** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-matrix) | **600 points** | Not publicly specified | [Open service / register](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | — |
+| **万家灯火** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 site units (not USD) + ¥2 general trial credit** | After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in | [Open service / register](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance |
+| **Claude Agent** | Reachable | [Write a review](https://ai.6659993.xyz/t/site-claudeagent) | **Not publicly specified** | No check-in | [Open service / register](https://claudeagent.com.cn/sign-up?aff=MW5x) | A user reports good response quality on the pay-as-you-go Claude relay. |
 
 **Indicative first-day USD credits: $1770 across 8 services accepting new users.**
 
@@ -69,10 +69,11 @@ Sub2API platform with 0.5 site units on signup and 0.5 site units via daily chec
 
 
 - **First-day credits / plan**: 1 site units (not USD)
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Signup**: 0.5 site units (not USD)
 - **Daily credits**: 0.5 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing
 
 
@@ -106,9 +107,10 @@ Unified model gateway by the OpenDesign open-source team (100K+ GitHub stars): 1
 
 
 - **First-day credits / plan**: Not publicly specified
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Daily credits**: Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported.
 
 
@@ -143,11 +145,12 @@ New API gateway with Claude and GPT services; bonuses use internal site units, n
 
 
 - **First-day credits / plan**: 300 site units (not USD)
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-docode)
 - **Signup**: 50 site units (not USD)
 - **Referral bonus**: 250 site units (not USD)
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -184,10 +187,11 @@ Unified AI API gateway (shown on the site as 红联 API) for GPT, Claude, Gemini
 
 
 - **First-day credits / plan**: 50 site units (not USD) + 0.5 site units (not USD) general balance
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-redapi)
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + 0.5 site units (not USD) general balance
 - **Daily credits**: Check in with /签到 in the QQ group; rewards and conditions follow the group's rules
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -221,10 +225,11 @@ Coding-only public relay supporting OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1)
 
 
 - **First-day credits / plan**: ≈400 site units (not USD)
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-12zx)
 - **Referral bonus**: 300 site units (not USD)
 - **Daily credits**: ≈100 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Register via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange
 
 
@@ -258,9 +263,10 @@ GPT-6.2-series community relay: join the Telegram group and DM the bot for a reg
 
 
 - **First-day credits / plan**: 50 site units (not USD)
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-chatflowsai)
 - **Daily credits**: 50 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time
 
 
@@ -293,10 +299,11 @@ Free, unlimited GPT-6-series API access. Get a registration invitation code from
 
 
 - **First-day credits / plan**: 800 site units (not USD)
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-omniai)
 - **Referral bonus**: 800 site units (not USD)
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -329,10 +336,11 @@ Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a acce
 
 
 - **First-day credits / plan**: $1000
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-xingchi)
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -364,9 +372,10 @@ Codex-focused public relay. Register through the referral link, then claim about
 
 
 - **First-day credits / plan**: ≈$300
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-jarvis)
 - **Daily credits**: ≈$300/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Register through the full referral link, keep aff=EAP5TEKHSWUR, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1
 
 
@@ -400,10 +409,11 @@ Sub2API community relay (keyruo): join the “keyruo公益” Telegram group and
 
 
 - **First-day credits / plan**: 200 points
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-keyruo)
 - **Redemption code from the Telegram group**: 100 points
 - **Daily credits**: 100 points/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -437,9 +447,10 @@ Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your 
 
 
 - **First-day credits / plan**: 200 site units (not USD)
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-openminds)
 - **Daily credits**: 200 site units (not USD)/day · Daily pool (resets; no rollover)
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
@@ -473,6 +484,7 @@ Community gateway with signup, referral and daily check-in credits; Anthropic an
 > Cached data: the latest probe did not obtain a fresh snapshot. Last successful snapshot: 2026-09-23 14:55 UTC.
 
 - **First-day credits / plan**: $175
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-agentrouter)
 - **Signup**: $100
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
@@ -518,11 +530,12 @@ Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = U
 
 
 - **First-day credits / plan**: $15
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-mirasim)
 - **Finish Get started**: $5
 - **Referral bonus**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -556,11 +569,12 @@ New API gateway with signup/referral credits, daily check-ins and Anthropic/Open
 
 
 - **First-day credits / plan**: $150
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-anyrouter)
 - **Signup**: $75
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:03 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -594,10 +608,11 @@ Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and
 
 
 - **First-day credits / plan**: $100
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-happycode)
 - **Signup**: $100
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -630,10 +645,11 @@ Prime Relay offers $20 in credits on the first day of registration and supports 
 
 
 - **First-day credits / plan**: $20
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-primerelay)
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -666,10 +682,11 @@ Register with Codex Relay to receive $10 in API credits.
 
 
 - **First-day credits / plan**: $10
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-codex-relay)
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 
 
 ### Registration requirements
@@ -701,10 +718,11 @@ OpenAI-compatible gateway and app store using internal points, with referral and
 
 
 - **First-day credits / plan**: 600 points
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-matrix)
 - **Referral bonus**: 600 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 
 
 ### Registration requirements
@@ -737,10 +755,11 @@ Join QQ group 1064350952 and link your QQ and site accounts to receive 50 intern
 
 
 - **First-day credits / plan**: 50 site units (not USD) + ¥2 general trial credit
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-wanjiadenghuo)
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + ¥2 general trial credit
 - **Daily credits**: After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -774,9 +793,10 @@ The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax.
 
 
 - **First-day credits / plan**: Not publicly specified
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-claudeagent)
 - **Daily credits**: No check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-23 14:02 UTC
+- **Snapshot updated**: 2026-12-23 17:02 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 
