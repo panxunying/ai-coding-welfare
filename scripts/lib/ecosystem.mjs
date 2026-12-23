@@ -55,7 +55,7 @@ export function ecosystemReadmeCallout(meta) {
       plugin.releaseUrl ? `[GitHub Releases](${plugin.releaseUrl})` : null,
     ].filter(Boolean).join(' · ');
     lines.push(
-      `> - 🤖 **配套自动签到扩展**：[${plugin.name}](${plugin.repoUrl})（Chrome / Edge 定时自动签到 + 额度核对，覆盖 AnyRouter / OmniAI / 星驰API / ChatflowsAI / AgentRouter）${dlLinks ? ` — ${dlLinks}` : ''}`,
+      `> - 🤖 **配套自动签到扩展**：[${plugin.name}](${plugin.repoUrl})（Chrome / Edge 定时自动签到 + 额度核对，覆盖 AnyRouter / OmniAI / 星驰API / ChatflowsAI / AgentRouter / KEY RUO / 贾维斯等 9 站，界面支持 16 种语言）${dlLinks ? ` — ${dlLinks}` : ''}`,
     );
   }
   if (bili) {
@@ -125,7 +125,7 @@ export function ecosystemSectionHtml(meta, base = '') {
           <span class="eco-badge">Chrome / Edge · v${esc(plugin.version)}</span>
           <h3>🤖 配套多站自动签到插件</h3>
         </div>
-        <p class="desc">沿用浏览器已登录会话，每日定时自动签到、休眠补签并核对到账差额，免去每天手动点签到。已支持 <b>AnyRouter</b>、<b>OmniAI</b>、<b>星驰API</b>、<b>ChatflowsAI</b>、<b>AgentRouter</b> 5 站。</p>
+        <p class="desc">沿用浏览器已登录会话，每日定时自动签到、休眠补签并核对到账差额，免去每天手动点签到。已支持 <b>AnyRouter</b>、<b>OmniAI</b>、<b>星驰API</b>、<b>ChatflowsAI</b>、<b>AgentRouter</b>、<b>KEY RUO</b>、<b>贾维斯</b> 等 9 站，界面支持 16 种语言。</p>
         <div class="eco-actions">
           ${plugin.downloadPath ? `<a class="btn btn-primary eco-btn" href="${esc(`${base}${plugin.downloadPath}`)}" download>免梯子下载 ZIP ↓</a>` : ''}
           <a class="btn btn-ghost eco-btn" href="${esc(plugin.repoUrl)}" target="_blank" rel="noopener noreferrer">GitHub 源码 ⭐</a>
