@@ -22,7 +22,7 @@ Gateway komunitas, kredit API gratis, dan paket berbiaya rendah untuk Claude Cod
 
 Panduan terjemahan untuk layanan yang tercantum. Jumlah kredit, ID model, harga, dan URL referral dihasilkan dari data yang sama dengan edisi Mandarin. Perbandingan terperinci, riwayat, dokumentasi hulu, dan sebagian antarmuka layanan tetap berbahasa Mandarin.
 
-**Snapshot diperbarui:** 2026-12-23 13:52 UTC
+**Snapshot diperbarui:** 2026-12-23 14:03 UTC
 
 ## Ringkasan situs
 
@@ -72,7 +72,7 @@ Platform Sub2API dengan 0,5 unit situs saat mendaftar dan 0,5 unit situs lewat c
 - **Pendaftaran**: 0.5 unit situs (bukan USD)
 - **Kredit harian**: 0.5 unit situs (bukan USD)/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Gunakan tautan referral lengkap (pertahankan aff=DL3GJB6SVB); khusus verifikasi email @qq.com, rasio isi ulang RMB 1:1, dan pengali teks default 0,12x dengan penagihan cache-hit
 
 
@@ -108,7 +108,7 @@ Gateway model terpadu dari tim open source OpenDesign (100K+ bintang GitHub): le
 - **Kredit hari pertama / paket**: Tidak diumumkan secara publik
 - **Kredit harian**: Kuota paket Go diperbarui dalam jendela bergulir 5h/7d; DeepSeek V4.1 Flash bayar sesuai pemakaian diskon 80%.
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Dibuat oleh tim OpenDesign dengan 100K+ bintang; bonus kartu reset pada pesanan berbayar pertama, penyiapan sekali klik lewat CC Switch, serta dukungan Alipay dan Visa/Mastercard.
 
 
@@ -147,7 +147,7 @@ Gateway New API dengan layanan Claude dan GPT; bonus memakai unit situs internal
 - **Bonus referral**: 250 unit situs (bukan USD)
 - **Kredit harian**: Undian hadiah gratis + kupon diskon isi ulang
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Gabung grup QQ untuk membuka berbagai keuntungan lainnya
 
 
@@ -187,7 +187,7 @@ Gateway AI API terpadu (ditampilkan di situs sebagai 红联 API) untuk GPT, Clau
 - **Klaim setelah gabung QQ dan menautkan akun**: 50 unit situs (bukan USD) + 0.5 unit situs (bukan USD) saldo umum
 - **Kredit harian**: Check-in dengan /签到 di grup QQ; hadiah dan ketentuan mengikuti aturan grup
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Grup QQ 894796942: kirim “/绑定” plus email pendaftaran untuk klaim; satu klaim per akun situs dan akun QQ
 
 
@@ -224,7 +224,7 @@ Relay publik khusus pemrograman yang mendukung OpenAI Responses (GPT-6.3-Astra /
 - **Bonus referral**: 300 unit situs (bukan USD)
 - **Kredit harian**: ≈100 unit situs (bukan USD)/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Daftar lewat https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (pertahankan ref=2RC5XYZJ) lalu masuk di https://api.12zx.net via OIDC situs utama; hanya OpenAI /v1/responses (/v1/messages dan /v1/chat/completions nonaktif); khusus pemrograman dengan pengumpulan data default dan token kedaluwarsa 24 jam setelah penukaran
 
 
@@ -260,7 +260,7 @@ Relay komunitas seri GPT-6.2: gabung grup Telegram lalu DM bot untuk mendapatkan
 - **Kredit hari pertama / paket**: 50 unit situs (bukan USD)
 - **Kredit harian**: 50 unit situs (bukan USD)/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Dapatkan kode undangan pendaftaran dengan bergabung ke grup Telegram https://t.me/+FSgo-MTBEN5hNGY0 lalu DM bot; aff di halaman ini hanya menautkan pengundang. DM bot untuk kredit pengguna baru dan check-in tiap jam (3 unit/jam, 24 kali/hari; jangan spam grup); konsol juga menyediakan check-in harian 50 unit situs mulai 12:00 waktu Beijing
 
 
@@ -296,7 +296,7 @@ Akses API seri GPT-6 gratis tanpa batas. Dapatkan kode undangan pendaftaran dari
 - **Bonus referral**: 800 unit situs (bukan USD)
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Kode undangan dari @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); daftar lewat tautan halaman ini untuk memperoleh 800 unit situs setelah panggilan valid pertama, plus 1000 lagi setelah pemakaian valid mencapai 500
 
 
@@ -332,7 +332,7 @@ Pendaftaran referral Telegram dengan kredit melimpah, pengali 0,25, dan akses GP
 - **Daftar melalui tautan referral ini**: $1000
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Pengali 0,25, GPT6a, dan kredit melimpah; gunakan tautan referral ini untuk mengklaim hadiah pendaftaran
 
 
@@ -366,7 +366,7 @@ Relay publik yang berfokus pada Codex. Daftar melalui tautan referral, lalu klai
 - **Kredit hari pertama / paket**: ≈$300
 - **Kredit harian**: ≈$300/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Daftar lewat tautan referral lengkap, pertahankan aff=EAP5TEKHSWUR, check-in terlebih dahulu, dan gunakan endpoint OpenAI Responses di https://jarvisai.to/v1
 
 
@@ -403,7 +403,7 @@ Relay komunitas Sub2API (keyruo): gabung grup Telegram “keyruo公益” lalu k
 - **Kode penukaran dari grup Telegram**: 100 poin
 - **Kredit harian**: 100 poin/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Gabung grup Telegram “keyruo公益” lewat tautan halaman ini dan DM bot untuk kode penukaran 100 poin, lalu daftar di https://www.keyruo.com (atau masuk dengan LINUX DO) dan tukarkan di halaman “兑换”
 
 
@@ -439,7 +439,7 @@ Relay komunitas Codex (GPT): klaim sekali sehari setelah pukul 00:00 waktu Beiji
 - **Kredit hari pertama / paket**: 200 unit situs (bukan USD)
 - **Kredit harian**: 200 unit situs (bukan USD)/hari · Kuota harian (reset tiap hari; tidak diakumulasi)
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Diperbarui pukul 00:00 waktu Beijing: “每日领取” mengisi saldo hingga kuota harian (minimal 200 unit situs, tidak diakumulasi); kode bonus pukul 16:00 dan 20:00 di https://t.me/openminds_one
 
 
@@ -522,7 +522,7 @@ Ruang kerja pemrograman multi-agen. Tingkatan referral berjumlah hingga 300 kred
 - **Bonus referral**: $10
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Tingkatan referral mencapai total 300 kredit, sekitar US$3.000 pemakaian GPT pada tarif promo terbatas 10× token GPT-6.2
 
 
@@ -560,7 +560,7 @@ Gateway New API dengan kredit pendaftaran/referral, check-in harian, serta rute 
 - **Bonus referral**: $50
 - **Kredit harian**: $25/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:03 UTC
 - **Catatan**: Pendaftaran memerlukan akun LinuxDO level 2
 
 
@@ -597,7 +597,7 @@ Daftar di Happy Code untuk menerima kredit $100. Gabung grup QQ 367746547 dan mi
 - **Pendaftaran**: $100
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Gabung grup QQ 367746547 dan minta paket uji coba pengguna baru kepada pemilik grup
 
 
@@ -633,7 +633,7 @@ Prime Relay menawarkan kredit $20 pada hari pertama pendaftaran dan mendukung ch
 - **Pendaftaran**: $20
 - **Kredit harian**: Mendukung check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Wajib bergabung ke grup QQ 239561070
 
 
@@ -669,7 +669,7 @@ Daftar di Codex Relay untuk menerima kredit API sebesar $10.
 - **Pendaftaran**: $10
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 
 
 ### Persyaratan pendaftaran
@@ -704,7 +704,7 @@ Gateway kompatibel OpenAI dan toko aplikasi yang memakai poin internal, dengan h
 - **Bonus referral**: 600 poin
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 
 
 ### Persyaratan pendaftaran
@@ -740,7 +740,7 @@ Gabung grup QQ 1064350952 dan tautkan akun QQ serta akun situs Anda untuk meneri
 - **Klaim setelah gabung QQ dan menautkan akun**: 50 unit situs (bukan USD) + ¥2 kredit uji coba umum
 - **Kredit harian**: Setelah isi ulang CNY 10: acak CNY 0,1–1 ke saldo umum per check-in harian
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Gabung grup QQ 1064350952 dan tautkan QQ untuk klaim; 50 unit hanya berlaku untuk grup GPT tertentu selama 1 bulan, sedangkan kredit uji coba/check-in berupa saldo umum
 
 
@@ -776,7 +776,7 @@ Grup promo terbatas menawarkan model Flash dari DeepSeek, GLM, dan MiniMax. Clau
 - **Kredit hari pertama / paket**: Tidak diumumkan secara publik
 - **Kredit harian**: Tanpa check-in
 - **Status**: Dapat diakses
-- **Snapshot diperbarui**: 2026-12-23 13:52 UTC
+- **Snapshot diperbarui**: 2026-12-23 14:02 UTC
 - **Catatan**: Pengguna melaporkan kualitas respons yang baik pada relay Claude bayar-sesuai-pakai.
 
 
