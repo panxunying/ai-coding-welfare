@@ -184,6 +184,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
         shut ? `打开 ${esc(site.name)}（已停注）→` : sub ? `查看 ${esc(site.name)} ${esc(sub.label)} →` : `免费注册 ${esc(site.name)} →`
       }</a>
       <a class="btn btn-ghost" href="#config">直接看接入配置</a>
+      ${meta.forumUrl ? `<a class="btn btn-ghost" data-tokenhub="discussion" href="${esc(meta.forumUrl)}t/site-${esc(site.id)}">查看评价 · 参与讨论 →</a>` : ''}
     </div>
     ${route.note ? `<p class="notice">${esc(route.note)}${shut ? '　可以先看下面「同类站点」里还在收人的。' : ''}</p>` : ''}
     ${

@@ -23,7 +23,8 @@ function mirrorAssetUrl(meta, relPath) {
 /** README 顶部导航行的生态快捷链接片段（返回 <a> HTML 数组）。 */
 export function ecosystemReadmeLinks(meta) {
   const out = [];
-  if (meta?.mirrorUrl) out.push(`<a href="${meta.mirrorUrl}">⚡ 国内直连镜像（免梯子）</a>`);
+  if (meta?.forumUrl) out.push(`<a href="${esc(meta.forumUrl)}">💬 Tokenhub FREE 社区</a>`);
+  else if (meta?.mirrorUrl) out.push(`<a href="${meta.mirrorUrl}">⚡ 国内直连镜像（免梯子）</a>`);
   if (meta?.checkinPlugin?.repoUrl) out.push(`<a href="${meta.checkinPlugin.repoUrl}">🤖 自动签到插件</a>`);
   if (meta?.bilibili?.spaceUrl) out.push(`<a href="${meta.bilibili.spaceUrl}">📺 B 站频道</a>`);
   return out;
@@ -41,7 +42,10 @@ export function ecosystemReadmeCallout(meta) {
     '> **🔗 多端直连与配套开源工具**',
     '>',
   ];
-  if (mirror) {
+  if (meta?.forumUrl) {
+    lines.push(`> - 💬 **[Tokenhub FREE 社区](${meta.forumUrl})** · 交流 AI 编程、开源项目和自托管经验，查看[站点评价](${meta.forumUrl}directory)与[中转站避雷榜](${meta.forumUrl}risks)。`);
+    lines.push(`> - ⚡ [打开国内直连导航](${meta.forumUrl}guide/)`);
+  } else if (mirror) {
     lines.push(`> - ⚡ **国内免梯子直连镜像**：<${mirror}>（Cloudflare Pages 每 6 小时随本仓库自动同步，国内 IPv4/IPv6 秒开）`);
   }
   if (plugin) {
@@ -94,7 +98,9 @@ export function navEcosystemLinks(meta, base = '', copy = null) {
 /** 页脚生态互链 HTML（以 ` · ` 分隔，无配置时返回空串）。 */
 export function footerEcosystemLinks(meta, copy = null) {
   const out = [];
-  if (meta?.mirrorUrl) {
+  if (meta?.forumUrl) {
+    out.push(`<a href="${esc(meta.forumUrl)}">${esc(copy?.forum ?? 'Tokenhub FREE 社区')}</a>`);
+  } else if (meta?.mirrorUrl) {
     out.push(`<a href="${esc(meta.mirrorUrl)}" target="_blank" rel="noopener noreferrer">${esc(copy ? 'CN Mirror' : '国内直连镜像')}</a>`);
   }
   if (meta?.checkinPlugin?.repoUrl) {
@@ -129,6 +135,7 @@ export function ecosystemSectionHtml(meta, base = '') {
     : '';
 
   const links = [
+    meta?.forumUrl ? `<a class="eco-link" href="${esc(meta.forumUrl)}"><b>💬 Tokenhub FREE 社区</b><span>AI 编程、开源项目、站点评价与避雷榜</span></a>` :
     mirror ? `<a class="eco-link" href="${esc(mirror)}" target="_blank" rel="noopener noreferrer"><b>⚡ 国内直连镜像</b><span>${esc(mirror.replace(/^https?:\/\/|\/$/g, ''))} · 免梯子秒开</span></a>` : '',
     meta?.pagesUrl ? `<a class="eco-link" href="${esc(meta.pagesUrl)}" target="_blank" rel="noopener noreferrer"><b>🌐 GitHub Pages 主站</b><span>国际线路 · 与镜像每 6 小时同步</span></a>` : '',
     meta?.repoUrl ? `<a class="eco-link" href="${esc(meta.repoUrl)}" target="_blank" rel="noopener noreferrer"><b>⭐ 福利站开源仓库</b><span>数据脚本、Issue 投稿与变动日志</span></a>` : '',
@@ -140,7 +147,7 @@ export function ecosystemSectionHtml(meta, base = '') {
     ? `<article class="eco-card">
         <div class="eco-head">
           <span class="eco-badge eco-badge-bili">多端同步</span>
-          <h3>🌐 直连镜像 · 仓库 · B 站联动</h3>
+          <h3>🌐 开发者社区与项目链接</h3>
         </div>
         <div class="eco-links">${links.join('')}</div>
       </article>`

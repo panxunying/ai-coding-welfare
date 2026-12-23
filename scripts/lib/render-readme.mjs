@@ -188,6 +188,7 @@ function siteSection(site, snap, meta) {
     '',
     `<a href="${site.signupUrl}"><img src="${B('立即注册', site.name, 'brightgreen?style=for-the-badge')}" alt="注册 ${site.name}"></a>`,
     '',
+    ...(meta?.forumUrl ? [`[在 Tokenhub 查看评价或参与讨论](${meta.forumUrl}t/site-${site.id})`, ''] : []),
     `**为什么值得注册**`,
     '',
     site.highlights.map((h) => `- ${h}`).join('\n'),

@@ -131,7 +131,7 @@ function siteMarkdown(v, { meta, catalog }) {
   const source = `${meta.pagesUrl}sites/${v.site.id}/`;
   const lines = [
     `## ${v.site.name}`, '', v.copy.summary, '',
-    `[${v.shut ? ui.visitClosed : ui.visit}](${v.site.signupUrl}) · [${ui.details}](${meta.pagesUrl}${language(catalog.locale).path}sites/${v.site.id}/)`, '',
+    `[${v.shut ? ui.visitClosed : ui.visit}](${v.site.signupUrl}) · [${ui.details}](${meta.pagesUrl}${language(catalog.locale).path}sites/${v.site.id}/)${meta.forumUrl ? ` · [${ui.reviews}](${meta.forumUrl}t/site-${v.site.id})` : ''}`, '',
     ...v.warnings.map((text) => `> ${text}`), '',
     ...v.facts.map(([label, value], i) => `- **${label}**: ${i === 0 && v.shut ? `~~${value}~~` : value}`), '',
     ...planLines(v, ui).map((text) => `> ${text}`),
@@ -162,7 +162,7 @@ export function renderLocalizedReadme({ meta, sites, live, catalog }) {
   ]);
   return [
     `# ${ui.title}`, '', readmeLanguages(catalog.locale), '', ui.tagline, '',
-    `[${ui.website}](${meta.pagesUrl}${language(catalog.locale).path}) · [${ui.repository}](${meta.repoUrl})`, '',
+    `[${ui.website}](${meta.pagesUrl}${language(catalog.locale).path}) · [${ui.repository}](${meta.repoUrl})${meta.forumUrl ? ` · [${ui.forum}](${meta.forumUrl})` : ''}`, '',
     ...communityReadme(meta, ui),
     '> [!TIP]', `> **📣 ${ui.submitTitle}**`, '>', `> ${ui.submitText}`, '>',
     `> [${ui.submit}](${meta.repoUrl}/issues/new/choose) · [${ui.browse}](${meta.repoUrl}/issues)`, '',
@@ -242,6 +242,7 @@ export function renderLocalizedSite({ meta, site, snap, live, css, catalog }) {
   const body = `<main class="localized">
     <header class="hero"><p class="crumb">${link('../../', ui.overview)} / ${esc(site.name)}</p>
       <h1>${esc(site.name)}</h1><p class="sub">${esc(v.copy.summary)}</p>${button(v, ui)}
+      ${meta.forumUrl ? `<a class="btn btn-ghost" data-tokenhub="discussion" href="${esc(meta.forumUrl)}t/site-${esc(site.id)}">${esc(ui.reviews)} →</a>` : ''}
       ${v.warnings.map((s) => paragraph(s, 'notice')).join('')}</header>
     <section><h2>${esc(ui.firstDay)}</h2>${factsHtml(v)}${planHtml(v, ui)}${paragraph(ui.dataNote)}</section>
     <section><h2>${esc(ui.requirements)}</h2>${paragraph(v.copy.registration)}

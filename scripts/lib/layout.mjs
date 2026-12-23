@@ -42,6 +42,9 @@ function navBar(meta, base, current, locale, copy) {
     const active = n.href === current;
     return `<a class="navlink${active ? ' active' : ''}" href="${esc(base + n.href)}">${esc(n.label)}</a>`;
   });
+  if (meta.forumUrl) {
+    items.splice(1, 0, `<a class="navlink" data-tokenhub="home" href="${esc(meta.forumUrl)}">${esc(copy?.forum ?? 'Tokenhub FREE 社区')}</a>`);
+  }
   return `<nav class="nav${copy ? ' localized-nav' : ''}"><div class="wrap navrow">${items.join('')}<span class="navspace"></span>${navEcosystemLinks(
     meta,
     base,

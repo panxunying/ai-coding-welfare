@@ -4,7 +4,7 @@
 
 Community gateways, free API credits and low-cost plans for Claude Code, Codex and other AI coding tools.
 
-[Website](https://panxunying.github.io/ai-coding-welfare/en/) · [GitHub repository](https://github.com/panxunying/ai-coding-welfare)
+[Website](https://panxunying.github.io/ai-coding-welfare/en/) · [GitHub repository](https://github.com/panxunying/ai-coding-welfare) · [Tokenhub FREE Forum](https://ai.6659993.xyz/)
 
 > [!TIP]
 > **💬 AI Coding project community · QQ group：1121553067**
@@ -65,7 +65,7 @@ Credit policies are manually recorded from provider notices; public endpoints do
 
 Sub2API platform with 0.5 site units on signup and 0.5 site units via daily check-in, 0.12x default text-group multiplier, OpenAI Responses API and image models.
 
-[Open service / register](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/wuxiankeneng/)
+[Open service / register](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/wuxiankeneng/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **First-day credits / plan**: 1 site units (not USD)
@@ -102,7 +102,7 @@ Not publicly specified
 
 Unified model gateway by the OpenDesign open-source team (100K+ GitHub stars): 100+ text, coding, reasoning, image, and video models via one key, with Go plans from $8/first month and 80% off pay-as-you-go DeepSeek V4.1 Flash.
 
-[Open service / register](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/opendesign-router/)
+[Open service / register](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/opendesign-router/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-opendesign-router)
 
 
 - **First-day credits / plan**: Not publicly specified
@@ -139,7 +139,7 @@ Not publicly specified
 
 New API gateway with Claude and GPT services; bonuses use internal site units, not US dollars.
 
-[Open service / register](https://docode.cc/register?aff=zMRe) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/docode/)
+[Open service / register](https://docode.cc/register?aff=zMRe) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/docode/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-docode)
 
 
 - **First-day credits / plan**: 300 site units (not USD)
@@ -180,7 +180,7 @@ Not publicly specified
 
 Unified AI API gateway (shown on the site as 红联 API) for GPT, Claude, Gemini, Grok and Chinese models. After signing up, join QQ group 894796942 and send “/绑定” followed by your sign-up email in the group to receive 50 site units of subscription credit plus 0.5 site units of general balance. No invite code or tasks are required; Anthropic- and OpenAI-compatible endpoints are provided.
 
-[Open service / register](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/redapi/)
+[Open service / register](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/redapi/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-redapi)
 
 
 - **First-day credits / plan**: 50 site units (not USD) + 0.5 site units (not USD) general balance
@@ -217,7 +217,7 @@ Not publicly specified
 
 Coding-only public relay supporting OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): roughly 300 site units via referral signup plus main-site daily check-in points exchanged 1:10 into AI tokens (about 100–1,000 site units/day; conservative floor 400 site units on day 1).
 
-[Open service / register](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/12zx/)
+[Open service / register](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/12zx/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-12zx)
 
 
 - **First-day credits / plan**: ≈400 site units (not USD)
@@ -254,7 +254,7 @@ Not publicly specified
 
 GPT-6.2-series community relay: join the Telegram group and DM the bot for a registration invitation code, newcomer credit and hourly check-ins (3 units/hour, up to 24 times/day), plus a daily console check-in worth 50 site units.
 
-[Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/chatflowsai/)
+[Open service / register](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/chatflowsai/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-chatflowsai)
 
 
 - **First-day credits / plan**: 50 site units (not USD)
@@ -289,7 +289,7 @@ Not publicly specified
 
 Free, unlimited GPT-6-series API access. Get a registration invitation code from the Telegram bot, then sign up through this page's referral link.
 
-[Open service / register](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/omniai/)
+[Open service / register](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/omniai/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-omniai)
 
 
 - **First-day credits / plan**: 800 site units (not USD)
@@ -325,7 +325,7 @@ Not publicly specified
 
 Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a access.
 
-[Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/xingchi/)
+[Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/xingchi/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **First-day credits / plan**: $1000
@@ -360,7 +360,7 @@ Not publicly specified
 
 Codex-focused public relay. Register through the referral link, then claim about $300 per day from the check-in page. The guide lists GPT-6.1 Sol, GPT-6.3 Astra and GPT-6 Astra.
 
-[Open service / register](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/jarvis/)
+[Open service / register](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/jarvis/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **First-day credits / plan**: ≈$300
@@ -396,7 +396,7 @@ Not publicly specified
 
 Sub2API community relay (keyruo): join the “keyruo公益” Telegram group and DM its bot for a 100-point redemption code, then check in daily for +100 points (+300 per check-in once you reach a 3-day streak). No invitation code is needed, and LINUX DO login works.
 
-[Open service / register](https://t.me/+D78ZY7g6x4MzNDBh) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/keyruo/)
+[Open service / register](https://t.me/+D78ZY7g6x4MzNDBh) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/keyruo/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **First-day credits / plan**: 200 points
@@ -433,7 +433,7 @@ Not publicly specified
 
 Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your balance is topped up to at least 200 site units. No invitation code is needed, and the Telegram channel drops bonus codes twice a day.
 
-[Open service / register](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/openminds/)
+[Open service / register](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/openminds/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-openminds)
 
 
 - **First-day credits / plan**: 200 site units (not USD)
@@ -468,7 +468,7 @@ Not publicly specified
 
 Community gateway with signup, referral and daily check-in credits; Anthropic and OpenAI-compatible endpoints.
 
-[Open service / register](https://agentrouter.org/register?aff=szt3) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/agentrouter/)
+[Open service / register](https://agentrouter.org/register?aff=szt3) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/agentrouter/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Cached data: the latest probe did not obtain a fresh snapshot. Last successful snapshot: 2026-09-23 14:55 UTC.
 
@@ -514,7 +514,7 @@ Only models returned by the public snapshot are listed; missing data does not me
 
 Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = US$1); at the limited-time GPT-6.2 rate of 10× tokens, that is roughly US$3,000 of GPT usage. New users who join through this link can receive up to 15 credits.
 
-[Open service / register](https://mirasim.ai/r/a-yajgc4p8) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/mirasim/)
+[Open service / register](https://mirasim.ai/r/a-yajgc4p8) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/mirasim/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-mirasim)
 
 
 - **First-day credits / plan**: $15
@@ -552,7 +552,7 @@ Not publicly specified
 
 New API gateway with signup/referral credits, daily check-ins and Anthropic/OpenAI-compatible routes.
 
-[Open service / register](https://anyrouter.top/register?aff=Z24N) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/anyrouter/)
+[Open service / register](https://anyrouter.top/register?aff=Z24N) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/anyrouter/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **First-day credits / plan**: $150
@@ -590,7 +590,7 @@ Not publicly specified
 
 Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and ask the group owner for the newcomer trial pack.
 
-[Open service / register](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/happycode/)
+[Open service / register](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/happycode/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-happycode)
 
 
 - **First-day credits / plan**: $100
@@ -626,7 +626,7 @@ Not publicly specified
 
 Prime Relay offers $20 in credits on the first day of registration and supports daily check-ins.
 
-[Open service / register](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/primerelay/)
+[Open service / register](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/primerelay/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-primerelay)
 
 
 - **First-day credits / plan**: $20
@@ -662,7 +662,7 @@ Not publicly specified
 
 Register with Codex Relay to receive $10 in API credits.
 
-[Open service / register](https://codex-relay.codes/register?aff=6jAq) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/codex-relay/)
+[Open service / register](https://codex-relay.codes/register?aff=6jAq) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/codex-relay/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-codex-relay)
 
 
 - **First-day credits / plan**: $10
@@ -697,7 +697,7 @@ Not publicly specified
 
 OpenAI-compatible gateway and app store using internal points, with referral and optional identity-verification rewards.
 
-[Open service / register](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/matrix/)
+[Open service / register](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/matrix/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-matrix)
 
 
 - **First-day credits / plan**: 600 points
@@ -733,7 +733,7 @@ Not publicly specified
 
 Join QQ group 1064350952 and link your QQ and site accounts to receive 50 internal units of GPT subscription usage for one month plus CNY 2 in general trial credit. After topping up CNY 10, daily check-ins award CNY 0.1–1; eligible referrals award CNY 5 to each participant.
 
-[Open service / register](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/wanjiadenghuo/)
+[Open service / register](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/wanjiadenghuo/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-wanjiadenghuo)
 
 
 - **First-day credits / plan**: 50 site units (not USD) + ¥2 general trial credit
@@ -770,7 +770,7 @@ Not publicly specified
 
 The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax. Claude is available through a separate pay-as-you-go relay (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
 
-[Open service / register](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/claudeagent/)
+[Open service / register](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/claudeagent/) · [Reviews & discussion](https://ai.6659993.xyz/t/site-claudeagent)
 
 
 - **First-day credits / plan**: Not publicly specified

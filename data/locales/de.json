@@ -1,6 +1,8 @@
 {
   "locale": "de",
   "ui": {
+    "forum": "Tokenhub FREE Forum",
+    "reviews": "Bewertungen und Diskussion",
     "title": "Kostenlose API-Guthaben für AI Coding",
     "tagline": "Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Code, Codex und andere KI-Programmierwerkzeuge.",
     "language": "Sprache",

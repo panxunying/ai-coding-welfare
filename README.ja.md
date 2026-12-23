@@ -4,7 +4,7 @@
 
 Claude Code、Codex などで使えるコミュニティ運営のゲートウェイ、無料 API クレジット、低価格プランを紹介します。
 
-[ウェブサイト](https://panxunying.github.io/ai-coding-welfare/ja/) · [GitHub リポジトリ](https://github.com/panxunying/ai-coding-welfare)
+[ウェブサイト](https://panxunying.github.io/ai-coding-welfare/ja/) · [GitHub リポジトリ](https://github.com/panxunying/ai-coding-welfare) · [Tokenhub FREE フォーラム](https://ai.6659993.xyz/)
 
 > [!TIP]
 > **💬 AI Coding プロジェクト交流グループ · QQ グループ番号：1121553067**
@@ -65,7 +65,7 @@ Claude Code、Codex などで使えるコミュニティ運営のゲートウェ
 
 Sub2API 基盤。登録で 0.5、毎日チェックインで 0.5 サイト内単位。テキストグループ既定 0.12 倍率、OpenAI Responses API と画像生成モデルに対応。
 
-[サービスを開く / 登録](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/wuxiankeneng/)
+[サービスを開く / 登録](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/wuxiankeneng/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **初日のクレジット / プラン**: 1 サイト内単位（米ドルではありません）
@@ -102,7 +102,7 @@ Sub2API 基盤。登録で 0.5、毎日チェックインで 0.5 サイト内単
 
 GitHub 100K+ Star の OpenDesign チームが提供する統合モデルゲートウェイ。1 つの API キーで 100 以上のテキスト・コード・マルチモーダルモデルを利用でき、Go プランは初月 $8 から、従量課金 DeepSeek V4.1 Flash は 80% オフ。
 
-[サービスを開く / 登録](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/opendesign-router/)
+[サービスを開く / 登録](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/opendesign-router/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-opendesign-router)
 
 
 - **初日のクレジット / プラン**: 公表されていません
@@ -139,7 +139,7 @@ GitHub 100K+ Star の OpenDesign チームが提供する統合モデルゲー�
 
 Claude と GPT を扱う New API ゲートウェイ。特典は米ドルではなくサイト内単位です。
 
-[サービスを開く / 登録](https://docode.cc/register?aff=zMRe) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/docode/)
+[サービスを開く / 登録](https://docode.cc/register?aff=zMRe) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/docode/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-docode)
 
 
 - **初日のクレジット / プラン**: 300 サイト内単位（米ドルではありません）
@@ -180,7 +180,7 @@ Claude と GPT を扱う New API ゲートウェイ。特典は米ドルでは�
 
 GPT・Claude・Gemini・Grok・中国系モデルをまとめて使える AI API ゲートウェイ（サイト上の表記は「红联 API」）。登録後に QQ グループ 894796942 に参加し、グループ内で「/绑定」と登録メールアドレスを送信すると、サブスクリプション枠 50 サイト内単位と汎用残高 0.5 サイト内単位を受け取れます。招待コードやタスクは不要で、Anthropic 互換と OpenAI 互換の両方に対応します。
 
-[サービスを開く / 登録](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/redapi/)
+[サービスを開く / 登録](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/redapi/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-redapi)
 
 
 - **初日のクレジット / プラン**: 50 サイト内単位（米ドルではありません） + 0.5 サイト内単位（米ドルではありません） 汎用残高
@@ -217,7 +217,7 @@ GPT・Claude・Gemini・Grok・中国系モデルをまとめて使える AI API
 
 開発用途限定の公益リレー（OpenAI Responses 対応・GPT-6.3-Astra / 6.2 / 6.1）：招待リンク登録で約 300 サイト内単位、さらに本体サイトの毎日チェックインで貯めた算力を 1:10 で AI トークンへ交換（1日あたり約 100〜1,000 サイト内単位、初日控えめ計上約 400）。
 
-[サービスを開く / 登録](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/12zx/)
+[サービスを開く / 登録](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/12zx/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-12zx)
 
 
 - **初日のクレジット / プラン**: ≈400 サイト内単位（米ドルではありません）
@@ -254,7 +254,7 @@ GPT・Claude・Gemini・Grok・中国系モデルをまとめて使える AI API
 
 GPT-6.2 系の公益ステーション。Telegram グループに参加してボットへ DM すると登録招待コード、新規枠、毎時チェックイン（3 単位/時間、1 日 24 回）が利用でき、コンソールでも毎日 50 サイト内単位のチェックインがあります。
 
-[サービスを開く / 登録](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/chatflowsai/)
+[サービスを開く / 登録](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/chatflowsai/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-chatflowsai)
 
 
 - **初日のクレジット / プラン**: 50 サイト内単位（米ドルではありません）
@@ -289,7 +289,7 @@ Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加後、ボットへ
 
 GPT-6 系 API を無料・無制限で利用できます。登録用の招待コードを Telegram ボットで受け取り、このページの紹介リンクから登録します。
 
-[サービスを開く / 登録](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/omniai/)
+[サービスを開く / 登録](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/omniai/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-omniai)
 
 
 - **初日のクレジット / プラン**: 800 サイト内単位（米ドルではありません）
@@ -325,7 +325,7 @@ OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コス�
 
 Telegram の招待リンクから登録すると、豊富なクレジットと倍率 0.25 で GPT6a を利用できます。
 
-[サービスを開く / 登録](https://t.me/xingchi66bot?start=inv_8111640723) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/xingchi/)
+[サービスを開く / 登録](https://t.me/xingchi66bot?start=inv_8111640723) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/xingchi/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **初日のクレジット / プラン**: $1000
@@ -360,7 +360,7 @@ Telegram で招待リンク全体を開き、start=inv_8111640723 を保持し�
 
 Codex 向けの公益ゲートウェイ。招待リンクから登録し、チェックイン画面で 1 日約 $300 を受け取れます。ガイドには GPT-6.1 Sol、GPT-6.3 Astra、GPT-6 Astra が掲載されています。
 
-[サービスを開く / 登録](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/jarvis/)
+[サービスを開く / 登録](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/jarvis/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **初日のクレジット / プラン**: ≈$300
@@ -396,7 +396,7 @@ Codex 向けの公益ゲートウェイ。招待リンクから登録し、チ�
 
 Sub2API の公益ステーション（keyruo）。Telegram グループ「keyruo公益」に参加してボットに DM すると 100 ポイントの引き換えコードがもらえ、毎日のチェックインで +100 ポイント（3 日連続を達成すると以降は毎回 +300）。招待コードは不要で、LINUX DO でもログインできます。
 
-[サービスを開く / 登録](https://t.me/+D78ZY7g6x4MzNDBh) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/keyruo/)
+[サービスを開く / 登録](https://t.me/+D78ZY7g6x4MzNDBh) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/keyruo/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **初日のクレジット / プラン**: 200 ポイント
@@ -433,7 +433,7 @@ Sub2API の公益ステーション（keyruo）。Telegram グループ「keyruo
 
 Codex（GPT）向けの公益ステーションです。北京時間 0 時以降に 1 日 1 回受け取ると、残高が最低 200 サイト内単位まで補充されます。招待コードは不要で、Telegram チャンネルで 1 日 2 回ボーナスコードが配布されます。
 
-[サービスを開く / 登録](https://openminds.one/register?aff=DH5NKGA3YEFR) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/openminds/)
+[サービスを開く / 登録](https://openminds.one/register?aff=DH5NKGA3YEFR) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/openminds/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-openminds)
 
 
 - **初日のクレジット / プラン**: 200 サイト内単位（米ドルではありません）
@@ -468,7 +468,7 @@ Codex（GPT）向けの公益ステーションです。北京時間 0 時以降
 
 登録・紹介・毎日のチェックイン特典があるコミュニティゲートウェイ。Anthropic と OpenAI 互換のエンドポイントを提供。
 
-[サービスを開く / 登録](https://agentrouter.org/register?aff=szt3) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/agentrouter/)
+[サービスを開く / 登録](https://agentrouter.org/register?aff=szt3) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/agentrouter/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-agentrouter)
 
 > キャッシュ済みデータ：直近の確認では新しいデータを取得できませんでした。最後に取得できた日時：2026-09-23 14:55 UTC。
 
@@ -514,7 +514,7 @@ Codex（GPT）向けの公益ステーションです。北京時間 0 時以降
 
 マルチエージェント型のコーディング作業環境。招待の段階報酬は最大 300 クレジット（1 クレジット = 1 米ドル）で、GPT-6.2 の期間限定 10 倍トークンで換算すると約 3,000 米ドル分の GPT 利用量に相当します。このリンクから登録した新規ユーザーは最大 15 クレジットを受け取れます。
 
-[サービスを開く / 登録](https://mirasim.ai/r/a-yajgc4p8) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/mirasim/)
+[サービスを開く / 登録](https://mirasim.ai/r/a-yajgc4p8) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/mirasim/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-mirasim)
 
 
 - **初日のクレジット / プラン**: $15
@@ -552,7 +552,7 @@ Codex（GPT）向けの公益ステーションです。北京時間 0 時以降
 
 登録・紹介・日次チェックイン特典と Anthropic / OpenAI 互換ルートを持つ New API ゲートウェイ。
 
-[サービスを開く / 登録](https://anyrouter.top/register?aff=Z24N) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/anyrouter/)
+[サービスを開く / 登録](https://anyrouter.top/register?aff=Z24N) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/anyrouter/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **初日のクレジット / プラン**: $150
@@ -590,7 +590,7 @@ Codex（GPT）向けの公益ステーションです。北京時間 0 時以降
 
 Happy Code に登録すると $100 分のクレジットを受け取れます。QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください。
 
-[サービスを開く / 登録](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/happycode/)
+[サービスを開く / 登録](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/happycode/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-happycode)
 
 
 - **初日のクレジット / プラン**: $100
@@ -626,7 +626,7 @@ aff=5KUZBJEE7FYT を含む紹介リンクを開き、対応するメールアド
 
 Prime Relay は登録初日に $20 のクレジットを提供し、その後も毎日のチェックインに対応しています。
 
-[サービスを開く / 登録](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/primerelay/)
+[サービスを開く / 登録](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/primerelay/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-primerelay)
 
 
 - **初日のクレジット / プラン**: $20
@@ -662,7 +662,7 @@ aff=2FXZ7SBATLN2 を含む紹介リンク全体を使用してください。公
 
 Codex Relay に登録すると $10 分の API クレジットを受け取れます。
 
-[サービスを開く / 登録](https://codex-relay.codes/register?aff=6jAq) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/codex-relay/)
+[サービスを開く / 登録](https://codex-relay.codes/register?aff=6jAq) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/codex-relay/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-codex-relay)
 
 
 - **初日のクレジット / プラン**: $10
@@ -697,7 +697,7 @@ Codex Relay に登録すると $10 分の API クレジットを受け取れま�
 
 サイト内ポイントを使う OpenAI 互換ゲートウェイとアプリストア。紹介と任意の本人確認による特典があります。
 
-[サービスを開く / 登録](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/matrix/)
+[サービスを開く / 登録](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/matrix/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-matrix)
 
 
 - **初日のクレジット / プラン**: 600 ポイント
@@ -733,7 +733,7 @@ Codex Relay に登録すると $10 分の API クレジットを受け取れま�
 
 QQ グループ 1064350952 に参加し、QQ とサイトアカウントを連携すると、1 か月有効の GPT 利用枠 50 サイト内単位と、CNY 2 の汎用体験クレジットを受け取れます。CNY 10 をチャージ後、毎日のチェックインで CNY 0.1～1、条件を満たす紹介で双方に CNY 5 を付与します。
 
-[サービスを開く / 登録](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/wanjiadenghuo/)
+[サービスを開く / 登録](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/wanjiadenghuo/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-wanjiadenghuo)
 
 
 - **初日のクレジット / プラン**: 50 サイト内単位（米ドルではありません） + ¥2 汎用体験クレジット
@@ -770,7 +770,7 @@ QQ グループ 1064350952 に参加し、QQ とサイトアカウントを連�
 
 期間限定の特典グループで DeepSeek、GLM、MiniMax の Flash モデルを試せます。Claude には別途、従量課金の中継サービスがあります（claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5）。
 
-[サービスを開く / 登録](https://claudeagent.com.cn/sign-up?aff=MW5x) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/claudeagent/)
+[サービスを開く / 登録](https://claudeagent.com.cn/sign-up?aff=MW5x) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/claudeagent/) · [レビュー・掲示板](https://ai.6659993.xyz/t/site-claudeagent)
 
 
 - **初日のクレジット / プラン**: 公表されていません

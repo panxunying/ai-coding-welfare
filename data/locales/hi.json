@@ -1,6 +1,8 @@
 {
   "locale": "hi",
   "ui": {
+    "forum": "Tokenhub FREE फ़ोरम",
+    "reviews": "समीक्षाएँ और चर्चा",
     "title": "AI Coding मुफ़्त क्रेडिट डायरेक्टरी",
     "tagline": "Claude Code, Codex और अन्य AI कोडिंग टूल के लिए सामुदायिक गेटवे, मुफ़्त API क्रेडिट और कम कीमत वाले प्लान।",
     "language": "भाषा",

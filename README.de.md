@@ -4,7 +4,7 @@
 
 Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Code, Codex und andere KI-Programmierwerkzeuge.
 
-[Website](https://panxunying.github.io/ai-coding-welfare/de/) · [GitHub-Repository](https://github.com/panxunying/ai-coding-welfare)
+[Website](https://panxunying.github.io/ai-coding-welfare/de/) · [GitHub-Repository](https://github.com/panxunying/ai-coding-welfare) · [Tokenhub FREE Forum](https://ai.6659993.xyz/)
 
 > [!TIP]
 > **💬 AI Coding Projekt-Community · QQ-Gruppe：1121553067**
@@ -65,7 +65,7 @@ Guthabenregeln werden manuell aus Anbieterankündigungen erfasst; öffentliche S
 
 Sub2API-Plattform mit 0,5 internen Einheiten bei Registrierung und 0,5 pro täglichem Check-in, 0,12x Text-Multiplikator, OpenAI Responses API und Bildmodellen.
 
-[Dienst öffnen / registrieren](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/wuxiankeneng/)
+[Dienst öffnen / registrieren](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/wuxiankeneng/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **Guthaben am ersten Tag / Tarif**: 1 interne Einheiten (keine USD)
@@ -102,7 +102,7 @@ Nicht öffentlich angegeben
 
 Einheitliches Modell-Gateway des OpenDesign-Open-Source-Teams (100K+ GitHub-Stars): über 100 Text-, Coding-, Reasoning-, Bild- und Videomodelle mit einem Schlüssel; Go-Tarife ab $8 im ersten Monat, Pay-as-you-go DeepSeek V4.1 Flash 80 % günstiger.
 
-[Dienst öffnen / registrieren](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/opendesign-router/)
+[Dienst öffnen / registrieren](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/opendesign-router/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-opendesign-router)
 
 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
@@ -139,7 +139,7 @@ Nicht öffentlich angegeben
 
 New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten vergeben, nicht in US-Dollar.
 
-[Dienst öffnen / registrieren](https://docode.cc/register?aff=zMRe) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/docode/)
+[Dienst öffnen / registrieren](https://docode.cc/register?aff=zMRe) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/docode/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-docode)
 
 
 - **Guthaben am ersten Tag / Tarif**: 300 interne Einheiten (keine USD)
@@ -180,7 +180,7 @@ Nicht öffentlich angegeben
 
 Einheitliches KI-API-Gateway (auf der Website „红联 API“) für GPT, Claude, Gemini, Grok und chinesische Modelle. Nach der Registrierung der QQ-Gruppe 894796942 beitreten und dort „/绑定“ mit der Anmelde-E-Mail senden: Dafür gibt es 50 interne Einheiten Abo-Guthaben plus 0,5 interne Einheiten allgemeines Guthaben. Kein Einladungscode und keine Aufgaben nötig; Anthropic- und OpenAI-kompatible Endpunkte.
 
-[Dienst öffnen / registrieren](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/redapi/)
+[Dienst öffnen / registrieren](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/redapi/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-redapi)
 
 
 - **Guthaben am ersten Tag / Tarif**: 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben
@@ -217,7 +217,7 @@ Nicht öffentlich angegeben
 
 Nur für Programmierung gedachtes Community-Relay mit OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): ca. 300 interne Einheiten über Empfehlungsregistrierung plus tägliche Hauptseiten-Check-in-Punkte im Kurs 1:10 (ca. 100–1.000 Einheiten/Tag; konservativ ca. 400 am ersten Tag).
 
-[Dienst öffnen / registrieren](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/12zx/)
+[Dienst öffnen / registrieren](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/12zx/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-12zx)
 
 
 - **Guthaben am ersten Tag / Tarif**: ≈400 interne Einheiten (keine USD)
@@ -254,7 +254,7 @@ Nicht öffentlich angegeben
 
 Gemeinnützige GPT-6.2-Station: Tritt der Telegram-Gruppe bei und schreibe dem Bot privat für Einladungscode, Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., bis zu 24-mal/Tag), plus täglicher Konsolen-Check-in über 50 interne Einheiten.
 
-[Dienst öffnen / registrieren](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/chatflowsai/)
+[Dienst öffnen / registrieren](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/chatflowsai/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-chatflowsai)
 
 
 - **Guthaben am ersten Tag / Tarif**: 50 interne Einheiten (keine USD)
@@ -289,7 +289,7 @@ Nicht öffentlich angegeben
 
 Kostenloser, unbegrenzter API-Zugriff auf GPT-6-Modelle. Den Registrierungs-Einladungscode gibt es über den Telegram-Bot; registriert wird über den Empfehlungslink dieser Seite.
 
-[Dienst öffnen / registrieren](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/omniai/)
+[Dienst öffnen / registrieren](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/omniai/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-omniai)
 
 
 - **Guthaben am ersten Tag / Tarif**: 800 interne Einheiten (keine USD)
@@ -325,7 +325,7 @@ Nicht öffentlich angegeben
 
 Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, einem Multiplikator von 0.25 und Zugang zu GPT6a.
 
-[Dienst öffnen / registrieren](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/xingchi/)
+[Dienst öffnen / registrieren](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/xingchi/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Guthaben am ersten Tag / Tarif**: $1000
@@ -360,7 +360,7 @@ Nicht öffentlich angegeben
 
 Codex-orientiertes öffentliches Gateway. Über den Empfehlungslink registrieren und danach auf der Check-in-Seite ungefähr 300 $ pro Tag holen. Der Leitfaden nennt GPT-6.1 Sol, GPT-6.3 Astra und GPT-6 Astra.
 
-[Dienst öffnen / registrieren](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/jarvis/)
+[Dienst öffnen / registrieren](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/jarvis/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **Guthaben am ersten Tag / Tarif**: ≈$300
@@ -396,7 +396,7 @@ Nicht öffentlich angegeben
 
 Sub2API-Community-Relay (keyruo): Tritt der Telegram-Gruppe „keyruo公益“ bei und schreib ihrem Bot per DM, um einen Einlösecode über 100 Punkte zu erhalten; der tägliche Check-in bringt +100 Punkte (ab einer Serie von 3 Tagen +300 pro Check-in). Kein Einladungscode nötig, Anmeldung per LINUX DO möglich.
 
-[Dienst öffnen / registrieren](https://t.me/+D78ZY7g6x4MzNDBh) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/keyruo/)
+[Dienst öffnen / registrieren](https://t.me/+D78ZY7g6x4MzNDBh) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/keyruo/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **Guthaben am ersten Tag / Tarif**: 200 Punkte
@@ -433,7 +433,7 @@ Nicht öffentlich angegeben
 
 Gemeinnützige Codex-(GPT-)Station: Nach 0:00 Uhr Pekinger Zeit einmal täglich abholen, dann wird das Guthaben auf mindestens 200 interne Einheiten aufgefüllt. Kein Einladungscode nötig; der Telegram-Kanal verteilt zweimal täglich Bonuscodes.
 
-[Dienst öffnen / registrieren](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/openminds/)
+[Dienst öffnen / registrieren](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/openminds/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-openminds)
 
 
 - **Guthaben am ersten Tag / Tarif**: 200 interne Einheiten (keine USD)
@@ -468,7 +468,7 @@ Nicht öffentlich angegeben
 
 Community-Gateway mit Registrierungs-, Empfehlungs- und täglichen Check-in-Guthaben sowie Anthropic- und OpenAI-kompatiblen Endpunkten.
 
-[Dienst öffnen / registrieren](https://agentrouter.org/register?aff=szt3) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/agentrouter/)
+[Dienst öffnen / registrieren](https://agentrouter.org/register?aff=szt3) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/agentrouter/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Zwischengespeicherte Daten: Die letzte Prüfung lieferte keine neuen Daten. Letzter erfolgreicher Datenstand: 2026-09-23 14:55 UTC.
 
@@ -514,7 +514,7 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 
 Multi-Agent-Arbeitsumgebung fürs Programmieren. Empfehlungsstufen summieren sich auf bis zu 300 Credits (1 Credit = 1 US-Dollar); beim zeitlich begrenzten 10-fachen Token-Kontingent für GPT-6.2 entspricht das rund 3.000 US-Dollar GPT-Nutzung. Neue Nutzer, die sich über diesen Link anmelden, erhalten bis zu 15 Credits.
 
-[Dienst öffnen / registrieren](https://mirasim.ai/r/a-yajgc4p8) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/mirasim/)
+[Dienst öffnen / registrieren](https://mirasim.ai/r/a-yajgc4p8) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/mirasim/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-mirasim)
 
 
 - **Guthaben am ersten Tag / Tarif**: $15
@@ -552,7 +552,7 @@ Nicht öffentlich angegeben
 
 New-API-Gateway mit Registrierungs-/Empfehlungsprämien, täglichen Check-ins und Anthropic-/OpenAI-kompatiblen Routen.
 
-[Dienst öffnen / registrieren](https://anyrouter.top/register?aff=Z24N) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/anyrouter/)
+[Dienst öffnen / registrieren](https://anyrouter.top/register?aff=Z24N) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/anyrouter/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **Guthaben am ersten Tag / Tarif**: $150
@@ -590,7 +590,7 @@ Nicht öffentlich angegeben
 
 Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 beitreten und den Gruppeninhaber nach dem Testpaket für Neukunden fragen.
 
-[Dienst öffnen / registrieren](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/happycode/)
+[Dienst öffnen / registrieren](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/happycode/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-happycode)
 
 
 - **Guthaben am ersten Tag / Tarif**: $100
@@ -626,7 +626,7 @@ Nicht öffentlich angegeben
 
 Prime Relay bietet am Registrierungstag $20 Guthaben und unterstützt tägliche Check-ins.
 
-[Dienst öffnen / registrieren](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/primerelay/)
+[Dienst öffnen / registrieren](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/primerelay/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-primerelay)
 
 
 - **Guthaben am ersten Tag / Tarif**: $20
@@ -662,7 +662,7 @@ Nicht öffentlich angegeben
 
 Registriere dich bei Codex Relay und erhalte 10 US-Dollar API-Guthaben.
 
-[Dienst öffnen / registrieren](https://codex-relay.codes/register?aff=6jAq) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/codex-relay/)
+[Dienst öffnen / registrieren](https://codex-relay.codes/register?aff=6jAq) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/codex-relay/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-codex-relay)
 
 
 - **Guthaben am ersten Tag / Tarif**: $10
@@ -697,7 +697,7 @@ Nicht öffentlich angegeben
 
 OpenAI-kompatibles Gateway und App-Store mit internen Punkten, Empfehlungsprämien und optionaler Identitätsprüfung.
 
-[Dienst öffnen / registrieren](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/matrix/)
+[Dienst öffnen / registrieren](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/matrix/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-matrix)
 
 
 - **Guthaben am ersten Tag / Tarif**: 600 Punkte
@@ -733,7 +733,7 @@ Nicht öffentlich angegeben
 
 Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen, um 50 interne Einheiten eines GPT-Abonnements für einen Monat sowie CNY 2 allgemeines Testguthaben zu erhalten. Nach einer Aufladung von CNY 10 bringen tägliche Check-ins CNY 0,1–1; qualifizierte Empfehlungen bringen beiden Beteiligten je CNY 5.
 
-[Dienst öffnen / registrieren](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/wanjiadenghuo/)
+[Dienst öffnen / registrieren](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/wanjiadenghuo/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-wanjiadenghuo)
 
 
 - **Guthaben am ersten Tag / Tarif**: 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben
@@ -770,7 +770,7 @@ Nicht öffentlich angegeben
 
 Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für Claude gibt es einen separaten Zugang mit Abrechnung nach Verbrauch (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
 
-[Dienst öffnen / registrieren](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/claudeagent/)
+[Dienst öffnen / registrieren](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/claudeagent/) · [Bewertungen und Diskussion](https://ai.6659993.xyz/t/site-claudeagent)
 
 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben

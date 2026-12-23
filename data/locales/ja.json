@@ -1,6 +1,8 @@
 {
   "locale": "ja",
   "ui": {
+    "forum": "Tokenhub FREE フォーラム",
+    "reviews": "レビュー・掲示板",
     "title": "AI Coding 無料クレジット案内",
     "tagline": "Claude Code、Codex などで使えるコミュニティ運営のゲートウェイ、無料 API クレジット、低価格プランを紹介します。",
     "language": "言語",

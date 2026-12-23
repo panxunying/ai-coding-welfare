@@ -4,7 +4,7 @@
 
 Gateways comunitários, créditos de API gratuitos e planos econômicos para Claude Code, Codex e outras ferramentas de programação com IA.
 
-[Site](https://panxunying.github.io/ai-coding-welfare/pt-BR/) · [Repositório no GitHub](https://github.com/panxunying/ai-coding-welfare)
+[Site](https://panxunying.github.io/ai-coding-welfare/pt-BR/) · [Repositório no GitHub](https://github.com/panxunying/ai-coding-welfare) · [Fórum Tokenhub FREE](https://ai.6659993.xyz/)
 
 > [!TIP]
 > **💬 Comunidade do projeto AI Coding · Grupo QQ：1121553067**
@@ -65,7 +65,7 @@ As regras de crédito são registradas manualmente a partir de comunicados; as A
 
 Plataforma Sub2API com 0,5 unidade interna no cadastro e 0,5 no check-in diário, multiplicador padrão de 0,12x para texto, API OpenAI Responses e modelos de imagem.
 
-[Abrir serviço / cadastrar](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/wuxiankeneng/)
+[Abrir serviço / cadastrar](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/wuxiankeneng/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **Créditos no primeiro dia / plano**: 1 unidades internas (não USD)
@@ -102,7 +102,7 @@ Não divulgado publicamente
 
 Gateway unificado de modelos da equipe open-source OpenDesign (100K+ estrelas no GitHub): mais de 100 modelos de texto, código, raciocínio, imagem e vídeo com uma chave; plano Go a partir de $8 no 1º mês e DeepSeek V4.1 Flash pay-as-you-go com 80% de desconto.
 
-[Abrir serviço / cadastrar](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/opendesign-router/)
+[Abrir serviço / cadastrar](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/opendesign-router/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-opendesign-router)
 
 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
@@ -139,7 +139,7 @@ Não divulgado publicamente
 
 Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólares americanos.
 
-[Abrir serviço / cadastrar](https://docode.cc/register?aff=zMRe) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/docode/)
+[Abrir serviço / cadastrar](https://docode.cc/register?aff=zMRe) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/docode/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-docode)
 
 
 - **Créditos no primeiro dia / plano**: 300 unidades internas (não USD)
@@ -180,7 +180,7 @@ Não divulgado publicamente
 
 Gateway unificado de APIs de IA (exibido no site como 红联 API) para GPT, Claude, Gemini, Grok e modelos chineses. Depois do cadastro, entre no grupo do QQ 894796942 e envie “/绑定” seguido do e-mail cadastrado para receber 50 unidades internas de crédito de assinatura mais 0,5 unidade interna de saldo geral. Não exige código de convite nem tarefas; há endpoints compatíveis com Anthropic e OpenAI.
 
-[Abrir serviço / cadastrar](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/redapi/)
+[Abrir serviço / cadastrar](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/redapi/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-redapi)
 
 
 - **Créditos no primeiro dia / plano**: 50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral
@@ -217,7 +217,7 @@ Não divulgado publicamente
 
 Relay comunitário exclusivo para programação com OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): cerca de 300 unidades internas por indicação mais check-in diário no site principal convertido na proporção 1:10 (cerca de 100–1.000 unidades internas/dia; piso conservador de 400 no 1.º dia).
 
-[Abrir serviço / cadastrar](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/12zx/)
+[Abrir serviço / cadastrar](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/12zx/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-12zx)
 
 
 - **Créditos no primeiro dia / plano**: ≈400 unidades internas (não USD)
@@ -254,7 +254,7 @@ Não divulgado publicamente
 
 Estação comunitária da série GPT-6.2: entre no grupo do Telegram e mande mensagem privada ao bot para obter o código de convite, crédito de boas-vindas e check-in a cada hora (3 unidades/hora, 24 vezes/dia), além do check-in diário no console de 50 unidades internas.
 
-[Abrir serviço / cadastrar](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/chatflowsai/)
+[Abrir serviço / cadastrar](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/chatflowsai/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-chatflowsai)
 
 
 - **Créditos no primeiro dia / plano**: 50 unidades internas (não USD)
@@ -289,7 +289,7 @@ Não divulgado publicamente
 
 Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite de cadastro pelo bot do Telegram e cadastre-se pelo link de indicação desta página.
 
-[Abrir serviço / cadastrar](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/omniai/)
+[Abrir serviço / cadastrar](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/omniai/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-omniai)
 
 
 - **Créditos no primeiro dia / plano**: 800 unidades internas (não USD)
@@ -325,7 +325,7 @@ Não divulgado publicamente
 
 Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0.25 e acesso ao GPT6a.
 
-[Abrir serviço / cadastrar](https://t.me/xingchi66bot?start=inv_8111640723) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/xingchi/)
+[Abrir serviço / cadastrar](https://t.me/xingchi66bot?start=inv_8111640723) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/xingchi/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Créditos no primeiro dia / plano**: $1000
@@ -360,7 +360,7 @@ Não divulgado publicamente
 
 Gateway público focado em Codex. Cadastre-se pelo link de indicação e depois resgate cerca de US$ 300 por dia na página de check-in. O guia lista GPT-6.1 Sol, GPT-6.3 Astra e GPT-6 Astra.
 
-[Abrir serviço / cadastrar](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/jarvis/)
+[Abrir serviço / cadastrar](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/jarvis/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **Créditos no primeiro dia / plano**: ≈$300
@@ -396,7 +396,7 @@ Não divulgado publicamente
 
 Relay comunitário Sub2API (keyruo): entre no grupo do Telegram “keyruo公益” e mande DM ao bot para receber um código de resgate de 100 pontos; o check-in diário dá +100 pontos (+300 por check-in a partir de uma sequência de 3 dias). Não precisa de código de convite, e dá para entrar com LINUX DO.
 
-[Abrir serviço / cadastrar](https://t.me/+D78ZY7g6x4MzNDBh) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/keyruo/)
+[Abrir serviço / cadastrar](https://t.me/+D78ZY7g6x4MzNDBh) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/keyruo/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **Créditos no primeiro dia / plano**: 200 pontos
@@ -433,7 +433,7 @@ Não divulgado publicamente
 
 Estação comunitária para Codex (GPT): resgate uma vez por dia depois da 0h no horário de Pequim e o saldo é completado até pelo menos 200 unidades internas. Não precisa de código de convite, e o canal do Telegram distribui códigos bônus duas vezes por dia.
 
-[Abrir serviço / cadastrar](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/openminds/)
+[Abrir serviço / cadastrar](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/openminds/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-openminds)
 
 
 - **Créditos no primeiro dia / plano**: 200 unidades internas (não USD)
@@ -468,7 +468,7 @@ Não divulgado publicamente
 
 Gateway comunitário com créditos de cadastro, indicação e check-in diário; endpoints Anthropic e compatíveis com OpenAI.
 
-[Abrir serviço / cadastrar](https://agentrouter.org/register?aff=szt3) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/agentrouter/)
+[Abrir serviço / cadastrar](https://agentrouter.org/register?aff=szt3) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/agentrouter/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Dados em cache: a última verificação não obteve dados novos. Último registro bem-sucedido: 2026-09-23 14:55 UTC.
 
@@ -514,7 +514,7 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 
 Ambiente multiagente para programação. As faixas de indicação somam até 300 créditos (1 crédito = US$ 1); com os 10× tokens por tempo limitado do GPT-6.2, isso equivale a cerca de US$ 3.000 em uso de GPT. Novos usuários que se cadastram por este link podem receber até 15 créditos.
 
-[Abrir serviço / cadastrar](https://mirasim.ai/r/a-yajgc4p8) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/mirasim/)
+[Abrir serviço / cadastrar](https://mirasim.ai/r/a-yajgc4p8) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/mirasim/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-mirasim)
 
 
 - **Créditos no primeiro dia / plano**: $15
@@ -552,7 +552,7 @@ Não divulgado publicamente
 
 Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas Anthropic/OpenAI.
 
-[Abrir serviço / cadastrar](https://anyrouter.top/register?aff=Z24N) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/anyrouter/)
+[Abrir serviço / cadastrar](https://anyrouter.top/register?aff=Z24N) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/anyrouter/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **Créditos no primeiro dia / plano**: $150
@@ -590,7 +590,7 @@ Não divulgado publicamente
 
 Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários.
 
-[Abrir serviço / cadastrar](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/happycode/)
+[Abrir serviço / cadastrar](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/happycode/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-happycode)
 
 
 - **Créditos no primeiro dia / plano**: $100
@@ -626,7 +626,7 @@ Não divulgado publicamente
 
 O Prime Relay oferece $20 em créditos no primeiro dia de cadastro e permite check-in diário.
 
-[Abrir serviço / cadastrar](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/primerelay/)
+[Abrir serviço / cadastrar](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/primerelay/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-primerelay)
 
 
 - **Créditos no primeiro dia / plano**: $20
@@ -662,7 +662,7 @@ Não divulgado publicamente
 
 Cadastre-se no Codex Relay para receber US$ 10 em créditos de API.
 
-[Abrir serviço / cadastrar](https://codex-relay.codes/register?aff=6jAq) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/codex-relay/)
+[Abrir serviço / cadastrar](https://codex-relay.codes/register?aff=6jAq) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/codex-relay/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-codex-relay)
 
 
 - **Créditos no primeiro dia / plano**: $10
@@ -697,7 +697,7 @@ Não divulgado publicamente
 
 Gateway compatível com OpenAI e loja de apps com pontos internos, indicações e verificação de identidade opcional.
 
-[Abrir serviço / cadastrar](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/matrix/)
+[Abrir serviço / cadastrar](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/matrix/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-matrix)
 
 
 - **Créditos no primeiro dia / plano**: 600 pontos
@@ -733,7 +733,7 @@ Não divulgado publicamente
 
 Entre no grupo QQ 1064350952 e vincule suas contas QQ e do site para receber 50 unidades internas de uma assinatura GPT por um mês, mais CNY 2 em crédito geral de teste. Após uma recarga de CNY 10, check-ins diários dão CNY 0,1–1; indicações elegíveis dão CNY 5 a cada participante.
 
-[Abrir serviço / cadastrar](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/wanjiadenghuo/)
+[Abrir serviço / cadastrar](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/wanjiadenghuo/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-wanjiadenghuo)
 
 
 - **Créditos no primeiro dia / plano**: 50 unidades internas (não USD) + ¥2 crédito geral de teste
@@ -770,7 +770,7 @@ Não divulgado publicamente
 
 O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM e MiniMax. O acesso ao Claude usa um serviço separado, com cobrança por uso (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
 
-[Abrir serviço / cadastrar](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/claudeagent/)
+[Abrir serviço / cadastrar](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Detalhes](https://panxunying.github.io/ai-coding-welfare/pt-BR/sites/claudeagent/) · [Avaliações e discussão](https://ai.6659993.xyz/t/site-claudeagent)
 
 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente

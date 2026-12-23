@@ -34,7 +34,7 @@
   <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent 注册</b></a>
 </p>
 
-<p align="center"><a href="https://ai.6659993.xyz/">⚡ 国内直连镜像（免梯子）</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自动签到插件</a> · <a href="https://space.bilibili.com/430355212">📺 B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 可用性历史</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 变动日志</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 订阅</a></p>
+<p align="center"><a href="https://ai.6659993.xyz/">💬 Tokenhub FREE 社区</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自动签到插件</a> · <a href="https://space.bilibili.com/430355212">📺 B 站频道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 可用性历史</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 变动日志</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 订阅</a></p>
 
 > [!TIP]
 > **💬 AI Coding 项目交流群 · QQ 群号：1121553067**
@@ -46,7 +46,8 @@
 > [!NOTE]
 > **🔗 多端直连与配套开源工具**
 >
-> - ⚡ **国内免梯子直连镜像**：<https://ai.6659993.xyz/>（Cloudflare Pages 每 6 小时随本仓库自动同步，国内 IPv4/IPv6 秒开）
+> - 💬 **[Tokenhub FREE 社区](https://ai.6659993.xyz/)** · 交流 AI 编程、开源项目和自托管经验，查看[站点评价](https://ai.6659993.xyz/directory)与[中转站避雷榜](https://ai.6659993.xyz/risks)。
+> - ⚡ [打开国内直连导航](https://ai.6659993.xyz/guide/)
 > - 🤖 **配套自动签到扩展**：[AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin)（Chrome / Edge 定时自动签到 + 额度核对，覆盖 AnyRouter / OmniAI / 星驰API / ChatflowsAI / AgentRouter） — [免梯子下载 v2.1.1 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) · [GitHub Releases](https://github.com/panxunying/anyrouter-auto-checkin/releases/latest)
 > - 📺 **B 站频道与更新动态**：[UP 主主页（做题好恶心）](https://space.bilibili.com/430355212) · [实时榜演示视频](https://www.bilibili.com/video/BV152kZzLEPM/)
 
@@ -116,6 +117,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 > Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图
 
 <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="注册 无限可能 API"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 **为什么值得注册**
 
@@ -215,6 +218,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 > GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折
 
 <a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenDesign%20Router-brightgreen?style=for-the-badge" alt="注册 OpenDesign Router"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-opendesign-router)
 
 **为什么值得注册**
 
@@ -317,6 +322,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 > New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上
 
 <a href="https://docode.cc/register?aff=zMRe"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-DoCode-brightgreen?style=for-the-badge" alt="注册 DoCode"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-docode)
 
 **为什么值得注册**
 
@@ -447,6 +454,8 @@ curl -s https://docode.cc/v1/chat/completions \
 
 <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Redapi-brightgreen?style=for-the-badge" alt="注册 Redapi"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-redapi)
+
 **为什么值得注册**
 
 - 注册后加入 QQ 群 894796942，在群里发送「/绑定 你的注册邮箱」，即领 50 站内刀订阅额度和 0.5 站内刀通用余额；订阅在「我的订阅」查看，每个站内账号和 QQ 仅限领取一次
@@ -566,6 +575,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 <a href="https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-12ZX-brightgreen?style=for-the-badge" alt="注册 12ZX"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-12zx)
+
 **为什么值得注册**
 
 - 通过本页完整主站链接 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main（保留 ref=2RC5XYZJ，页面会显示「已关联邀请 · 2RC5XYZJ」）注册 12ZX 主站账号，再到 https://api.12zx.net 一键授权登录：按 Issue #184 投稿，邀请注册可额外获得约 300 站内刀；主站每日签到与社区任务领算力后，可在兑换中心（https://www.12zx.net/products/exchange）按 1 算力 = 10 AI 代币兑换（2026-12-21 实测 /api/user/exchange 返回 rate=10）
@@ -662,6 +673,8 @@ curl -s https://api.12zx.net/v1/responses \
 
 <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-ChatflowsAI-brightgreen?style=for-the-badge" alt="注册 ChatflowsAI"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-chatflowsai)
+
 **为什么值得注册**
 
 - 加 TG 群私聊机器人领注册邀请码与福利：加入 Telegram 群 https://t.me/+FSgo-MTBEN5hNGY0 后私聊群机器人即可操作（群里不刷屏，福利都在私聊里拿），可要注册邀请码、点「领取额度」（新人进群一键到账）、「立即签到」（3 额度/小时，一天签到 24 次）与「我的额度」随时查余额
@@ -732,6 +745,8 @@ curl -s https://api.12zx.net/v1/responses \
 
 <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-omniai)
+
 **为什么值得注册**
 
 - OmniAI 公益站 GPT-6 API 不限额度使用，量大管饱！
@@ -795,6 +810,8 @@ curl -s https://api.12zx.net/v1/responses \
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="注册 星驰管家"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-xingchi)
+
 **为什么值得注册**
 
 - 通过本页完整邀请链接注册可获得 $1000 额度
@@ -834,6 +851,8 @@ curl -s https://api.12zx.net/v1/responses \
 > Codex 专用公益站 · 通过邀请链接注册后每日签到约 $300，支持 GPT-6.1 Sol / GPT-6.3 Astra
 
 <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="注册 贾维斯"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-jarvis)
 
 **为什么值得注册**
 
@@ -935,6 +954,8 @@ curl -s https://jarvisai.to/v1/responses \
 > keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-KEY%20RUO-brightgreen?style=for-the-badge" alt="注册 KEY RUO"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-keyruo)
 
 **为什么值得注册**
 
@@ -1053,6 +1074,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenMinds-brightgreen?style=for-the-badge" alt="注册 OpenMinds"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-openminds)
+
 **为什么值得注册**
 
 - 每天北京时间 0 点后在左侧「每日领取」领一次，余额补满到当日额度：最低 200 站内刀，站长按账号情况不定期往上调
@@ -1121,6 +1144,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 <a href="https://agentrouter.org/register?aff=szt3"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-AgentRouter-brightgreen?style=for-the-badge" alt="注册 AgentRouter"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-agentrouter)
+
 **为什么值得注册**
 
 - 注册即送 $100，从本页邀请链接进入再多 $50，不需要充值、不需要信用卡
@@ -1137,7 +1162,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2175 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
+- ⚠ 接口已连续 2177 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**
@@ -1262,6 +1287,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 <a href="https://mirasim.ai/r/a-yajgc4p8"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Mirasim-brightgreen?style=for-the-badge" alt="注册 Mirasim"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-mirasim)
+
 **为什么值得注册**
 
 - 邀请好友阶梯奖励最高累计 300 额度（1 额度 = $1）：成功邀请 1 / 3 / 5 / 10 / 20 / 50 人，累计分别到 5 / 15 / 25 / 50 / 110 / 300 额度，自动充入个人额度
@@ -1326,6 +1353,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 > New API 中转站 · 注册送 $75，本页邀请码再加 $50，Anthropic 与 OpenAI 两条原生路由都开着
 
 <a href="https://anyrouter.top/register?aff=Z24N"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-AnyRouter-brightgreen?style=for-the-badge" alt="注册 AnyRouter"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-anyrouter)
 
 **为什么值得注册**
 
@@ -1437,6 +1466,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 
 <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Happy%20Code-brightgreen?style=for-the-badge" alt="注册 Happy Code"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-happycode)
+
 **为什么值得注册**
 
 - 注册可获得 $100 额度
@@ -1485,6 +1516,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 > 注册首日可获得 $20 额度，后续支持每日签到
 
 <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Prime%20Relay-brightgreen?style=for-the-badge" alt="注册 Prime Relay"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-primerelay)
 
 **为什么值得注册**
 
@@ -1572,6 +1605,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 <a href="https://codex-relay.codes/register?aff=6jAq"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Codex%20Relay-brightgreen?style=for-the-badge" alt="注册 Codex Relay"></a>
 
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-codex-relay)
+
 **为什么值得注册**
 
 - 注册可获得 $10 API 额度
@@ -1610,6 +1645,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 > 统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000
 
 <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Matrix-brightgreen?style=for-the-badge" alt="注册 Matrix"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-matrix)
 
 **为什么值得注册**
 
@@ -1674,6 +1711,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 > 进群绑定 QQ 赠 50 站内刀 GPT 订阅（1 个月）+ ¥2 通用体验额度 · 充值 ¥10 后可每日签到
 
 <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E4%B8%87%E5%AE%B6%E7%81%AF%E7%81%AB-brightgreen?style=for-the-badge" alt="注册 万家灯火"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-wanjiadenghuo)
 
 **为什么值得注册**
 
@@ -1791,6 +1830,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 > 限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转（可用 Fable 5.2、Opus 5.5、Sonnet 5.5），有用户反馈回答质量好。
 
 <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Claude%20Agent-brightgreen?style=for-the-badge" alt="注册 Claude Agent"></a>
+
+[在 Tokenhub 查看评价或参与讨论](https://ai.6659993.xyz/t/site-claudeagent)
 
 **为什么值得注册**
 

@@ -1,6 +1,8 @@
 {
   "locale": "pt-BR",
   "ui": {
+    "forum": "Fórum Tokenhub FREE",
+    "reviews": "Avaliações e discussão",
     "title": "Diretório de créditos gratuitos para AI Coding",
     "tagline": "Gateways comunitários, créditos de API gratuitos e planos econômicos para Claude Code, Codex e outras ferramentas de programação com IA.",
     "language": "Idioma",

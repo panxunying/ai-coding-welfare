@@ -4,7 +4,7 @@
 
 Claude Code, Codex और अन्य AI कोडिंग टूल के लिए सामुदायिक गेटवे, मुफ़्त API क्रेडिट और कम कीमत वाले प्लान।
 
-[वेबसाइट](https://panxunying.github.io/ai-coding-welfare/hi/) · [GitHub रिपॉज़िटरी](https://github.com/panxunying/ai-coding-welfare)
+[वेबसाइट](https://panxunying.github.io/ai-coding-welfare/hi/) · [GitHub रिपॉज़िटरी](https://github.com/panxunying/ai-coding-welfare) · [Tokenhub FREE फ़ोरम](https://ai.6659993.xyz/)
 
 > [!TIP]
 > **💬 AI Coding प्रोजेक्ट समुदाय · QQ ग्रुप नंबर：1121553067**
@@ -65,7 +65,7 @@ Claude Code, Codex और अन्य AI कोडिंग टूल के �
 
 Sub2API प्लेटफ़ॉर्म: पंजीकरण पर 0.5 और दैनिक चेक-इन पर 0.5 साइट इकाइयाँ, टेक्स्ट ग्रुप पर 0.12x गुणक, OpenAI Responses API और इमेज मॉडल।
 
-[सेवा खोलें / पंजीकरण करें](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/wuxiankeneng/)
+[सेवा खोलें / पंजीकरण करें](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/wuxiankeneng/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 1 साइट की इकाइयाँ (USD नहीं)
@@ -102,7 +102,7 @@ Sub2API प्लेटफ़ॉर्म: पंजीकरण पर 0.5 औ�
 
 100K+ GitHub Star ओपन-सोर्स टीम OpenDesign का यूनिफाइड मॉडल गेटवे: एक API Key से 100+ टेक्स्ट, कोडिंग, रीज़निंग, इमेज और वीडियो मॉडल; Go प्लान पहले महीने $8 से शुरू और DeepSeek V4.1 Flash पे-ऐज़-यू-गो पर 80% छूट।
 
-[सेवा खोलें / पंजीकरण करें](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/opendesign-router/)
+[सेवा खोलें / पंजीकरण करें](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/opendesign-router/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-opendesign-router)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: सार्वजनिक रूप से नहीं बताया गया
@@ -139,7 +139,7 @@ Sub2API प्लेटफ़ॉर्म: पंजीकरण पर 0.5 औ�
 
 Claude और GPT सेवाओं वाला New API गेटवे; बोनस आंतरिक साइट इकाइयों में है, अमेरिकी डॉलर में नहीं।
 
-[सेवा खोलें / पंजीकरण करें](https://docode.cc/register?aff=zMRe) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/docode/)
+[सेवा खोलें / पंजीकरण करें](https://docode.cc/register?aff=zMRe) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/docode/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-docode)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 300 साइट की इकाइयाँ (USD नहीं)
@@ -180,7 +180,7 @@ Claude और GPT सेवाओं वाला New API गेटवे; ब�
 
 GPT, Claude, Gemini, Grok और चीनी मॉडलों के लिए एकीकृत AI API गेटवे (साइट पर नाम 红联 API)। साइन अप के बाद QQ समूह 894796942 में शामिल हों और समूह में “/绑定” के साथ अपना पंजीकृत ईमेल भेजें; इससे 50 साइट इकाइयों का सदस्यता क्रेडिट और 0.5 साइट इकाई का सामान्य बैलेंस मिलता है। आमंत्रण कोड या कोई टास्क ज़रूरी नहीं; Anthropic और OpenAI दोनों के संगत एंडपॉइंट उपलब्ध हैं।
 
-[सेवा खोलें / पंजीकरण करें](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/redapi/)
+[सेवा खोलें / पंजीकरण करें](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/redapi/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-redapi)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस
@@ -217,7 +217,7 @@ GPT, Claude, Gemini, Grok और चीनी मॉडलों के लि�
 
 केवल कोडिंग उपयोग वाला पब्लिक रिले (OpenAI Responses, GPT-6.3-Astra / 6.2 / 6.1): रेफ़रल पंजीकरण पर लगभग 300 साइट इकाइयाँ और मुख्य साइट के दैनिक चेक-इन पॉइंट 1:10 दर से AI टोकन में बदलते हैं (लगभग 100–1,000 साइट इकाइयाँ/दिन; पहले दिन लगभग 400 न्यूनतम मान).
 
-[सेवा खोलें / पंजीकरण करें](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/12zx/)
+[सेवा खोलें / पंजीकरण करें](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/12zx/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-12zx)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: ≈400 साइट की इकाइयाँ (USD नहीं)
@@ -254,7 +254,7 @@ GPT, Claude, Gemini, Grok और चीनी मॉडलों के लि�
 
 GPT-6.2 सीरीज़ वाला सामुदायिक स्टेशन: Telegram समूह से जुड़कर बॉट को निजी संदेश भेजने पर पंजीकरण आमंत्रण कोड, नए सदस्य का क्रेडिट और हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार) मिलता है, साथ ही कंसोल पर रोज़ 50 साइट इकाइयों का चेक-इन भी है।
 
-[सेवा खोलें / पंजीकरण करें](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/chatflowsai/)
+[सेवा खोलें / पंजीकरण करें](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/chatflowsai/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-chatflowsai)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 50 साइट की इकाइयाँ (USD नहीं)
@@ -289,7 +289,7 @@ Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 से जुड़ने �
 
 GPT-6 सीरीज़ API का मुफ़्त और असीमित उपयोग। पंजीकरण आमंत्रण कोड Telegram बॉट से लें, फिर इस पेज के रेफ़रल लिंक से पंजीकरण करें।
 
-[सेवा खोलें / पंजीकरण करें](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/omniai/)
+[सेवा खोलें / पंजीकरण करें](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/omniai/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-omniai)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 800 साइट की इकाइयाँ (USD नहीं)
@@ -325,7 +325,7 @@ OmniAI GPT-6 सीरीज़ API मुफ़्त और असीमित
 
 Telegram रेफ़रल लिंक से पंजीकरण पर भरपूर क्रेडिट, 0.25 गुणक और GPT6a का उपयोग।
 
-[सेवा खोलें / पंजीकरण करें](https://t.me/xingchi66bot?start=inv_8111640723) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/xingchi/)
+[सेवा खोलें / पंजीकरण करें](https://t.me/xingchi66bot?start=inv_8111640723) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/xingchi/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: $1000
@@ -360,7 +360,7 @@ Telegram में पूरा रेफ़रल लिंक खोलें,
 
 Codex-केंद्रित सार्वजनिक relay। रेफ़रल लिंक से पंजीकरण करें और फिर check-in पेज से लगभग $300 प्रतिदिन लें। गाइड में GPT-6.1 Sol, GPT-6.3 Astra और GPT-6 Astra दिए गए हैं।
 
-[सेवा खोलें / पंजीकरण करें](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/jarvis/)
+[सेवा खोलें / पंजीकरण करें](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/jarvis/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: ≈$300
@@ -396,7 +396,7 @@ Codex-केंद्रित सार्वजनिक relay। रेफ़
 
 Sub2API सामुदायिक रिले (keyruo): Telegram समूह “keyruo公益” से जुड़ें और उसके बॉट को DM करके 100 अंक का रिडेम्पशन कोड पाएँ; फिर रोज़ चेक-इन पर +100 अंक (लगातार 3 दिन पूरे होने के बाद हर चेक-इन पर +300)। आमंत्रण कोड की ज़रूरत नहीं, और LINUX DO से लॉगिन भी हो सकता है।
 
-[सेवा खोलें / पंजीकरण करें](https://t.me/+D78ZY7g6x4MzNDBh) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/keyruo/)
+[सेवा खोलें / पंजीकरण करें](https://t.me/+D78ZY7g6x4MzNDBh) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/keyruo/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 200 अंक
@@ -433,7 +433,7 @@ Sub2API सामुदायिक रिले (keyruo): Telegram समूह
 
 Codex (GPT) सामुदायिक स्टेशन: बीजिंग समय 00:00 के बाद रोज़ एक बार क्लेम करें, बैलेंस कम से कम 200 साइट इकाइयों तक भर दिया जाता है। आमंत्रण कोड की ज़रूरत नहीं, और Telegram चैनल पर रोज़ दो बार बोनस कोड मिलते हैं।
 
-[सेवा खोलें / पंजीकरण करें](https://openminds.one/register?aff=DH5NKGA3YEFR) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/openminds/)
+[सेवा खोलें / पंजीकरण करें](https://openminds.one/register?aff=DH5NKGA3YEFR) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/openminds/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-openminds)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 200 साइट की इकाइयाँ (USD नहीं)
@@ -468,7 +468,7 @@ Codex (GPT) सामुदायिक स्टेशन: बीजिंग �
 
 पंजीकरण, रेफ़रल और दैनिक चेक-इन क्रेडिट वाला सामुदायिक गेटवे; Anthropic और OpenAI-संगत endpoint।
 
-[सेवा खोलें / पंजीकरण करें](https://agentrouter.org/register?aff=szt3) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/agentrouter/)
+[सेवा खोलें / पंजीकरण करें](https://agentrouter.org/register?aff=szt3) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/agentrouter/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-agentrouter)
 
 > पुराना सुरक्षित डेटा: पिछली जाँच में ताज़ा डेटा नहीं मिला। अंतिम सफल रिकॉर्ड: 2026-09-23 14:55 UTC।
 
@@ -514,7 +514,7 @@ Codex (GPT) सामुदायिक स्टेशन: बीजिंग �
 
 कोडिंग के लिए मल्टी-एजेंट कार्यक्षेत्र। रेफ़रल के चरणबद्ध इनाम कुल 300 क्रेडिट तक पहुँचते हैं (1 क्रेडिट = 1 अमेरिकी डॉलर); GPT-6.2 पर सीमित समय के 10 गुना टोकन के हिसाब से यह लगभग 3,000 अमेरिकी डॉलर के GPT उपयोग के बराबर है। इस लिंक से जुड़ने वाले नए उपयोगकर्ताओं को अधिकतम 15 क्रेडिट मिल सकते हैं।
 
-[सेवा खोलें / पंजीकरण करें](https://mirasim.ai/r/a-yajgc4p8) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/mirasim/)
+[सेवा खोलें / पंजीकरण करें](https://mirasim.ai/r/a-yajgc4p8) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/mirasim/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-mirasim)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: $15
@@ -552,7 +552,7 @@ Codex (GPT) सामुदायिक स्टेशन: बीजिंग �
 
 पंजीकरण/रेफ़रल क्रेडिट, दैनिक चेक-इन और Anthropic/OpenAI-संगत रूट वाला New API गेटवे।
 
-[सेवा खोलें / पंजीकरण करें](https://anyrouter.top/register?aff=Z24N) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/anyrouter/)
+[सेवा खोलें / पंजीकरण करें](https://anyrouter.top/register?aff=Z24N) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/anyrouter/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: $150
@@ -590,7 +590,7 @@ Codex (GPT) सामुदायिक स्टेशन: बीजिंग �
 
 Happy Code पर रजिस्टर करके $100 क्रेडिट पाएँ। QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें।
 
-[सेवा खोलें / पंजीकरण करें](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/happycode/)
+[सेवा खोलें / पंजीकरण करें](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/happycode/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-happycode)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: $100
@@ -626,7 +626,7 @@ Happy Code पर रजिस्टर करके $100 क्रेडिट 
 
 Prime Relay पर पंजीकरण के पहले दिन $20 क्रेडिट मिलते हैं और आगे दैनिक चेक-इन उपलब्ध है।
 
-[सेवा खोलें / पंजीकरण करें](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/primerelay/)
+[सेवा खोलें / पंजीकरण करें](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/primerelay/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-primerelay)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: $20
@@ -662,7 +662,7 @@ $20 पंजीकरण क्रेडिट और दैनिक चेक
 
 Codex Relay पर पंजीकरण करके $10 का API क्रेडिट पाएँ।
 
-[सेवा खोलें / पंजीकरण करें](https://codex-relay.codes/register?aff=6jAq) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/codex-relay/)
+[सेवा खोलें / पंजीकरण करें](https://codex-relay.codes/register?aff=6jAq) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/codex-relay/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-codex-relay)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: $10
@@ -697,7 +697,7 @@ Codex Relay पर पंजीकरण करके $10 का API क्र�
 
 आंतरिक अंकों, रेफ़रल और वैकल्पिक पहचान सत्यापन पुरस्कारों वाला OpenAI-संगत गेटवे व ऐप स्टोर।
 
-[सेवा खोलें / पंजीकरण करें](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/matrix/)
+[सेवा खोलें / पंजीकरण करें](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/matrix/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-matrix)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 600 अंक
@@ -733,7 +733,7 @@ Codex Relay पर पंजीकरण करके $10 का API क्र�
 
 QQ समूह 1064350952 में शामिल होकर अपना QQ और साइट खाता लिंक करने पर एक महीने की GPT सदस्यता के लिए 50 आंतरिक इकाइयाँ और CNY 2 का सामान्य परीक्षण क्रेडिट मिलता है। CNY 10 रिचार्ज करने के बाद दैनिक चेक-इन से CNY 0.1–1 और शर्तें पूरी करने वाले रेफ़रल से दोनों प्रतिभागियों को CNY 5 मिलते हैं।
 
-[सेवा खोलें / पंजीकरण करें](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/wanjiadenghuo/)
+[सेवा खोलें / पंजीकरण करें](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/wanjiadenghuo/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-wanjiadenghuo)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट
@@ -770,7 +770,7 @@ QQ समूह 1064350952 में शामिल होकर अपना Q
 
 सीमित समय के ऑफ़र में DeepSeek, GLM और MiniMax के Flash मॉडल उपलब्ध हैं। Claude के लिए अलग रिले है जिसका शुल्क इस्तेमाल के हिसाब से लगता है (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5)।
 
-[सेवा खोलें / पंजीकरण करें](https://claudeagent.com.cn/sign-up?aff=MW5x) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/claudeagent/)
+[सेवा खोलें / पंजीकरण करें](https://claudeagent.com.cn/sign-up?aff=MW5x) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/claudeagent/) · [समीक्षाएँ और चर्चा](https://ai.6659993.xyz/t/site-claudeagent)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: सार्वजनिक रूप से नहीं बताया गया
