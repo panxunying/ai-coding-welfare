@@ -29,6 +29,7 @@ import { subscriptionPlan, renderSubscription } from './lib/subscription.mjs';
 import { LANGUAGES, TRANSLATED_LANGUAGES, language, languageNav } from './lib/locales.mjs';
 import { validateCatalog, interpolate, renderLocalizedReadme, renderLocalizedHome, renderLocalizedSite } from './lib/render-localized.mjs';
 import { communityReadme, communityBanner } from './lib/community.mjs';
+import { pickRatings, reviewOf } from './lib/ratings.mjs';
 import {
   DUPLICATE_MUSE_COMMENT,
   REDACT_TITLE,
@@ -1269,23 +1270,65 @@ test('有需要手填邀请码的站才出「邀请码」列，并保留手填�
   assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **PathRef**')).endsWith(' 注册链接中已自带 |'));
   assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **Bare**')).endsWith(' — |'));
 });
-test('投稿公告在首屏：README 的 [!TIP] 排在总表前，首页排在大标题上方，两边都给提交和逛 Issue 两个入口', () => {
+test('投稿公告在首屏：排在总表和大标题之前，给收录步骤、收录申请和 Issue 区三个入口', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
-  const md = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
+  const FORUM = { ...META, forumUrl: 'https://forum.test/' };
+  const form = `${META.repoUrl}/issues/new?template=new-site.yml`;
+  const md = renderReadme({ meta: FORUM, sites: [SITE], live, groups: [], history: HIST });
   const tip = md.indexOf('> [!TIP]');
   assert.ok(tip > 0 && tip < md.indexOf('## 🚀 一分钟上车'), '公告要在首屏，排在总表之前');
-  assert.ok(md.includes(`[提交 Issue](${META.repoUrl}/issues/new/choose)`), '提交入口走模板选择页，推广别的也能开空白 Issue');
-  assert.ok(md.includes(`[逛逛 Issue 区](${META.repoUrl}/issues)`));
-  assert.match(md, /特别优质、实测靠谱的，我会收录进正文/);
-  assert.doesNotMatch(md, /我来收录/, '底部不能再承诺「投了就收录」，和顶部口径打架');
-  assert.match(md, /Issue 区的投稿由网友自行发布，未经本仓库核实/);
+  const top = md.slice(tip, md.indexOf('## 🚀 一分钟上车'));
+  assert.ok(top.includes('(https://forum.test/t/listing)') && top.includes(`(${form})`) && top.includes(`[逛逛 Issue 区](${META.repoUrl}/issues)`));
+  const bottom = md.slice(md.indexOf('## 🤝 收录新的福利站'), md.indexOf('## ⚠️ 免责声明'));
+  for (const part of [top, bottom]) assert.match(part, /3 位/, '顶部公告和底部步骤要讲同一条规则');
+  assert.match(bottom, /不能花钱插队/);
+  assert.doesNotMatch(md, /我来收录|Issue 区就是你的免费推广位/, '旧规则不能还留着');
+  assert.match(md, /Issue 区和论坛里的投稿由网友自行发布，未经本仓库核实/);
 
-  const html = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
+  const html = renderHtml({ meta: FORUM, sites: [SITE], live, css: '', groups: [], history: HIST });
   const hero = html.slice(html.indexOf('<header class="hero">'), html.indexOf('</header>'));
   assert.ok(hero.includes('<p class="announce">'), '首页 hero 里要有投稿公告');
   assert.ok(hero.indexOf('class="announce"') < hero.indexOf('<h1>'), '公告排在大标题上方');
-  assert.ok(hero.includes(`href="${META.repoUrl}/issues/new/choose"`));
-  assert.ok(hero.includes(`href="${META.repoUrl}/issues"`));
+  for (const url of ['https://forum.test/t/listing', form, `${META.repoUrl}/issues`]) assert.ok(hero.includes(`href="${url}"`), url);
+
+  // 没有配置论坛的仓库照样能用，不留下指向空地址的链接
+  const plain = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
+  assert.ok(plain.includes(`(${form})`) && !plain.includes('undefined') && !plain.includes('t/listing'));
+});
+test('用户评分：只收能核对的数字，论坛打不开时沿用上一次', () => {
+  const state = { sites: [
+    { id: 'demo', stars: 4.46, ratings: 12 }, { id: 'none', stars: null, ratings: 0 }, { id: 'high', stars: 9, ratings: 3 },
+    { id: 'half', stars: 4, ratings: 1.5 }, { id: 7, stars: 4, ratings: 2 }, null,
+  ] };
+  assert.deepEqual(pickRatings(state, null, 'T'), { at: 'T', sites: { demo: { stars: 4.5, count: 12 } } });
+  const old = { at: 'S', sites: { demo: { stars: 3, count: 4 } } };
+  for (const bad of [null, undefined, {}, { sites: 'x' }]) assert.equal(pickRatings(bad, old), old);
+  assert.equal(pickRatings(null), null);
+  const meta = { forumUrl: 'https://forum.test/' };
+  assert.deepEqual(reviewOf(meta, { ratings: old }, 'demo'), { url: 'https://forum.test/t/site-demo', stars: 3, count: 4 });
+  assert.deepEqual(reviewOf(meta, {}, 'demo'), { url: 'https://forum.test/t/site-demo', stars: null, count: 0 });
+  assert.equal(reviewOf(meta, { ratings: old }, 'constructor').count, 0);
+  assert.equal(reviewOf({}, { ratings: old }, 'demo'), null);
+});
+test('用户评分出现在主表、卡片和详情页，没人打分时请人来写第一条', () => {
+  const FORUM = { ...META, forumUrl: 'https://forum.test/' };
+  const live = (ratings) => ({ generatedAt: iso(0), sites: [{ id: SITE.id, online: true, registerOpen: true }], ...(ratings ? { ratings } : {}) });
+  const rated = live({ at: iso(0), sites: { [SITE.id]: { stars: 4.5, count: 12 } } });
+  const url = `https://forum.test/t/site-${SITE.id}`;
+  const table = (md) => md.split('\n').filter((l) => l.startsWith('| '));
+  const readme = (l, meta = FORUM) => renderReadme({ meta, sites: [SITE], live: l, groups: [], history: HIST });
+  assert.ok(readme(rated).includes(`| [⭐ 4.5（12 人）](${url}) |`));
+  assert.ok(readme(live()).includes(`| [来写第一条](${url}) |`));
+  assert.ok(!readme(rated, META).includes('用户评分'), '没有论坛就没有这一列');
+  for (const md of [readme(rated), readme(live()), readme(live(), META)]) {
+    const cells = (l) => l.replace(/\\\|/g, '').split('|').length;
+    const head = table(md).findIndex((l) => l.startsWith('| 站点 | 状态 |'));
+    const rows = table(md).slice(head, head + 3);
+    assert.equal(new Set(rows.map(cells)).size, 1, '表头、对齐行和数据行的列数要一致');
+  }
+  const page = (l) => renderHtml({ meta: FORUM, sites: [SITE], live: l, css: '', groups: [], history: HIST });
+  assert.ok(page(rated).includes(`<a href="${url}">⭐ <b>4.5</b>（12 人）</a>`));
+  assert.ok(page(live()).includes('还没有评分，来写第一条'));
 });
 test('停注变动进日志时带上接口口径，别让人以为是我们猜的', () => {
   const [ev] = D({ ...snap(), registerOpen: true }, { ...snap(), registerOpen: false });
@@ -2466,7 +2509,23 @@ for (const catalog of TRANSLATIONS) {
     assert.ok(!/\{(?:providers|count|amount|inviteCode|hours|at)\}/.test(readme + homepage));
     assert.ok(readme.includes('README.md') && readme.includes('> [!TIP]'));
     assert.ok(homepage.indexOf(catalog.ui.submitTitle) < homepage.indexOf(`<h1>`));
-    assert.ok(homepage.includes('/issues/new/choose') && homepage.includes(`${META.repoUrl}/issues"`));
+    assert.ok(homepage.includes(`href="${META.repoUrl}/issues/new?template=new-site.yml"`) && homepage.includes(`href="${META.repoUrl}/issues"`));
+  });
+  test(`${locale.id}：用户评分进主表、卡片和详情页，投稿先到论坛`, () => {
+    const meta = { ...META, forumUrl: 'https://forum.test/' };
+    const [first, second] = activeSites(CATALOG);
+    const live = { ...I18N_LIVE, ratings: { at: iso(0), sites: { [first.id]: { stars: 4.5, count: 12 } } } };
+    const md = renderLocalizedReadme({ ...args, meta, live });
+    const home = renderLocalizedHome({ ...args, meta, live });
+    const url = (s) => `https://forum.test/t/site-${s.id}`;
+    assert.ok(md.includes(`| [⭐ 4.5 (12)](${url(first)}) |`) && md.includes(`| [${catalog.ui.rate}](${url(second)}) |`));
+    assert.ok(home.includes(`<dt>${catalog.ui.rating}</dt><dd><a href="${url(first)}">⭐ 4.5 (12)</a></dd>`));
+    assert.ok(home.includes(`<a href="${url(second)}">${catalog.ui.rate}</a>`));
+    assert.match(renderLocalizedSite({ meta, site: first, live, css: '', catalog }), /data-tokenhub="discussion"[^>]*>⭐ 4\.5 \(12\) · /);
+    for (const output of [md, home]) assert.ok(output.includes('https://forum.test/t/listing'));
+    const rows = md.slice(md.indexOf(`| ${catalog.ui.site} |`)).split('\n\n')[0].split('\n');
+    assert.equal(new Set(rows.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, '主表每行列数一致');
+    assert.ok(!readme.includes(`| ${catalog.ui.rating} |`), '没有配置论坛就没有这一列');
   });
   test(`${locale.id}：顺序、邀请链接和免费额度总计共用源数据`, () => {
     const ld = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);

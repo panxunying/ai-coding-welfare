@@ -12,6 +12,7 @@ import { probeSite } from './lib/panels.mjs';
 import { mergeSnapshot } from './lib/merge.mjs';
 import { activeSites } from './lib/archived.mjs';
 import { signupProbeUrl } from './lib/signup.mjs';
+import { forumStateUrl, pickRatings } from './lib/ratings.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITES = path.join(ROOT, 'data', 'sites.json');
@@ -26,10 +27,11 @@ async function loadPrevious() {
 }
 
 // 归档（已挂掉）的站点不再探测：死站没有「实时状态」可言，天天探只会让日志充满重复告警
-const { sites: allSites } = JSON.parse(await readFile(SITES, 'utf8'));
+const { meta, sites: allSites } = JSON.parse(await readFile(SITES, 'utf8'));
 const sites = activeSites(allSites);
 const skipped = allSites.length - sites.length;
 const previous = await loadPrevious();
+const forum = fetchJson(forumStateUrl(meta));
 
 const snapshots = await Promise.all(
   sites.map(async (site) => {
@@ -47,9 +49,15 @@ const snapshots = await Promise.all(
 // 字段级合并：抓失败的字段沿用上一次的值，避免一次 Cloudflare 挑战把页面刷空（逻辑见 lib/merge.mjs）
 const merged = snapshots.map((fresh) => mergeSnapshot(fresh, previous?.sites?.find((s) => s.id === fresh.id)));
 
+// 论坛会员评分；论坛打不开时沿用上一次的
+const reply = await forum;
+const forumOk = Array.isArray(reply.json?.sites);
+const ratings = pickRatings(reply.json, previous?.ratings ?? null);
+
 const out = {
   generatedAt: new Date().toISOString(),
   sites: merged,
+  ...(ratings ? { ratings } : {}),
 };
 
 await writeFile(LIVE, `${JSON.stringify(out, null, 2)}\n`, 'utf8');
@@ -63,5 +71,6 @@ for (const s of merged) {
       `${bonus.padEnd(18)} 模型 ${String(s.models.length).padStart(2)} 项  ${signup}${stale}`,
   );
 }
+if (meta.forumUrl) console.log(`\n★ 论坛评分：${Object.keys(ratings?.sites ?? {}).length} 个站有评分${forumOk ? '' : `（论坛数据没取到：${reply.error ?? '格式不对'}，沿用上一次）`}`);
 if (skipped) console.log(`\n⚰ ${skipped} 个已归档（挂掉）的站点跳过探测，快照里不再保留`);
 console.log(`\n已写入 ${path.relative(ROOT, LIVE)}`);

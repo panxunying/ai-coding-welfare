@@ -5,6 +5,7 @@ import { signupRoute, acceptsNew } from './signup.mjs';
 import { esc, fmt, pageShell, breadcrumb } from './layout.mjs';
 import { language, readmeLanguages, forwardArrow } from './locales.mjs';
 import { communityReadme, communityBanner } from './community.mjs';
+import { reviewOf } from './ratings.mjs';
 
 export const OCTOVERSE_URL = 'https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/';
 
@@ -54,7 +55,7 @@ function amount(value, plan, ui, approx = false) {
   return `${prefix}${formatted} ${unit}`;
 }
 
-function siteView(site, snap, catalog) {
+function siteView(site, snap, catalog, review = null) {
   const ui = catalog.ui;
   const raw = catalog.sites[site.id];
   if (!raw) throw new Error(`${catalog.locale}: missing site ${site.id}`);
@@ -72,6 +73,8 @@ function siteView(site, snap, catalog) {
   const state = shut ? ui.closed : snap?.online === true ? ui.online : snap?.online === false ? ui.offline : ui.unknown;
   const facts = [
     [ui.firstDay, first],
+    // The third entry is an address: the rating links to the reviews on the forum.
+    review ? [ui.rating, review.count ? `⭐ ${review.stars} (${review.count})` : ui.rate, review.url] : null,
     ...(!sub ? [
       plan.signup != null ? [site.credits?.signupLabel ? copy.signupLabel : ui.signup, `${amount(plan.signup, plan, ui)}${extra ? ` + ${extra}` : ''}`] : null,
       plan.invite != null ? [ui.invite, amount(plan.invite, plan, ui)] : null,
@@ -87,12 +90,12 @@ function siteView(site, snap, catalog) {
     snap?.probeBlocked ? ui.blocked : null,
     snap?.dataStale || snap?.modelsSource === 'cached' ? interpolate(ui.cached, { at: date(snap.staleFrom ?? snap.checkedAt, ui) }) : null,
   ].filter(Boolean);
-  return { site, snap, copy, plan, sub, route, shut, first, daily, state, facts, warnings };
+  return { site, snap, copy, plan, sub, route, shut, first, daily, state, facts, warnings, review };
 }
 
-function views(sites, live, catalog) {
+function views(sites, live, catalog, meta) {
   const byId = new Map((live?.sites ?? []).map((s) => [s.id, s]));
-  return activeSites(sites).map((site) => siteView(site, byId.get(site.id), catalog));
+  return activeSites(sites).map((site) => siteView(site, byId.get(site.id), catalog, reviewOf(meta, live, site.id)));
 }
 function totalsText(items, ui) {
   const total = usdTotals(items.filter((v) => acceptsNew(v.snap)).map((v) => v.plan));
@@ -133,7 +136,7 @@ function siteMarkdown(v, { meta, catalog }) {
     `## ${v.site.name}`, '', v.copy.summary, '',
     `[${v.shut ? ui.visitClosed : ui.visit}](${v.site.signupUrl}) · [${ui.details}](${meta.pagesUrl}${language(catalog.locale).path}sites/${v.site.id}/)${meta.forumUrl ? ` · [${ui.reviews}](${meta.forumUrl}t/site-${v.site.id})` : ''}`, '',
     ...v.warnings.map((text) => `> ${text}`), '',
-    ...v.facts.map(([label, value], i) => `- **${label}**: ${i === 0 && v.shut ? `~~${value}~~` : value}`), '',
+    ...v.facts.map(([label, value, url], i) => `- **${label}**: ${i === 0 && v.shut ? `~~${value}~~` : url ? `[${value}](${url})` : value}`), '',
     ...planLines(v, ui).map((text) => `> ${text}`),
     ...(v.sub ? ['', `[${ui.officialPricing}](${v.sub.sourceUrl}) · ${ui.verified}: ${v.sub.verifiedAt}`] : []), '',
     `### ${ui.requirements}`, '', v.copy.registration, '',
@@ -153,10 +156,11 @@ function siteMarkdown(v, { meta, catalog }) {
 
 export function renderLocalizedReadme({ meta, sites, live, catalog }) {
   const ui = catalog.ui;
-  const items = views(sites, live, catalog);
+  const items = views(sites, live, catalog, meta);
   const hasRemarks = items.some((v) => v.site.remarks);
+  const hasReviews = Boolean(meta.forumUrl);
   const rows = items.map((v) => [
-    `**${md(v.site.name)}**`, md(v.state), v.shut ? `~~${md(v.first)}~~` : `**${md(v.first)}**`, md(v.daily),
+    `**${md(v.site.name)}**`, md(v.state), ...(v.review ? [`[${md(v.review.count ? `⭐ ${v.review.stars} (${v.review.count})` : ui.rate)}](${v.review.url})`] : []), v.shut ? `~~${md(v.first)}~~` : `**${md(v.first)}**`, md(v.daily),
     `[${md(v.shut ? ui.visitClosed : ui.visit)}](${v.site.signupUrl})`,
     ...(hasRemarks ? [md(v.site.remarks ? v.copy.remarks : '—')] : []),
   ]);
@@ -170,9 +174,9 @@ export function renderLocalizedReadme({ meta, sites, live, catalog }) {
     `[${ui.website}](${meta.pagesUrl}${language(catalog.locale).path}) · [${ui.repository}](${meta.repoUrl})${meta.forumUrl ? ` · [${ui.forum}](${meta.forumUrl})` : ''}`, '',
     ...close, ...communityReadme(meta, ui, catalog.locale),
     '> [!TIP]', `> **📣 ${ui.submitTitle}**`, '>', `> ${ui.submitText}`, '>',
-    `> [${ui.submit}](${meta.repoUrl}/issues/new/choose) · [${ui.browse}](${meta.repoUrl}/issues)`, '',
+    `> ${submitLinks(meta, ui).map(([url, label], i) => i ? `[${label}](${url})` : `**[${label}](${url})**`).join(' · ')}`, '',
     ...open, ui.intro, '', `**${ui.updated}:** ${date(live?.generatedAt, ui)}`, '',
-    `## ${ui.overview}`, '', markdownTable([ui.site, ui.state, ui.firstDay, ui.daily, ui.signup, ...(hasRemarks ? [ui.remarks] : [])], rows), '',
+    `## ${ui.overview}`, '', markdownTable([ui.site, ui.state, ...(hasReviews ? [ui.rating] : []), ui.firstDay, ui.daily, ui.signup, ...(hasRemarks ? [ui.remarks] : [])], rows), '',
     `**${totalsText(items, ui)}**`, '', ui.totalsNote, '', ui.dataNote, '',
     `## ${ui.quickstart}`, '', ...ui.steps.map((s, i) => `${i + 1}. ${s}`), '',
     ...items.map((v) => siteMarkdown(v, { meta, catalog })), '',
@@ -185,15 +189,23 @@ export function renderLocalizedReadme({ meta, sites, live, catalog }) {
 }
 
 function factsHtml(v) {
-  return `<dl class="kv">${v.facts.map(([label, value], i) => `<dt>${esc(label)}</dt><dd>${i === 0 ? `<b${v.shut ? ' class="struck"' : ''}>${esc(value)}</b>` : esc(value)}</dd>`).join('')}</dl>`;
+  return `<dl class="kv">${v.facts.map(([label, value, url], i) => `<dt>${esc(label)}</dt><dd>${i === 0 ? `<b${v.shut ? ' class="struck"' : ''}>${esc(value)}</b>` : url ? link(url, value) : esc(value)}</dd>`).join('')}</dl>`;
 }
 function planHtml(v, ui) {
   return v.sub ? `<div class="subscription">${planLines(v, ui).map((s) => paragraph(s)).join('')}
     ${link(v.sub.sourceUrl, ui.officialPricing)} · ${esc(ui.verified)}: ${esc(v.sub.verifiedAt)}</div>` : '';
 }
+/** The guide comes first: a service is introduced on the forum before its operator fills in the form. */
+function submitLinks(meta, ui) {
+  return [
+    meta.forumUrl ? [`${meta.forumUrl}t/listing`, ui.submit] : null,
+    [`${meta.repoUrl}/issues/new?template=new-site.yml`, ui.submitForm],
+    [`${meta.repoUrl}/issues`, ui.browse],
+  ].filter(Boolean);
+}
 function callout(meta, ui) {
   return `<aside class="announce"><strong>📣 ${esc(ui.submitTitle)}</strong><span>${esc(ui.submitText)}</span>
-    ${link(`${meta.repoUrl}/issues/new/choose`, ui.submit)} ${link(`${meta.repoUrl}/issues`, ui.browse)}</aside>`;
+    ${submitLinks(meta, ui).map(([url, label]) => link(url, label)).join(' ')}</aside>`;
 }
 function button(v, ui, arrow) {
   return `<a class="btn btn-ghost" href="${esc(v.site.signupUrl)}">${esc(v.shut ? ui.visitClosed : ui.visit)} ${arrow}</a>`;
@@ -207,7 +219,7 @@ function modelTable(v, ui) {
 
 export function renderLocalizedHome({ meta, sites, live, css, catalog }) {
   const ui = catalog.ui;
-  const items = views(sites, live, catalog);
+  const items = views(sites, live, catalog, meta);
   const prefix = language(catalog.locale).path;
   const arrow = forwardArrow(catalog.locale);
   const body = `<main class="localized">
@@ -244,12 +256,12 @@ export function renderLocalizedSite({ meta, site, snap, live, css, catalog }) {
     canonical, noindex: true, body: `<main class="localized"><header class="hero"><h1>${esc(site.id)}</h1>
     <p>${esc(ui.archive)} · ${esc(archivedAt(site) ?? '')}</p></header>${paragraph(ui.archiveNote)}
     ${paragraphLink(`${meta.pagesUrl}sites/${site.id}/`, ui.sourceZh)}</main>` });
-  const v = siteView(site, snap, catalog);
+  const v = siteView(site, snap, catalog, reviewOf(meta, live, site.id));
   const arrow = forwardArrow(catalog.locale);
   const body = `<main class="localized">
     <header class="hero"><p class="crumb">${link('../../', ui.overview)} / ${esc(site.name)}</p>
       <h1>${esc(site.name)}</h1><p class="sub">${esc(v.copy.summary)}</p>${button(v, ui, arrow)}
-      ${meta.forumUrl ? `<a class="btn btn-ghost" data-tokenhub="discussion" href="${esc(meta.forumUrl)}t/site-${esc(site.id)}">${esc(ui.reviews)} ${arrow}</a>` : ''}
+      ${meta.forumUrl ? `<a class="btn btn-ghost" data-tokenhub="discussion" href="${esc(meta.forumUrl)}t/site-${esc(site.id)}">${v.review?.count ? `⭐ ${v.review.stars} (${v.review.count}) · ` : ''}${esc(ui.reviews)} ${arrow}</a>` : ''}
       ${v.warnings.map((s) => paragraph(s, 'notice')).join('')}</header>
     <section><h2>${esc(ui.firstDay)}</h2>${factsHtml(v)}${planHtml(v, ui)}${paragraph(ui.dataNote)}</section>
     <section><h2>${esc(ui.requirements)}</h2>${paragraph(v.copy.registration)}

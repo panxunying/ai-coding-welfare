@@ -50,7 +50,7 @@
     },
     "checkinPlugin": {
       "name": "AnyRouter & 多站自动签到",
-      "version": "2.7.0",
+      "version": "2.7.1",
       "repoUrl": "https://github.com/panxunying/anyrouter-auto-checkin",
       "releaseUrl": "https://github.com/panxunying/anyrouter-auto-checkin/releases/latest",
       "downloadPath": "assets/anyrouter-auto-checkin.zip",

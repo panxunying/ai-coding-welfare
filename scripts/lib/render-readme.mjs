@@ -11,6 +11,7 @@ import { esc } from './layout.mjs';
 import { communityReadme } from './community.mjs';
 import { ecosystemReadmeLinks, ecosystemReadmeCallout, siteCheckinReadmeNote } from './ecosystem.mjs';
 import { SEARCH_FAQ, faqMarkdown } from './faq.mjs';
+import { reviewOf } from './ratings.mjs';
 
 /** shields.io 转义：- → --，_ → __，其余走 URI 编码 */
 const shield = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
@@ -36,12 +37,13 @@ function openaiModel(snap, site) {
   return snap?.defaults?.openai ?? site?.defaultModel ?? '<登录后台查看可用模型名>';
 }
 
-function overviewTable(sites, liveById) {
+function overviewTable(sites, liveById, meta, live) {
   // 多数站的邀请额度是邀请链接自己带的，用户不用手打；只有个别站（DoCode）注册表单里
   // 有一栏「邀请码」要自己填，漏填就只拿注册额度。没有任何站需要手填时不出这一列。
   const hasCode = sites.some((s) => s.inviteCode);
   const hasRemarks = sites.some((s) => s.remarks);
   const hasSubscription = sites.some((s) => s.subscription);
+  const hasReviews = Boolean(meta?.forumUrl);
   const rows = sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
     const plan = creditPlan(s, l);
@@ -89,15 +91,17 @@ function overviewTable(sites, liveById) {
     const ref = new URL(s.signupUrl);
     const refInLink = ref.search !== '' || /^\/(?:r|ref|invite)\/[^/]+\/?$/.test(ref.pathname);
     const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : refInLink ? ' 注册链接中已自带 |' : ' — |';
+    const review = reviewOf(meta, live, s.id);
+    const rating = !review ? '' : ` [${review.count ? `⭐ ${review.stars}（${review.count} 人）` : '来写第一条'}](${review.url}) |`;
     return (
-      `| **${s.name}**${s.recommended ? ' 🔥' : ''} | ${state} | ${first} | ${detail} | ${checkin} | ${proto} | ${models} | ${cta} |` +
+      `| **${s.name}**${s.recommended ? ' 🔥' : ''} | ${state} |${rating} ${first} | ${detail} | ${checkin} | ${proto} | ${models} | ${cta} |` +
       (hasCode ? code : '') +
       (hasRemarks ? ` ${s.remarks ? tableText(s.remarks) : '—'} |` : '')
     );
   });
   return [
-    `| 站点 | 状态 | ${hasSubscription ? '首日可得 / 套餐' : '首日可得'} | ${hasSubscription ? '额度构成 / 用量' : '额度构成'} | ${hasSubscription ? '每日 / 周期' : '之后每天'} | 兼容协议 | 模型 | 注册 |${hasCode ? ' 邀请码 |' : ''}${hasRemarks ? ' 备注 |' : ''}`,
-    `| :-- | :--: | :--: | :-- | :--: | :--: | :--: | :--: |${hasCode ? ' :--: |' : ''}${hasRemarks ? ' :-- |' : ''}`,
+    `| 站点 | 状态 |${hasReviews ? ' 用户评分 |' : ''} ${hasSubscription ? '首日可得 / 套餐' : '首日可得'} | ${hasSubscription ? '额度构成 / 用量' : '额度构成'} | ${hasSubscription ? '每日 / 周期' : '之后每天'} | 兼容协议 | 模型 | 注册 |${hasCode ? ' 邀请码 |' : ''}${hasRemarks ? ' 备注 |' : ''}`,
+    `| :-- | :--: |${hasReviews ? ' :--: |' : ''} :--: | :-- | :--: | :--: | :--: | :--: |${hasCode ? ' :--: |' : ''}${hasRemarks ? ' :-- |' : ''}`,
     ...rows,
   ].join('\n');
 }
@@ -173,7 +177,8 @@ function creditFacts(site, snap) {
     .join('\n');
 }
 
-function siteSection(site, snap, meta) {
+function siteSection(site, snap, meta, live) {
+  const review = reviewOf(meta, live, site.id);
   const cm = claudeModel(snap);
   const om = openaiModel(snap, site);
   const models = modelTable(snap);
@@ -188,7 +193,7 @@ function siteSection(site, snap, meta) {
     '',
     `<a href="${site.signupUrl}"><img src="${B('立即注册', site.name, 'brightgreen?style=for-the-badge')}" alt="注册 ${site.name}"></a>`,
     '',
-    ...(meta?.forumUrl ? [`[在 Tokenhub 查看评价或参与讨论](${meta.forumUrl}t/site-${site.id})`, ''] : []),
+    ...(review ? [`[${review.count ? `⭐ ${review.stars}（${review.count} 位用户评分）· 查看评价和讨论` : '还没有用户评分，来论坛写第一条'} →](${review.url})`, ''] : []),
     `**为什么值得注册**`,
     '',
     site.highlights.map((h) => `- ${h}`).join('\n'),
@@ -335,18 +340,22 @@ function codeBlocks(site, claude, openai) {
 }
 
 /**
- * 首屏投稿公告：Issue 区对所有访客公开，投稿本身就是一次推广；特别优质的再人工收录进正文。
- * 用 GitHub 的 [!TIP] 提示块，是 README 里最醒目的写法。提交入口给模板选择页而不是直接进表单：
- * 投站点有现成表单，想推广别的东西也能开空白 Issue。
+ * 首屏投稿公告：站长先在论坛介绍自己的站，有 3 位会员实测过再申请收录，收录时看的是真实反馈。
+ * 用 GitHub 的 [!TIP] 提示块，是 README 里最醒目的写法。没有配置论坛时只给收录申请。
  */
-function submitCallout(repoUrl) {
+function submitCallout(meta) {
+  const { repoUrl, forumUrl } = meta;
+  const form = `[收录申请](${repoUrl}/issues/new?template=new-site.yml)`;
   return [
     '> [!TIP]',
-    '> **📣 欢迎投稿：Issue 区就是你的免费推广位**',
+    `> **📣 欢迎投稿：${forumUrl ? '论坛就是你的免费推广位' : '收录你的福利站'}**`,
     '>',
-    `> 发现好用的福利站，或者自己就在运营一个？直接[提交 Issue](${repoUrl}/issues/new/choose)，邀请链接可以一并贴上。` +
-      'Issue 对所有访客公开，本身就是推广渠道；其中特别优质、实测靠谱的，我会收录进正文。' +
-      `想发现更多站点，不妨[逛逛 Issue 区](${repoUrl}/issues)。`,
+    forumUrl
+      ? `> 自己在运营福利站？先到[论坛](${forumUrl}t/listing)申请站长认证，在「站长专区」发一篇介绍帖。有 3 位以上会员在帖子下回复实测结果后，把链接填进${form}，我核对后收录进正文。` +
+        '发现了别人的好站，也可以在「免费福利」板块推荐。只贴个人邀请码的不收。'
+      : `> 发现好用的福利站，或者自己就在运营一个？填写${form}，我核对后收录进正文。只贴个人邀请码的不收。`,
+    '>',
+    `> ${forumUrl ? `**[收录步骤 →](${forumUrl}t/listing)** · ` : ''}${form} · [逛逛 Issue 区](${repoUrl}/issues)`,
   ];
 }
 
@@ -400,19 +409,23 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '',
     ...communityReadme(meta),
     ...ecosystemReadmeCallout(meta),
-    ...submitCallout(meta.repoUrl),
+    ...submitCallout(meta),
     '',
     '---',
     '',
     '## 🚀 一分钟上车',
     '',
-    overviewTable(sites, byId),
+    overviewTable(sites, byId, meta, live),
     ...sites.filter((s) => s.subscription).flatMap((s) => {
       const sub = subscriptionPlan(s);
       return ['', `> **${s.name} ${sub.label}：用量按${sub.window}估算，不是每月总次数。** ${sub.note} 付费套餐不计入下方免费额度合计。[官网定价](${sub.sourceUrl})（${sub.verifiedAt} 核对）。`];
     }),
     '',
     `> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：\`${fmtDate(live?.generatedAt)}\`。`,
+    meta.forumUrl ? '>' : null,
+    meta.forumUrl
+      ? `> 「用户评分」来自 [Tokenhub FREE 论坛](${meta.forumUrl}ratings)，只算已验证会员的打分，随本页一起更新。站长不能给自己的站打分，也不能付费改分。`
+      : null,
     codeSites.length ? '>' : null,
     // 「—」不等于没有邀请额度，只是不用手打；这一句不写清楚，读者会以为那些站白嫖不到邀请额度
     codeSites.length
@@ -460,7 +473,7 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '',
   ];
 
-  const body = sites.map((s) => siteSection(s, byId.get(s.id), meta)).join('\n\n---\n\n');
+  const body = sites.map((s) => siteSection(s, byId.get(s.id), meta, live)).join('\n\n---\n\n');
   return [
     head.filter((l) => l !== null).join('\n'),
     body,
@@ -605,12 +618,17 @@ function tailFooter(meta, sites) {
   return [
     '## 🤝 收录新的福利站',
     '',
-    '发现好用的公益站 / 中转站？两种方式：',
+    ...(meta.forumUrl
+      ? [
+          `1. 站长先在[论坛](${meta.forumUrl}t/listing)完成站长认证，再到「站长专区」发介绍帖；不是站长的，在「免费福利」板块推荐`,
+          '2. 请真正用过的人在帖子下回复实测结果：什么时候测的、用的什么模型、扣费准不准。至少要 3 位已验证会员',
+          `3. 把帖子链接填进[收录申请](${meta.repoUrl}/issues/new?template=new-site.yml)，核对通过后收录进正文，论坛同时开通它的评价页`,
+        ]
+      : [`填写[收录申请](${meta.repoUrl}/issues/new?template=new-site.yml)，核对通过后收录进正文`]),
     '',
-    `- 提 [Issue](${meta.repoUrl}/issues/new?template=new-site.yml) 填个表单：投稿公开可见，本身就是一次推广；符合下方收录标准、特别优质的，我会收录进正文`,
-    '- 或者直接 PR：往 `data/sites.json` 加一条、各份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成',
+    '熟悉代码的也可以在第 3 步直接提 PR：往 `data/sites.json` 加一条、各份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成',
     '',
-    '收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测。',
+    `收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测${meta.forumUrl ? '、有 3 位以上会员实测' : ''}。收录不收费，也不能花钱插队。`,
     '',
     `已收录的站长，欢迎把这枚徽章挂在站点公告或页脚，让更多人找到这份清单：[![已收录于 ${meta.title}](${badge.img})](${badge.pages})`,
     '',
@@ -622,7 +640,7 @@ function tailFooter(meta, sites) {
     '',
     '- 本页包含**邀请链接**，邀请奖励、领取条件与免费范围以各站活动规则为准；不保证注册即有奖励。',
     '- 本仓库只做信息聚合，**与各站点无隶属关系**，不代收费用、不承诺可用性。公益站随时可能改规则、限速或关站。',
-    '- Issue 区的投稿由网友自行发布，未经本仓库核实，注册前请自行甄别；只有收录进正文的站点才会被定时探测。',
+    '- Issue 区和论坛里的投稿由网友自行发布，未经本仓库核实，注册前请自行甄别；只有收录进正文的站点才会被定时探测。',
     '- 请勿把生产密钥、隐私数据、企业代码丢给来源不明的中转服务；重要项目请用官方 API。',
     '- 请遵守各站点与上游模型服务商的使用条款，禁止批量注册、刷量、转售额度等行为，封号自负。',
     '- 页面上的额度 / 模型 / 价格由脚本自动抓取，仅代表抓取那一刻的状态，**一切以站内实时公示为准**。',
