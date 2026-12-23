@@ -22,7 +22,7 @@ Claude Code, Codex ve diğer yapay zekâ kodlama araçları için topluluk ağ g
 
 Listelenen servislerin Türkçeye çevrilmiş rehberidir. Tutarlar, model kimlikleri, fiyatlar ve referans bağlantıları Çince sürümle aynı veriden üretilir. Ayrıntılı karşılaştırma, geçmiş, kaynak belgeler ve bazı servis arayüzleri Çince kalmaya devam eder.
 
-**Anlık görüntü güncellemesi:** 2026-12-23 13:48 UTC
+**Anlık görüntü güncellemesi:** 2026-12-23 13:52 UTC
 
 ## Site özeti
 
@@ -72,7 +72,7 @@ Kayıtta 0.5 site birimi, günlük check-in'de 0.5 site birimi, varsayılan 0.12
 - **Kayıt**: 0.5 site birimi (USD değil)
 - **Günlük kredi**: 0.5 site birimi (USD değil)/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:47 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Tam referans bağlantısını kullanın (aff=DL3GJB6SVB parametresini koruyun); yalnızca @qq.com e-posta doğrulaması, 1:1 RMB yükleme oranı ve önbellek isabetli faturalandırma ile varsayılan 0.12x metin çarpanı
 
 
@@ -108,7 +108,7 @@ OpenDesign açık kaynak ekibinin (GitHub'da 100K+ yıldız) birleşik model ağ
 - **İlk gün kredisi / plan**: Herkese açık belirtilmemiş
 - **Günlük kredi**: Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir.
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:47 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: 100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği.
 
 
@@ -147,7 +147,7 @@ Claude ve GPT servisleri sunan New API ağ geçidi; bonuslar ABD doları değil 
 - **Referans bonusu**: 250 site birimi (USD değil)
 - **Günlük kredi**: Ücretsiz çekiliş + bakiye yükleme indirim kuponları
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Çok daha fazla avantaj açmak için QQ grubuna katılın
 
 
@@ -187,7 +187,7 @@ GPT, Claude, Gemini, Grok ve Çin modelleri için birleşik AI API ağ geçidi (
 - **QQ grubuna katılıp hesabı bağladıktan sonra alın**: 50 site birimi (USD değil) + 0.5 site birimi (USD değil) genel bakiye
 - **Günlük kredi**: QQ grubunda /签到 ile check-in yapın; ödüller ve koşullar grup kurallarına tabidir
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: QQ grubu 894796942: almak için “/绑定” ve kayıt e-postanızı gönderin; site hesabı ve QQ hesabı başına bir hak
 
 
@@ -224,7 +224,7 @@ OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1) destekli, yalnızca kodlama amaçl�
 - **Referans bonusu**: 300 site birimi (USD değil)
 - **Günlük kredi**: ≈100 site birimi (USD değil)/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main üzerinden kayıt olun (ref=2RC5XYZJ parametresini koruyun) ve https://api.12zx.net üzerinde ana site OIDC ile oturum açın; yalnızca OpenAI /v1/responses (/v1/messages ve /v1/chat/completions kapalı); yalnızca kodlama amaçlı, varsayılan veri toplamalı ve dönüşüm sonrası 24h token süreli
 
 
@@ -260,7 +260,7 @@ GPT-6.2 serisi topluluk aktarımı: kayıt davet kodu, yeni kullanıcı kredisi 
 - **İlk gün kredisi / plan**: 50 site birimi (USD değil)
 - **Günlük kredi**: 50 site birimi (USD değil)/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Kayıt davet kodu için https://t.me/+FSgo-MTBEN5hNGY0 Telegram grubuna katılıp bota özel mesaj atın; bu sayfadaki aff yalnızca referansı bağlar. Yeni kullanıcı kredisi ve saatlik check-in (3 birim/saat, günde 24 kez; grupta spam yok) için bota yazın; konsol ayrıca Pekin saatiyle 12:00'den itibaren günlük 50 site birimi check-in sunar
 
 
@@ -296,7 +296,7 @@ Herkese açık belirtilmemiş
 - **Referans bonusu**: 800 site birimi (USD değil)
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın
 
 
@@ -332,7 +332,7 @@ Cömert krediler, 0.25 çarpanı ve GPT6a erişimi sunan Telegram referanslı ka
 - **Bu referans bağlantısıyla kayıt olun**: $1000
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: 0.25 çarpanı, GPT6a ve cömert krediler; kayıt ödülünü almak için bu referans bağlantısını kullanın
 
 
@@ -366,7 +366,7 @@ Codex odaklı topluluk aktarımı. Referans bağlantısıyla kayıt olun, ardın
 - **İlk gün kredisi / plan**: ≈$300
 - **Günlük kredi**: ≈$300/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Tam referans bağlantısıyla kayıt olun, aff=EAP5TEKHSWUR parametresini koruyun, önce check-in yapın ve https://jarvisai.to/v1 OpenAI Responses uç noktasını kullanın
 
 
@@ -403,7 +403,7 @@ Sub2API topluluk aktarımı (keyruo): “keyruo公益” Telegram grubuna katıl
 - **Telegram grubundan kullanım kodu**: 100 puan
 - **Günlük kredi**: 100 puan/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Bu sayfanın bağlantısıyla “keyruo公益” Telegram grubuna katılıp bottan 100 puanlık kod alın, ardından https://www.keyruo.com adresinde kayıt olun (veya LINUX DO ile giriş yapın) ve “兑换” sayfasında kullanın
 
 
@@ -439,7 +439,7 @@ Codex (GPT) topluluk aktarımı: Pekin saatiyle 00:00'dan sonra günde bir kez t
 - **İlk gün kredisi / plan**: 200 site birimi (USD değil)
 - **Günlük kredi**: 200 site birimi (USD değil)/gün · Günlük havuz (sıfırlanır; devretmez)
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Pekin saatiyle 00:00'da yenilenir: “每日领取” bakiyenizi günün kotasına tamamlar (en az 200 site birimi, devretmez); 16:00 ve 20:00'de https://t.me/openminds_one kanalında bonus kodları
 
 
@@ -522,7 +522,7 @@ Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelen
 - **Referans bonusu**: $10
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı
 
 
@@ -560,7 +560,7 @@ Kayıt/referans kredisi, günlük check-in ve Anthropic/OpenAI uyumlu rotalar su
 - **Referans bonusu**: $50
 - **Günlük kredi**: $25/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Kayıt için seviye 2 LinuxDO hesabı gerekir
 
 
@@ -597,7 +597,7 @@ $100 kredi almak için Happy Code'a kayıt olun. 367746547 numaralı QQ grubuna 
 - **Kayıt**: $100
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin
 
 
@@ -633,7 +633,7 @@ Prime Relay, kaydın ilk gününde $20 kredi sunar ve günlük check-in'i destek
 - **Kayıt**: $20
 - **Günlük kredi**: Günlük check-in desteklenir
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: 239561070 numaralı QQ grubuna katılmak zorunludur
 
 
@@ -669,7 +669,7 @@ $10 API kredisi almak için Codex Relay'e kayıt olun.
 - **Kayıt**: $10
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 
 
 ### Kayıt gereksinimleri
@@ -704,7 +704,7 @@ Referans ve isteğe bağlı kimlik doğrulama ödülleriyle dahili puan kullanan
 - **Referans bonusu**: 600 puan
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 
 
 ### Kayıt gereksinimleri
@@ -740,7 +740,7 @@ Herkese açık belirtilmemiş
 - **QQ grubuna katılıp hesabı bağladıktan sonra alın**: 50 site birimi (USD değil) + ¥2 genel deneme kredisi
 - **Günlük kredi**: 10 CNY yüklemeden sonra: günlük check-in başına genel bakiyeye rastgele 0.1–1 CNY
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir
 
 
@@ -776,7 +776,7 @@ Sınırlı süreli promosyon grubu DeepSeek, GLM ve MiniMax Flash modellerini su
 - **İlk gün kredisi / plan**: Herkese açık belirtilmemiş
 - **Günlük kredi**: Check-in yok
 - **Durum**: Erişilebilir
-- **Anlık görüntü güncellemesi**: 2026-12-23 13:48 UTC
+- **Anlık görüntü güncellemesi**: 2026-12-23 13:52 UTC
 - **Notlar**: Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir.
 
 
