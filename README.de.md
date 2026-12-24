@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Dienste-20%20Dienste-blue" alt="Dienste">
   <img src="https://img.shields.io/badge/Online-20%2F20-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Max.%20Tag%201-Bis%20zu%20%241000-success" alt="Max. Tag 1">
-  <img src="https://img.shields.io/badge/Datenstand-2026--12--24%2013.56%20UTC-informational" alt="Datenstand">
+  <img src="https://img.shields.io/badge/Datenstand-2026--12--24%2015.40%20UTC-informational" alt="Datenstand">
 </p>
 
 <p align="center">
@@ -52,11 +52,11 @@
 > - 📺 **Bilibili-Kanal & Updates**: [Kanal des Betreibers (做题好恶心)](https://space.bilibili.com/430355212) · [Live-Übersicht-Demovideo](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
-> **📣 Du betreibst einen Dienst? Das Forum ist dein kostenloser Werbeplatz**
+> **📣 Dienst teilen — Issues und Forum stehen Betreibern und Nutzern offen**
 >
-> Lass dich im Forum als Betreiber verifizieren und stell deinen Dienst unter „Betreiber“ vor. Sobald dort mindestens 3 bestätigte Mitglieder echte Testergebnisse gepostet haben, schick den Link zum Thema über das Aufnahmeformular. Ich prüfe ihn dann für das Verzeichnis. Du kennst einen guten Dienst von jemand anderem? Empfiehl ihn unter „Gratis-Angebote“. Beiträge, die nur einen persönlichen Empfehlungscode teilen, werden nicht angenommen.
+> Du betreibst einen Dienst oder hast einen guten gefunden? Erstelle direkt ein Issue — sowohl Betreiber-Anträge als auch persönliche Empfehlungen (gern mit eigenem Empfehlungslink oder Einladungscode) sind willkommen. Ein Beitrag im Forum mit Testberichten wird empfohlen, ist aber keine Voraussetzung.
 >
-> **[So kommst du ins Verzeichnis](https://ai.6659993.xyz/t/listing)** · [Aufnahmeformular](https://github.com/panxunying/ai-coding-welfare/issues/new?template=new-site.yml) · [Issues ansehen](https://github.com/panxunying/ai-coding-welfare/issues)
+> **[Einreichen / Empfehlen](https://github.com/panxunying/ai-coding-welfare/issues/new/choose)** · [Hinweise im Forum](https://ai.6659993.xyz/t/listing) · [Issues ansehen](https://github.com/panxunying/ai-coding-welfare/issues)
 
 ---
 
@@ -73,7 +73,7 @@
 | **12ZX** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-12zx) | **≈400 interne Einheiten (keine USD)** | Empfehlungsbonus 300 interne Einheiten (keine USD) + Erster Check-in ≈100 interne Einheiten (keine USD) | ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Dienst öffnen / registrieren →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Im Link enthalten | Über https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (mit ref=2RC5XYZJ) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch |
 | **ChatflowsAI** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-chatflowsai) | **50 interne Einheiten (keine USD)** | Erster Check-in 50 interne Einheiten (keine USD) | 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in | Im Dashboard prüfen | **GPT-6.2 Serie** | [Dienst öffnen / registrieren →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Im Link enthalten | Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten |
 | **OmniAI** | 🟢 Erreichbar | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 interne Einheiten (keine USD)** | Empfehlungsbonus 800 interne Einheiten (keine USD) | Nicht öffentlich angegeben | Im Dashboard prüfen | **GPT-6 Serie** | [Dienst öffnen / registrieren →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Im Link enthalten | Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben |
-| **星驰管家** | 🟢 Erreichbar | [⭐ 3.5 (2)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Über diesen Einladungslink registrieren $1000 | Nicht öffentlich angegeben | Im Telegram-Bot prüfen | **GPT6a** | [Dienst öffnen / registrieren →](https://t.me/xingchi66bot?start=inv_8111640723) | Im Link enthalten | Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus |
+| **星驰管家** | 🟢 Erreichbar | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Über diesen Einladungslink registrieren $1000 | Nicht öffentlich angegeben | Im Telegram-Bot prüfen | **GPT6a** | [Dienst öffnen / registrieren →](https://t.me/xingchi66bot?start=inv_8111640723) | Im Link enthalten | Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus |
 | **贾维斯** | 🟢 Erreichbar | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Erster Check-in ≈$300 | ≈$300/Tag · Täglicher Check-in | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Dienst öffnen / registrieren →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Im Link enthalten | Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden |
 | **KEY RUO** | 🟢 Erreichbar | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 Punkte** | Einlösecode aus der Telegram-Gruppe 100 Punkte + Erster Check-in 100 Punkte | 100 Punkte/Tag · Täglicher Check-in | Anthropic + OpenAI | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen |
 | **OpenMinds** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-openminds) | **200 interne Einheiten (keine USD)** | Tageskontingent (wird zurückgesetzt; kein Übertrag) 200 interne Einheiten (keine USD) | 200 interne Einheiten (keine USD)/Tag · Tageskontingent (wird zurückgesetzt; kein Übertrag) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Dienst öffnen / registrieren →](https://openminds.one/register?aff=DH5NKGA3YEFR) | Im Link enthalten | Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one |
@@ -87,7 +87,7 @@
 | **万家灯火** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben** | Nach QQ-Beitritt und Kontoverknüpfung erhalten 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben | Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / chinesische Modelle** | [Dienst öffnen / registrieren →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Im Link enthalten | Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben |
 | **Claude Agent** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-claudeagent) | **Nicht öffentlich angegeben** | — | Kein Check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Dienst öffnen / registrieren →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Im Link enthalten | Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang. |
 
-> **Datenstand:** `2026-12-24 13:56 UTC` · Guthaben am ersten Tag = Registrierung + Empfehlung + erster Check-in (oder ein Tageskontingent). Es handelt sich um getrennte Dienstguthaben, nicht um Bargeld. Punkte, interne Einheiten, kostenpflichtige Tarife, archivierte Dienste und geschlossene Registrierungen zählen nicht zur USD-Summe. Bedingungen und tatsächliche Gutschriften können abweichen.
+> **Datenstand:** `2026-12-24 15:40 UTC` · Guthaben am ersten Tag = Registrierung + Empfehlung + erster Check-in (oder ein Tageskontingent). Es handelt sich um getrennte Dienstguthaben, nicht um Bargeld. Punkte, interne Einheiten, kostenpflichtige Tarife, archivierte Dienste und geschlossene Registrierungen zählen nicht zur USD-Summe. Bedingungen und tatsächliche Gutschriften können abweichen.
 >
 > „Nutzerbewertung“ stammt aus dem [Tokenhub FREE Forum](https://ai.6659993.xyz/ratings), zählt nur verifizierte Mitglieder und wird mit dieser Seite aktualisiert. Betreiber können ihren eigenen Dienst weder bewerten noch gegen Bezahlung ändern.
 >
@@ -136,7 +136,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Panel-Version**: 0.2.27
 - **Anmeldemethoden**: E-Mail / Passwort
 - **API-Latenz**: 474 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Vollständigen Link mit aff=DL3GJB6SVB nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt
 
 
@@ -219,8 +219,8 @@ Nicht öffentlich angegeben
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Tägliches Guthaben**: Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.
 - **Status**: Erreichbar
-- **API-Latenz**: 369 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 208 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard.
 
 
@@ -325,8 +325,8 @@ Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
 - **Status**: Erreichbar
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 545 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 575 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -433,8 +433,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 2.32.1
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 515 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 516 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
 
 
@@ -536,8 +536,8 @@ Nicht öffentlich angegeben
 - **Empfehlungsbonus**: 300 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **API-Latenz**: 652 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 537 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Über https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (mit ref=2RC5XYZJ) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch
 
 
@@ -622,8 +622,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.18
 - **Anmeldemethoden**: LinuxDO / E-Mail / Passwort
-- **API-Latenz**: 566 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 613 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten
 
 
@@ -669,8 +669,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.18-upstreamhdr-keylimit
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 610 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 664 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
 
 
@@ -706,16 +706,16 @@ Nicht öffentlich angegeben
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/Registrieren-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Registrieren 星驰管家"></a>
 
-[Dienst öffnen / registrieren →](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/xingchi/) · [⭐ 3.5 (2) · Bewertungen und Diskussion →](https://ai.6659993.xyz/t/site-xingchi)
+[Dienst öffnen / registrieren →](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/xingchi/) · [⭐ 3.7 (6) · Bewertungen und Diskussion →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Guthaben am ersten Tag / Tarif**: $1000
-- **Bewertung**: [⭐ 3.5 (2)](https://ai.6659993.xyz/t/site-xingchi)
+- **Bewertung**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 988 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 1281 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -759,8 +759,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.29
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 673 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 728 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden
 
 
@@ -848,8 +848,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.30
 - **Anmeldemethoden**: LinuxDO / E-Mail / Passwort
-- **API-Latenz**: 648 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 720 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen
 
 
@@ -954,8 +954,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.29
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 663 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 894 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one
 
 
@@ -1002,7 +1002,7 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: init-20260918-cbda758f
 - **Anmeldemethoden**: GitHub / LinuxDO
-- **API-Latenz**: 271 ms
+- **API-Latenz**: 255 ms
 - **Datenstand**: 2026-09-23 14:55 UTC
 - **Hinweise**: Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich
 
@@ -1115,8 +1115,8 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 - **Empfehlungsbonus**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 1945 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 1812 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
 
 
@@ -1160,8 +1160,8 @@ Nicht öffentlich angegeben
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **API-Latenz**: 153 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 144 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -1267,8 +1267,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.0.160
 - **Anmeldemethoden**: OIDC (NodeLoc) / E-Mail / Passwort
-- **API-Latenz**: 1606 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 1340 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -1310,8 +1310,8 @@ Nicht öffentlich angegeben
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **API-Latenz**: 1822 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 1523 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -1392,8 +1392,8 @@ Nicht öffentlich angegeben
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 2128 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 1840 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 
 
 #### Voraussetzungen für die Registrierung
@@ -1434,8 +1434,8 @@ Nicht öffentlich angegeben
 - **Empfehlungsbonus**: 600 Punkte
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 240 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 210 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 
 
 #### Voraussetzungen für die Registrierung
@@ -1479,8 +1479,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 2.32.1
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 2092 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 1717 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -1583,8 +1583,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: v1.0.0-rc.21-rentals-v94-20261224
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 1891 ms
-- **Datenstand**: 2026-12-24 13:56 UTC
+- **API-Latenz**: 1745 ms
+- **Datenstand**: 2026-12-24 15:40 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
@@ -1695,7 +1695,7 @@ Keine Registrierungsempfehlung, keine Einbeziehung in Summen und keine weiteren 
 
 ## 🔔 Benachrichtigungen bei Guthabenänderungen
 
-CI prüft alle 6 Stunden öffentliche Endpunkte und vergleicht jedes Feld mit dem vorherigen Snapshot (bisher 468 Messpunkte über ≈125.2 Tage). Guthabenänderungen, Ausfälle, Wiederherstellungen und Preisänderungen werden automatisch protokolliert:
+CI prüft alle 6 Stunden öffentliche Endpunkte und vergleicht jedes Feld mit dem vorherigen Snapshot (bisher 469 Messpunkte über ≈125.3 Tage). Guthabenänderungen, Ausfälle, Wiederherstellungen und Preisänderungen werden automatisch protokolliert:
 
 - Klicke oben rechts auf GitHub auf Watch → Custom → Releases für E-Mail-Benachrichtigungen bei wichtigen Änderungen
 - Abonniere [Atom-Feed (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/feed.xml) in einem RSS-Reader, Feedly oder Telegram-Bot
@@ -1771,11 +1771,10 @@ Ja. Umgebungsvariablen haben Vorrang vor dem Abo-Login. Um zum offiziellen Abo z
 
 ## 🤝 Neuen Dienst einreichen
 
-1. Betreiber verifizieren sich zuerst im [Tokenhub FREE Forum](https://ai.6659993.xyz/t/listing) und stellen ihren Dienst unter „Operators“ vor; andere Nutzer können Dienste unter „Free perks“ empfehlen.
-2. Bitte echte Nutzer um Testberichte in den Antworten (Testdatum, genutzte Modelle, Abrechnungsgenauigkeit). Mindestens 3 verifizierte Mitglieder sind erforderlich.
-3. Reiche den Themenlink über das [Aufnahmeformular](https://github.com/panxunying/ai-coding-welfare/issues/new?template=new-site.yml) ein. Nach Prüfung wird der Dienst aufgenommen und erhält eine eigene Bewertungsseite im Forum.
+1. Reiche den Dienst direkt über [Einreichen / Empfehlen](https://github.com/panxunying/ai-coding-welfare/issues/new/choose) ein: Betreiber wählen das Betreiber-Formular, Nutzer die persönliche Empfehlung (mit eigenem Empfehlungslink oder Einladungscode). Nach Prüfung wird der Dienst aufgenommen und erhält eine Bewertungsseite im Forum.
+2. Optional (empfohlen): Teile zusätzlich eine Vorstellung oder einen Testbericht im [Tokenhub FREE Forum](https://ai.6659993.xyz/t/listing) („Operators“ bzw. „Free perks“), um die Prüfung zu beschleunigen — aktuell keine Pflicht.
 
-Aufnahmekriterien: kostenlose Guthaben, unkomplizierte Registrierung und öffentlich prüfbarer Endpunkt sowie echte Testberichte von mindestens 3 verifizierten Mitgliedern. Die Aufnahme ist kostenlos und nicht käuflich.
+Aufnahmekriterien: kostenlose Guthaben, unkomplizierte Registrierung und öffentlich prüfbarer Endpunkt (Testberichte im Forum empfohlen, nicht verpflichtend). Die Aufnahme ist kostenlos und nicht käuflich.
 
 Bereits gelistet? Binde dieses Badge in deiner Ankündigung oder im Footer ein, damit mehr Entwickler das Verzeichnis finden: [![Gelistet auf Kostenlose API-Guthaben für AI Coding](https://img.shields.io/badge/Gelistet%20auf-Kostenlose%20API--Guthaben%20f%C3%BCr%20AI%20Coding-7c5cff)](https://panxunying.github.io/ai-coding-welfare/de/)
 
