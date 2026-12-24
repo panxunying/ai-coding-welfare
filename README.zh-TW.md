@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E6%94%B6%E9%8C%84%E7%AB%99%E9%BB%9E-20%20%E5%80%8B-blue" alt="收錄站點">
   <img src="https://img.shields.io/badge/%E7%B7%9A%E4%B8%8A-20%2F20-brightgreen" alt="線上">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E5%BF%AB%E7%85%A7%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-2026--12--24%2015.40%20UTC-informational" alt="快照更新時間">
+  <img src="https://img.shields.io/badge/%E5%BF%AB%E7%85%A7%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-2026--12--24%2015.43%20UTC-informational" alt="快照更新時間">
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@
 | **万家灯火** | 🟢 可連線 | [撰寫評價](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 站內單位（非美元） + ¥2 通用體驗額度** | 入 QQ 群綁定帳號後領取 50 站內單位（非美元） + ¥2 通用體驗額度 | 儲值人民幣 10 元後，每日簽到隨機贈送通用餘額人民幣 0.1–1 元 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 國產模型** | [前往服務 / 註冊 →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | 註冊連結中已自帶 | 加入 QQ 群 1064350952 並綁定 QQ 領取；50 單位僅限指定 GPT 分組使用一個月，體驗與簽到額度為通用餘額 |
 | **Claude Agent** | 🟢 可連線 | [撰寫評價](https://ai.6659993.xyz/t/site-claudeagent) | **未公開說明** | — | 無簽到 | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [前往服務 / 註冊 →](https://claudeagent.com.cn/sign-up?aff=MW5x) | 註冊連結中已自帶 | 有用戶回報按量計費的 Claude 中轉回應品質良好。 |
 
-> **快照更新時間:** `2026-12-24 15:40 UTC` · 首日額度 = 註冊 + 推薦 + 首次簽到（或單日配額池）。額度為各服務獨立餘額，並非現金。積分、站內單位、付費方案、已封存服務及暫停註冊站點均不計入美元總計；領取條件與實際入帳金額可能有所變動。
+> **快照更新時間:** `2026-12-24 15:43 UTC` · 首日額度 = 註冊 + 推薦 + 首次簽到（或單日配額池）。額度為各服務獨立餘額，並非現金。積分、站內單位、付費方案、已封存服務及暫停註冊站點均不計入美元總計；領取條件與實際入帳金額可能有所變動。
 >
 > 「使用者評分」來自 [Tokenhub FREE 社群](https://ai.6659993.xyz/ratings)，只計入已驗證會員的評分，隨本頁同步更新。站長無法為自己的站評分，也不能付費改分。
 >
@@ -135,8 +135,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **狀態**: 可連線
 - **面板版本**: 0.2.27
 - **登入方式**: 帳號密碼
-- **介面延遲**: 474 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 584 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 請使用完整推薦連結（保留 aff=DL3GJB6SVB）；僅支援 @qq.com 信箱驗證、人民幣 1:1 儲值比例、文字分組預設 0.12 倍率並支援快取命中計費
 
 
@@ -186,7 +186,7 @@ Responses 介面必須開啟串流輸出；Base URL 填 `https://api.wuxiankenen
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +219,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **使用者評分**: [撰寫評價](https://ai.6659993.xyz/t/site-opendesign-router)
 - **每日額度**: Go 方案額度依 5 小時／7 天滾動週期更新；按量計費的 DeepSeek V4.1 Flash 省 80%。
 - **狀態**: 可連線
-- **介面延遲**: 208 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 240 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 由 100K+ Star 的 OpenDesign 團隊打造；首筆付費訂單加贈額度重置卡，支援 CC Switch 一鍵設定、支付寶與 Visa/Mastercard。
 
 
@@ -240,9 +240,9 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=<登入後台查看可用模型名稱>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="<登入後台查看可用模型名稱>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +288,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +325,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **每日額度**: 免費抽獎 + 儲值優惠券
 - **狀態**: 可連線
 - **登入方式**: 帳號密碼
-- **介面延遲**: 575 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 597 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 加入 QQ 群可解鎖更多專屬福利
 
 
@@ -348,9 +348,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=<登入後台查看可用模型名稱>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="<登入後台查看可用模型名稱>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +396,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<登入後台查看可用模型名稱>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +433,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **狀態**: 可連線
 - **面板版本**: 2.32.1
 - **登入方式**: 帳號密碼
-- **介面延遲**: 516 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 623 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 加入 QQ 群 894796942 並發送「/绑定」加上註冊信箱領取；每個站內帳號與 QQ 限領一次
 
 
@@ -454,9 +454,9 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=<登入後台查看可用模型名稱>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="<登入後台查看可用模型名稱>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +502,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<登入後台查看可用模型名稱>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -536,8 +536,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **推薦獎勵**: 300 站內單位（非美元）
 - **每日額度**: ≈100 站內單位（非美元）/天 · 每日簽到
 - **狀態**: 可連線
-- **介面延遲**: 537 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 764 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 先透過 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main 註冊（保留 ref=2RC5XYZJ），再於 https://api.12zx.net 以主站 OIDC 登入；僅開放 OpenAI /v1/responses（/v1/messages 與 /v1/chat/completions 已關閉）；僅限程式開發、預設收集資料且兌換後 24 小時過期
 
 
@@ -587,7 +587,7 @@ Responses 介面必須開啟串流輸出；Base URL 填 `https://api.12zx.net/v1
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -622,8 +622,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **狀態**: 可連線
 - **面板版本**: 0.2.18
 - **登入方式**: LinuxDO / 帳號密碼
-- **介面延遲**: 613 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 667 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 加入 Telegram 群組 https://t.me/+FSgo-MTBEN5hNGY0 並私訊機器人取得註冊邀請碼；本頁 aff 僅綁定推薦人。私訊機器人可領新人額度與每小時簽到（3 單位/小時，每日 24 次，群內勿洗版）；主控台每日北京時間 12:00 起另可簽到領 50 站內單位
 
 
@@ -669,8 +669,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **狀態**: 可連線
 - **面板版本**: 0.2.18-upstreamhdr-keylimit
 - **登入方式**: 帳號密碼
-- **介面延遲**: 664 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 661 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 先至 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）領取邀請碼；透過本頁連結註冊，首次有效呼叫可得 800 站內單位，累積有效消費滿 500 再得 1000
 
 
@@ -714,8 +714,8 @@ OmniAI 提供免費、不限額度的 GPT-6 系列 API 存取，讓開發者專�
 - **透過此推薦連結註冊**: $1000
 - **每日額度**: 未公開說明
 - **狀態**: 可連線
-- **介面延遲**: 1281 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 886 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 0.25 倍率、支援 GPT6a 且額度充裕；請務必透過此推薦連結註冊以領取獎勵
 
 
@@ -759,8 +759,8 @@ OmniAI 提供免費、不限額度的 GPT-6 系列 API 存取，讓開發者專�
 - **狀態**: 可連線
 - **面板版本**: 0.2.29
 - **登入方式**: 帳號密碼
-- **介面延遲**: 728 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 717 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 透過完整推薦連結註冊並保留 aff=EAP5TEKHSWUR，先完成簽到，再使用 OpenAI Responses 端點 https://jarvisai.to/v1
 
 
@@ -810,7 +810,7 @@ Responses 介面必須開啟串流輸出；Base URL 填 `https://jarvisai.to/v1`
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -848,8 +848,8 @@ curl -s https://jarvisai.to/v1/responses \
 - **狀態**: 可連線
 - **面板版本**: 0.2.30
 - **登入方式**: LinuxDO / 帳號密碼
-- **介面延遲**: 720 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 901 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 透過本頁連結加入 Telegram 群組「keyruo公益」並私訊機器人領取 100 積分兌換碼，再前往 https://www.keyruo.com 註冊（或以 LINUX DO 登入）並於「兑换」頁面兌換
 
 
@@ -869,9 +869,9 @@ curl -s https://jarvisai.to/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=<登入後台查看可用模型名稱>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="<登入後台查看可用模型名稱>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -917,7 +917,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<登入後台查看可用模型名稱>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -954,8 +954,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **狀態**: 可連線
 - **面板版本**: 0.2.29
 - **登入方式**: 帳號密碼
-- **介面延遲**: 894 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 737 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 每日北京時間 00:00 重置：「每日领取」會將餘額補足至當日額度（至少 200 站內單位，不累計）；每日 16:00 與 20:00 於 https://t.me/openminds_one 投放福利兌換碼
 
 
@@ -1002,7 +1002,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **狀態**: 可連線
 - **面板版本**: init-20260918-cbda758f
 - **登入方式**: GitHub / LinuxDO
-- **介面延遲**: 255 ms
+- **介面延遲**: 309 ms
 - **快照更新時間**: 2026-09-23 14:55 UTC
 - **備註**: 註冊須具備建立滿 1 年以上的 GitHub 帳號
 
@@ -1023,9 +1023,9 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1071,7 +1071,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1115,8 +1115,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **推薦獎勵**: $10
 - **每日額度**: 未公開說明
 - **狀態**: 可連線
-- **介面延遲**: 1812 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 3317 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 階梯推薦獎勵最高累計 300 credits，按限時 GPT-6.2 10 倍 token 比率折合相當於約 US$3,000 GPT 用量
 
 
@@ -1160,8 +1160,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **推薦獎勵**: $50
 - **每日額度**: $25/天 · 每日簽到
 - **狀態**: 可連線
-- **介面延遲**: 144 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 177 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 註冊需具備 2 級 LinuxDO 帳號
 
 
@@ -1181,9 +1181,9 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=<登入後台查看可用模型名稱>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="<登入後台查看可用模型名稱>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1229,7 +1229,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<登入後台查看可用模型名稱>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1267,8 +1267,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **狀態**: 可連線
 - **面板版本**: 0.0.160
 - **登入方式**: OIDC (NodeLoc) / 帳號密碼
-- **介面延遲**: 1340 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 1932 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 加入 QQ 群 367746547 並向群主申請新人體驗禮包
 
 
@@ -1310,8 +1310,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **註冊贈送**: $20
 - **每日額度**: 支援每日簽到
 - **狀態**: 可連線
-- **介面延遲**: 1523 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 1826 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 須加入 QQ 群 239561070
 
 
@@ -1359,7 +1359,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<登入後台查看可用模型名稱>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1392,8 +1392,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **註冊贈送**: $10
 - **每日額度**: 未公開說明
 - **狀態**: 可連線
-- **介面延遲**: 1840 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 2438 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 
 
 #### 註冊條件
@@ -1434,8 +1434,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **推薦獎勵**: 600 積分
 - **每日額度**: 未公開說明
 - **狀態**: 可連線
-- **介面延遲**: 210 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 237 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 
 
 #### 註冊條件
@@ -1479,8 +1479,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **狀態**: 可連線
 - **面板版本**: 2.32.1
 - **登入方式**: 帳號密碼
-- **介面延遲**: 1717 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 3157 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 加入 QQ 群 1064350952 並綁定 QQ 領取；50 單位僅限指定 GPT 分組使用一個月，體驗與簽到額度為通用餘額
 
 
@@ -1500,9 +1500,9 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=<登入後台查看可用模型名稱>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="<登入後台查看可用模型名稱>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1548,7 +1548,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<登入後台查看可用模型名稱>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1583,8 +1583,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **狀態**: 可連線
 - **面板版本**: v1.0.0-rc.21-rentals-v94-20261224
 - **登入方式**: 帳號密碼
-- **介面延遲**: 1745 ms
-- **快照更新時間**: 2026-12-24 15:40 UTC
+- **介面延遲**: 3316 ms
+- **快照更新時間**: 2026-12-24 15:43 UTC
 - **備註**: 有用戶回報按量計費的 Claude 中轉回應品質良好。
 
 
@@ -1604,9 +1604,9 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=你在站點後台建立的_API_Key
-export ANTHROPIC_MODEL=<登入後台查看可用模型名稱>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="你在站點後台建立的_API_Key"
+export ANTHROPIC_MODEL="<登入後台查看可用模型名稱>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1652,7 +1652,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>連通性自測</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<登入後台查看可用模型名稱>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1695,7 +1695,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 額度變了，這裡會通知你
 
-CI 每 6 小時抓取一次各站公開介面並逐欄位比對上次快照（目前已累積 469 筆樣本、涵蓋約 125.3 天）。額度調整、離線恢復、模型上下線與價格變動都會自動記錄：
+CI 每 6 小時抓取一次各站公開介面並逐欄位比對上次快照（目前已累積 470 筆樣本、涵蓋約 125.3 天）。額度調整、離線恢復、模型上下線與價格變動都會自動記錄：
 
 - 點擊倉庫右上角 Watch → Custom → Releases：有重要變動時 GitHub 會直接寄信通知
 - 訂閱 [Atom 訂閱源（簡體中文）](https://panxunying.github.io/ai-coding-welfare/feed.xml)：RSS 閱讀器 / Feedly / Telegram 機器人皆可讀取

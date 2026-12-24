@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-20%20%D9%85%D9%88%D9%82%D8%B9%D8%A7%D9%8B-blue" alt="المواقع">
   <img src="https://img.shields.io/badge/%D9%85%D8%AA%D8%A7%D8%AD-20%2F20-brightgreen" alt="متاح">
   <img src="https://img.shields.io/badge/%D8%A3%D8%B9%D9%84%D9%89%20%D8%B1%D8%B5%D9%8A%D8%AF%20%D9%8A%D9%88%D9%85%201-%D8%AD%D8%AA%D9%89%20%241000-success" alt="أعلى رصيد يوم 1">
-  <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-2026--12--24%2015.40%20UTC-informational" alt="تحديث اللقطة">
+  <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-2026--12--24%2015.43%20UTC-informational" alt="تحديث اللقطة">
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@
 | **万家灯火** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام** | المطالبة بعد الانضمام إلى QQ وربط حسابك 50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام | بعد شحن CNY 10: مبلغ عشوائي CNY 0.1–1 في الرصيد العام لكل حضور يومي | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / نماذج صينية** | [فتح الخدمة / التسجيل ←](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | مضمّن في الرابط | انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام |
 | **Claude Agent** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-claudeagent) | **غير محدد علناً** | — | بدون تسجيل حضور | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [فتح الخدمة / التسجيل ←](https://claudeagent.com.cn/sign-up?aff=MW5x) | مضمّن في الرابط | أفاد أحد المستخدمين بجودة استجابة جيدة في مرحّل Claude المدفوع حسب الاستخدام. |
 
-> **تحديث اللقطة:** `2026-12-24 15:40 UTC` · رصيد اليوم الأول = التسجيل + الإحالة + أول تسجيل حضور (أو حصة يومية واحدة). الأرصدة أرصدة خدمات منفصلة وليست نقداً. تُستثنى النقاط ووحدات الموقع والباقات المدفوعة والخدمات المؤرشفة وذات التسجيل المغلق من إجمالي الدولار. قد تختلف الشروط والمكافآت الفعلية.
+> **تحديث اللقطة:** `2026-12-24 15:43 UTC` · رصيد اليوم الأول = التسجيل + الإحالة + أول تسجيل حضور (أو حصة يومية واحدة). الأرصدة أرصدة خدمات منفصلة وليست نقداً. تُستثنى النقاط ووحدات الموقع والباقات المدفوعة والخدمات المؤرشفة وذات التسجيل المغلق من إجمالي الدولار. قد تختلف الشروط والمكافآت الفعلية.
 >
 > يأتي «تقييم المستخدمين» من [منتدى Tokenhub FREE](https://ai.6659993.xyz/ratings) ويحتسب الأعضاء الموثقين فقط ويتحدث مع هذه الصفحة. لا يمكن للمشغلين تقييم خدماتهم أو الدفع لتغيير التقييم.
 >
@@ -141,8 +141,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.27
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 474 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 584 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: استخدم رابط الإحالة الكامل (احتفظ بـ aff=DL3GJB6SVB)؛ التحقق ببريد @qq.com فقط، نسبة شحن 1:1 باليوان RMB ومضاعِف نص افتراضي 0.12x مع فوترة مطابقة الذاكرة المخبأة
 
 
@@ -192,7 +192,7 @@ for event in resp:
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -225,8 +225,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-opendesign-router)
 - **الأرصدة اليومية**: تتجدد باقات Go ضمن نوافذ متحركة مدتها 5h/7d؛ وخصم 80% على DeepSeek V4.1 Flash بنظام الدفع حسب الاستخدام.
 - **الحالة**: متاح
-- **زمن استجابة API**: 208 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 240 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: من فريق OpenDesign صاحب أكثر من 100K نجمة؛ بطاقة إعادة ضبط إضافية عند أول طلب مدفوع، وإعداد بنقرة واحدة عبر CC Switch، ودعم Alipay وVisa/Mastercard.
 
 
@@ -246,9 +246,9 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=<تحقق من معرف النموذج في لوحة التحكم>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -294,7 +294,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -331,8 +331,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **الأرصدة اليومية**: سحب جوائز مجاني + قسائم خصم للشحن
 - **الحالة**: متاح
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 575 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 597 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ لفتح المزيد من المزايا
 
 
@@ -354,9 +354,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=<تحقق من معرف النموذج في لوحة التحكم>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -402,7 +402,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -439,8 +439,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 2.32.1
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 516 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 623 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: مجموعة QQ 894796942: أرسل “/绑定” مع بريد التسجيل للمطالبة؛ مطالبة واحدة لكل حساب موقع وحساب QQ
 
 
@@ -460,9 +460,9 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=<تحقق من معرف النموذج في لوحة التحكم>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -508,7 +508,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -542,8 +542,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **مكافأة الإحالة**: 300 وحدات موقع (ليست USD)
 - **الأرصدة اليومية**: ≈100 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 537 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 764 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: سجّل عبر https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (احتفظ بـ ref=2RC5XYZJ) ثم سجّل الدخول إلى https://api.12zx.net عبر OIDC للموقع الرئيسي؛ OpenAI /v1/responses فقط (/v1/messages و/v1/chat/completions معطّلة)؛ للبرمجة فقط مع جمع افتراضي للبيانات وصلاحية 24h للرموز بعد الاستبدال
 
 
@@ -593,7 +593,7 @@ for event in resp:
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -628,8 +628,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.18
 - **طرق تسجيل الدخول**: LinuxDO / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 613 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 667 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: احصل على رمز دعوة التسجيل بالانضمام إلى مجموعة Telegram https://t.me/+FSgo-MTBEN5hNGY0 ومراسلة البوت؛ aff هنا لربط المُحيل فقط. راسل البوت لرصيد الوافد الجديد والحضور الساعي (3 وحدات/ساعة، 24 مرة/يوم؛ دون إزعاج بالمجموعة)؛ وتمنح لوحة التحكم أيضاً حضوراً يومياً بقيمة 50 وحدة موقع من 12:00 بتوقيت بكين
 
 
@@ -675,8 +675,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.18-upstreamhdr-keylimit
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 664 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 661 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: رمز الدعوة من @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot)؛ سجّل عبر رابط هذه الصفحة لتحصل على 800 وحدة موقع بعد أول استدعاء صالح، و1000 أخرى بعد إنفاق صالح بقيمة 500
 
 
@@ -720,8 +720,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **سجّل عبر رابط الإحالة هذا**: $1000
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 1281 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 886 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: مضاعِف 0.25 وGPT6a وأرصدة سخية؛ استخدم رابط الإحالة هذا للحصول على مكافأة التسجيل
 
 
@@ -765,8 +765,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.29
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 728 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 717 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: سجّل عبر رابط الإحالة الكامل، احتفظ بـ aff=EAP5TEKHSWUR، سجّل الحضور أولاً، واستخدم نقطة نهاية OpenAI Responses على https://jarvisai.to/v1
 
 
@@ -816,7 +816,7 @@ for event in resp:
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -854,8 +854,8 @@ curl -s https://jarvisai.to/v1/responses \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.30
 - **طرق تسجيل الدخول**: LinuxDO / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 720 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 901 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: انضم إلى مجموعة Telegram “keyruo公益” عبر رابط هذه الصفحة وراسل البوت للحصول على رمز استرداد 100 نقطة، ثم سجّل على https://www.keyruo.com (أو ادخل بـ LINUX DO) واسترده في صفحة “兑换”
 
 
@@ -875,9 +875,9 @@ curl -s https://jarvisai.to/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=<تحقق من معرف النموذج في لوحة التحكم>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -923,7 +923,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -960,8 +960,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.29
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 894 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 737 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: يتجدّد 00:00 بتوقيت بكين: “每日领取” تكمل رصيدك إلى حصة اليوم (200 وحدة موقع على الأقل دون ترحيل)؛ رموز مكافآت الساعة 16:00 و20:00 في https://t.me/openminds_one
 
 
@@ -1008,7 +1008,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **الحالة**: متاح
 - **إصدار اللوحة**: init-20260918-cbda758f
 - **طرق تسجيل الدخول**: GitHub / LinuxDO
-- **زمن استجابة API**: 255 ms
+- **زمن استجابة API**: 309 ms
 - **تحديث اللقطة**: 2026-09-23 14:55 UTC
 - **ملاحظات**: يتطلب التسجيل حساب GitHub عمره سنة واحدة على الأقل
 
@@ -1029,9 +1029,9 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1077,7 +1077,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1121,8 +1121,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **مكافأة الإحالة**: $10
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 1812 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 3317 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: تصل شرائح الإحالة إلى 300 رصيد، أي نحو US$3,000 من استخدام GPT بمعدل 10× المؤقت لرموز GPT-6.2
 
 
@@ -1166,8 +1166,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **مكافأة الإحالة**: $50
 - **الأرصدة اليومية**: $25/يوم · تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 144 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 177 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: يتطلب التسجيل حساب LinuxDO من المستوى 2
 
 
@@ -1187,9 +1187,9 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=<تحقق من معرف النموذج في لوحة التحكم>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1235,7 +1235,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1273,8 +1273,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.0.160
 - **طرق تسجيل الدخول**: OIDC (NodeLoc) / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 1340 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 1932 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ 367746547 واطلب من مالك المجموعة حزمة التجربة للوافدين الجدد
 
 
@@ -1316,8 +1316,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **التسجيل**: $20
 - **الأرصدة اليومية**: يدعم تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 1523 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 1826 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: يجب الانضمام إلى مجموعة QQ 239561070
 
 
@@ -1365,7 +1365,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1398,8 +1398,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **التسجيل**: $10
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 1840 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 2438 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 
 
 #### متطلبات التسجيل
@@ -1440,8 +1440,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **مكافأة الإحالة**: 600 نقاط
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 210 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 237 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 
 
 #### متطلبات التسجيل
@@ -1485,8 +1485,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 2.32.1
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 1717 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 3157 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام
 
 
@@ -1506,9 +1506,9 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=<تحقق من معرف النموذج في لوحة التحكم>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1554,7 +1554,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1589,8 +1589,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **الحالة**: متاح
 - **إصدار اللوحة**: v1.0.0-rc.21-rentals-v94-20261224
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 1745 ms
-- **تحديث اللقطة**: 2026-12-24 15:40 UTC
+- **زمن استجابة API**: 3316 ms
+- **تحديث اللقطة**: 2026-12-24 15:43 UTC
 - **ملاحظات**: أفاد أحد المستخدمين بجودة استجابة جيدة في مرحّل Claude المدفوع حسب الاستخدام.
 
 
@@ -1610,9 +1610,9 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
-export ANTHROPIC_MODEL=<تحقق من معرف النموذج في لوحة التحكم>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1658,7 +1658,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>اختبار الاتصال الذاتي</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1701,7 +1701,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 احصل على إشعار عند تغير الأرصدة
 
-تفحص CI نقاط النهاية العامة كل 6 ساعات وتقارن كل حقل باللقطة السابقة (469 عينة عبر ≈125.3 يوماً حتى الآن). يتم تسجيل تغيرات الأرصدة والانقطاعات والتعافي وتحديثات الأسعار تلقائياً:
+تفحص CI نقاط النهاية العامة كل 6 ساعات وتقارن كل حقل باللقطة السابقة (470 عينة عبر ≈125.3 يوماً حتى الآن). يتم تسجيل تغيرات الأرصدة والانقطاعات والتعافي وتحديثات الأسعار تلقائياً:
 
 - انقر على Watch → Custom → Releases أعلى يمين GitHub لتلقي رسائل بريدية بالتغييرات المهمة
 - اشترك عبر [خلاصة Atom (بالصينية)](https://panxunying.github.io/ai-coding-welfare/feed.xml) في أي قارئ RSS أو Feedly أو بوت Telegram

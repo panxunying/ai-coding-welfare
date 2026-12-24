@@ -392,7 +392,7 @@ section.ecosystem { padding: 18px 0 12px; }
 
         <span class="pill">Créditos no primeiro dia / plano: <b>200 pontos</b></span>
 
-        <span class="pill">Dados atualizados em: <b>2026-12-24 15:40 UTC</b></span>
+        <span class="pill">Dados atualizados em: <b>2026-12-24 15:43 UTC</b></span>
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://t.me/+D78ZY7g6x4MzNDBh" target="_blank" rel="noopener">Abrir serviço / cadastrar →</a>
@@ -400,15 +400,15 @@ section.ecosystem { padding: 18px 0 12px; }
         <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1) · Avaliações e discussão →</a>
       </div>
       </header>
-    <section><h2>Créditos no primeiro dia / plano</h2><dl class="kv"><dt>Créditos no primeiro dia / plano</dt><dd><b>200 pontos</b></dd><dt>Avaliação</dt><dd><a href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1)</a></dd><dt>Código de resgate do grupo do Telegram</dt><dd>100 pontos</dd><dt>Créditos diários</dt><dd>100 pontos/dia · Check-in diário</dd><dt>Status</dt><dd>Acessível</dd><dt>Versão do painel</dt><dd>0.2.30</dd><dt>Métodos de login</dt><dd>LinuxDO / E-mail / Senha</dd><dt>Latência da API</dt><dd>720 ms</dd><dt>Dados atualizados em</dt><dd>2026-12-24 15:40 UTC</dd><dt>Observações</dt><dd>Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换”</dd></dl><p class="section-copy">As regras de crédito são registradas manualmente a partir de comunicados; as APIs públicas nem sempre as expõem. Modelos, preços e acessibilidade são atualizados automaticamente quando permitido. Um site acessível não comprova cadastro bem-sucedido nem acesso aos modelos.</p></section>
+    <section><h2>Créditos no primeiro dia / plano</h2><dl class="kv"><dt>Créditos no primeiro dia / plano</dt><dd><b>200 pontos</b></dd><dt>Avaliação</dt><dd><a href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1)</a></dd><dt>Código de resgate do grupo do Telegram</dt><dd>100 pontos</dd><dt>Créditos diários</dt><dd>100 pontos/dia · Check-in diário</dd><dt>Status</dt><dd>Acessível</dd><dt>Versão do painel</dt><dd>0.2.30</dd><dt>Métodos de login</dt><dd>LinuxDO / E-mail / Senha</dd><dt>Latência da API</dt><dd>901 ms</dd><dt>Dados atualizados em</dt><dd>2026-12-24 15:43 UTC</dd><dt>Observações</dt><dd>Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换”</dd></dl><p class="section-copy">As regras de crédito são registradas manualmente a partir de comunicados; as APIs públicas nem sempre as expõem. Modelos, preços e acessibilidade são atualizados automaticamente quando permitido. Um site acessível não comprova cadastro bem-sucedido nem acesso aos modelos.</p></section>
     <section><h2>Requisitos de cadastro</h2><p class="section-copy">Os créditos vêm do grupo do Telegram: abra o link desta página https://t.me/+D78ZY7g6x4MzNDBh (um convite pessoal para o grupo; entrar por ele conta como indicação), entre em “keyruo公益”, mande DM ao bot do grupo e toque no botão para receber um código de resgate de 100 pontos. É preciso ter conta no Telegram. O cadastro em https://www.keyruo.com não pede código de convite nem código de verificação por e-mail: cadastre-se com e-mail e senha ou entre com LINUX DO. Depois de entrar, resgate o código na página “兑换” (Resgatar) e crie uma chave em “API 密钥” (chaves de API). A redefinição de senha está desativada, então guarde bem sua senha.</p>
       </section>
     <section><h2>Recompensas, limites e cuidados importantes</h2><p class="section-copy">O check-in diário dá +100 pontos; a partir de uma sequência de 3 dias, cada check-in dá +300. Quem convida ganha 1.000 pontos por amigo que entra no grupo pelo seu link, mais 500 / 1.000 / 3.000 pontos extras ao chegar a 3 / 5 / 10 convites válidos; isso vai para quem convida e não entra no seu crédito do primeiro dia. O site não divulga conversão de pontos para USD nem oferece recarga, então os créditos aparecem em pontos e ficam fora dos totais em USD. As configurações públicas indicam https://api.keyruo.com como base da API: o Claude Code usa o endpoint compatível com Anthropic, e Codex, Cursor e SDKs usam https://api.keyruo.com/v1. Não há lista pública de modelos; confira os modelos disponíveis no console. Verificado em 2026-12-09 pelas configurações públicas, pelos endpoints da API e pela página pública do grupo do Telegram (cerca de 1.700 membros); os valores em pontos vêm do pedido de inclusão (Issue #118), e o resgate e as chamadas de modelo não foram testados.</p></section>
     <section id="setup"><h2>Configuração do cliente</h2><p class="section-copy">Crie uma chave de API no painel e use apenas um modelo disponível para sua conta. URLs base Anthropic não incluem /v1; as compatíveis com OpenAI geralmente incluem. Um endpoint de protocolo não garante suporte a todos os modelos ou clientes.</p>
       <h3>Claude Code (compatível com Anthropic, Base URL sem /v1)</h3>
-      <pre><code>export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=&lt;veja o ID do modelo no painel&gt;
+      <pre><code>export ANTHROPIC_BASE_URL=&quot;https://api.keyruo.com&quot;
+export ANTHROPIC_AUTH_TOKEN=&quot;SUA_API_KEY&quot;
+export ANTHROPIC_MODEL=&quot;&lt;veja o ID do modelo no painel&gt;&quot;
 npm install -g @anthropic-ai/claude-code@latest &amp;&amp; claude</code></pre><button class="copy" type="button">Copiar configuração</button>
 <h3>Codex CLI (Compatível com OpenAI, adicione em ~/.codex/config.toml)</h3>
       <pre><code>model = &quot;&lt;veja o ID do modelo no painel&gt;&quot;
@@ -436,7 +436,7 @@ wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">Copia
     </div>
   </section>
     <section><h2>Dados públicos dos modelos</h2><p class="section-copy">Somente modelos retornados pelos dados públicos são listados; a ausência de dados não significa ausência de modelos. Confirme preços atuais, grupos da conta e disponibilidade no painel. Preços por requisição não são preços por token.</p><p class="section-copy">Não divulgado publicamente</p></section>
-    <section><h2>Disponibilidade nos últimos 7 dias</h2><p class="hint">37 verificações automáticas nos últimos 7 dias, 37 online (100%).</p>
+    <section><h2>Disponibilidade nos últimos 7 dias</h2><p class="hint">38 verificações automáticas nos últimos 7 dias, 38 online (100%).</p>
     <p><a class="navlink" href="../../../status/">Ver disponibilidade de todos os serviços →</a></p></section>
     <section><h2>Perguntas frequentes</h2>
       <details><summary>Por que meus créditos não aparecem após cadastrar no KEY RUO?</summary><p>Muitos serviços liberam o saldo inicial no login. Faça logout e login novamente; um $0 momentâneo geralmente é cache do navegador.</p></details>
@@ -477,7 +477,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
 </script>
   <footer>
     <h2>Segurança e transparência</h2><ul><li>Os links podem conter códigos de indicação. Cada provedor define recompensas e elegibilidade; cadastrar-se não garante uma recompensa.</li><li>Este é um diretório independente, não um operador nem uma garantia de disponibilidade. Ofertas gratuitas, preços e regras podem mudar ou desaparecer.</li><li>Não envie segredos de produção, dados privados ou código de empresas a gateways desconhecidos. Use APIs oficiais para tarefas importantes.</li><li>Respeite os termos dos provedores e dos serviços de origem. Não crie contas em massa, abuse de promoções ou revenda créditos.</li><li>As sugestões nas Issues são publicadas pela comunidade e podem não estar verificadas. Avalie-as antes de se cadastrar.</li></ul>
-    <p>Dados atualizados em: 2026-12-24 15:40 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">Repositório no GitHub</a> · <a href="https://ai.6659993.xyz/">Fórum Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Extensão de check-in automático</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Canal Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Feed Atom (chinês)</a></p>
+    <p>Dados atualizados em: 2026-12-24 15:43 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">Repositório no GitHub</a> · <a href="https://ai.6659993.xyz/">Fórum Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Extensão de check-in automático</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Canal Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Feed Atom (chinês)</a></p>
   </footer>
 </div>
 </body>

@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89%E6%95%B0-20%20%E3%82%B5%E3%82%A4%E3%83%88-blue" alt="掲載数">
   <img src="https://img.shields.io/badge/%E7%A8%BC%E5%83%8D%E4%B8%AD-20%2F20-brightgreen" alt="稼働中">
   <img src="https://img.shields.io/badge/%E5%88%9D%E6%97%A5%E6%9C%80%E5%A4%A7-%E6%9C%80%E5%A4%A7%20%241000-success" alt="初日最大">
-  <img src="https://img.shields.io/badge/%E3%83%87%E3%83%BC%E3%82%BF%E6%9B%B4%E6%96%B0%E6%97%A5%E6%99%82-2026--12--24%2015.40%20UTC-informational" alt="データ更新日時">
+  <img src="https://img.shields.io/badge/%E3%83%87%E3%83%BC%E3%82%BF%E6%9B%B4%E6%96%B0%E6%97%A5%E6%99%82-2026--12--24%2015.43%20UTC-informational" alt="データ更新日時">
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@
 | **万家灯火** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 サイト内単位（米ドルではありません） + ¥2 汎用体験クレジット** | QQ 参加・アカウント連携後に受け取り 50 サイト内単位（米ドルではありません） + ¥2 汎用体験クレジット | CNY 10 チャージ後、毎日のチェックインで通常残高 CNY 0.1～1 をランダム付与 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 中国系モデル** | [サービスを開く / 登録 →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | リンクに含まれます | QQ グループ 1064350952 への参加・QQ 連携で受け取り。50 単位は指定 GPT グループ専用で 1 か月有効、体験・チェックイン枠は通常残高 |
 | **Claude Agent** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-claudeagent) | **公表されていません** | — | チェックインなし | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [サービスを開く / 登録 →](https://claudeagent.com.cn/sign-up?aff=MW5x) | リンクに含まれます | 従量課金の Claude 中継について、回答の質が良いという利用者の声があります。 |
 
-> **データ更新日時:** `2026-12-24 15:40 UTC` · 初日のクレジット = 登録 + 紹介 + 初回チェックイン（または 1 日分の日次枠）。各サービスで独立した残高であり、現金ではありません。ポイント、サイト内単位、有料プラン、アーカイブ済みサービス、登録停止中のサービスは米ドル合計から除外します。条件と実際の付与額は異なる場合があります。
+> **データ更新日時:** `2026-12-24 15:43 UTC` · 初日のクレジット = 登録 + 紹介 + 初回チェックイン（または 1 日分の日次枠）。各サービスで独立した残高であり、現金ではありません。ポイント、サイト内単位、有料プラン、アーカイブ済みサービス、登録停止中のサービスは米ドル合計から除外します。条件と実際の付与額は異なる場合があります。
 >
 > 「ユーザー評価」は [Tokenhub FREE フォーラム](https://ai.6659993.xyz/ratings) の認証済みメンバーによるスコアのみ集計し、このページと同期更新します。運営者自身による評価や有料改変はできません。
 >
@@ -135,8 +135,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.27
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 474 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 584 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 完全な紹介リンク（aff=DL3GJB6SVB 保持）を使用；@qq.com 認証のみ、人民元 1:1・テキスト既定 0.12 倍率およびキャッシュヒット課金対応
 
 
@@ -186,7 +186,7 @@ Responses API ではストリーミングを有効にしてください。Base U
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +219,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-opendesign-router)
 - **毎日のクレジット**: Go プランは 5 時間/7 日サイクルで自動更新、従量課金 DeepSeek V4.1 Flash は 80% オフ。
 - **状態**: 到達可能
-- **API レイテンシ**: 208 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 240 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 100K+ Star の OpenDesign チーム製。初回決済でリセットカード 1 枚付与、CC Switch 対応、Alipay・Visa/Mastercard 対応。
 
 
@@ -240,9 +240,9 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +288,7 @@ Base URL = `https://amr-link.open-design.ai/v1`、API Key = 管理画面で作�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +325,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **毎日のクレジット**: 無料抽選＋チャージ割引クーポン
 - **状態**: 到達可能
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 575 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 597 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: QQグループに参加すると、さらに多くの特典を利用できます
 
 
@@ -348,9 +348,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +396,7 @@ Base URL = `https://docode.cc/v1`、API Key = 管理画面で作成したキー�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +433,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 2.32.1
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 516 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 623 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: QQ グループ 894796942 で「/绑定」と登録メールを送信して受け取り。サイトアカウント・QQ ごとに 1 回のみ
 
 
@@ -454,9 +454,9 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +502,7 @@ Base URL = `https://redapi.vip/v1`、API Key = 管理画面で作成したキー
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -536,8 +536,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **紹介特典**: 300 サイト内単位（米ドルではありません）
 - **毎日のクレジット**: ≈100 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン
 - **状態**: 到達可能
-- **API レイテンシ**: 537 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 764 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main（ref=2RC5XYZJ 保持）で登録後、https://api.12zx.net で本体 OIDC ログイン；OpenAI /v1/responses のみ対応（/v1/messages・/v1/chat/completions 停止）；開発限定・呼び出しデータ収集あり・交換後 24 時間失効
 
 
@@ -587,7 +587,7 @@ Responses API ではストリーミングを有効にしてください。Base U
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -622,8 +622,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.18
 - **ログイン方法**: LinuxDO / メール / パスワード
-- **API レイテンシ**: 613 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 667 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 登録招待コードは Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加してボットへ DM で取得。このページの aff は紹介者の紐付けのみ。ボットへの DM で新規枠と毎時チェックイン（3 単位/時間、1 日 24 回、グループ連投禁止）も利用可。コンソールでも毎日北京時間 12:00 から 50 サイト内単位
 
 
@@ -669,8 +669,8 @@ Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加後、ボットへ
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.18-upstreamhdr-keylimit
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 664 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 661 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）で招待コードを受け取り、このページのリンクから登録：初回の有効な呼び出し後に 800 サイト内単位、有効利用額 500 到達でさらに 1000
 
 
@@ -714,8 +714,8 @@ OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コス�
 - **この招待リンクから登録**: $1000
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 1281 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 886 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 倍率 0.25、GPT6a、豊富なクレジット。登録特典を受け取るには、この招待リンクを使用してください
 
 
@@ -759,8 +759,8 @@ Telegram で招待リンク全体を開き、start=inv_8111640723 を保持し�
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.29
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 728 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 717 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 完全な招待リンクで登録し、aff=EAP5TEKHSWUR を保持して先にチェックイン。OpenAI Responses のエンドポイント https://jarvisai.to/v1 を使用
 
 
@@ -810,7 +810,7 @@ Responses API ではストリーミングを有効にしてください。Base U
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -848,8 +848,8 @@ curl -s https://jarvisai.to/v1/responses \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.30
 - **ログイン方法**: LinuxDO / メール / パスワード
-- **API レイテンシ**: 720 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 901 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: このページのリンクから Telegram グループ「keyruo公益」に参加し、ボットに DM して 100 ポイントの引き換えコードを受け取ったら、https://www.keyruo.com で登録（または LINUX DO でログイン）して「兑换」ページで引き換え
 
 
@@ -869,9 +869,9 @@ curl -s https://jarvisai.to/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -917,7 +917,7 @@ Base URL = `https://api.keyruo.com/v1`、API Key = 管理画面で作成した�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -954,8 +954,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.29
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 894 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 737 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 北京時間 0 時にリセット：「每日领取」で残高がその日の枠まで補充（最低 200 サイト内単位、繰り越しなし）。ボーナスコードは 16:00 と 20:00 に https://t.me/openminds_one で配布
 
 
@@ -1002,7 +1002,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: init-20260918-cbda758f
 - **ログイン方法**: GitHub / LinuxDO
-- **API レイテンシ**: 255 ms
+- **API レイテンシ**: 309 ms
 - **データ更新日時**: 2026-09-23 14:55 UTC
 - **備考**: 登録には作成から 1 年以上の GitHub アカウントが必要
 
@@ -1023,9 +1023,9 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1071,7 +1071,7 @@ Base URL = `https://agentrouter.org/v1`、API Key = 管理画面で作成した�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1115,8 +1115,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **紹介特典**: $10
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 1812 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 3317 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 招待の段階報酬は最大 300 クレジット。GPT-6.2 の期間限定 10 倍トークンで換算すると約 3,000 米ドル分の GPT 利用量
 
 
@@ -1160,8 +1160,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **紹介特典**: $50
 - **毎日のクレジット**: $25/日 · 毎日のチェックイン
 - **状態**: 到達可能
-- **API レイテンシ**: 144 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 177 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 登録にはレベル 2 の LinuxDO アカウントが必要
 
 
@@ -1181,9 +1181,9 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1229,7 +1229,7 @@ Base URL = `https://anyrouter.top/v1`、API Key = 管理画面で作成したキ
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1267,8 +1267,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.0.160
 - **ログイン方法**: OIDC (NodeLoc) / メール / パスワード
-- **API レイテンシ**: 1340 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 1932 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください
 
 
@@ -1310,8 +1310,8 @@ aff=5KUZBJEE7FYT を含む紹介リンクを開き、対応するメールアド
 - **登録特典**: $20
 - **毎日のクレジット**: 毎日のチェックインに対応
 - **状態**: 到達可能
-- **API レイテンシ**: 1523 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 1826 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: QQグループ 239561070 への参加が必要
 
 
@@ -1359,7 +1359,7 @@ Base URL = `https://primerelay.online/v1`、API Key = 管理画面で作成し�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1392,8 +1392,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **登録特典**: $10
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 1840 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 2438 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 
 
 #### 登録条件
@@ -1434,8 +1434,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **紹介特典**: 600 ポイント
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 210 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 237 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 
 
 #### 登録条件
@@ -1479,8 +1479,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 2.32.1
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 1717 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 3157 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: QQ グループ 1064350952 への参加・QQ 連携で受け取り。50 単位は指定 GPT グループ専用で 1 か月有効、体験・チェックイン枠は通常残高
 
 
@@ -1500,9 +1500,9 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1548,7 +1548,7 @@ Base URL = `https://wjapi.vip/v1`、API Key = 管理画面で作成したキー�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1583,8 +1583,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: v1.0.0-rc.21-rentals-v94-20261224
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 1745 ms
-- **データ更新日時**: 2026-12-24 15:40 UTC
+- **API レイテンシ**: 3316 ms
+- **データ更新日時**: 2026-12-24 15:43 UTC
 - **備考**: 従量課金の Claude 中継について、回答の質が良いという利用者の声があります。
 
 
@@ -1604,9 +1604,9 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1652,7 +1652,7 @@ Base URL = `https://claudeagent.com.cn/v1`、API Key = 管理画面で作成し�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1695,7 +1695,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 クレジット変動の通知を受け取る
 
-CI が 6 時間ごとに各サイトの公開エンドポイントを取得し、前回スナップショットと全項目を比較します（現在 469 サンプル・約 125.3 日分を蓄積）。クレジット増減、障害・復旧、モデルや価格の変更を自動記録します：
+CI が 6 時間ごとに各サイトの公開エンドポイントを取得し、前回スナップショットと全項目を比較します（現在 470 サンプル・約 125.3 日分を蓄積）。クレジット増減、障害・復旧、モデルや価格の変更を自動記録します：
 
 - GitHub 右上の Watch → Custom → Releases を選ぶと重要変更がメール通知されます
 - [Atom フィード（中国語）](https://panxunying.github.io/ai-coding-welfare/feed.xml) を RSS リーダー・Feedly・Telegram Bot で購読できます

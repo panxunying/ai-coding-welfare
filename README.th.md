@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-20%20%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-blue" alt="จำนวนเว็บ">
   <img src="https://img.shields.io/badge/%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-20%2F20-brightgreen" alt="ออนไลน์">
   <img src="https://img.shields.io/badge/%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%81%E0%B8%A3%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94-%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%20%241000-success" alt="วันแรกสูงสุด">
-  <img src="https://img.shields.io/badge/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-2026--12--24%2015.40%20UTC-informational" alt="อัปเดตข้อมูลล่าสุด">
+  <img src="https://img.shields.io/badge/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-2026--12--24%2015.43%20UTC-informational" alt="อัปเดตข้อมูลล่าสุด">
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@
 | **万家灯火** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + ¥2 เครดิตทดลองทั่วไป** | รับสิทธิ์หลังเข้ากลุ่ม QQ และผูกบัญชี 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + ¥2 เครดิตทดลองทั่วไป | หลังเติมเงิน CNY 10: สุ่มรับ CNY 0.1–1 เข้าบัญชีทั่วไปต่อการเช็กอินรายวัน | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / โมเดลจีน** | [เปิดบริการ / สมัครสมาชิก →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | แนบในลิงก์แล้ว | เข้ากลุ่ม QQ 1064350952 และผูก QQ เพื่อรับสิทธิ์; 50 หน่วยใช้ได้เฉพาะกลุ่ม GPT ที่กำหนดนาน 1 เดือน ส่วนเครดิตทดลอง/เช็กอินเป็นยอดคงเหลือทั่วไป |
 | **Claude Agent** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-claudeagent) | **ไม่ได้ระบุต่อสาธารณะ** | — | ไม่มีเช็กอิน | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [เปิดบริการ / สมัครสมาชิก →](https://claudeagent.com.cn/sign-up?aff=MW5x) | แนบในลิงก์แล้ว | มีผู้ใช้รายงานว่าคุณภาพคำตอบของรีเลย์ Claude แบบจ่ายตามจริงอยู่ในเกณฑ์ดี |
 
-> **อัปเดตข้อมูลล่าสุด:** `2026-12-24 15:40 UTC` · เครดิตวันแรก = โบนัสสมัครใหม่ + โบนัสแนะนำ + เช็กอินครั้งแรก (หรือโควตารายวัน 1 รอบ) เครดิตเป็นยอดคงเหลือแยกของแต่ละบริการ ไม่ใช่เงินสด คะแนน หน่วยของเว็บไซต์ แพ็กเกจแบบชำระเงิน บริการที่เก็บถาวร และบริการที่ปิดรับสมัครจะไม่นับรวมในยอดรวม USD เงื่อนไขและจำนวนที่ได้รับจริงอาจแตกต่างกันไป
+> **อัปเดตข้อมูลล่าสุด:** `2026-12-24 15:43 UTC` · เครดิตวันแรก = โบนัสสมัครใหม่ + โบนัสแนะนำ + เช็กอินครั้งแรก (หรือโควตารายวัน 1 รอบ) เครดิตเป็นยอดคงเหลือแยกของแต่ละบริการ ไม่ใช่เงินสด คะแนน หน่วยของเว็บไซต์ แพ็กเกจแบบชำระเงิน บริการที่เก็บถาวร และบริการที่ปิดรับสมัครจะไม่นับรวมในยอดรวม USD เงื่อนไขและจำนวนที่ได้รับจริงอาจแตกต่างกันไป
 >
 > “คะแนนผู้ใช้” ดึงจาก [ฟอรัม Tokenhub FREE](https://ai.6659993.xyz/ratings) โดยนับเฉพาะสมาชิกที่ยืนยันตัวตนแล้วและอัปเดตพร้อมหน้านี้ ผู้ดูแลเว็บไม่สามารถให้คะแนนเว็บตนเองหรือจ่ายเงินแก้คะแนนได้
 >
@@ -135,8 +135,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.27
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 474 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 584 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: ใช้ลิงก์แนะนำแบบเต็ม (คง aff=DL3GJB6SVB); ยืนยันอีเมล @qq.com เท่านั้น อัตราเติมเงินหยวน 1:1 และตัวคูณข้อความเริ่มต้น 0.12x พร้อมคิดราคาตาม cache-hit
 
 
@@ -186,7 +186,7 @@ Responses API ต้องเปิด streaming โดยตั้งค่า 
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +219,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-opendesign-router)
 - **เครดิตรายวัน**: แพ็กเกจ Go รีเฟรชตามรอบ 5h/7d แบบต่อเนื่อง ส่วน DeepSeek V4.1 Flash แบบจ่ายตามการใช้งานลด 80%
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 208 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 240 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: พัฒนาโดยทีม OpenDesign ที่มีมากกว่า 100K ดาว รับการ์ดรีเซ็ตโควตาเมื่อชำระเงินครั้งแรก ตั้งค่าผ่าน CC Switch ได้ในคลิกเดียว รองรับ Alipay และ Visa/Mastercard
 
 
@@ -240,9 +240,9 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=<ดูชื่อรุ่นโมเดลในแดชบอร์ด>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +288,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +325,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **เครดิตรายวัน**: จับรางวัลฟรี + คูปองส่วนลดเติมเงิน
 - **สถานะ**: เข้าถึงได้
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 575 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 597 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: เข้าร่วมกลุ่ม QQ เพื่อปลดล็อกสิทธิพิเศษเพิ่มเติมอีกมากมาย
 
 
@@ -348,9 +348,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=<ดูชื่อรุ่นโมเดลในแดชบอร์ด>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +396,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +433,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 2.32.1
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 516 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 623 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: กลุ่ม QQ 894796942: ส่ง “/绑定” ตามด้วยอีเมลที่สมัครเพื่อรับสิทธิ์ จำกัด 1 ครั้งต่อบัญชีเว็บและบัญชี QQ
 
 
@@ -454,9 +454,9 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=<ดูชื่อรุ่นโมเดลในแดชบอร์ด>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +502,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -536,8 +536,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **โบนัสแนะนำ**: 300 หน่วยของเว็บไซต์ (ไม่ใช่ USD)
 - **เครดิตรายวัน**: ≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 537 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 764 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: สมัครผ่าน https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (คง ref=2RC5XYZJ) แล้วเข้าสู่ระบบที่ https://api.12zx.net ด้วย OIDC เว็บหลัก; รองรับเฉพาะ OpenAI /v1/responses (ปิด /v1/messages และ /v1/chat/completions); เฉพาะงานเขียนโค้ด เก็บข้อมูลคำขอเป็นค่าเริ่มต้น และโทเคนที่แลกหมดอายุใน 24 ชม.
 
 
@@ -587,7 +587,7 @@ Responses API ต้องเปิด streaming โดยตั้งค่า 
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -622,8 +622,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.18
 - **วิธีเข้าสู่ระบบ**: LinuxDO / อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 613 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 667 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: รับรหัสเชิญสมัครโดยเข้ากลุ่ม Telegram https://t.me/+FSgo-MTBEN5hNGY0 แล้ว DM หาบอต; aff หน้านี้ใช้ผูกผู้แนะนำเท่านั้น DM บอตเพื่อรับเครดิตผู้ใช้ใหม่และเช็กอินทุกชั่วโมง (3 หน่วย/ชม., 24 ครั้ง/วัน ห้ามสแปมในกลุ่ม); คอนโซลมีเช็กอินรายวันอีก 50 หน่วยของเว็บไซต์ตั้งแต่ 12:00 น. เวลาปักกิ่ง
 
 
@@ -669,8 +669,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.18-upstreamhdr-keylimit
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 664 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 661 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: รับรหัสเชิญจาก @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); สมัครผ่านลิงก์หน้านี้รับ 800 หน่วยของเว็บไซต์หลังเรียกใช้จริงครั้งแรก และเพิ่มอีก 1000 เมื่อใช้งานจริงครบ 500
 
 
@@ -714,8 +714,8 @@ OmniAI ให้บริการเข้าถึง GPT-6-series API ฟร�
 - **สมัครผ่านลิงก์แนะนำนี้**: $1000
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 1281 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 886 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: ตัวคูณ 0.25 ใช้ GPT6a ได้ พร้อมเครดิตจำนวนมาก ใช้ลิงก์แนะนำนี้เพื่อรับรางวัลสมัครใหม่
 
 
@@ -759,8 +759,8 @@ OmniAI ให้บริการเข้าถึง GPT-6-series API ฟร�
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.29
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 728 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 717 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: สมัครผ่านลิงก์แนะนำแบบเต็ม คง aff=EAP5TEKHSWUR เช็กอินก่อนใช้งาน และใช้เอนด์พอยต์ OpenAI Responses ที่ https://jarvisai.to/v1
 
 
@@ -810,7 +810,7 @@ Responses API ต้องเปิด streaming โดยตั้งค่า 
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -848,8 +848,8 @@ curl -s https://jarvisai.to/v1/responses \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.30
 - **วิธีเข้าสู่ระบบ**: LinuxDO / อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 720 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 901 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: เข้าร่วมกลุ่ม Telegram “keyruo公益” ผ่านลิงก์หน้านี้แล้วทักบอตเพื่อรับรหัสแลก 100 คะแนน จากนั้นสมัครที่ https://www.keyruo.com (หรือล็อกอินด้วย LINUX DO) แล้วนำไปแลกในหน้า “兑换”
 
 
@@ -869,9 +869,9 @@ curl -s https://jarvisai.to/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=<ดูชื่อรุ่นโมเดลในแดชบอร์ด>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -917,7 +917,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -954,8 +954,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.29
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 894 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 737 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: รีเฟรชเวลา 00:00 น. เวลาปักกิ่ง: “每日领取” เติมยอดให้ถึงโควตาประจำวัน (อย่างน้อย 200 หน่วยของเว็บไซต์ ไม่ทบยอด); แจกโค้ดโบนัสเวลา 16:00 น. และ 20:00 น. ที่ https://t.me/openminds_one
 
 
@@ -1002,7 +1002,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: init-20260918-cbda758f
 - **วิธีเข้าสู่ระบบ**: GitHub / LinuxDO
-- **ความหน่วง API**: 255 ms
+- **ความหน่วง API**: 309 ms
 - **อัปเดตข้อมูลล่าสุด**: 2026-09-23 14:55 UTC
 - **หมายเหตุ**: การสมัครต้องใช้บัญชี GitHub ที่มีอายุอย่างน้อย 1 ปี
 
@@ -1023,9 +1023,9 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1071,7 +1071,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1115,8 +1115,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **โบนัสแนะนำ**: $10
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 1812 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 3317 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: รางวัลแนะนำแบบขั้นบันไดรวมสูงสุด 300 เครดิต เทียบเท่าการใช้งาน GPT ราว US$3,000 ที่อัตราโปรโมชันโทเคน GPT-6.2 10×
 
 
@@ -1160,8 +1160,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **โบนัสแนะนำ**: $50
 - **เครดิตรายวัน**: $25/วัน · เช็กอินรายวัน
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 144 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 177 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: การสมัครต้องใช้บัญชี LinuxDO ระดับ 2
 
 
@@ -1181,9 +1181,9 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=<ดูชื่อรุ่นโมเดลในแดชบอร์ด>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1229,7 +1229,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1267,8 +1267,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.0.160
 - **วิธีเข้าสู่ระบบ**: OIDC (NodeLoc) / อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 1340 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 1932 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: เข้าร่วมกลุ่ม QQ 367746547 และขอรับแพ็กทดลองผู้ใช้ใหม่จากเจ้าของกลุ่ม
 
 
@@ -1310,8 +1310,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **สมัครใหม่**: $20
 - **เครดิตรายวัน**: รองรับการเช็กอินรายวัน
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 1523 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 1826 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: ต้องเข้าร่วมกลุ่ม QQ 239561070
 
 
@@ -1359,7 +1359,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1392,8 +1392,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **สมัครใหม่**: $10
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 1840 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 2438 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 
 
 #### เงื่อนไขการสมัครสมาชิก
@@ -1434,8 +1434,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **โบนัสแนะนำ**: 600 คะแนน
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 210 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 237 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 
 
 #### เงื่อนไขการสมัครสมาชิก
@@ -1479,8 +1479,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 2.32.1
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 1717 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 3157 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: เข้ากลุ่ม QQ 1064350952 และผูก QQ เพื่อรับสิทธิ์; 50 หน่วยใช้ได้เฉพาะกลุ่ม GPT ที่กำหนดนาน 1 เดือน ส่วนเครดิตทดลอง/เช็กอินเป็นยอดคงเหลือทั่วไป
 
 
@@ -1500,9 +1500,9 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=<ดูชื่อรุ่นโมเดลในแดชบอร์ด>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1548,7 +1548,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1583,8 +1583,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: v1.0.0-rc.21-rentals-v94-20261224
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 1745 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:40 UTC
+- **ความหน่วง API**: 3316 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-24 15:43 UTC
 - **หมายเหตุ**: มีผู้ใช้รายงานว่าคุณภาพคำตอบของรีเลย์ Claude แบบจ่ายตามจริงอยู่ในเกณฑ์ดี
 
 
@@ -1604,9 +1604,9 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=API_KEY_ของคุณ
-export ANTHROPIC_MODEL=<ดูชื่อรุ่นโมเดลในแดชบอร์ด>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1652,7 +1652,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1695,7 +1695,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 รับการแจ้งเตือนเมื่อเครดิตเปลี่ยน
 
-CI ตรวจสอบปลายทางสาธารณะทุก 6 ชั่วโมงและเทียบทุกฟิลด์กับสแนปช็อตก่อนหน้า (สะสมแล้ว 469 ตัวอย่าง ครอบคลุมราว 125.3 วัน) การปรับเครดิต เว็บล่ม/กลับมาใช้งาน และราคาโมเดลจะถูกบันทึกอัตโนมัติ:
+CI ตรวจสอบปลายทางสาธารณะทุก 6 ชั่วโมงและเทียบทุกฟิลด์กับสแนปช็อตก่อนหน้า (สะสมแล้ว 470 ตัวอย่าง ครอบคลุมราว 125.3 วัน) การปรับเครดิต เว็บล่ม/กลับมาใช้งาน และราคาโมเดลจะถูกบันทึกอัตโนมัติ:
 
 - คลิก Watch → Custom → Releases ที่มุมขวาบนของ GitHub เพื่อรับอีเมลแจ้งเตือนการเปลี่ยนแปลงสำคัญ
 - ติดตามผ่าน [ฟีด Atom (ภาษาจีน)](https://panxunying.github.io/ai-coding-welfare/feed.xml) ด้วยแอปอ่าน RSS, Feedly หรือบอต Telegram

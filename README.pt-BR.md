@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Sites-20%20sites-blue" alt="Sites">
   <img src="https://img.shields.io/badge/Online-20%2F20-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/M%C3%A1x.%20dia%201-At%C3%A9%20%241000-success" alt="Máx. dia 1">
-  <img src="https://img.shields.io/badge/Dados%20atualizados%20em-2026--12--24%2015.40%20UTC-informational" alt="Dados atualizados em">
+  <img src="https://img.shields.io/badge/Dados%20atualizados%20em-2026--12--24%2015.43%20UTC-informational" alt="Dados atualizados em">
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **万家灯火** | 🟢 Acessível | [Escrever avaliação](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 unidades internas (não USD) + ¥2 crédito geral de teste** | Receba após entrar no QQ e vincular a conta 50 unidades internas (não USD) + ¥2 crédito geral de teste | Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / modelos chineses** | [Abrir serviço / cadastrar →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Incluído no link | Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral |
 | **Claude Agent** | 🟢 Acessível | [Escrever avaliação](https://ai.6659993.xyz/t/site-claudeagent) | **Não divulgado publicamente** | — | Sem check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Abrir serviço / cadastrar →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Incluído no link | Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso. |
 
-> **Dados atualizados em:** `2026-12-24 15:40 UTC` · Crédito no primeiro dia = cadastro + indicação + primeiro check-in (ou uma cota diária). São saldos separados em cada serviço, não dinheiro. Pontos, unidades internas, planos pagos, serviços arquivados e cadastros fechados ficam fora do total em USD. Condições e créditos recebidos podem variar.
+> **Dados atualizados em:** `2026-12-24 15:43 UTC` · Crédito no primeiro dia = cadastro + indicação + primeiro check-in (ou uma cota diária). São saldos separados em cada serviço, não dinheiro. Pontos, unidades internas, planos pagos, serviços arquivados e cadastros fechados ficam fora do total em USD. Condições e créditos recebidos podem variar.
 >
 > “Avaliação dos usuários” vem do [Fórum Tokenhub FREE](https://ai.6659993.xyz/ratings), conta apenas membros verificados e atualiza junto com esta página. Operadores não podem avaliar o próprio serviço nem pagar para alterar a nota.
 >
@@ -135,8 +135,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Status**: Acessível
 - **Versão do painel**: 0.2.27
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 474 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 584 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Use o link completo (mantenha aff=DL3GJB6SVB); apenas e-mail @qq.com, recarga 1:1 em RMB e multiplicador de texto 0,12x com cobrança por cache
 
 
@@ -186,7 +186,7 @@ A API Responses exige streaming ativado; defina Base URL = `https://api.wuxianke
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +219,8 @@ Não divulgado publicamente
 - **Avaliação**: [Escrever avaliação](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Créditos diários**: Planos Go renovam em janelas de 5h/7d; DeepSeek V4.1 Flash pay-as-you-go com 80% de desconto.
 - **Status**: Acessível
-- **Latência da API**: 208 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 240 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Da equipe OpenDesign (100K+ estrelas); Reset Card bônus na 1ª compra, integração via CC Switch, aceita Alipay e Visa/Mastercard.
 
 
@@ -240,9 +240,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=<veja o ID do modelo no painel>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="<veja o ID do modelo no painel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +288,7 @@ Defina Base URL = `https://amr-link.open-design.ai/v1` e API Key = a chave criad
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +325,8 @@ Não divulgado publicamente
 - **Créditos diários**: Sorteio grátis + cupons de desconto para recarga
 - **Status**: Acessível
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 575 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 597 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Entre no grupo do QQ para desbloquear muito mais benefícios
 
 
@@ -348,9 +348,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=<veja o ID do modelo no painel>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="<veja o ID do modelo no painel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +396,7 @@ Defina Base URL = `https://docode.cc/v1` e API Key = a chave criada no seu paine
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<veja o ID do modelo no painel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +433,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 2.32.1
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 516 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 623 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ
 
 
@@ -454,9 +454,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=<veja o ID do modelo no painel>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="<veja o ID do modelo no painel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +502,7 @@ Defina Base URL = `https://redapi.vip/v1` e API Key = a chave criada no seu pain
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<veja o ID do modelo no painel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -536,8 +536,8 @@ Não divulgado publicamente
 - **Bônus de indicação**: 300 unidades internas (não USD)
 - **Créditos diários**: ≈100 unidades internas (não USD)/dia · Check-in diário
 - **Status**: Acessível
-- **Latência da API**: 537 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 764 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Cadastre-se via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (mantenha ref=2RC5XYZJ) e entre em https://api.12zx.net pelo OIDC principal; somente OpenAI /v1/responses (/v1/messages e /v1/chat/completions desativados); uso apenas em programação, coleta de dados ativa e validade de 24h após troca
 
 
@@ -587,7 +587,7 @@ A API Responses exige streaming ativado; defina Base URL = `https://api.12zx.net
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -622,8 +622,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.18
 - **Métodos de login**: LinuxDO / E-mail / Senha
-- **Latência da API**: 613 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 667 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Peça o código de convite entrando no grupo do Telegram https://t.me/+FSgo-MTBEN5hNGY0 e falando no privado com o bot; o aff desta página só vincula quem indicou. No privado com o bot também há crédito de boas-vindas e check-in por hora (3 unidades/hora, 24 vezes/dia; sem spam no grupo); console também dá 50 unidades internas por dia a partir das 12:00 no horário de Pequim
 
 
@@ -669,8 +669,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.18-upstreamhdr-keylimit
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 664 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 661 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido
 
 
@@ -714,8 +714,8 @@ Não divulgado publicamente
 - **Cadastre-se por este link de indicação**: $1000
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Latência da API**: 1281 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 886 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro
 
 
@@ -759,8 +759,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.29
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 728 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 717 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Cadastre-se pelo link completo, mantenha aff=EAP5TEKHSWUR, faça o check-in primeiro e use o endpoint OpenAI Responses https://jarvisai.to/v1
 
 
@@ -810,7 +810,7 @@ A API Responses exige streaming ativado; defina Base URL = `https://jarvisai.to/
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -848,8 +848,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.30
 - **Métodos de login**: LinuxDO / E-mail / Senha
-- **Latência da API**: 720 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 901 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换”
 
 
@@ -869,9 +869,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=<veja o ID do modelo no painel>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="<veja o ID do modelo no painel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -917,7 +917,7 @@ Defina Base URL = `https://api.keyruo.com/v1` e API Key = a chave criada no seu 
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<veja o ID do modelo no painel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -954,8 +954,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.29
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 894 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 737 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Zera à 0h no horário de Pequim: “每日领取” completa o saldo até a cota do dia (pelo menos 200 unidades internas, sem acumular); códigos bônus às 16:00 e 20:00 em https://t.me/openminds_one
 
 
@@ -1002,7 +1002,7 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: init-20260918-cbda758f
 - **Métodos de login**: GitHub / LinuxDO
-- **Latência da API**: 255 ms
+- **Latência da API**: 309 ms
 - **Dados atualizados em**: 2026-09-23 14:55 UTC
 - **Observações**: O cadastro exige uma conta GitHub com pelo menos 1 ano
 
@@ -1023,9 +1023,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1071,7 +1071,7 @@ Defina Base URL = `https://agentrouter.org/v1` e API Key = a chave criada no seu
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1115,8 +1115,8 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 - **Bônus de indicação**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Latência da API**: 1812 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 3317 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2
 
 
@@ -1160,8 +1160,8 @@ Não divulgado publicamente
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Latência da API**: 144 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 177 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: O cadastro exige uma conta LinuxDO de nível 2
 
 
@@ -1181,9 +1181,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=<veja o ID do modelo no painel>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="<veja o ID do modelo no painel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1229,7 +1229,7 @@ Defina Base URL = `https://anyrouter.top/v1` e API Key = a chave criada no seu p
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<veja o ID do modelo no painel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1267,8 +1267,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.0.160
 - **Métodos de login**: OIDC (NodeLoc) / E-mail / Senha
-- **Latência da API**: 1340 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 1932 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários
 
 
@@ -1310,8 +1310,8 @@ Não divulgado publicamente
 - **Cadastro**: $20
 - **Créditos diários**: Check-in diário disponível
 - **Status**: Acessível
-- **Latência da API**: 1523 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 1826 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: É necessário entrar no grupo do QQ 239561070
 
 
@@ -1359,7 +1359,7 @@ Defina Base URL = `https://primerelay.online/v1` e API Key = a chave criada no s
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<veja o ID do modelo no painel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1392,8 +1392,8 @@ Não divulgado publicamente
 - **Cadastro**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Latência da API**: 1840 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 2438 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 
 
 #### Requisitos de cadastro
@@ -1434,8 +1434,8 @@ Não divulgado publicamente
 - **Bônus de indicação**: 600 pontos
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Latência da API**: 210 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 237 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 
 
 #### Requisitos de cadastro
@@ -1479,8 +1479,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 2.32.1
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 1717 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 3157 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral
 
 
@@ -1500,9 +1500,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=<veja o ID do modelo no painel>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="<veja o ID do modelo no painel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1548,7 +1548,7 @@ Defina Base URL = `https://wjapi.vip/v1` e API Key = a chave criada no seu paine
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<veja o ID do modelo no painel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1583,8 +1583,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: v1.0.0-rc.21-rentals-v94-20261224
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 1745 ms
-- **Dados atualizados em**: 2026-12-24 15:40 UTC
+- **Latência da API**: 3316 ms
+- **Dados atualizados em**: 2026-12-24 15:43 UTC
 - **Observações**: Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso.
 
 
@@ -1604,9 +1604,9 @@ Crie uma chave de API no painel e use apenas um modelo disponível para sua cont
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=SUA_API_KEY
-export ANTHROPIC_MODEL=<veja o ID do modelo no painel>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="SUA_API_KEY"
+export ANTHROPIC_MODEL="<veja o ID do modelo no painel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1652,7 +1652,7 @@ Defina Base URL = `https://claudeagent.com.cn/v1` e API Key = a chave criada no 
 <details><summary><b>Teste de conectividade</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<veja o ID do modelo no painel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1695,7 +1695,7 @@ Não são mais recomendados para cadastro, incluídos nos totais ou verificados 
 
 ## 🔔 Receba avisos quando os créditos mudarem
 
-O CI consulta os endpoints públicos a cada 6 horas e compara cada campo com a captura anterior (469 amostras em ≈125.3 dias até agora). Mudanças de saldo, quedas, recuperações e preços são registrados automaticamente:
+O CI consulta os endpoints públicos a cada 6 horas e compara cada campo com a captura anterior (470 amostras em ≈125.3 dias até agora). Mudanças de saldo, quedas, recuperações e preços são registrados automaticamente:
 
 - Clique em Watch → Custom → Releases no canto superior direito do GitHub para alertas por e-mail
 - Assine via [Feed Atom (chinês)](https://panxunying.github.io/ai-coding-welfare/feed.xml) em qualquer leitor RSS, Feedly ou bot do Telegram

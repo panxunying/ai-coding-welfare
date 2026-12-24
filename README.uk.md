@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82%D1%96%D0%B2-20%20%D1%81%D0%B0%D0%B9%D1%82%D1%96%D0%B2-blue" alt="Сайтів">
   <img src="https://img.shields.io/badge/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-20%2F20-brightgreen" alt="Онлайн">
   <img src="https://img.shields.io/badge/%D0%94%D0%B5%D0%BD%D1%8C%201%20%D0%BC%D0%B0%D0%BA%D1%81.-%D0%94%D0%BE%20%241000-success" alt="День 1 макс.">
-  <img src="https://img.shields.io/badge/%D0%97%D0%BD%D1%96%D0%BC%D0%BE%D0%BA%20%D0%BE%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE-2026--12--24%2015.40%20UTC-informational" alt="Знімок оновлено">
+  <img src="https://img.shields.io/badge/%D0%97%D0%BD%D1%96%D0%BC%D0%BE%D0%BA%20%D0%BE%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE-2026--12--24%2015.43%20UTC-informational" alt="Знімок оновлено">
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@
 | **万家灯火** | 🟢 Доступний | [Написати відгук](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 внутр. од. сайту (не USD) + ¥2 загальний пробний кредит** | Отримайте після вступу до QQ та прив'язки акаунта 50 внутр. од. сайту (не USD) + ¥2 загальний пробний кредит | Після поповнення на 10 CNY: випадкові 0.1–1 CNY на загальний баланс за щоденний чек-ін | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / китайські моделі** | [Відкрити сервіс / реєстрація →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | У посилання вшито | Приєднайтеся до групи QQ 1064350952 і прив'яжіть QQ для отримання; 50 одиниць покривають лише визначену групу GPT на один місяць, тоді як пробний кредит і чек-іни йдуть на загальний баланс |
 | **Claude Agent** | 🟢 Доступний | [Написати відгук](https://ai.6659993.xyz/t/site-claudeagent) | **Публічно не вказано** | — | Без чек-іну | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Відкрити сервіс / реєстрація →](https://claudeagent.com.cn/sign-up?aff=MW5x) | У посилання вшито | Користувач відзначає високу якість відповідей на релеї Claude з оплатою за фактом використання. |
 
-> **Знімок оновлено:** `2026-12-24 15:40 UTC` · Кредит 1-го дня = реєстрація + реферал + перший чек-ін (або один денний пул). Кредити — це окремі баланси сервісів, а не грошові кошти. Бали, внутрішні одиниці сайтів, платні тарифи, архівні сервіси та майданчики із закритою реєстрацією виключено з підсумку в USD. Умови й фактичні нарахування можуть різнитися.
+> **Знімок оновлено:** `2026-12-24 15:43 UTC` · Кредит 1-го дня = реєстрація + реферал + перший чек-ін (або один денний пул). Кредити — це окремі баланси сервісів, а не грошові кошти. Бали, внутрішні одиниці сайтів, платні тарифи, архівні сервіси та майданчики із закритою реєстрацією виключено з підсумку в USD. Умови й фактичні нарахування можуть різнитися.
 >
 > «Оцінка користувачів» береться з [Форум Tokenhub FREE](https://ai.6659993.xyz/ratings), враховує лише підтверджених учасників і оновлюється разом із цією сторінкою. Власники не можуть оцінювати власний сервіс або купувати зміну оцінки.
 >
@@ -135,8 +135,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Статус**: Доступний
 - **Версія панелі**: 0.2.27
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 474 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 584 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Використовуйте повне реферальне посилання (збережіть aff=DL3GJB6SVB); лише пошта @qq.com із підтвердженням, курс поповнення 1:1 у юанях і базовий текстовий множник 0.12x із тарифікацією кеш-влучень
 
 
@@ -186,7 +186,7 @@ Responses API потребує увімкненого стрімінгу; вка
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +219,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **Рейтинг**: [Написати відгук](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Щоденні кредити**: Ліміти Go оновлюються в ковзних вікнах 5h/7d; на DeepSeek V4.1 Flash з оплатою за використання діє знижка 80 %.
 - **Статус**: Доступний
-- **Затримка API**: 208 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 240 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Від команди OpenDesign (понад 100K зірок); картка скидання ліміту за перше платне замовлення, налаштування в один клік через CC Switch, оплата через Alipay і Visa/Mastercard.
 
 
@@ -240,9 +240,9 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<перевірте ID моделі в кабінеті>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<перевірте ID моделі в кабінеті>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +288,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +325,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **Щоденні кредити**: Безкоштовний розіграш + купони на знижку під час поповнення
 - **Статус**: Доступний
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 575 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 597 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Приєднайтеся до групи QQ, щоб отримати ще більше бонусів
 
 
@@ -348,9 +348,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<перевірте ID моделі в кабінеті>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<перевірте ID моделі в кабінеті>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +396,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<перевірте ID моделі в кабінеті>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +433,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **Статус**: Доступний
 - **Версія панелі**: 2.32.1
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 516 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 623 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Група QQ 894796942: надішліть «/绑定» і ваш email реєстрації для отримання; один раз на акаунт сайту та акаунт QQ
 
 
@@ -454,9 +454,9 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<перевірте ID моделі в кабінеті>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<перевірте ID моделі в кабінеті>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +502,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<перевірте ID моделі в кабінеті>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -536,8 +536,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **Реферальний бонус**: 300 внутр. од. сайту (не USD)
 - **Щоденні кредити**: ≈100 внутр. од. сайту (не USD)/день · Щоденний чек-ін
 - **Статус**: Доступний
-- **Затримка API**: 537 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 764 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Реєструйтеся за https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (збережіть ref=2RC5XYZJ), потім входьте на https://api.12zx.net через OIDC основного сайту; працює лише OpenAI /v1/responses (/v1/messages і /v1/chat/completions вимкнено); лише для коду, збір даних увімкнено за замовчуванням, строк дії обміняних токенів — 24 год
 
 
@@ -587,7 +587,7 @@ Responses API потребує увімкненого стрімінгу; вка
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -622,8 +622,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **Статус**: Доступний
 - **Версія панелі**: 0.2.18
 - **Способи входу**: LinuxDO / Пошта / Пароль
-- **Затримка API**: 613 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 667 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Отримайте інвайт-код для реєстрації, приєднавшись до Telegram-групи https://t.me/+FSgo-MTBEN5hNGY0 і написавши боту в ПП; код aff із цієї сторінки лише прив'язує запрошувача. Через ПП бота доступні бонус новачка та погодинні чек-іни (3 од./год, 24 рази/день; не спамити в групі); у консолі також є щоденний чек-ін на 50 одиниць сайту з 12:00 за пекінським часом
 
 
@@ -669,8 +669,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **Статус**: Доступний
 - **Версія панелі**: 0.2.18-upstreamhdr-keylimit
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 664 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 661 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Інвайт-код у @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); реєстрація за посиланням цієї сторінки дає 800 одиниць сайту після першого валідного виклику та ще 1000 після валідних витрат у 500
 
 
@@ -714,8 +714,8 @@ OmniAI пропонує безкоштовний безлімітний дост
 - **Реєстрація за цим реферальним посиланням**: $1000
 - **Щоденні кредити**: Публічно не вказано
 - **Статус**: Доступний
-- **Затримка API**: 1281 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 886 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Множник 0.25, GPT6a і щедрі кредити; використовуйте це реферальне посилання, щоб отримати бонус за реєстрацію
 
 
@@ -759,8 +759,8 @@ OmniAI пропонує безкоштовний безлімітний дост
 - **Статус**: Доступний
 - **Версія панелі**: 0.2.29
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 728 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 717 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Реєструйтеся за повним реферальним посиланням, збережіть aff=EAP5TEKHSWUR, спершу виконайте чек-ін і використовуйте ендпоїнт OpenAI Responses: https://jarvisai.to/v1
 
 
@@ -810,7 +810,7 @@ Responses API потребує увімкненого стрімінгу; вка
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -848,8 +848,8 @@ curl -s https://jarvisai.to/v1/responses \
 - **Статус**: Доступний
 - **Версія панелі**: 0.2.30
 - **Способи входу**: LinuxDO / Пошта / Пароль
-- **Затримка API**: 720 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 901 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Приєднайтеся до Telegram-групи «keyruo公益» за посиланням цієї сторінки й напишіть боту в ПП за кодом на 100 балів, потім зареєструйтеся на https://www.keyruo.com (або увійдіть через LINUX DO) та активуйте код на сторінці «兑换»
 
 
@@ -869,9 +869,9 @@ curl -s https://jarvisai.to/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<перевірте ID моделі в кабінеті>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<перевірте ID моделі в кабінеті>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -917,7 +917,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<перевірте ID моделі в кабінеті>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -954,8 +954,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **Статус**: Доступний
 - **Версія панелі**: 0.2.29
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 894 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 737 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Оновлюється о 00:00 за пекінським часом: «每日领取» поповнює баланс до денної квоти (щонайменше 200 одиниць сайту, без перенесення); роздача бонусних кодів о 16:00 та 20:00 у https://t.me/openminds_one
 
 
@@ -1002,7 +1002,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **Статус**: Доступний
 - **Версія панелі**: init-20260918-cbda758f
 - **Способи входу**: GitHub / LinuxDO
-- **Затримка API**: 255 ms
+- **Затримка API**: 309 ms
 - **Знімок оновлено**: 2026-09-23 14:55 UTC
 - **Примітки**: Для реєстрації потрібен акаунт GitHub віком від 1 року
 
@@ -1023,9 +1023,9 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1071,7 +1071,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1115,8 +1115,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **Реферальний бонус**: $10
 - **Щоденні кредити**: Публічно не вказано
 - **Статус**: Доступний
-- **Затримка API**: 1812 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 3317 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Реферальні рівні дають до 300 кредитів — близько US$3 000 використання GPT за тимчасової ставки 10× токенів GPT-6.2
 
 
@@ -1160,8 +1160,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **Реферальний бонус**: $50
 - **Щоденні кредити**: $25/день · Щоденний чек-ін
 - **Статус**: Доступний
-- **Затримка API**: 144 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 177 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Для реєстрації потрібен акаунт LinuxDO рівня 2
 
 
@@ -1181,9 +1181,9 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<перевірте ID моделі в кабінеті>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<перевірте ID моделі в кабінеті>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1229,7 +1229,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<перевірте ID моделі в кабінеті>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1267,8 +1267,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **Статус**: Доступний
 - **Версія панелі**: 0.0.160
 - **Способи входу**: OIDC (NodeLoc) / Пошта / Пароль
-- **Затримка API**: 1340 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 1932 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Приєднайтеся до групи QQ 367746547 і попросіть у власника групи пробний пакет новачка
 
 
@@ -1310,8 +1310,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **Реєстрація**: $20
 - **Щоденні кредити**: Підтримуються щоденні чек-іни
 - **Статус**: Доступний
-- **Затримка API**: 1523 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 1826 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Потрібно приєднатися до групи QQ 239561070
 
 
@@ -1359,7 +1359,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<перевірте ID моделі в кабінеті>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1392,8 +1392,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **Реєстрація**: $10
 - **Щоденні кредити**: Публічно не вказано
 - **Статус**: Доступний
-- **Затримка API**: 1840 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 2438 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 
 
 #### Вимоги до реєстрації
@@ -1434,8 +1434,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **Реферальний бонус**: 600 балів
 - **Щоденні кредити**: Публічно не вказано
 - **Статус**: Доступний
-- **Затримка API**: 210 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 237 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 
 
 #### Вимоги до реєстрації
@@ -1479,8 +1479,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **Статус**: Доступний
 - **Версія панелі**: 2.32.1
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 1717 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 3157 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Приєднайтеся до групи QQ 1064350952 і прив'яжіть QQ для отримання; 50 одиниць покривають лише визначену групу GPT на один місяць, тоді як пробний кредит і чек-іни йдуть на загальний баланс
 
 
@@ -1500,9 +1500,9 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<перевірте ID моделі в кабінеті>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<перевірте ID моделі в кабінеті>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1548,7 +1548,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<перевірте ID моделі в кабінеті>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1583,8 +1583,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **Статус**: Доступний
 - **Версія панелі**: v1.0.0-rc.21-rentals-v94-20261224
 - **Способи входу**: Пошта / Пароль
-- **Затримка API**: 1745 ms
-- **Знімок оновлено**: 2026-12-24 15:40 UTC
+- **Затримка API**: 3316 ms
+- **Знімок оновлено**: 2026-12-24 15:43 UTC
 - **Примітки**: Користувач відзначає високу якість відповідей на релеї Claude з оплатою за фактом використання.
 
 
@@ -1604,9 +1604,9 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<перевірте ID моделі в кабінеті>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<перевірте ID моделі в кабінеті>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1652,7 +1652,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Перевірка підключення</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<перевірте ID моделі в кабінеті>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1695,7 +1695,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 Сповіщення про зміну кредитів
 
-CI кожні 6 годин опитує публічні ендпоінти та звіряє кожне поле з попереднім знімком (вже зібрано 469 вимірів приблизно за 125.3 дн.). Зміни кредитів, збої, відновлення та оновлення цін фіксуються автоматично:
+CI кожні 6 годин опитує публічні ендпоінти та звіряє кожне поле з попереднім знімком (вже зібрано 470 вимірів приблизно за 125.3 дн.). Зміни кредитів, збої, відновлення та оновлення цін фіксуються автоматично:
 
 - Натисніть Watch → Custom → Releases у правому верхньому куті GitHub, щоб отримувати листи про важливі зміни
 - Підпишіться на [Atom-стрічка (кит.)](https://panxunying.github.io/ai-coding-welfare/feed.xml) у будь-якому RSS-рідері, Feedly або Telegram-боті

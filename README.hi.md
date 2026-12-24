@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-20%20%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-blue" alt="साइटें">
   <img src="https://img.shields.io/badge/%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-20%2F20-brightgreen" alt="ऑनलाइन">
   <img src="https://img.shields.io/badge/%E0%A4%A6%E0%A4%BF%E0%A4%A8%201%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%AE-%241000%20%E0%A4%A4%E0%A4%95-success" alt="दिन 1 अधिकतम">
-  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--24%2015.40%20UTC-informational" alt="डेटा अपडेट">
+  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--24%2015.43%20UTC-informational" alt="डेटा अपडेट">
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@
 | **万家灯火** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट** | QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट | CNY 10 रिचार्ज के बाद: प्रत्येक दैनिक चेक-इन पर सामान्य शेष राशि में यादृच्छिक CNY 0.1–1 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / चीनी मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | लिंक में शामिल | लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं |
 | **Claude Agent** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-claudeagent) | **सार्वजनिक रूप से नहीं बताया गया** | — | चेक-इन नहीं | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [सेवा खोलें / पंजीकरण करें →](https://claudeagent.com.cn/sign-up?aff=MW5x) | लिंक में शामिल | एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं। |
 
-> **डेटा अपडेट:** `2026-12-24 15:40 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
+> **डेटा अपडेट:** `2026-12-24 15:43 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
 >
 > “उपयोगकर्ता रेटिंग” [Tokenhub FREE फ़ोरम](https://ai.6659993.xyz/ratings) से ली जाती है, इसमें केवल सत्यापित सदस्यों की रेटिंग गिनी जाती है और यह इस पेज के साथ अपडेट होती है। संचालक अपनी सेवा को रेट या भुगतान करके स्कोर नहीं बदल सकते।
 >
@@ -135,8 +135,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.27
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 474 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 584 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग
 
 
@@ -186,7 +186,7 @@ Responses API के लिए स्ट्रीमिंग चालू ह�
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +219,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-opendesign-router)
 - **दैनिक क्रेडिट**: Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर।
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 208 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 240 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध।
 
 
@@ -240,9 +240,9 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=<डैशबोर्ड में उपलब्ध मॉडल ID देखें>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +288,7 @@ Base URL = `https://amr-link.open-design.ai/v1` और API Key = डैशबो
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +325,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **दैनिक क्रेडिट**: मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन
 - **स्थिति**: पहुँच योग्य
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 575 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 597 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ
 
 
@@ -348,9 +348,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=<डैशबोर्ड में उपलब्ध मॉडल ID देखें>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +396,7 @@ Base URL = `https://docode.cc/v1` और API Key = डैशबोर्ड म�
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +433,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 2.32.1
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 516 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 623 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार
 
 
@@ -454,9 +454,9 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=<डैशबोर्ड में उपलब्ध मॉडल ID देखें>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +502,7 @@ Base URL = `https://redapi.vip/v1` और API Key = डैशबोर्ड म
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -536,8 +536,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **रेफ़रल बोनस**: 300 साइट की इकाइयाँ (USD नहीं)
 - **दैनिक क्रेडिट**: ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 537 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 764 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (ref=2RC5XYZJ सहित) पर पंजीकरण कर https://api.12zx.net में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता
 
 
@@ -587,7 +587,7 @@ Responses API के लिए स्ट्रीमिंग चालू ह�
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -622,8 +622,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 613 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 667 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: पंजीकरण आमंत्रण कोड Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 में जुड़कर बॉट को निजी संदेश भेजकर लें; इस पेज का aff केवल रेफ़रर जोड़ता है। बॉट को DM करने पर नए सदस्य का क्रेडिट व हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार; समूह में स्पैम न करें) भी है; कंसोल में रोज़ बीजिंग समय 12:00 से 50 साइट इकाइयों का चेक-इन है
 
 
@@ -669,8 +669,8 @@ Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 से जुड़ने �
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18-upstreamhdr-keylimit
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 664 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 661 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) से आमंत्रण कोड लें; इस पेज के लिंक से पंजीकरण करें: पहली मान्य कॉल के बाद 800 साइट इकाइयाँ, 500 मान्य खर्च पर 1000 और
 
 
@@ -714,8 +714,8 @@ OmniAI GPT-6 सीरीज़ API मुफ़्त और असीमित
 - **इस रेफ़रल लिंक से पंजीकरण करें**: $1000
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1281 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 886 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: 0.25 गुणक, GPT6a और भरपूर क्रेडिट; पंजीकरण बोनस पाने के लिए इसी रेफ़रल लिंक का उपयोग करें
 
 
@@ -759,8 +759,8 @@ Telegram में पूरा रेफ़रल लिंक खोलें,
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 728 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 717 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक खोलें, aff=EAP5TEKHSWUR बनाए रखें, पहले check-in करें और https://jarvisai.to/v1 का OpenAI Responses endpoint इस्तेमाल करें
 
 
@@ -810,7 +810,7 @@ Responses API के लिए स्ट्रीमिंग चालू ह�
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -848,8 +848,8 @@ curl -s https://jarvisai.to/v1/responses \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.30
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 720 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 901 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: इस पेज के लिंक से Telegram समूह “keyruo公益” से जुड़ें और बॉट को DM करके 100 अंक का रिडेम्पशन कोड लें, फिर https://www.keyruo.com पर पंजीकरण करें (या LINUX DO से लॉगिन करें) और “兑换” पेज पर रिडीम करें
 
 
@@ -869,9 +869,9 @@ curl -s https://jarvisai.to/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=<डैशबोर्ड में उपलब्ध मॉडल ID देखें>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -917,7 +917,7 @@ Base URL = `https://api.keyruo.com/v1` और API Key = डैशबोर्ड
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -954,8 +954,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 894 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 737 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: बीजिंग समय 00:00 पर रीसेट: “每日领取” बैलेंस को दैनिक कोटे तक भरता है (कम से कम 200 साइट इकाइयाँ, आगे नहीं जुड़ता); बोनस कोड 16:00 और 20:00 बजे https://t.me/openminds_one पर
 
 
@@ -1002,7 +1002,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: init-20260918-cbda758f
 - **लॉगिन तरीके**: GitHub / LinuxDO
-- **API लेटेंसी**: 255 ms
+- **API लेटेंसी**: 309 ms
 - **डेटा अपडेट**: 2026-09-23 14:55 UTC
 - **टिप्पणी**: पंजीकरण के लिए कम से कम 1 वर्ष पुराना GitHub खाता चाहिए
 
@@ -1023,9 +1023,9 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1071,7 +1071,7 @@ Base URL = `https://agentrouter.org/v1` और API Key = डैशबोर्�
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1115,8 +1115,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **रेफ़रल बोनस**: $10
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1812 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 3317 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग
 
 
@@ -1160,8 +1160,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **रेफ़रल बोनस**: $50
 - **दैनिक क्रेडिट**: $25/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 144 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 177 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: पंजीकरण के लिए स्तर 2 का LinuxDO खाता चाहिए
 
 
@@ -1181,9 +1181,9 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=<डैशबोर्ड में उपलब्ध मॉडल ID देखें>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1229,7 +1229,7 @@ Base URL = `https://anyrouter.top/v1` और API Key = डैशबोर्ड 
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1267,8 +1267,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.0.160
 - **लॉगिन तरीके**: OIDC (NodeLoc) / ईमेल / पासवर्ड
-- **API लेटेंसी**: 1340 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 1932 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें
 
 
@@ -1310,8 +1310,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **पंजीकरण**: $20
 - **दैनिक क्रेडिट**: दैनिक चेक-इन उपलब्ध
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1523 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 1826 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: QQ समूह 239561070 में शामिल होना आवश्यक है
 
 
@@ -1359,7 +1359,7 @@ Base URL = `https://primerelay.online/v1` और API Key = डैशबोर्
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1392,8 +1392,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **पंजीकरण**: $10
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1840 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 2438 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 
 
 #### पंजीकरण की शर्तें
@@ -1434,8 +1434,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **रेफ़रल बोनस**: 600 अंक
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 210 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 237 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 
 
 #### पंजीकरण की शर्तें
@@ -1479,8 +1479,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 2.32.1
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 1717 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 3157 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं
 
 
@@ -1500,9 +1500,9 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=<डैशबोर्ड में उपलब्ध मॉडल ID देखें>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1548,7 +1548,7 @@ Base URL = `https://wjapi.vip/v1` और API Key = डैशबोर्ड म�
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1583,8 +1583,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: v1.0.0-rc.21-rentals-v94-20261224
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 1745 ms
-- **डेटा अपडेट**: 2026-12-24 15:40 UTC
+- **API लेटेंसी**: 3316 ms
+- **डेटा अपडेट**: 2026-12-24 15:43 UTC
 - **टिप्पणी**: एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं।
 
 
@@ -1604,9 +1604,9 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=आपकी_API_KEY
-export ANTHROPIC_MODEL=<डैशबोर्ड में उपलब्ध मॉडल ID देखें>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1652,7 +1652,7 @@ Base URL = `https://claudeagent.com.cn/v1` और API Key = डैशबोर�
 <details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1695,7 +1695,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 क्रेडिट बदलने पर सूचना पाएँ
 
-CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈125.3 दिनों में 469 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
+CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈125.3 दिनों में 470 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
 
 - बड़े बदलावों के ईमेल अलर्ट के लिए GitHub के ऊपरी दाएँ कोने में Watch → Custom → Releases चुनें
 - किसी भी RSS रीडर, Feedly या Telegram बॉट में [Atom फ़ीड (चीनी)](https://panxunying.github.io/ai-coding-welfare/feed.xml) सब्सक्राइब करें
