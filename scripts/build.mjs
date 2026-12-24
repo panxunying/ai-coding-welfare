@@ -102,12 +102,15 @@ if (indexNow) await write(indexNow.path, indexNow.content);
 
 for (const locale of TRANSLATED_LANGUAGES) {
   const catalog = catalogs.find((c) => c.locale === locale.id);
-  const args = { meta, sites: allSites, live, css, catalog };
+  const args = { meta, sites: allSites, live, css, catalog, groups, history };
   await writeFile(p(locale.readme), renderLocalizedReadme(args), 'utf8');
   await write(`${locale.path}index.html`, renderLocalizedHome(args));
   for (const site of allSites) {
+    const siblings = sites
+      .filter((s) => s.id !== site.id)
+      .map(({ id, name }) => ({ id, name, summary: catalog.sites[id]?.summary ?? '' }));
     await write(`${locale.path}sites/${site.id}/index.html`, renderLocalizedSite({
-      ...args, site, snap: byId.get(site.id),
+      ...args, site, snap: byId.get(site.id), siblings,
     }));
   }
 }

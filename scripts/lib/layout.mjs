@@ -31,7 +31,7 @@ export const NAV = [
   { href: 'changelog/', label: '变动日志' },
 ];
 
-function navBar(meta, base, current, locale, copy) {
+function navBar(meta, base, current, locale, copy, languagePath) {
   const links = copy ? [
     { href: language(locale).path, label: copy.overview },
     { href: 'compare/', label: copy.compareZh },
@@ -45,10 +45,12 @@ function navBar(meta, base, current, locale, copy) {
   if (meta.forumUrl) {
     items.splice(1, 0, `<a class="navlink" data-tokenhub="home" href="${esc(meta.forumUrl)}">${esc(copy?.forum ?? 'Tokenhub FREE 社区')}</a>`);
   }
+  const ecoHome = copy ? (languagePath === '' ? '' : `${base}${language(locale).path}`) : base;
   return `<nav class="nav${copy ? ' localized-nav' : ''}"><div class="wrap navrow">${items.join('')}<span class="navspace"></span>${navEcosystemLinks(
     meta,
     base,
     copy,
+    ecoHome,
   )}<a class="navlink" href="${esc(
     `${base}feed.xml`,
   )}">${esc(copy?.feedZh ?? 'Atom 订阅')}</a></div></nav>`;
@@ -113,7 +115,7 @@ ${jsonLd.length ? `<script type="application/ld+json">${ld(jsonLd.length === 1 ?
 ${css ? `<style>\n${css}</style>` : `<link rel="stylesheet" href="${esc(base)}assets/style.css">`}
 </head>
 <body>
-${navBar(meta, base, current, locale, copy)}
+${navBar(meta, base, current, locale, copy, languagePath)}
 <div class="wrap">
 ${languageNav({ locale, base, path: languagePath ?? '', label: copy?.language })}
 ${body}
@@ -147,7 +149,10 @@ ${body}
  * 链接多半是转发到微信 / QQ 群里打开的，这些内置浏览器常常没有 navigator.clipboard，
  * 以前直接调用会抛错，点了没有任何反应。退回 execCommand('copy')，再不行就把代码选中、提示长按复制。
  */
-export const COPY_SCRIPT = `<script>
+const jsStr = (s) => JSON.stringify(String(s ?? '')).replace(/</g, '\\u003c').replace(/>/g, '\\u003e');
+
+export function copyScript(copied = '已复制 ✓', fallback = '已选中，请长按复制') {
+  return `<script>
 document.querySelectorAll('.copy').forEach(function (btn) {
   var label = btn.textContent;
   function done(text) {
@@ -162,18 +167,21 @@ document.querySelectorAll('.copy').forEach(function (btn) {
     sel.addRange(range);
     var ok = false;
     try { ok = document.execCommand('copy'); } catch (e) {}
-    done(ok ? '已复制 ✓' : '已选中，请长按复制');
+    done(ok ? ${jsStr(copied)} : ${jsStr(fallback)});
   }
   btn.addEventListener('click', function () {
     var pre = btn.previousElementSibling;
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(pre.innerText).then(function () { done('已复制 ✓'); }, function () { fallback(pre); });
+      navigator.clipboard.writeText(pre.innerText).then(function () { done(${jsStr(copied)}); }, function () { fallback(pre); });
     } else {
       fallback(pre);
     }
   });
 });
 </script>`;
+}
+
+export const COPY_SCRIPT = copyScript();
 
 /** 面包屑的结构化数据，让搜索结果里显示层级而不是一串裸 URL */
 export function breadcrumb(meta, trail) {

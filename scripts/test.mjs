@@ -2434,15 +2434,16 @@ test('保留简体中文并覆盖全部 16 种语种，不把国别推断当成�
   assert.match(ENGLISH.ui.selectionNote, /India is multilingual/);
   assert.throws(() => language('xx'), /Unsupported locale/);
 });
-test('README 语言切换列出全部 16 种语言：主 README 居中，译文各自加粗当前语言', () => {
+test('README 语言切换列出全部 16 种语言：主 README 与全部译文统一居中并加粗当前语言', () => {
   const md = renderReadme({ meta: META, sites: CATALOG, live: I18N_LIVE, groups: [], history: HIST });
   const nav = md.split('\n').find((l) => l.includes('<b>简体中文</b>'));
   assert.ok(nav.startsWith('<p align="center">'));
   for (const l of TRANSLATED_LANGUAGES) assert.ok(nav.includes(`<a href="${l.readme}">${l.label}</a>`), l.id);
   for (const catalog of TRANSLATIONS) {
     const own = language(catalog.locale);
-    const line = renderLocalizedReadme({ meta: META, sites: CATALOG, live: I18N_LIVE, catalog }).split('\n').find((l) => l.includes(`**${own.label}**`));
-    for (const l of LANGUAGES) if (l.id !== own.id) assert.ok(line.includes(`[${l.label}](${l.readme})`), `${own.id} → ${l.id}`);
+    const line = renderLocalizedReadme({ meta: META, sites: CATALOG, live: I18N_LIVE, catalog }).split('\n').find((l) => l.includes(`<b>${own.label}</b>`));
+    assert.ok(line && line.startsWith('<p align="center">'), own.id);
+    for (const l of LANGUAGES) if (l.id !== own.id) assert.ok(line.includes(`<a href="${l.readme}">${l.label}</a>`), `${own.id} → ${l.id}`);
   }
 });
 test('阿拉伯语从右往左排：页面与 README 都声明方向，箭头朝左，提示框留在容器外', () => {
@@ -2527,10 +2528,13 @@ for (const catalog of TRANSLATIONS) {
     assert.equal(new Set(rows.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, '主表每行列数一致');
     assert.ok(!readme.includes(`| ${catalog.ui.rating} |`), '没有配置论坛就没有这一列');
   });
-  test(`${locale.id}：顺序、邀请链接和免费额度总计共用源数据`, () => {
-    const ld = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-    assert.deepEqual(ld.itemListElement.map((item) => item.name), activeSites(CATALOG).map((site) => site.name));
-    assert.equal(ld.numberOfItems, activeSites(CATALOG).length);
+  test(`${locale.id}：顺序、邀请链接、FAQ 结构化数据和免费额度总计共用源数据`, () => {
+    const rawLd = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const listLd = (Array.isArray(rawLd) ? rawLd : [rawLd]).find((x) => x['@type'] === 'ItemList');
+    const faqSchema = (Array.isArray(rawLd) ? rawLd : [rawLd]).find((x) => x['@type'] === 'FAQPage');
+    assert.deepEqual(listLd.itemListElement.map((item) => item.name), activeSites(CATALOG).map((site) => site.name));
+    assert.equal(listLd.numberOfItems, activeSites(CATALOG).length);
+    assert.equal(faqSchema.mainEntity.length, catalog.ui.faq.length);
     assert.ok(readme.includes('$1770') && homepage.includes('$1770'));
     for (const s of activeSites(CATALOG)) {
       assert.ok(readme.includes(s.signupUrl));
@@ -2779,6 +2783,85 @@ test('生态联动信息同时渲染进 README、首页与支持自动签到的�
 
   const plainHtml = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
   assert.ok(!plainHtml.includes('id="checkin-plugin"'), '未配置生态字段时应安静降级不渲染空区块');
+});
+
+test('全部 15 个非简体中文语种与中文版结构全量对齐：生态块、自动签到、代码块、FAQ 与无残留中文', () => {
+  const ecoLive = {
+    generatedAt: iso(0),
+    sites: activeSites(REAL.sites).map((s) => ({
+      id: s.id,
+      online: true,
+      registerOpen: true,
+      checkinEnabled: true,
+      loginMethods: ['账号密码', 'GitHub'],
+      checkedAt: iso(0),
+      models: s.id === 'agentrouter' ? [{ name: 'claude-sonnet-5-5', ratio: 1, inputPerMTok: 2, outputPerMTok: 10, protocols: ['Anthropic'] }] : [],
+    })),
+  };
+  const agentrouter = REAL.sites.find((s) => s.id === 'agentrouter');
+  const docode = REAL.sites.find((s) => s.id === 'docode');
+  const forbiddenZh = ['多端直连与配套开源工具', '自动签到插件', '免梯子下载', '控制台内查看', '机器人内查看'];
+  const placeholderRe = /\{(?:providers|count|amount|inviteCode|hours|at|version|name|reviewsLink|risksLink|links|days|samples|percent|total|up|blocked|site|invite|mode|url|forumLink|formLink|forumReq|changelogLink|statusLink|atomLink|changelogFile|coverage|codes|host)\}/;
+
+  for (const catalog of TRANSLATIONS) {
+    const md = renderLocalizedReadme({ meta: REAL.meta, sites: REAL.sites, live: ecoLive, catalog, history: HIST });
+    const home = renderLocalizedHome({ meta: REAL.meta, sites: REAL.sites, live: ecoLive, css: '', catalog, history: HIST });
+    const supportedSite = renderLocalizedSite({
+      meta: REAL.meta, site: agentrouter, snap: ecoLive.sites.find((s) => s.id === 'agentrouter'),
+      live: ecoLive, css: '', catalog, history: HIST, siblings: [{ id: 'docode', name: 'DoCode', summary: catalog.sites.docode.summary }],
+    });
+    const unsupportedSite = renderLocalizedSite({
+      meta: REAL.meta, site: docode, snap: ecoLive.sites.find((s) => s.id === 'docode'),
+      live: ecoLive, css: '', catalog, history: HIST, siblings: [],
+    });
+
+    // 1. 红框生态提示块（> [!NOTE]）及全部链接
+    assert.ok(md.includes('> [!NOTE]'), `${catalog.locale} README 应包含生态 NOTE 块`);
+    assert.ok(md.includes(catalog.ui.ecoTitle), `${catalog.locale} README 应包含本地化生态标题`);
+    assert.ok(md.includes(`${REAL.meta.forumUrl}directory`), `${catalog.locale} README 应含站点评价链接`);
+    assert.ok(md.includes(`${REAL.meta.forumUrl}risks`), `${catalog.locale} README 应含避雷榜链接`);
+    assert.ok(md.includes(`${REAL.meta.forumUrl}guide/`), `${catalog.locale} README 应含国内直连导航`);
+    assert.ok(md.includes(`${REAL.meta.mirrorUrl}${REAL.meta.checkinPlugin.downloadPath}`), `${catalog.locale} README 应含扩展 ZIP 直链`);
+    assert.ok(md.includes(REAL.meta.checkinPlugin.releaseUrl), `${catalog.locale} README 应含 Releases 链接`);
+    assert.ok(md.includes(REAL.meta.bilibili.spaceUrl), `${catalog.locale} README 应含 B 站主页`);
+    assert.ok(md.includes(REAL.meta.bilibili.videoUrl), `${catalog.locale} README 应含 B 站演示视频`);
+
+    // 2. 顶部徽章、一键脚本、各站配置代码块、自动签到提示、变动订阅、FAQ、收录徽章
+    assert.ok(md.includes('img.shields.io/badge/'), `${catalog.locale} README 应包含状态徽章`);
+    assert.ok(md.includes('bash scripts/quickstart.sh') && md.includes('scripts/quickstart.ps1'), `${catalog.locale} README 应包含一键脚本`);
+    assert.ok(md.includes('ANTHROPIC_BASE_URL=') && md.includes('~/.codex/config.toml'), `${catalog.locale} README 应包含接入配置代码块`);
+    assert.ok(md.includes(`> 🤖 **${catalog.ui.ecoAutoCheckinBadge}**`), `${catalog.locale} README 支持自动签到站点应含提示`);
+    assert.ok(md.includes(`## 🔔 ${catalog.ui.changesTitle}`), `${catalog.locale} README 应含变动订阅区`);
+    assert.ok(md.includes(`## ❓ ${catalog.ui.faqTitle}`), `${catalog.locale} README 应含 FAQ`);
+    assert.ok(md.includes(`## 🤝 ${catalog.ui.listingTitle}`), `${catalog.locale} README 应含收录指南与徽章`);
+
+    // 3. 阿拉伯语 > [!NOTE] 也在顶层容器外
+    if (catalog.locale === 'ar') {
+      let depth = 0;
+      for (const line of md.split('\n')) {
+        if (line === '<div dir="rtl">') depth += 1;
+        if (line === '</div>') depth -= 1;
+        if (line.startsWith('> [!')) assert.equal(depth, 0, 'ar: NOTE/TIP 必须在 div 外');
+      }
+    }
+
+    // 4. 网页首页与详情页：生态双卡、自动签到标签与横幅、全局模型表、FAQ、可用性、同类站点
+    assert.ok(home.includes('id="checkin-plugin"'), `${catalog.locale} 首页应渲染生态双卡区`);
+    assert.ok(home.includes(`href="../${REAL.meta.checkinPlugin.downloadPath}"`), `${catalog.locale} 首页应提供相对路径 ZIP 下载`);
+    assert.ok(home.includes(`🤖 ${catalog.ui.ecoAutoCheckinBadge}`), `${catalog.locale} 首页卡片应带自动签到标签`);
+    assert.ok(home.includes('id="models"') && home.includes('id="faq"'), `${catalog.locale} 首页应含模型表与 FAQ`);
+    assert.ok(supportedSite.includes('class="checkin-callout"') && supportedSite.includes(`href="../../../${REAL.meta.checkinPlugin.downloadPath}"`), `${catalog.locale} 支持自动签到的详情页应含横幅与 ZIP 下载`);
+    assert.ok(!unsupportedSite.includes('class="checkin-callout"'), `${catalog.locale} 不支持自动签到的详情页不渲染横幅`);
+    assert.ok(supportedSite.includes(catalog.ui.otherSitesTitle) && supportedSite.includes('href="../docode/"'), `${catalog.locale} 详情页应含其它福利站`);
+    assert.ok(supportedSite.includes(catalog.ui.uptimeTitle), `${catalog.locale} 详情页应含 7 天可用性`);
+
+    // 5. 严禁未替换占位符与简体中文 UI 泄漏
+    const combined = md + home + supportedSite;
+    assert.ok(!placeholderRe.test(combined), `${catalog.locale} 不应残留未替换占位符`);
+    for (const zh of forbiddenZh) assert.ok(!combined.includes(zh), `${catalog.locale} 不应泄漏简体中文「${zh}」`);
+    if (catalog.locale !== 'zh-TW') assert.ok(!combined.includes('账号密码'), `${catalog.locale} 不应泄漏「账号密码」`);
+    if (catalog.locale !== 'en') assert.ok(!home.includes('Auto Check-in Extension'), `${catalog.locale} 不应泄漏英文插件名`);
+  }
 });
 
 console.log('社群入口：QQ 群与 Telegram 群组同屏展示');
