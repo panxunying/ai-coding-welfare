@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Sitios-20%20sitios-blue" alt="Sitios">
   <img src="https://img.shields.io/badge/En%20l%C3%ADnea-20%2F20-brightgreen" alt="En línea">
   <img src="https://img.shields.io/badge/M%C3%A1x.%20d%C3%ADa%201-Hasta%20%241000-success" alt="Máx. día 1">
-  <img src="https://img.shields.io/badge/Instant%C3%A1nea%20actualizada-2026--12--24%2006.09%20UTC-informational" alt="Instantánea actualizada">
+  <img src="https://img.shields.io/badge/Instant%C3%A1nea%20actualizada-2026--12--24%2013.56%20UTC-informational" alt="Instantánea actualizada">
 </p>
 
 <p align="center">
@@ -73,13 +73,13 @@ Guía traducida de los servicios listados. Los importes, IDs de modelos, precios
 | **12ZX** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-12zx) | **≈400 unidades internas (no USD)** | Bono por referido 300 unidades internas (no USD) + Primer check-in ≈100 unidades internas (no USD) | ≈100 unidades internas (no USD)/día · Check-in diario | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Abrir servicio / registrarse →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Incluido en el enlace | Regístrate en https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (conserva ref=2RC5XYZJ) e inicia sesión en https://api.12zx.net vía OIDC del sitio principal; solo OpenAI /v1/responses (/v1/messages y /v1/chat/completions desactivados); uso exclusivo para programación, recopilación de datos por defecto y caducidad de 24 h tras el canje |
 | **ChatflowsAI** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-chatflowsai) | **50 unidades internas (no USD)** | Primer check-in 50 unidades internas (no USD) | 50 unidades internas (no USD)/día · Check-in diario | Ver en el panel | **GPT-6.2 serie** | [Abrir servicio / registrarse →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Incluido en el enlace | Consigue el código de invitación uniéndote al grupo de Telegram https://t.me/+FSgo-MTBEN5hNGY0 y escribiendo por mensaje directo al bot; el aff de esta página solo vincula al referente. Pide al bot por mensaje directo el crédito de bienvenida y los check-ins por hora (3 unidades/hora, 24 veces/día; sin spam en el grupo); la consola también da 50 unidades internas diarias desde las 12:00 hora de Pekín |
 | **OmniAI** | 🟢 Accesible | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 unidades internas (no USD)** | Bono por referido 800 unidades internas (no USD) | No especificado públicamente | Ver en el panel | **GPT-6 serie** | [Abrir servicio / registrarse →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Incluido en el enlace | Código de invitación en @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); regístrate desde el enlace de esta página para recibir 800 unidades internas tras la primera llamada válida y 1000 más al llegar a 500 de consumo válido |
-| **星驰管家** | 🟢 Accesible | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Regístrate mediante este enlace de referido $1000 | No especificado públicamente | Ver en el bot de Telegram | **GPT6a** | [Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) | Incluido en el enlace | Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro |
-| **贾维斯** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Primer check-in ≈$300 | ≈$300/día · Check-in diario | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Abrir servicio / registrarse →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Incluido en el enlace | Regístrate con el enlace de referido completo, conserva aff=EAP5TEKHSWUR, haz check-in primero y usa el endpoint OpenAI Responses en https://jarvisai.to/v1 |
-| **KEY RUO** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-keyruo) | **200 puntos** | Código de canje del grupo de Telegram 100 puntos + Primer check-in 100 puntos | 100 puntos/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Únete al grupo de Telegram “keyruo公益” desde el enlace de esta página y escribe por mensaje directo al bot para obtener un código de 100 puntos; luego regístrate en https://www.keyruo.com (o entra con LINUX DO) y canjéalo en la página “兑换” |
+| **星驰管家** | 🟢 Accesible | [⭐ 3.5 (2)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Regístrate mediante este enlace de referido $1000 | No especificado públicamente | Ver en el bot de Telegram | **GPT6a** | [Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) | Incluido en el enlace | Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro |
+| **贾维斯** | 🟢 Accesible | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Primer check-in ≈$300 | ≈$300/día · Check-in diario | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Abrir servicio / registrarse →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | Incluido en el enlace | Regístrate con el enlace de referido completo, conserva aff=EAP5TEKHSWUR, haz check-in primero y usa el endpoint OpenAI Responses en https://jarvisai.to/v1 |
+| **KEY RUO** | 🟢 Accesible | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 puntos** | Código de canje del grupo de Telegram 100 puntos + Primer check-in 100 puntos | 100 puntos/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Únete al grupo de Telegram “keyruo公益” desde el enlace de esta página y escribe por mensaje directo al bot para obtener un código de 100 puntos; luego regístrate en https://www.keyruo.com (o entra con LINUX DO) y canjéalo en la página “兑换” |
 | **OpenMinds** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-openminds) | **200 unidades internas (no USD)** | Cupo diario (se reinicia; no acumulable) 200 unidades internas (no USD) | 200 unidades internas (no USD)/día · Cupo diario (se reinicia; no acumulable) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Abrir servicio / registrarse →](https://openminds.one/register?aff=DH5NKGA3YEFR) | Incluido en el enlace | Se reinicia a las 00:00 hora de Pekín: “每日领取” completa tu saldo hasta la cuota del día (al menos 200 unidades internas, no acumulable); códigos de bonificación a las 16:00 y 20:00 en https://t.me/openminds_one |
-| **AgentRouter** | 🟢 Accesible | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Registro $100 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | 4 públicos | [Abrir servicio / registrarse →](https://agentrouter.org/register?aff=szt3) | Incluido en el enlace | El registro requiere una cuenta de GitHub con al menos 1 año de antigüedad |
+| **AgentRouter** | 🟢 Accesible | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Registro $100 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | 4 públicos | [Abrir servicio / registrarse →](https://agentrouter.org/register?aff=szt3) | Incluido en el enlace | El registro requiere una cuenta de GitHub con al menos 1 año de antigüedad |
 | **Mirasim** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Completar Get started $5 + Bono por referido $10 | No especificado públicamente | Cliente Mirasim | **Claude / GPT / Gemini / Kimi / DeepSeek etc.** | [Abrir servicio / registrarse →](https://mirasim.ai/r/a-yajgc4p8) | Incluido en el enlace | Los niveles de referidos suman hasta 300 créditos, unos US$3.000 de uso de GPT con la tarifa temporal de 10× tokens en GPT-6.2 |
-| **AnyRouter** | 🟢 Accesible | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Registro $75 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://anyrouter.top/register?aff=Z24N) | Incluido en el enlace | El registro requiere una cuenta de LinuxDO de nivel 2 |
+| **AnyRouter** | 🟢 Accesible | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Registro $75 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://anyrouter.top/register?aff=Z24N) | Incluido en el enlace | El registro requiere una cuenta de LinuxDO de nivel 2 |
 | **Happy Code** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-happycode) | **$100** | Registro $100 | No especificado públicamente | Ver en el panel | Ver en el panel | [Abrir servicio / registrarse →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Incluido en el enlace | Únete al grupo de QQ 367746547 y pide al administrador del grupo el paquete de prueba para nuevos usuarios |
 | **Prime Relay** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Registro $20 | Check-in diario disponible | OpenAI | **Claude / GPT etc.** | [Abrir servicio / registrarse →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Incluido en el enlace | Es obligatorio unirse al grupo de QQ 239561070 |
 | **Codex Relay** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Registro $10 | No especificado públicamente | Ver en el panel | Ver en el panel | [Abrir servicio / registrarse →](https://codex-relay.codes/register?aff=6jAq) | Incluido en el enlace | — |
@@ -87,7 +87,7 @@ Guía traducida de los servicios listados. Los importes, IDs de modelos, precios
 | **万家灯火** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 unidades internas (no USD) + ¥2 saldo general de prueba** | Reclamar tras unirte a QQ y vincular tu cuenta 50 unidades internas (no USD) + ¥2 saldo general de prueba | Tras recargar CNY 10: CNY 0,1–1 aleatorios en saldo general por check-in diario | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / modelos chinos** | [Abrir servicio / registrarse →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Incluido en el enlace | Únete al grupo de QQ 1064350952 y vincula QQ para reclamar; 50 unidades cubren solo el grupo GPT designado durante un mes, mientras que los créditos de prueba/check-in son saldo general |
 | **Claude Agent** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-claudeagent) | **No especificado públicamente** | — | Sin check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Abrir servicio / registrarse →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Incluido en el enlace | Un usuario informa buena calidad de respuesta en el relay de pago por uso de Claude. |
 
-> **Instantánea actualizada:** `2026-12-24 06:09 UTC` · Crédito del primer día = registro + referido + primer check-in (o un cupo diario). Son saldos independientes en cada servicio, no dinero en efectivo. Los puntos, las unidades internas, los planes de pago, los servicios archivados y los registros cerrados quedan excluidos del total en USD. Las condiciones y los importes reales pueden variar.
+> **Instantánea actualizada:** `2026-12-24 13:56 UTC` · Crédito del primer día = registro + referido + primer check-in (o un cupo diario). Son saldos independientes en cada servicio, no dinero en efectivo. Los puntos, las unidades internas, los planes de pago, los servicios archivados y los registros cerrados quedan excluidos del total en USD. Las condiciones y los importes reales pueden variar.
 >
 > “Valoración de usuarios” proviene de [Foro Tokenhub FREE](https://ai.6659993.xyz/ratings), cuenta solo miembros verificados y se actualiza con esta página. Los operadores no pueden valorar su propio servicio ni pagar para cambiar la nota.
 >
@@ -135,8 +135,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.27
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 683 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 474 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Usa el enlace de referido completo (conserva aff=DL3GJB6SVB); solo verificación con correo @qq.com, relación de recarga 1:1 en RMB y multiplicador de texto predeterminado de 0,12x con facturación por acierto de caché
 
 
@@ -219,8 +219,8 @@ No especificado públicamente
 - **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Créditos diarios**: Los planes Go se renuevan en ventanas móviles de 5h/7d; DeepSeek V4.1 Flash de pago por uso tiene un 80 % de descuento.
 - **Estado**: Accesible
-- **Latencia API**: 446 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 369 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Creado por el equipo de OpenDesign (más de 100K estrellas); tarjeta de reinicio de regalo en el primer pedido de pago, configuración en un clic con CC Switch y pago con Alipay o Visa/Mastercard.
 
 
@@ -325,8 +325,8 @@ No especificado públicamente
 - **Créditos diarios**: Sorteo gratuito + cupones de descuento para recarga
 - **Estado**: Accesible
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 721 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 545 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Únete al grupo de QQ para desbloquear muchas más ventajas
 
 
@@ -433,8 +433,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 2.32.1
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 689 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 515 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Grupo de QQ 894796942: envía “/绑定” más tu correo de registro para reclamar; un reclamo por cuenta del sitio y por cuenta de QQ
 
 
@@ -536,8 +536,8 @@ No especificado públicamente
 - **Bono por referido**: 300 unidades internas (no USD)
 - **Créditos diarios**: ≈100 unidades internas (no USD)/día · Check-in diario
 - **Estado**: Accesible
-- **Latencia API**: 735 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 652 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Regístrate en https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (conserva ref=2RC5XYZJ) e inicia sesión en https://api.12zx.net vía OIDC del sitio principal; solo OpenAI /v1/responses (/v1/messages y /v1/chat/completions desactivados); uso exclusivo para programación, recopilación de datos por defecto y caducidad de 24 h tras el canje
 
 
@@ -622,8 +622,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.18
 - **Métodos de acceso**: LinuxDO / Correo / Contraseña
-- **Latencia API**: 850 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 566 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Consigue el código de invitación uniéndote al grupo de Telegram https://t.me/+FSgo-MTBEN5hNGY0 y escribiendo por mensaje directo al bot; el aff de esta página solo vincula al referente. Pide al bot por mensaje directo el crédito de bienvenida y los check-ins por hora (3 unidades/hora, 24 veces/día; sin spam en el grupo); la consola también da 50 unidades internas diarias desde las 12:00 hora de Pekín
 
 
@@ -669,8 +669,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.18-upstreamhdr-keylimit
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 848 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 610 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Código de invitación en @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); regístrate desde el enlace de esta página para recibir 800 unidades internas tras la primera llamada válida y 1000 más al llegar a 500 de consumo válido
 
 
@@ -706,16 +706,16 @@ No especificado públicamente
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/Registrarse-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Registrarse 星驰管家"></a>
 
-[Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/xingchi/) · [⭐ 5 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-xingchi)
+[Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/xingchi/) · [⭐ 3.5 (2) · Reseñas y debate →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Créditos del primer día / plan**: $1000
-- **Valoración**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi)
+- **Valoración**: [⭐ 3.5 (2)](https://ai.6659993.xyz/t/site-xingchi)
 - **Regístrate mediante este enlace de referido**: $1000
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 1233 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 988 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro
 
 
@@ -750,17 +750,17 @@ No especificado públicamente
 
 <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><img src="https://img.shields.io/badge/Registrarse-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="Registrarse 贾维斯"></a>
 
-[Abrir servicio / registrarse →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/jarvis/) · [Escribir reseña →](https://ai.6659993.xyz/t/site-jarvis)
+[Abrir servicio / registrarse →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/jarvis/) · [⭐ 2 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **Créditos del primer día / plan**: ≈$300
-- **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-jarvis)
+- **Valoración**: [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis)
 - **Créditos diarios**: ≈$300/día · Check-in diario
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.29
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 999 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 673 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Regístrate con el enlace de referido completo, conserva aff=EAP5TEKHSWUR, haz check-in primero y usa el endpoint OpenAI Responses en https://jarvisai.to/v1
 
 
@@ -838,18 +838,18 @@ No especificado públicamente
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/Registrarse-KEY%20RUO-brightgreen?style=for-the-badge" alt="Registrarse KEY RUO"></a>
 
-[Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/keyruo/) · [Escribir reseña →](https://ai.6659993.xyz/t/site-keyruo)
+[Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/keyruo/) · [⭐ 3 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **Créditos del primer día / plan**: 200 puntos
-- **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-keyruo)
+- **Valoración**: [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo)
 - **Código de canje del grupo de Telegram**: 100 puntos
 - **Créditos diarios**: 100 puntos/día · Check-in diario
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.30
 - **Métodos de acceso**: LinuxDO / Correo / Contraseña
-- **Latencia API**: 1061 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 648 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Únete al grupo de Telegram “keyruo公益” desde el enlace de esta página y escribe por mensaje directo al bot para obtener un código de 100 puntos; luego regístrate en https://www.keyruo.com (o entra con LINUX DO) y canjéalo en la página “兑换”
 
 
@@ -954,8 +954,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.29
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 1017 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 663 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Se reinicia a las 00:00 hora de Pekín: “每日领取” completa tu saldo hasta la cuota del día (al menos 200 unidades internas, no acumulable); códigos de bonificación a las 16:00 y 20:00 en https://t.me/openminds_one
 
 
@@ -989,12 +989,12 @@ No especificado públicamente
 
 <a href="https://agentrouter.org/register?aff=szt3"><img src="https://img.shields.io/badge/Registrarse-AgentRouter-brightgreen?style=for-the-badge" alt="Registrarse AgentRouter"></a>
 
-[Abrir servicio / registrarse →](https://agentrouter.org/register?aff=szt3) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/agentrouter/) · [⭐ 4 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-agentrouter)
+[Abrir servicio / registrarse →](https://agentrouter.org/register?aff=szt3) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/agentrouter/) · [⭐ 4.5 (2) · Reseñas y debate →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Datos en caché: el último sondeo no obtuvo una instantánea reciente. Última instantánea correcta: 2026-09-23 14:55 UTC.
 
 - **Créditos del primer día / plan**: $175
-- **Valoración**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter)
+- **Valoración**: [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter)
 - **Registro**: $100
 - **Bono por referido**: $50
 - **Créditos diarios**: $25/día · Check-in diario
@@ -1002,7 +1002,7 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: init-20260918-cbda758f
 - **Métodos de acceso**: GitHub / LinuxDO
-- **Latencia API**: 254 ms
+- **Latencia API**: 271 ms
 - **Instantánea actualizada**: 2026-09-23 14:55 UTC
 - **Observaciones**: El registro requiere una cuenta de GitHub con al menos 1 año de antigüedad
 
@@ -1115,8 +1115,8 @@ Solo se muestran los modelos devueltos por la instantánea pública; la falta de
 - **Bono por referido**: $10
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 5040 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 1945 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Los niveles de referidos suman hasta 300 créditos, unos US$3.000 de uso de GPT con la tarifa temporal de 10× tokens en GPT-6.2
 
 
@@ -1151,17 +1151,17 @@ No especificado públicamente
 
 <a href="https://anyrouter.top/register?aff=Z24N"><img src="https://img.shields.io/badge/Registrarse-AnyRouter-brightgreen?style=for-the-badge" alt="Registrarse AnyRouter"></a>
 
-[Abrir servicio / registrarse →](https://anyrouter.top/register?aff=Z24N) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/anyrouter/) · [⭐ 5 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-anyrouter)
+[Abrir servicio / registrarse →](https://anyrouter.top/register?aff=Z24N) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/anyrouter/) · [⭐ 5 (2) · Reseñas y debate →](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **Créditos del primer día / plan**: $150
-- **Valoración**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter)
+- **Valoración**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter)
 - **Registro**: $75
 - **Bono por referido**: $50
 - **Créditos diarios**: $25/día · Check-in diario
 - **Estado**: Accesible
-- **Latencia API**: 160 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 153 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: El registro requiere una cuenta de LinuxDO de nivel 2
 
 
@@ -1267,8 +1267,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.0.160
 - **Métodos de acceso**: OIDC (NodeLoc) / Correo / Contraseña
-- **Latencia API**: 3758 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 1606 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Únete al grupo de QQ 367746547 y pide al administrador del grupo el paquete de prueba para nuevos usuarios
 
 
@@ -1310,8 +1310,8 @@ No especificado públicamente
 - **Registro**: $20
 - **Créditos diarios**: Check-in diario disponible
 - **Estado**: Accesible
-- **Latencia API**: 3813 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 1822 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Es obligatorio unirse al grupo de QQ 239561070
 
 
@@ -1392,8 +1392,8 @@ No especificado públicamente
 - **Registro**: $10
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 4363 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2128 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 
 
 #### Requisitos de registro
@@ -1434,8 +1434,8 @@ No especificado públicamente
 - **Bono por referido**: 600 puntos
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 5064 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 240 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 
 
 #### Requisitos de registro
@@ -1479,8 +1479,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 2.32.1
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 4555 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2092 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Únete al grupo de QQ 1064350952 y vincula QQ para reclamar; 50 unidades cubren solo el grupo GPT designado durante un mes, mientras que los créditos de prueba/check-in son saldo general
 
 
@@ -1583,8 +1583,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: v1.0.0-rc.21-rentals-v94-20261224
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 4816 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 1891 ms
+- **Instantánea actualizada**: 2026-12-24 13:56 UTC
 - **Observaciones**: Un usuario informa buena calidad de respuesta en el relay de pago por uso de Claude.
 
 
@@ -1695,7 +1695,7 @@ Ya no se recomiendan para registrarse ni se incluyen en los totales o sondeos. L
 
 ## 🔔 Recibe avisos cuando cambien los créditos
 
-CI consulta los endpoints públicos cada 6 horas y compara cada campo con la captura anterior (467 muestras en ≈124.9 días hasta ahora). Cambios de créditos, caídas, recuperaciones y precios se registran automáticamente:
+CI consulta los endpoints públicos cada 6 horas y compara cada campo con la captura anterior (468 muestras en ≈125.2 días hasta ahora). Cambios de créditos, caídas, recuperaciones y precios se registran automáticamente:
 
 - Haz clic en Watch → Custom → Releases arriba a la derecha en GitHub para recibir correos ante cambios importantes
 - Suscríbete con [Canal Atom (chino)](https://panxunying.github.io/ai-coding-welfare/feed.xml) en cualquier lector RSS, Feedly o bot de Telegram
