@@ -392,7 +392,7 @@ section.ecosystem { padding: 18px 0 12px; }
 
         <span class="pill">首日額度 / 方案: <b>≈400 站內單位（非美元）</b></span>
 
-        <span class="pill">快照更新時間: <b>2026-12-24 02:20 UTC</b></span>
+        <span class="pill">快照更新時間: <b>2026-12-24 06:09 UTC</b></span>
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main" target="_blank" rel="noopener">前往服務 / 註冊 →</a>
@@ -400,7 +400,7 @@ section.ecosystem { padding: 18px 0 12px; }
         <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-12zx">評價與討論 →</a>
       </div>
       </header>
-    <section><h2>首日額度 / 方案</h2><dl class="kv"><dt>首日額度 / 方案</dt><dd><b>≈400 站內單位（非美元）</b></dd><dt>使用者評分</dt><dd><a href="https://ai.6659993.xyz/t/site-12zx">撰寫評價</a></dd><dt>推薦獎勵</dt><dd>300 站內單位（非美元）</dd><dt>每日額度</dt><dd>≈100 站內單位（非美元）/天 · 每日簽到</dd><dt>狀態</dt><dd>可連線</dd><dt>介面延遲</dt><dd>913 ms</dd><dt>快照更新時間</dt><dd>2026-12-24 02:20 UTC</dd><dt>備註</dt><dd>先透過 https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main 註冊（保留 ref=2RC5XYZJ），再於 https://api.12zx.net 以主站 OIDC 登入；僅開放 OpenAI /v1/responses（/v1/messages 與 /v1/chat/completions 已關閉）；僅限程式開發、預設收集資料且兌換後 24 小時過期</dd></dl><p class="section-copy">額度政策係依據供應商公告人工整理，公開介面未必完整揭露；模型、價格與可連線狀態會在允許範圍內自動更新。可連線並不保證註冊成功或模型可用。</p></section>
+    <section><h2>首日額度 / 方案</h2><dl class="kv"><dt>首日額度 / 方案</dt><dd><b>≈400 站內單位（非美元）</b></dd><dt>使用者評分</dt><dd><a href="https://ai.6659993.xyz/t/site-12zx">撰寫評價</a></dd><dt>推薦獎勵</dt><dd>300 站內單位（非美元）</dd><dt>每日額度</dt><dd>≈100 站內單位（非美元）/天 · 每日簽到</dd><dt>狀態</dt><dd>可連線</dd><dt>介面延遲</dt><dd>735 ms</dd><dt>快照更新時間</dt><dd>2026-12-24 06:09 UTC</dd><dt>備註</dt><dd>先透過 https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main 註冊（保留 ref=2RC5XYZJ），再於 https://api.12zx.net 以主站 OIDC 登入；僅開放 OpenAI /v1/responses（/v1/messages 與 /v1/chat/completions 已關閉）；僅限程式開發、預設收集資料且兌換後 24 小時過期</dd></dl><p class="section-copy">額度政策係依據供應商公告人工整理，公開介面未必完整揭露；模型、價格與可連線狀態會在允許範圍內自動更新。可連線並不保證註冊成功或模型可用。</p></section>
     <section><h2>註冊條件</h2><p class="section-copy">請開啟完整的主站推薦連結 https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main 並保留 ref=2RC5XYZJ&amp;via=main（表單會自動綁定推薦碼 2RC5XYZJ）。在 www.12zx.net 完成信箱驗證碼與圖形驗證註冊後，再前往 https://api.12zx.net 選擇 12ZX 主站 OIDC 單一登入（api.12zx.net 已關閉本地密碼註冊）。在 www.12zx.net 透過每日簽到與任務累積算力後，前往 https://www.12zx.net/products/exchange 兌換（1 算力 = 10 AI 代幣）。</p>
       </section>
     <section><h2>獎勵、限制與重要提醒</h2><p class="section-copy">2026-12-21 實測確認 /api/user/exchange（rate=10）、/v1/models 與 /v1/responses 回傳 HTTP 401（驗證端點上線），但 /v1/messages 與 /v1/chat/completions 回傳 HTTP 403（已停用），因此 Claude Code 與僅支援 Chat Completions 的用戶端無法使用；請設定 Base URL 為 https://api.12zx.net/v1 並搭配 wire_api = &quot;responses&quot;（請忽略首頁殘留的 ai.12zx.net / chat.completions 舊範例）。推薦約 300 單位（及內測註冊 1,000 單位說明）與每日簽到 10–100 算力來自 Issue #184（12-15 社群實測回報為每日 50–100 算力），未以登入帳號實測，均以站內單位登記且不計入美元總計。站方公告明確規定僅供程式設計與除錯使用，且預設收集所有請求資料，切勿傳送機密程式碼或敏感憑證。兌換後的 AI 代幣將於 24 小時後過期，除非主動續期或換回主站算力；Lv.1–2 帳號僅允許 1 併發且 429/503 限流嚴格。因 www.12zx.net 的 robots.txt 禁止存取 /auth/ 且 api.12zx.net 禁止存取 /api/，自動探測改為檢查 https://api.12zx.net 與 /v1/models。</p></section>
@@ -422,7 +422,7 @@ requires_openai_auth = true</code></pre><button class="copy" type="button">複�
       </section>
 
     <section><h2>公開模型快照</h2><p class="section-copy">僅列出公開快照回傳的模型；缺少資料不代表沒有可用模型。請於主控台確認即時價格、帳號分組與可用性。按次計價與按 token 計價並不相同。</p><p class="section-copy">未公開說明</p></section>
-    <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自動探測 18 次，線上 18 次（100%）。</p>
+    <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自動探測 19 次，線上 19 次（100%）。</p>
     <p><a class="navlink" href="../../../status/">查看全部站點的可用性 →</a></p></section>
     <section><h2>常見問題</h2>
       <details><summary>12ZX 註冊完為什麼看不到額度？</summary><p>公益站額度多在登入時結算，登出後重新登入一次通常就會入帳；餘額短暫顯示 $0 屬於前端展示問題，稍後重新整理即可。</p></details>
@@ -463,7 +463,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
 </script>
   <footer>
     <h2>安全與免責聲明</h2><ul><li>連結可能包含推薦碼。獎勵與資格由各供應商決定，單純完成註冊並不保證必然獲得獎勵。</li><li>本專案為獨立整理清單，並非服務營運方，亦不提供可用性保證。免費優惠、價格與政策隨時可能變更或終止。</li><li>切勿將正式環境密鑰、個人機密資料或公司程式碼傳送至不明中轉站；重要工作請使用官方 API。</li><li>請遵守供應商與上游服務條款，禁止批次註冊帳號、濫用優惠或轉售額度。</li><li>Issue 投稿由社群成員發布，可能未經完整核驗，註冊前請自行評估風險。</li></ul>
-    <p>快照更新時間: 2026-12-24 02:20 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub 儲存庫</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE 社群</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自動簽到擴充功能</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站頻道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 訂閱源（簡體中文）</a></p>
+    <p>快照更新時間: 2026-12-24 06:09 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub 儲存庫</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE 社群</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自動簽到擴充功能</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站頻道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 訂閱源（簡體中文）</a></p>
   </footer>
 </div>
 </body>
