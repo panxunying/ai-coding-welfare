@@ -222,9 +222,9 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
   const body = `  <header class="hero">
     ${communityBanner(meta)}
     <p class="announce">
-      <span>📣 <b>欢迎投稿</b>：${meta.forumUrl ? '论坛就是你的免费推广位，先发介绍帖，有 3 位会员实测后收录进本站' : '填写收录申请，核对后收录进本站'}</span>
-      ${meta.forumUrl ? `<a href="${esc(`${meta.forumUrl}t/listing`)}">收录步骤 →</a>` : ''}
-      <a href="${esc(`${meta.repoUrl}/issues/new?template=new-site.yml`)}" target="_blank" rel="noopener">收录申请</a>
+      <span>📣 <b>欢迎投稿</b>：站长申请收录、个人推荐好站（可附个人邀请码）都支持，直接提交 Issue 即可${meta.forumUrl ? '；也推荐顺手到论坛发帖（非强制）' : ''}</span>
+      <a href="${esc(`${meta.repoUrl}/issues/new/choose`)}" target="_blank" rel="noopener">提交投稿 →</a>
+      ${meta.forumUrl ? `<a href="${esc(`${meta.forumUrl}t/listing`)}">论坛收录说明</a>` : ''}
       <a href="${esc(`${meta.repoUrl}/issues`)}" target="_blank" rel="noopener">逛逛 Issue 区</a>
     </p>
     <h1>${esc(meta.title)}</h1>
