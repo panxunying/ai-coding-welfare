@@ -340,22 +340,22 @@ function codeBlocks(site, claude, openai) {
 }
 
 /**
- * 首屏投稿公告：站长先在论坛介绍自己的站，有 3 位会员实测过再申请收录，收录时看的是真实反馈。
- * 用 GitHub 的 [!TIP] 提示块，是 README 里最醒目的写法。没有配置论坛时只给收录申请。
+ * 首屏投稿公告：站长和个人都可以直接提交 Issue（站长申请收录 / 个人推荐可附个人邀请码），
+ * 论坛发帖与实测反馈作为推荐项而非前置门槛。用 GitHub 的 [!TIP] 提示块，是 README 里最醒目的写法。
  */
 function submitCallout(meta) {
   const { repoUrl, forumUrl } = meta;
-  const form = `[收录申请](${repoUrl}/issues/new?template=new-site.yml)`;
+  const choose = `[提交投稿 / 推荐好站](${repoUrl}/issues/new/choose)`;
   return [
     '> [!TIP]',
-    `> **📣 欢迎投稿：${forumUrl ? '论坛就是你的免费推广位' : '收录你的福利站'}**`,
+    `> **📣 欢迎投稿：${forumUrl ? 'Issue 区与论坛都是你的免费推广位' : 'Issue 区就是你的免费推广位'}**`,
     '>',
     forumUrl
-      ? `> 自己在运营福利站？先到[论坛](${forumUrl}t/listing)申请站长认证，在「站长专区」发一篇介绍帖。有 3 位以上会员在帖子下回复实测结果后，把链接填进${form}，我核对后收录进正文。` +
-        '发现了别人的好站，也可以在「免费福利」板块推荐。只贴个人邀请码的不收。'
-      : `> 发现好用的福利站，或者自己就在运营一个？填写${form}，我核对后收录进正文。只贴个人邀请码的不收。`,
+      ? `> 自己在运营福利站，或者发现了别人做的好站？直接${choose}——**站长收录申请**和**个人推荐好站点（可附个人邀请链接 / 邀请码）**都支持，Issue 对所有访客公开，核对靠谱后会收录进正文。` +
+        `也**推荐**顺手到[论坛](${forumUrl}t/listing)发介绍帖或收集实测反馈（当前非强制，不作为提交门槛）。`
+      : `> 自己在运营福利站，或者发现了别人做的好站？直接${choose}——**站长收录申请**和**个人推荐好站点（可附个人邀请链接 / 邀请码）**都支持，Issue 对所有访客公开，核对靠谱后会收录进正文。`,
     '>',
-    `> ${forumUrl ? `**[收录步骤 →](${forumUrl}t/listing)** · ` : ''}${form} · [逛逛 Issue 区](${repoUrl}/issues)`,
+    `> **${choose}**${forumUrl ? ` · [论坛收录说明](${forumUrl}t/listing)` : ''} · [逛逛 Issue 区](${repoUrl}/issues)`,
   ];
 }
 
@@ -620,15 +620,14 @@ function tailFooter(meta, sites) {
     '',
     ...(meta.forumUrl
       ? [
-          `1. 站长先在[论坛](${meta.forumUrl}t/listing)完成站长认证，再到「站长专区」发介绍帖；不是站长的，在「免费福利」板块推荐`,
-          '2. 请真正用过的人在帖子下回复实测结果：什么时候测的、用的什么模型、扣费准不准。至少要 3 位已验证会员',
-          `3. 把帖子链接填进[收录申请](${meta.repoUrl}/issues/new?template=new-site.yml)，核对通过后收录进正文，论坛同时开通它的评价页`,
+          `1. 直接[提交 Issue](${meta.repoUrl}/issues/new/choose)：站长选「**站长收录申请**」，个人发现好站选「**个人推荐好站点**」（支持附带个人邀请链接 / 邀请码）；核对通过后收录进正文，论坛同时开通它的评价页`,
+          `2. **推荐（非强制）**：也欢迎同步到[论坛](${meta.forumUrl}t/listing)发介绍帖（站长可申请认证在「站长专区」介绍，个人可在「免费福利」板块分享）并收集用户实测回复，有助于更快核对，但目前不作为提交门槛`,
         ]
-      : [`填写[收录申请](${meta.repoUrl}/issues/new?template=new-site.yml)，核对通过后收录进正文`]),
+      : [`直接[提交 Issue](${meta.repoUrl}/issues/new/choose)：站长申请收录或个人推荐好站（可附个人邀请链接 / 邀请码）都支持，核对通过后收录进正文`]),
     '',
-    '熟悉代码的也可以在第 3 步直接提 PR：往 `data/sites.json` 加一条、各份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成',
+    '熟悉代码的也可以直接提 PR：往 `data/sites.json` 加一条、各份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成',
     '',
-    `收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测${meta.forumUrl ? '、有 3 位以上会员实测' : ''}。收录不收费，也不能花钱插队。`,
+    `收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测${meta.forumUrl ? '（推荐附带论坛实测反馈，非强制）' : ''}。收录不收费，也不能花钱插队。`,
     '',
     `已收录的站长，欢迎把这枚徽章挂在站点公告或页脚，让更多人找到这份清单：[![已收录于 ${meta.title}](${badge.img})](${badge.pages})`,
     '',

@@ -392,7 +392,7 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
   const cov = coverage(history ?? { samples: [] });
   const covText = cov.samples ? interpolate(ui.changesCoverage, { samples: cov.samples, days: cov.days }) : '';
   const badge = listedBadgeLocalized(meta, ui, catalog.locale);
-  const formLink = `[${ui.submitForm}](${meta.repoUrl}/issues/new?template=new-site.yml)`;
+  const formLink = `[${ui.submitForm}](${meta.repoUrl}/issues/new/choose)`;
   const listingSteps = meta.forumUrl
     ? ui.listingStepsForum.map((step, i) => `${i + 1}. ${interpolate(step, {
         forumLink: `[${ui.forum}](${meta.forumUrl}t/listing)`,
@@ -511,11 +511,11 @@ function planHtml(v, ui) {
   return v.sub ? `<div class="subscription">${planLines(v, ui).map((s) => paragraph(s)).join('')}
     ${link(v.sub.sourceUrl, ui.officialPricing)} · ${esc(ui.verified)}: ${esc(v.sub.verifiedAt)}</div>` : '';
 }
-/** The guide comes first: a service is introduced on the forum before its operator fills in the form. */
+/** Direct submission comes first; the forum guide is optional and recommended. */
 function submitLinks(meta, ui) {
   return [
+    [`${meta.repoUrl}/issues/new/choose`, ui.submitForm],
     meta.forumUrl ? [`${meta.forumUrl}t/listing`, ui.submit] : null,
-    [`${meta.repoUrl}/issues/new?template=new-site.yml`, ui.submitForm],
     [`${meta.repoUrl}/issues`, ui.browse],
   ].filter(Boolean);
 }

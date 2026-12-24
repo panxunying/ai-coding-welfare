@@ -1,0 +1,110 @@
+name: 个人推荐好站点（可附个人邀请码）
+description: 发现了好用的免费额度中转站 / 公益站？直接推荐分享，可附带你的个人邀请链接或邀请码
+title: '[推荐] 站点名称'
+labels: [new-site]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **发现了好用的福利站？欢迎个人直接推荐，可附带你的个人邀请链接或邀请码！**
+
+        - Issue 对所有访客公开，本身就是一个免费分享渠道；符合免费可用、接口可探测标准的优质新站，核对后会择优收录进主站清单。
+        - **推荐（非强制）**：也欢迎顺手去 [Tokenhub FREE 论坛「免费福利」板块](https://ai.6659993.xyz/) 分享你的实测体验，但**不作为提交门槛**，直接填下面表单即可。
+        - 如果你是站点站长 / 运营方，建议使用「**站长收录申请**」模板。
+
+        *Found a useful free-credit service? Recommend it here—personal referral links and invite codes are welcome. Sharing a test post on the [forum](https://ai.6659993.xyz/) is recommended, not required.*
+
+        > 投稿前请先确认 [主站清单](https://panxunying.github.io/ai-coding-welfare/) 尚未收录该站点；已收录站点的重复邀请码刷屏与高频刷屏账号会被自动拦截清理。
+
+  - type: input
+    id: name
+    attributes:
+      label: 站点名称
+      placeholder: 例如 AgentRouter
+    validations:
+      required: true
+
+  - type: input
+    id: signup
+    attributes:
+      label: 注册链接 / 个人邀请链接
+      description: 可以直接贴你的个人邀请链接；若需注册后手填邀请码请在下一栏填写
+      placeholder: https://example.com/register?aff=xxxx
+    validations:
+      required: true
+
+  - type: input
+    id: invite_code
+    attributes:
+      label: 个人邀请码（可选）
+      description: 如果该站需要手动填写或兑换邀请码，请写在这里；链接已自带可留空
+      placeholder: 例如 ABC123
+    validations:
+      required: false
+
+  - type: input
+    id: home
+    attributes:
+      label: 站点首页
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: input
+    id: bonus
+    attributes:
+      label: 新用户能拿多少额度 / 邀请奖励
+      placeholder: 例如 注册送 $50，邀请双方各得 $10，每日签到 $5；发站内积分的请写清单位
+    validations:
+      required: true
+
+  - type: dropdown
+    id: panel
+    attributes:
+      label: 面板类型（可选）
+      description: 知道的话可选一下，不确定直接留空或选「自研或未知」
+      options:
+        - New API
+        - One API
+        - Veloera / Done Hub
+        - 自研或未知
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: protocols
+    attributes:
+      label: 支持的兼容协议（可选）
+      options:
+        - label: Anthropic 兼容（Claude Code 可直连）
+        - label: OpenAI 兼容（Codex / Cursor / SDK 可直连）
+
+  - type: input
+    id: topic
+    attributes:
+      label: 论坛分享帖链接（可选，推荐）
+      description: '可选，不强制；如果你也在 Tokenhub FREE 论坛发了实测分享帖，可以贴在这里 / Optional (recommended): forum post link'
+      placeholder: https://ai.6659993.xyz/t/xxxx
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 实测体验、注册门槛与注意事项
+      placeholder: |
+        - 实测可用模型、到账速度或使用体验
+        - 是否只能 GitHub / LinuxDO 登录
+        - 是否有账号注册天数、邀请码兑换时限等限制
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我确认该站点当前可以免费拿到额度，且注册流程没有强制付费
+          required: true
+        - label: 我知道提交后 Issue 会公开展示，主站核对通过后才会择优收录并定时探测公开接口
+          required: true

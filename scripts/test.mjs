@@ -8,6 +8,7 @@ import { readFile, writeFile, mkdtemp, mkdir, readdir, rm } from 'node:fs/promis
 import { spawnSync } from 'node:child_process';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { mergeSnapshot, meaningful } from './lib/merge.mjs';
 import { pickPreferred, staleHours, STALE_WARN_HOURS, blankSnapshot, looksFiltered, probeUrl, isHttpsUrl, fetchJson, describeFetchError } from './lib/newapi.mjs';
 import { creditPlan, usd, firstDayLabel, breakdown, perDay, auditCredits, usdTotals, othersNote, formatTokenCount } from './lib/credits.mjs';
@@ -1270,30 +1271,36 @@ test('有需要手填邀请码的站才出「邀请码」列，并保留手填�
   assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **PathRef**')).endsWith(' 注册链接中已自带 |'));
   assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **Bare**')).endsWith(' — |'));
 });
-test('投稿公告在首屏：排在总表和大标题之前，给收录步骤、收录申请和 Issue 区三个入口', () => {
+test('投稿公告在首屏：排在总表和大标题之前，给模板选择页、论坛收录说明和 Issue 区入口，不设论坛硬门槛', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const FORUM = { ...META, forumUrl: 'https://forum.test/' };
-  const form = `${META.repoUrl}/issues/new?template=new-site.yml`;
+  const choose = `${META.repoUrl}/issues/new/choose`;
   const md = renderReadme({ meta: FORUM, sites: [SITE], live, groups: [], history: HIST });
   const tip = md.indexOf('> [!TIP]');
   assert.ok(tip > 0 && tip < md.indexOf('## 🚀 一分钟上车'), '公告要在首屏，排在总表之前');
   const top = md.slice(tip, md.indexOf('## 🚀 一分钟上车'));
-  assert.ok(top.includes('(https://forum.test/t/listing)') && top.includes(`(${form})`) && top.includes(`[逛逛 Issue 区](${META.repoUrl}/issues)`));
+  assert.ok(top.includes(`(${choose})`) && top.includes('(https://forum.test/t/listing)') && top.includes(`[逛逛 Issue 区](${META.repoUrl}/issues)`));
   const bottom = md.slice(md.indexOf('## 🤝 收录新的福利站'), md.indexOf('## ⚠️ 免责声明'));
-  for (const part of [top, bottom]) assert.match(part, /3 位/, '顶部公告和底部步骤要讲同一条规则');
+  for (const part of [top, bottom]) {
+    assert.match(part, /个人邀请/, '顶部公告和底部步骤都要明确支持个人带邀请链接/邀请码推荐');
+    assert.match(part, /非强制|不作为提交门槛/, '论坛发帖与实测反馈应为推荐而非强制门槛');
+    assert.doesNotMatch(part, /3 位|只贴个人邀请码的不收/, '旧的 3 人实测硬门槛和禁个人邀请码文案不能残留');
+  }
   assert.match(bottom, /不能花钱插队/);
-  assert.doesNotMatch(md, /我来收录|Issue 区就是你的免费推广位/, '旧规则不能还留着');
+  assert.doesNotMatch(md, /我来收录/, '底部不能再承诺「投了就收录」，和顶部口径打架');
   assert.match(md, /Issue 区和论坛里的投稿由网友自行发布，未经本仓库核实/);
 
   const html = renderHtml({ meta: FORUM, sites: [SITE], live, css: '', groups: [], history: HIST });
   const hero = html.slice(html.indexOf('<header class="hero">'), html.indexOf('</header>'));
   assert.ok(hero.includes('<p class="announce">'), '首页 hero 里要有投稿公告');
   assert.ok(hero.indexOf('class="announce"') < hero.indexOf('<h1>'), '公告排在大标题上方');
-  for (const url of ['https://forum.test/t/listing', form, `${META.repoUrl}/issues`]) assert.ok(hero.includes(`href="${url}"`), url);
+  for (const url of [choose, 'https://forum.test/t/listing', `${META.repoUrl}/issues`]) assert.ok(hero.includes(`href="${url}"`), url);
+  assert.match(hero, /个人邀请码/);
+  assert.doesNotMatch(hero, /3 位/);
 
   // 没有配置论坛的仓库照样能用，不留下指向空地址的链接
   const plain = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
-  assert.ok(plain.includes(`(${form})`) && !plain.includes('undefined') && !plain.includes('t/listing'));
+  assert.ok(plain.includes(`(${choose})`) && !plain.includes('undefined') && !plain.includes('t/listing'));
 });
 test('用户评分：只收能核对的数字，论坛打不开时沿用上一次', () => {
   const state = { sites: [
@@ -2510,9 +2517,9 @@ for (const catalog of TRANSLATIONS) {
     assert.ok(!/\{(?:providers|count|amount|inviteCode|hours|at)\}/.test(readme + homepage));
     assert.ok(readme.includes('README.md') && readme.includes('> [!TIP]'));
     assert.ok(homepage.indexOf(catalog.ui.submitTitle) < homepage.indexOf(`<h1>`));
-    assert.ok(homepage.includes(`href="${META.repoUrl}/issues/new?template=new-site.yml"`) && homepage.includes(`href="${META.repoUrl}/issues"`));
+    assert.ok(homepage.includes(`href="${META.repoUrl}/issues/new/choose"`) && homepage.includes(`href="${META.repoUrl}/issues"`));
   });
-  test(`${locale.id}：用户评分进主表、卡片和详情页，投稿先到论坛`, () => {
+  test(`${locale.id}：用户评分进主表、卡片和详情页，投稿直达模板选择页并附论坛推荐说明`, () => {
     const meta = { ...META, forumUrl: 'https://forum.test/' };
     const [first, second] = activeSites(CATALOG);
     const live = { ...I18N_LIVE, ratings: { at: iso(0), sites: { [first.id]: { stars: 4.5, count: 12 } } } };
@@ -3093,6 +3100,21 @@ console.log('issue-guard：反刷屏与已收录站点重复邀请码拦截');
     });
     assert.equal(newSite.action, 'allow');
 
+    const personalShare = evaluateIssue({
+      repoOwner: 'panxunying',
+      nowMs: NOW,
+      issue: {
+        number: 242,
+        title: '[推荐] Starlight API',
+        body: '### 注册链接 / 个人邀请链接\nhttps://starlight.example/register?aff=mycode88\n\n### 个人邀请码（可选）\nMYCODE88',
+        state: 'open',
+        author_association: 'NONE',
+        user: { login: 'community-member' },
+        created_at: ago(5),
+      },
+    });
+    assert.equal(personalShare.action, 'allow');
+
     const museBug = evaluateIssue({
       repoOwner: 'panxunying',
       nowMs: NOW,
@@ -3129,6 +3151,39 @@ console.log('issue-guard：反刷屏与已收录站点重复邀请码拦截');
     });
     assert.equal(already.action, 'allow');
     assert.equal(already.reason, 'already-redacted');
+  });
+}
+
+console.log('ISSUE_TEMPLATE：站长收录申请与个人推荐模板并存，论坛帖子为推荐非强制');
+{
+  const tplDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.github', 'ISSUE_TEMPLATE');
+  const [configYml, newSiteYml, recommendYml, feedbackYml] = await Promise.all([
+    readFile(path.join(tplDir, 'config.yml'), 'utf8'),
+    readFile(path.join(tplDir, 'new-site.yml'), 'utf8'),
+    readFile(path.join(tplDir, 'recommend-site.yml'), 'utf8'),
+    readFile(path.join(tplDir, 'feedback.yml'), 'utf8'),
+  ]);
+
+  test('站长收录模板（new-site.yml）放开论坛硬门槛，论坛链接为可选推荐项', () => {
+    assert.match(newSiteYml, /id:\s*topic[\s\S]*?required:\s*false/);
+    assert.doesNotMatch(newSiteYml, /3 位|只贴个人邀请码的不收/);
+    assert.match(newSiteYml, /非强制|不作为提交门槛/);
+    assert.match(newSiteYml, /id:\s*invite_code/);
+  });
+
+  test('个人推荐模板（recommend-site.yml）存在并明确允许附带个人邀请链接 / 邀请码，不设论坛门槛', () => {
+    assert.match(recommendYml, /个人推荐好站点/);
+    assert.match(recommendYml, /个人邀请链接/);
+    assert.match(recommendYml, /id:\s*invite_code/);
+    assert.match(recommendYml, /id:\s*topic[\s\S]*?required:\s*false/);
+    assert.doesNotMatch(recommendYml, /3 位|只贴个人邀请码的不收/);
+  });
+
+  test('config.yml 保持防空白刷屏并同步放宽文案，feedback.yml 引导至个人推荐模板', () => {
+    assert.match(configYml, /blank_issues_enabled:\s*false/);
+    assert.doesNotMatch(configYml, /3 位|重复投稿会被自动关闭/);
+    assert.match(configYml, /个人邀请链接/);
+    assert.match(feedbackYml, /个人推荐好站点/);
   });
 }
 

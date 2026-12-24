@@ -15,6 +15,6 @@ body:
     id: detail
     attributes:
       label: 具体问题描述
-      description: 请说明报错现象、额度变动或需要更正的信息（个人邀请码分享请勿在此提交）
+      description: 请说明报错现象、额度变动或需要更正的信息（推荐新站点或分享个人邀请码请使用「个人推荐好站点」模板）
     validations:
       required: true
