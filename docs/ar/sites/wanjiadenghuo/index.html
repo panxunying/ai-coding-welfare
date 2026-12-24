@@ -41,7 +41,7 @@
 <link rel="alternate" hreflang="th" href="https://panxunying.github.io/ai-coding-welfare/th/sites/wanjiadenghuo/">
 <link rel="alternate" hreflang="id" href="https://panxunying.github.io/ai-coding-welfare/id/sites/wanjiadenghuo/">
 <link rel="alternate" hreflang="x-default" href="https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"دليل أرصدة AI Coding المجانية","item":"https://panxunying.github.io/ai-coding-welfare/ar/"},{"@type":"ListItem","position":2,"name":"万家灯火","item":"https://panxunying.github.io/ai-coding-welfare/ar/sites/wanjiadenghuo/"}]}</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"دليل أرصدة AI Coding المجانية","item":"https://panxunying.github.io/ai-coding-welfare/ar/"},{"@type":"ListItem","position":2,"name":"万家灯火","item":"https://panxunying.github.io/ai-coding-welfare/ar/sites/wanjiadenghuo/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"لماذا لا يظهر رصيدي فور التسجيل في 万家灯火؟","acceptedAnswer":{"@type":"Answer","text":"غالباً ما يُضاف الرصيد الترحيبي عند تسجيل الدخول. سجّل الخروج وأعد الدخول أو حدّث الصفحة بعد لحظة."}},{"@type":"Question","name":"كيف أصلح 401 / Unauthorized في Claude Code مع 万家灯火؟","acceptedAnswer":{"@type":"Answer","text":"تأكد من عدم وجود /v1 في نهاية Anthropic Base URL، ومن اكتمال مفتاح API، وتوفر معرف النموذج لحسابك، ودعم العميل."}},{"@type":"Question","name":"هل يهم الرابط الذي أستخدمه للتسجيل في 万家灯火؟","acceptedAnswer":{"@type":"Answer","text":"نعم. تُمنح مكافأة الإحالة (مكافأة الإحالة) وقت التسجيل فقط؛ الروابط العادية لا تمنحها ولا يمكن إضافتها لاحقاً."}}]}]</script>
 <style>
 /* AI Coding 福利站导航 — 落地页样式（手写，非生成物） */
 :root {
@@ -381,30 +381,93 @@ section.ecosystem { padding: 18px 0 12px; }
 </style>
 </head>
 <body>
-<nav class="nav localized-nav"><div class="wrap navrow"><a class="navlink active" href="../../../ar/">نظرة عامة على المواقع</a><a class="navlink" data-tokenhub="home" href="https://ai.6659993.xyz/">منتدى Tokenhub FREE</a><a class="navlink" href="../../../compare/">مقارنة الأسعار (بالصينية)</a><a class="navlink" href="../../../status/">سجل التوافر (بالصينية)</a><a class="navlink" href="../../../changelog/">سجل التغييرات (بالصينية)</a><span class="navspace"></span><a class="navlink" href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">إضافة تسجيل الحضور التلقائي</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a><a class="navlink" href="../../../feed.xml">خلاصة Atom (بالصينية)</a></div></nav>
+<nav class="nav localized-nav"><div class="wrap navrow"><a class="navlink active" href="../../../ar/">نظرة عامة على المواقع</a><a class="navlink" data-tokenhub="home" href="https://ai.6659993.xyz/">منتدى Tokenhub FREE</a><a class="navlink" href="../../../compare/">مقارنة الأسعار (بالصينية)</a><a class="navlink" href="../../../status/">سجل التوافر (بالصينية)</a><a class="navlink" href="../../../changelog/">سجل التغييرات (بالصينية)</a><span class="navspace"></span><a class="navlink" href="../../../ar/#checkin-plugin">إضافة تسجيل الحضور التلقائي</a><a class="navlink" href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a><a class="navlink" href="../../../feed.xml">خلاصة Atom (بالصينية)</a></div></nav>
 <div class="wrap">
 <nav class="languages" aria-label="اللغة"><a href="../../../sites/wanjiadenghuo/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../../../zh-TW/sites/wanjiadenghuo/" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="../../../en/sites/wanjiadenghuo/" lang="en" hreflang="en">English</a><a href="../../../es/sites/wanjiadenghuo/" lang="es" hreflang="es">Español</a><a href="../../../pt-BR/sites/wanjiadenghuo/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../../../de/sites/wanjiadenghuo/" lang="de" hreflang="de">Deutsch</a><a href="../../../fr/sites/wanjiadenghuo/" lang="fr" hreflang="fr">Français</a><a href="../../../ja/sites/wanjiadenghuo/" lang="ja" hreflang="ja">日本語</a><a href="../../../ko/sites/wanjiadenghuo/" lang="ko" hreflang="ko">한국어</a><a href="../../../hi/sites/wanjiadenghuo/" lang="hi" hreflang="hi">हिन्दी</a><a href="../../../ar/sites/wanjiadenghuo/" lang="ar" hreflang="ar" aria-current="page">العربية</a><a href="../../../ru/sites/wanjiadenghuo/" lang="ru" hreflang="ru">Русский</a><a href="../../../uk/sites/wanjiadenghuo/" lang="uk" hreflang="uk">Українська</a><a href="../../../tr/sites/wanjiadenghuo/" lang="tr" hreflang="tr">Türkçe</a><a href="../../../th/sites/wanjiadenghuo/" lang="th" hreflang="th">ภาษาไทย</a><a href="../../../id/sites/wanjiadenghuo/" lang="id" hreflang="id">Bahasa Indonesia</a></nav>
 <main class="localized">
     <header class="hero"><p class="crumb"><a href="../../">نظرة عامة على المواقع</a> / 万家灯火</p>
-      <h1>万家灯火</h1><p class="sub">انضم إلى مجموعة QQ 1064350952 واربط حسابي QQ والموقع للحصول على 50 وحدة داخلية لاشتراك GPT لمدة شهر بالإضافة إلى CNY 2 رصيداً تجريبياً عاماً. بعد شحن CNY 10 يمنح الحضور اليومي CNY 0.1–1؛ وتمنح الإحالة المؤهلة CNY 5 لكل طرف.</p><a class="btn btn-ghost" href="https://wjapi.vip/register?aff=H6QJLZT5GQHW">فتح الخدمة / التسجيل ←</a>
-      <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-wanjiadenghuo">التقييمات والنقاش ←</a>
+      <h1>万家灯火</h1><p class="sub">انضم إلى مجموعة QQ 1064350952 واربط حسابي QQ والموقع للحصول على 50 وحدة داخلية لاشتراك GPT لمدة شهر بالإضافة إلى CNY 2 رصيداً تجريبياً عاماً. بعد شحن CNY 10 يمنح الحضور اليومي CNY 0.1–1؛ وتمنح الإحالة المؤهلة CNY 5 لكل طرف.</p>
+      <div class="pills">
+        <span class="pill"><span class="dot up"></span> متاح</span>
+
+        <span class="pill">أرصدة اليوم الأول / الباقة: <b>50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام</b></span>
+
+        <span class="pill">تحديث اللقطة: <b>2026-12-24 02:20 UTC</b></span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wjapi.vip/register?aff=H6QJLZT5GQHW" target="_blank" rel="noopener">فتح الخدمة / التسجيل ←</a>
+        <a class="btn btn-ghost" href="#setup">الانتقال إلى إعداد العميل</a>
+        <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-wanjiadenghuo">التقييمات والنقاش ←</a>
+      </div>
       </header>
-    <section><h2>أرصدة اليوم الأول / الباقة</h2><dl class="kv"><dt>أرصدة اليوم الأول / الباقة</dt><dd><b>50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام</b></dd><dt>تقييم المستخدمين</dt><dd><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">كتابة مراجعة</a></dd><dt>المطالبة بعد الانضمام إلى QQ وربط حسابك</dt><dd>50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام</dd><dt>الأرصدة اليومية</dt><dd>بعد شحن CNY 10: مبلغ عشوائي CNY 0.1–1 في الرصيد العام لكل حضور يومي</dd><dt>الحالة</dt><dd>متاح</dd><dt>تحديث اللقطة</dt><dd>2026-12-23 22:59 UTC</dd><dt>ملاحظات</dt><dd>انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام</dd></dl><p class="section-copy">تُسجَّل سياسات الأرصدة يدوياً من إعلانات المزوّدين؛ إذ لا تعرضها نقاط النهاية العامة دائماً. وتُحدَّث النماذج والأسعار وإمكانية الوصول تلقائياً حيثما أمكن. الوصول إلى الموقع لا يثبت نجاح التسجيل أو الوصول إلى النماذج.</p></section>
+    <section><h2>أرصدة اليوم الأول / الباقة</h2><dl class="kv"><dt>أرصدة اليوم الأول / الباقة</dt><dd><b>50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام</b></dd><dt>تقييم المستخدمين</dt><dd><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">كتابة مراجعة</a></dd><dt>المطالبة بعد الانضمام إلى QQ وربط حسابك</dt><dd>50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام</dd><dt>الأرصدة اليومية</dt><dd>بعد شحن CNY 10: مبلغ عشوائي CNY 0.1–1 في الرصيد العام لكل حضور يومي</dd><dt>الحالة</dt><dd>متاح</dd><dt>إصدار اللوحة</dt><dd>2.32.1</dd><dt>طرق تسجيل الدخول</dt><dd>البريد الإلكتروني / كلمة المرور</dd><dt>زمن استجابة API</dt><dd>2964 ms</dd><dt>تحديث اللقطة</dt><dd>2026-12-24 02:20 UTC</dd><dt>ملاحظات</dt><dd>انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام</dd></dl><p class="section-copy">تُسجَّل سياسات الأرصدة يدوياً من إعلانات المزوّدين؛ إذ لا تعرضها نقاط النهاية العامة دائماً. وتُحدَّث النماذج والأسعار وإمكانية الوصول تلقائياً حيثما أمكن. الوصول إلى الموقع لا يثبت نجاح التسجيل أو الوصول إلى النماذج.</p></section>
     <section><h2>متطلبات التسجيل</h2><p class="section-copy">استخدم رابط الإحالة الكامل واحتفظ بـ aff=H6QJLZT5GQHW. التحقق البريدي مطلوب؛ تُقبل حالياً عناوين QQ و126 و163 وGmail. انضم إلى مجموعة QQ 1064350952 واربط حسابي QQ والموقع للمطالبة بكلا رصيدي المستخدم الجديد. يظهر اشتراك الـ 50 وحدة تحت “我的订阅” (اشتراكاتي). يتطلب الحضور شحن CNY 10. وتتطلب مكافأة الإحالة أن يسجل المدعو وينضم للمجموعة ويربط حسابه ويكمل تسجيلاً للحضور؛ ويجب أن يربط كلا الطرفين حسابيهما.</p>
       </section>
     <section><h2>المكافآت والقيود والتنبيهات المهمة</h2><p class="section-copy">تم تحديث عرض المستخدم الجديد وشرط الحضور في 2026-11-09. وتأتي مطالبات النماذج من Issue #46 للمشغّل. تم فحص الإعدادات العامة والحالة الصحية؛ ولم تُختبر المكافآت الفعلية ولا الاستدلال. لا يوجد سقف يومي لاشتراك الـ 50 وحدة وينتهي بعد شهر واحد ويغطي مجموعة GPT المحددة فقط. أما رصيد التجربة CNY 2 ومكافآت الحضور/الإحالة فهي رصيد عام قابل للاستخدام عبر مجموعات النماذج. يشتري CNY 1 وحدة داخلية واحدة لكن هذه الأرصدة تُعرض منفصلة؛ والمبلغ المعلن $50 ليس نقداً بالدولار الأمريكي ولا يُدرج أي من الرصيدين في إجمالي الدولار. يتطلب الحضور شحن CNY 10، وتُستثنى مكافآت الحضور والإحالة من أرصدة اليوم الأول. تبدأ أسعار GPT من 0.06x لمجموعة معينة؛ راجع النماذج والمجموعات والأسعار الحالية في لوحة التحكم.</p></section>
-    <section><h2>إعداد العميل</h2><p class="section-copy">أنشئ مفتاح API في لوحة تحكم الخدمة واستخدم فقط نموذجاً مدرجاً لحسابك. عناوين الأساس لـ Anthropic لا تتضمن /v1؛ بينما تتضمنها عادةً عناوين OpenAI المتوافقة. وجود نقطة نهاية لبروتوكول لا يضمن دعم كل نموذج أو عميل.</p>
-      <p>Anthropic Base URL</p><pre><code>https://wjapi.vip</code></pre><p>OpenAI Base URL</p><pre><code>https://wjapi.vip/v1</code></pre>
+    <section id="setup"><h2>إعداد العميل</h2><p class="section-copy">أنشئ مفتاح API في لوحة تحكم الخدمة واستخدم فقط نموذجاً مدرجاً لحسابك. عناوين الأساس لـ Anthropic لا تتضمن /v1؛ بينما تتضمنها عادةً عناوين OpenAI المتوافقة. وجود نقطة نهاية لبروتوكول لا يضمن دعم كل نموذج أو عميل.</p>
+      <h3>Claude Code (متوافق مع Anthropic، عنوان Base URL بدون /v1)</h3>
+      <pre><code>export ANTHROPIC_BASE_URL=https://wjapi.vip
+export ANTHROPIC_AUTH_TOKEN=مفتاح_API_الخاص_بك
+export ANTHROPIC_MODEL=&lt;تحقق من معرف النموذج في لوحة التحكم&gt;
+npm install -g @anthropic-ai/claude-code@latest &amp;&amp; claude</code></pre><button class="copy" type="button">نسخ الإعدادات</button>
+<h3>Codex CLI (متوافق مع OpenAI، أضفه إلى ~/.codex/config.toml)</h3>
+      <pre><code>model = &quot;&lt;تحقق من معرف النموذج في لوحة التحكم&gt;&quot;
+model_provider = &quot;wanjiadenghuo&quot;
+
+[model_providers.wanjiadenghuo]
+name = &quot;万家灯火&quot;
+base_url = &quot;https://wjapi.vip/v1&quot;
+env_key = &quot;WANJIADENGHUO_API_KEY&quot;
+wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">نسخ الإعدادات</button>
+      <h3>OpenAI SDK / Cherry Studio / Cursor والعملاء العامون</h3>
+      <p class="hint">اضبط Base URL = <code>https://wjapi.vip/v1</code> وAPI Key = المفتاح المنشأ في لوحة التحكم.</p>
 
 
       </section>
+
     <section><h2>لقطة النماذج العامة</h2><p class="section-copy">تُعرض النماذج التي أعادتها اللقطة العامة فقط؛ نقص البيانات لا يعني عدم وجود نماذج. تحقّق من الأسعار الحالية ومجموعات الحساب والتوافر في لوحة التحكم. أسعار الطلب الواحد ليست أسعار رموز.</p><p class="section-copy">غير محدد علناً</p></section>
+    <section><h2>التوافر خلال 7 أيام</h2><p class="hint">36 فحصاً آلياً في آخر 7 أيام، متاح 36 مرة (100%).</p>
+    <p><a class="navlink" href="../../../status/">عرض توافر جميع الخدمات ←</a></p></section>
+    <section><h2>الأسئلة الشائعة</h2>
+      <details><summary>لماذا لا يظهر رصيدي فور التسجيل في 万家灯火؟</summary><p>غالباً ما يُضاف الرصيد الترحيبي عند تسجيل الدخول. سجّل الخروج وأعد الدخول أو حدّث الصفحة بعد لحظة.</p></details>
+      <details><summary>كيف أصلح 401 / Unauthorized في Claude Code مع 万家灯火؟</summary><p>تأكد من عدم وجود /v1 في نهاية Anthropic Base URL، ومن اكتمال مفتاح API، وتوفر معرف النموذج لحسابك، ودعم العميل.</p></details>
+      <details><summary>هل يهم الرابط الذي أستخدمه للتسجيل في 万家灯火؟</summary><p>نعم. تُمنح مكافأة الإحالة (مكافأة الإحالة) وقت التسجيل فقط؛ الروابط العادية لا تمنحها ولا يمكن إضافتها لاحقاً.</p></details>
+    </section>
+    <section><h2>خدمات مدرجة أخرى</h2><p class="hint">عند نفاد رصيد خدمة ما جرّب أخرى—فالأرصدة مستقلة تماماً.</p>
+      <ul class="hl"><li><a href="../wuxiankeneng/">无限可能 API</a> — منصة Sub2API تمنح 0.5 وحدة موقع عند التسجيل و0.5 وحدة موقع بالحضور اليومي، مع مضاعِف افتراضي 0.12x لمجموعة النصوص وواجهة OpenAI Responses API ونماذج صور.</li><li><a href="../opendesign-router/">OpenDesign Router</a> — بوابة موحّدة للنماذج من فريق OpenDesign مفتوح المصدر (أكثر من 100K نجمة على GitHub): أكثر من 100 نموذج للنصوص والبرمجة والاستدلال والصور والفيديو بمفتاح واحد، مع باقات Go ابتداءً من $8 للشهر الأول وخصم 80% على DeepSeek V4.1 Flash بنظام الدفع حسب الاستخدام.</li><li><a href="../docode/">DoCode</a> — بوابة New API بخدمات Claude وGPT؛ تستخدم المكافآت وحدات موقع داخلية وليست دولارات أمريكية.</li><li><a href="../redapi/">Redapi</a> — بوابة AI API موحدة (تظهر بالموقع باسم 红联 API) لنماذج GPT وClaude وGemini وGrok والنماذج الصينية. بعد التسجيل، انضم إلى مجموعة QQ 894796942 وأرسل “/绑定” متبوعاً ببريد التسجيل لتحصل على 50 وحدة موقع كرصيد اشتراك بالإضافة إلى 0.5 وحدة موقع كرصيد عام. لا يلزم رمز دعوة أو مهام؛ وتتوفر نقاط نهاية متوافقة مع Anthropic وOpenAI.</li><li><a href="../12zx/">12ZX</a> — مرحّل عام مخصص للبرمجة يدعم OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): نحو 300 وحدة موقع عبر التسجيل بالإحالة بالإضافة إلى نقاط الحضور اليومي بالموقع الرئيسي المستبدلة بنسبة 1:10 إلى رموز AI (نحو 100–1,000 وحدة موقع/يوم؛ حد أدنى محافظ 400 وحدة موقع في اليوم الأول).</li><li><a href="../chatflowsai/">ChatflowsAI</a> — مرحّل مجتمعي لسلسلة GPT-6.2: انضم إلى مجموعة Telegram وراسل البوت للحصول على رمز دعوة للتسجيل ورصيد الوافد الجديد وحضور كل ساعة (3 وحدات/ساعة، حتى 24 مرة/يوم)، بالإضافة إلى حضور يومي في لوحة التحكم بقيمة 50 وحدة موقع.</li><li><a href="../omniai/">OmniAI</a> — وصول مجاني غير محدود إلى API سلسلة GPT-6. احصل على رمز دعوة للتسجيل من بوت Telegram ثم سجّل عبر رابط الإحالة في هذه الصفحة.</li><li><a href="../xingchi/">星驰管家</a> — تسجيل بالإحالة عبر Telegram بأرصدة سخية ومضاعِف 0.25 وإمكانية الوصول إلى GPT6a.</li><li><a href="../jarvis/">贾维斯</a> — مرحّل عام يركّز على Codex. سجّل عبر رابط الإحالة ثم طالب بنحو $300 يومياً من صفحة تسجيل الحضور. يذكر الدليل نماذج GPT-6.1 Sol وGPT-6.3 Astra وGPT-6 Astra.</li><li><a href="../keyruo/">KEY RUO</a> — مرحّل مجتمعي Sub2API (keyruo): انضم إلى مجموعة Telegram “keyruo公益” وراسل البوت الخاص بها للحصول على رمز استرداد بقيمة 100 نقطة، ثم سجّل الحضور يومياً لـ +100 نقطة (+300 لكل حضور بعد سلسلة 3 أيام متواصلة). لا يلزم رمز دعوة، وتسجيل الدخول عبر LINUX DO متاح.</li><li><a href="../openminds/">OpenMinds</a> — مرحّل مجتمعي لـ Codex (GPT): طالب مرة يومياً بعد 00:00 بتوقيت بكين ليُستكمل رصيدك إلى 200 وحدة موقع على الأقل. لا يلزم رمز دعوة، وتنشر قناة Telegram رموز مكافآت مرتين يومياً.</li><li><a href="../agentrouter/">AgentRouter</a> — بوابة مجتمعية بأرصدة تسجيل وإحالة وحضور يومي؛ ونقاط نهاية متوافقة مع Anthropic وOpenAI.</li><li><a href="../mirasim/">Mirasim</a> — مساحة عمل برمجية متعددة الوكلاء. تصل شرائح الإحالة إلى 300 رصيد (1 رصيد = US$1)؛ وبمعدل GPT-6.2 المؤقت 10× للرموز يعادل ذلك نحو US$3,000 من استخدام GPT. يمكن للمستخدمين الجدد عبر هذا الرابط الحصول على ما يصل إلى 15 رصيداً.</li><li><a href="../anyrouter/">AnyRouter</a> — بوابة New API بأرصدة تسجيل/إحالة وحضور يومي ومسارات متوافقة مع Anthropic وOpenAI.</li><li><a href="../happycode/">Happy Code</a> — سجّل في Happy Code لتحصل على أرصدة $100. انضم إلى مجموعة QQ 367746547 واطلب من مالك المجموعة حزمة التجربة للوافدين الجدد.</li><li><a href="../primerelay/">Prime Relay</a> — تقدم Prime Relay أرصدة بقيمة $20 في اليوم الأول للتسجيل وتدعم تسجيل الحضور اليومي.</li><li><a href="../codex-relay/">Codex Relay</a> — سجّل في Codex Relay لتحصل على أرصدة API بقيمة $10.</li><li><a href="../matrix/">Matrix</a> — بوابة متوافقة مع OpenAI ومتجر تطبيقات يستخدم نقاطاً داخلية، مع مكافآت إحالة وتوثيق هوية اختياري.</li><li><a href="../claudeagent/">Claude Agent</a> — تقدم المجموعة الترويجية المؤقتة نماذج Flash من DeepSeek وGLM وMiniMax. ويتوفر Claude عبر مرحّل منفصل بالدفع حسب الاستخدام (claude-fable-5-2 وclaude-opus-5-5 وclaude-sonnet-5-5).</li></ul></section>
     <section><h2>ملاحظات المصدر الكاملة (بالصينية)</h2><p><a href="https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/">ملاحظات المصدر الكاملة (بالصينية)</a></p></section>
     <aside class="announce"><strong>📣 هل تدير خدمة؟ المنتدى مساحتك المجانية للترويج</strong><span>وثّق حسابك كمشغّل في المنتدى وقدّم خدمتك في «المشغّلون». بعد أن ينشر 3 أعضاء موثّقين على الأقل نتائج تجارب حقيقية هناك، أرسل رابط الموضوع عبر نموذج الإدراج لأراجعه قبل إضافة الخدمة إلى الدليل. وجدت خدمة جيدة يديرها شخص آخر؟ رشّحها في «عروض مجانية». لا تُقبل المنشورات التي تكتفي بمشاركة رمز إحالة شخصي.</span>
     <a href="https://ai.6659993.xyz/t/listing">كيفية الإدراج في الدليل</a> <a href="https://github.com/panxunying/ai-coding-welfare/issues/new?template=new-site.yml">نموذج الإدراج</a> <a href="https://github.com/panxunying/ai-coding-welfare/issues">تصفح Issues</a></aside></main>
+    <script>
+document.querySelectorAll('.copy').forEach(function (btn) {
+  var label = btn.textContent;
+  function done(text) {
+    btn.textContent = text;
+    setTimeout(function () { btn.textContent = label; }, 1800);
+  }
+  function fallback(pre) {
+    var range = document.createRange();
+    range.selectNodeContents(pre);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    done(ok ? "تم النسخ ✓" : "تم التحديد — اضغط مطولاً للنسخ");
+  }
+  btn.addEventListener('click', function () {
+    var pre = btn.previousElementSibling;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(pre.innerText).then(function () { done("تم النسخ ✓"); }, function () { fallback(pre); });
+    } else {
+      fallback(pre);
+    }
+  });
+});
+</script>
   <footer>
     <h2>السلامة والإفصاح</h2><ul><li>قد تحتوي الروابط على رموز إحالة. يحدّد كل مزوّد المكافآت والأهلية؛ التسجيل وحده لا يضمن الحصول على مكافأة.</li><li>هذا دليل مستقل وليس مشغّلاً للخدمات ولا يضمن استمرارية التشغيل. قد تتغيّر العروض المجانية والأسعار والسياسات أو تتوقف.</li><li>لا تُرسل أسرار الإنتاج أو البيانات الخاصة أو شيفرات الشركات إلى بوابات غير معروفة. استخدم واجهات API الرسمية للأعمال المهمة.</li><li>التزم بشروط المزوّد والجهات الأصلية. لا تُسجّل حسابات بالجملة ولا تُسئ استخدام العروض ولا تُعِد بيع الأرصدة.</li><li>مشاركات Issues ينشرها أعضاء المجتمع وقد تكون غير متحقّق منها. قيّمها بنفسك قبل التسجيل.</li></ul>
-    <p>تحديث اللقطة: 2026-12-23 22:59 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">مستودع GitHub</a> · <a href="https://ai.6659993.xyz/">منتدى Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">إضافة تسجيل الحضور التلقائي</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">خلاصة Atom (بالصينية)</a></p>
+    <p>تحديث اللقطة: 2026-12-24 02:20 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">مستودع GitHub</a> · <a href="https://ai.6659993.xyz/">منتدى Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">إضافة تسجيل الحضور التلقائي</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">قناة Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">خلاصة Atom (بالصينية)</a></p>
   </footer>
 </div>
 </body>
