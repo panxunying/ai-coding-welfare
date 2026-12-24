@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Sites-20%20sites-blue" alt="Sites">
   <img src="https://img.shields.io/badge/Online-20%2F20-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20Day%201-Up%20to%20%241000-success" alt="Best Day 1">
-  <img src="https://img.shields.io/badge/Snapshot%20updated-2026--12--24%2015.43%20UTC-informational" alt="Snapshot updated">
+  <img src="https://img.shields.io/badge/Snapshot%20updated-2026--12--24%2022.58%20UTC-informational" alt="Snapshot updated">
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 
 | Site | Status | User rating | First-day credits / plan | Credit breakdown | Daily credits | Protocol | Models | Sign up | Invite code | Remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 Reachable | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site units (not USD)** | Signup 0.5 site units (not USD) + First check-in 0.5 site units (not USD) | 0.5 site units (not USD)/day · Daily check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Image** | [Open service / register →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Included in link | Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
+| **无限可能 API** | 🟢 Reachable | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site units (not USD)** | Signup 0.5 site units (not USD) + First check-in 0.5 site units (not USD) | 0.5 site units (not USD)/day · Daily check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Image** | [Open service / register →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Included in link | Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
 | **OpenDesign Router** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-opendesign-router) | **Not publicly specified** | — | Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 and 100+ models** | [Open service / register →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | Included in link | Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay &amp; Visa/Mastercard supported. |
 | **DoCode** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-docode) | **300 site units (not USD)** | Signup 50 site units (not USD) + Referral bonus 250 site units (not USD) | Free prize draw + top-up discount coupons | Anthropic + OpenAI | Check dashboard | [Open service / register →](https://docode.cc/register?aff=zMRe) | `zMRe` | Join the QQ group to unlock many more perks |
 | **Redapi** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-redapi) | **50 site units (not USD) + 0.5 site units (not USD) general balance** | Claim after joining QQ and linking your account 50 site units (not USD) + 0.5 site units (not USD) general balance | Check in with /签到 in the QQ group; rewards and conditions follow the group's rules | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Chinese models** | [Open service / register →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | Included in link | QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account |
@@ -87,7 +87,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **万家灯火** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 site units (not USD) + ¥2 general trial credit** | Claim after joining QQ and linking your account 50 site units (not USD) + ¥2 general trial credit | After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Chinese models** | [Open service / register →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Included in link | Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance |
 | **Claude Agent** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-claudeagent) | **Not publicly specified** | — | No check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Open service / register →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Included in link | A user reports good response quality on the pay-as-you-go Claude relay. |
 
-> **Snapshot updated:** `2026-12-24 15:43 UTC` · First-day credit = signup + referral + first check-in (or one daily pool). Credits are separate service balances, not cash. Points, site units, paid plans, archived services and closed registrations are excluded from the USD total. Conditions and actual awards may vary.
+> **Snapshot updated:** `2026-12-24 22:58 UTC` · First-day credit = signup + referral + first check-in (or one daily pool). Credits are separate service balances, not cash. Points, site units, paid plans, archived services and closed registrations are excluded from the USD total. Conditions and actual awards may vary.
 >
 > “User rating” comes from [Tokenhub FREE Forum](https://ai.6659993.xyz/ratings), counting verified members only and refreshing with this page. Operators cannot rate their own service or pay to change scores.
 >
@@ -125,18 +125,18 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><img src="https://img.shields.io/badge/Sign%20up-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="Sign up 无限可能 API"></a>
 
-[Open service / register →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/wuxiankeneng/) · [⭐ 5 (2) · Reviews & discussion →](https://ai.6659993.xyz/t/site-wuxiankeneng)
+[Open service / register →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Details](https://panxunying.github.io/ai-coding-welfare/en/sites/wuxiankeneng/) · [⭐ 5 (3) · Reviews & discussion →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **First-day credits / plan**: 1 site units (not USD)
-- **User rating**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng)
+- **User rating**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Signup**: 0.5 site units (not USD)
 - **Daily credits**: 0.5 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
 - **Panel version**: 0.2.27
 - **Login methods**: Email / Password
-- **API latency**: 584 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 492 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Use the full referral link (keep aff=DL3GJB6SVB); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing
 
 
@@ -219,8 +219,8 @@ Not publicly specified
 - **User rating**: [Write a review](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Daily credits**: Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.
 - **Status**: Reachable
-- **API latency**: 240 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 188 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported.
 
 
@@ -325,8 +325,8 @@ Not publicly specified
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
 - **Login methods**: Email / Password
-- **API latency**: 597 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 476 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -433,8 +433,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 2.32.1
 - **Login methods**: Email / Password
-- **API latency**: 623 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 720 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -536,8 +536,8 @@ Not publicly specified
 - **Referral bonus**: 300 site units (not USD)
 - **Daily credits**: ≈100 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **API latency**: 764 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 791 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Register via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (keep ref=2RC5XYZJ) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange
 
 
@@ -622,8 +622,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.18
 - **Login methods**: LinuxDO / Email / Password
-- **API latency**: 667 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 776 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time
 
 
@@ -669,8 +669,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.18-upstreamhdr-keylimit
 - **Login methods**: Email / Password
-- **API latency**: 661 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 779 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -714,8 +714,8 @@ Not publicly specified
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 886 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 1219 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -759,8 +759,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.29
 - **Login methods**: Email / Password
-- **API latency**: 717 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 929 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Register through the full referral link, keep aff=EAP5TEKHSWUR, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1
 
 
@@ -848,8 +848,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.30
 - **Login methods**: LinuxDO / Email / Password
-- **API latency**: 901 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 955 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -954,8 +954,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.29
 - **Login methods**: Email / Password
-- **API latency**: 737 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 921 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
@@ -1002,7 +1002,7 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: init-20260918-cbda758f
 - **Login methods**: GitHub / LinuxDO
-- **API latency**: 309 ms
+- **API latency**: 230 ms
 - **Snapshot updated**: 2026-09-23 14:55 UTC
 - **Remarks**: Registration requires a GitHub account at least 1 year old
 
@@ -1115,8 +1115,8 @@ Only models returned by the public snapshot are listed; missing data does not me
 - **Referral bonus**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 3317 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 2336 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -1160,8 +1160,8 @@ Not publicly specified
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **API latency**: 177 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 149 ms
+- **Snapshot updated**: 2026-12-24 22:58 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -1267,8 +1267,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.0.160
 - **Login methods**: OIDC (NodeLoc) / Email / Password
-- **API latency**: 1932 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 1654 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -1310,8 +1310,8 @@ Not publicly specified
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **API latency**: 1826 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 1696 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -1392,8 +1392,8 @@ Not publicly specified
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 2438 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 2266 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 
 
 #### Registration requirements
@@ -1434,8 +1434,8 @@ Not publicly specified
 - **Referral bonus**: 600 points
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 237 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 210 ms
+- **Snapshot updated**: 2026-12-24 22:58 UTC
 
 
 #### Registration requirements
@@ -1479,8 +1479,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 2.32.1
 - **Login methods**: Email / Password
-- **API latency**: 3157 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 2043 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -1583,8 +1583,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: v1.0.0-rc.21-rentals-v94-20261224
 - **Login methods**: Email / Password
-- **API latency**: 3316 ms
-- **Snapshot updated**: 2026-12-24 15:43 UTC
+- **API latency**: 2258 ms
+- **Snapshot updated**: 2026-12-24 22:57 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 
@@ -1695,7 +1695,7 @@ No longer recommended for registration, counted in totals or probed. Original re
 
 ## 🔔 Get notified when credits change
 
-CI checks public endpoints every 6 hours and diffs every field against the previous snapshot (470 samples across ≈125.3 days so far). Credit changes, outages, recoveries and model/pricing updates are logged automatically:
+CI checks public endpoints every 6 hours and diffs every field against the previous snapshot (471 samples across ≈125.6 days so far). Credit changes, outages, recoveries and model/pricing updates are logged automatically:
 
 - Click Watch → Custom → Releases in the top-right corner of GitHub for email alerts on major changes
 - Subscribe via [Atom feed (Chinese)](https://panxunying.github.io/ai-coding-welfare/feed.xml) in any RSS reader, Feedly or Telegram bot
