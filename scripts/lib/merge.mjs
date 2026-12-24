@@ -14,6 +14,7 @@
  *     它回答的是「页面上这些内容最晚是什么时候抓到的」
  */
 import { pickPreferred, looksFiltered, STALE_WARN_HOURS } from './newapi.mjs';
+import { cleanText, sanitizeModelName } from './sanitize.mjs';
 
 /** 探测结果本身，必须反映这一次的真实情况，不能沿用旧值 */
 export const FRESH_ALWAYS = new Set([
@@ -64,8 +65,19 @@ export function mergeSnapshot(fresh, old) {
     else reused.push(k);
   }
 
-  // 模型清单是页面主体内容，沿用旧数据时如实标注来源
+  // 模型清单是页面主体内容，沿用旧数据时如实标注来源；同时对合并结果再过一遍白名单，
+  // 防止历史上可能落盘的非法模型名顺着 cached 沿用下去。
   if (reused.includes('models')) out.modelsSource = 'cached';
+  if (Array.isArray(out.models)) {
+    out.models = out.models
+      .map((m) => {
+        const name = sanitizeModelName(m?.name);
+        return name ? (name === m.name ? m : { ...m, name }) : null;
+      })
+      .filter(Boolean);
+  }
+  if (typeof out.systemName === 'string') out.systemName = cleanText(out.systemName, 80) || null;
+  if (typeof out.version === 'string') out.version = cleanText(out.version, 64) || null;
   // 默认模型名按「最终生效的模型清单」重算，否则示例配置会退化成占位符。
   // 兜底与 probeNewApi 保持一致：走 pickPreferred 挑版本最新的，不能用 models[0]（字母序会挑到旧型号）
   out.defaults = {

@@ -11,14 +11,15 @@
  * 模型清单与 Base URL 公开接口拿不到，一律不猜——页面上写「登录后台查看」。
  */
 import { blankSnapshot, fetchJson } from './newapi.mjs';
+import { cleanText } from './sanitize.mjs';
 
 /**
  * 健康检查的成功口径：HTTP 200 且 status 字段是 ok。
  * 后端自己报故障（status=degraded 之类）时不能当「在线」用，如实写进 error。
  */
 export function healthState(res) {
-  if (!res?.ok) return { ok: false, error: res?.error ?? 'unreachable' };
-  const status = String(res.json?.status ?? '').toLowerCase();
+  if (!res?.ok) return { ok: false, error: cleanText(res?.error, 200) || 'unreachable' };
+  const status = cleanText(res.json?.status, 64).toLowerCase();
   if (status === 'ok') return { ok: true, error: null };
   return { ok: false, error: status ? `健康检查返回 ${status}` : '健康检查没有 status 字段' };
 }

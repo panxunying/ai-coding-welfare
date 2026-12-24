@@ -30,14 +30,17 @@ const list=sites.filter(s=>s.endpoints&&s.endpoints.anthropic&&!s.archived);
 const s=list[Number(process.argv[3])-1];
 if(!s){console.error("编号无效");process.exit(1);}
 const snap=(live.sites||[]).find(x=>x.id===s.id);
-const model=snap?.defaults?.claude || "claude-opus-4-8";
-process.stdout.write([s.name,s.endpoints.anthropic,model,s.signupUrl].join("\n"));
+const cleanLine=v=>String(v??"").replace(/[\r\n\u0000-\u001f\u007f]+/g," ").trim();
+const rawModel=typeof snap?.defaults?.claude==="string"?snap.defaults.claude.trim():"";
+const model=/^[A-Za-z0-9][A-Za-z0-9._\/:-]{0,63}$/.test(rawModel)?rawModel:"claude-opus-4-8";
+process.stdout.write([cleanLine(s.name),cleanLine(s.endpoints.anthropic),model,cleanLine(s.signupUrl)].join("\n"));
 ' "$SITES" "$LIVE" "$IDX")"
 { IFS= read -r NAME; IFS= read -r BASE; IFS= read -r MODEL; IFS= read -r SIGNUP; } <<< "$CFG"
 
 # 写进 rc 的值放在双引号里，带 " $ ` \ 的值每次开终端都会被当成代码执行；
-# 正常的 Key 与模型名没有这些字符（也没有空白），出现了多半是复制时带进了别的东西
+# 正常的 Key、Base URL 与模型名没有这些字符（也没有空白），出现了多半是数据异常或复制错了
 unsafe() { case "$1" in *[\"\$\`\\[:space:]]*) return 0 ;; *) return 1 ;; esac; }
+if unsafe "$BASE"; then echo "站点的 Base URL 包含非法字符，已拒绝写入"; exit 1; fi
 
 echo
 echo "站点：$NAME"

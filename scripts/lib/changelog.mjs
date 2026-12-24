@@ -1,4 +1,5 @@
 /** 变动日志的三种出口：CHANGELOG.md、docs/changelog/ 的正文、docs/feed.xml（Atom）。 */
+import { cleanText } from './sanitize.mjs';
 
 const esc = (s) =>
   String(s ?? '')
@@ -54,8 +55,9 @@ export function groupByDay(events = []) {
 /** 一句话概括这批变动，用作 Release 标题与推送首行 */
 export function summarize(events = []) {
   if (!events.length) return '没有变动';
-  const head = events[0].text;
-  return events.length === 1 ? head : `${head}（另有 ${events.length - 1} 项变动）`;
+  const head = cleanText(events[0].text, 200);
+  const text = events.length === 1 ? head : `${head}（另有 ${events.length - 1} 项变动）`;
+  return cleanText(text, 240);
 }
 
 /** CHANGELOG.md：给 GitHub 上直接看，也是 Release notes 的素材 */
@@ -73,7 +75,7 @@ export function renderChangelogMd({ meta, groups, limitDays = 60 }) {
   for (const g of groups.slice(0, limitDays)) {
     lines.push(`## ${g.date}`, '');
     for (const e of g.events) {
-      lines.push(`- ${icon(e.type)} ${e.text}${hhmm(e.at) ? ` <sub>${hhmm(e.at)}</sub>` : ''}`);
+      lines.push(`- ${icon(e.type)} ${cleanText(e.text, 400)}${hhmm(e.at) ? ` <sub>${hhmm(e.at)}</sub>` : ''}`);
     }
     lines.push('');
   }
@@ -85,7 +87,7 @@ export function renderChangelogMd({ meta, groups, limitDays = 60 }) {
 /** Release notes：只放这一批 major 事件，标题另出 */
 export function renderReleaseNotes({ meta, events, live }) {
   const lines = [
-    ...events.map((e) => `- ${icon(e.type)} ${e.text}`),
+    ...events.map((e) => `- ${icon(e.type)} ${cleanText(e.text, 400)}`),
     '',
     `数据快照：\`${live?.generatedAt ?? '未知'}\``,
     '',

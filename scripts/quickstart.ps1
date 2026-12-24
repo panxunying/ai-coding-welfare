@@ -31,8 +31,8 @@ if (-not [int]::TryParse($idx.Trim(), [ref]$n) -or $n -lt 1 -or $n -gt $sites.Co
 $site = $sites[$n - 1]
 
 $snap = $live | Where-Object { $_.id -eq $site.id }
-$model = $snap.defaults.claude
-if (-not $model) { $model = 'claude-opus-4-8' }
+$model = [string]$snap.defaults.claude
+if ($model -notmatch '^[A-Za-z0-9][A-Za-z0-9._/:-]{0,63}$') { $model = 'claude-opus-4-8' }
 
 Write-Host "`n站点：$($site.name)" -ForegroundColor Green
 Write-Host "还没有账号？先注册领额度：$($site.signupUrl)" -ForegroundColor Yellow

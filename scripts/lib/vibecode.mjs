@@ -10,6 +10,7 @@
  * 公开接口拿不到，这里不做任何猜测——页面上如实写「登录后台领取」。
  */
 import { blankSnapshot, fetchJson } from './newapi.mjs';
+import { cleanText } from './sanitize.mjs';
 
 /** getConfig 里的服务开关 → 页面上展示的服务名 */
 const SERVICES = {
@@ -59,19 +60,18 @@ export async function probeVibeCode(site, get = fetchJson) {
     apiOk: Boolean(cfg),
     pricingOk: false,
     latencyMs: cfgRes.ms ?? null,
-    error: cfg ? null : cfgRes.error ?? cfgRes.json?.msg ?? '接口未开放',
+    error: cfg ? null : cleanText(cfgRes.error ?? cfgRes.json?.msg, 200) || '接口未开放',
   });
 
+  const notice = cleanText(login?.notice, 220);
   Object.assign(snapshot, {
-    systemName: cfg?.siteName ?? login?.siteName ?? null,
-    version: login?.backendVersion ?? null,
+    systemName: cleanText(cfg?.siteName ?? login?.siteName, 80) || null,
+    version: cleanText(login?.backendVersion, 64) || null,
     registerOpen: typeof login?.isEnableRegister === 'boolean' ? login.isEnableRegister : null,
     passwordRegister: typeof login?.isEnableMailRegister === 'boolean' ? login.isEnableMailRegister : null,
     services: labels(SERVICES, cfg),
     loginMethods: labels(LOGINS, login),
-    announcements: login?.notice?.trim()
-      ? [{ id: null, date: null, text: login.notice.replace(/\s+/g, ' ').trim().slice(0, 220) }]
-      : [],
+    announcements: notice ? [{ id: null, date: null, text: notice }] : [],
   });
 
   return snapshot;

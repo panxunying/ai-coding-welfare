@@ -13,6 +13,7 @@
  */
 import { usd, DEFAULT_UNIT } from './credits.mjs';
 import { isArchived, archivedReason } from './archived.mjs';
+import { cleanText, sanitizeModelName } from './sanitize.mjs';
 
 /**
  * 数字字段取值。
@@ -57,7 +58,14 @@ const priceKey = (m) => [m?.fixedPrice ?? '', m?.inputPerMTok ?? '', m?.outputPe
 const listNames = (names, cap = 4) =>
   names.length <= cap ? names.join('、') : `${names.slice(0, cap).join('、')} 等 ${names.length} 个`;
 
-const modelMap = (snap) => new Map((snap?.models ?? []).map((m) => [m.name, m]));
+const modelMap = (snap) => {
+  const map = new Map();
+  for (const m of snap?.models ?? []) {
+    const name = sanitizeModelName(m?.name);
+    if (name) map.set(name, m);
+  }
+  return map;
+};
 
 /** 单个站点前后两次快照的差异 */
 export function diffSite({ prev, next, site, at }) {
@@ -65,9 +73,9 @@ export function diffSite({ prev, next, site, at }) {
   if (!prev || !next) return events;
 
   const siteId = next.id ?? prev.id;
-  const siteName = site?.name ?? siteId;
+  const siteName = cleanText(site?.name ?? siteId, 80) || siteId;
   const push = (type, text) =>
-    events.push({ at, siteId, siteName, type, text, severity: MAJOR.has(type) ? 'major' : 'minor' });
+    events.push({ at, siteId, siteName, type, text: cleanText(text, 400), severity: MAJOR.has(type) ? 'major' : 'minor' });
 
   // 在线状态：只有「本次探测真的跑通了」才敢报翻转。
   // probeBlocked 时 online 是 merge.mjs 沿用的旧值、不是观测值，拿它报事件就是喊狼来了；
@@ -116,7 +124,7 @@ export function diffSite({ prev, next, site, at }) {
   const seen = new Set((prev.announcements ?? []).map((a) => String(a.id ?? a.text)));
   for (const a of next.announcements ?? []) {
     if (seen.has(String(a.id ?? a.text))) continue;
-    const text = String(a.text ?? '').replace(/\s+/g, ' ').trim().slice(0, 140);
+    const text = cleanText(a.text, 140);
     if (text) push('announcement', `${siteName} 发了公告：${text}`);
   }
 
@@ -152,7 +160,7 @@ export function diffSnapshots(prevLive, nextLive, sites = []) {
         siteName: site?.name ?? id,
         type: 'site_added',
         severity: 'major',
-        text: `新收录 ${site?.name ?? id}${bits.length ? `：${bits.join('，')}` : c.note ? `：${c.note}` : ''}`,
+        text: cleanText(`新收录 ${site?.name ?? id}${bits.length ? `：${bits.join('，')}` : c.note ? `：${c.note}` : ''}`, 400),
       });
       continue;
     }
@@ -167,9 +175,12 @@ export function diffSnapshots(prevLive, nextLive, sites = []) {
       siteName: meta.get(id)?.name ?? id,
       type: 'site_removed',
       severity: 'major',
-      text: isArchived(meta.get(id))
-        ? `移入历史区 ${meta.get(id).name ?? id}：${archivedReason(meta.get(id))}`
-        : `移除收录 ${meta.get(id)?.name ?? id}`,
+      text: cleanText(
+        isArchived(meta.get(id))
+          ? `移入历史区 ${meta.get(id).name ?? id}：${archivedReason(meta.get(id))}`
+          : `移除收录 ${meta.get(id)?.name ?? id}`,
+        400,
+      ),
     });
   }
 

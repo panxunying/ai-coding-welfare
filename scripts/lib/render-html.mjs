@@ -16,13 +16,14 @@ import { communityBanner } from './community.mjs';
 import { supportsAutoCheckin, ecosystemSectionHtml } from './ecosystem.mjs';
 import { SEARCH_FAQ, plainFaq, faqHtml } from './faq.mjs';
 import { reviewOf } from './ratings.mjs';
+import { safeModelValue, escapeBashDoubleQuoted } from './sanitize.mjs';
 
 function claudeSnippet(site, snap) {
-  const model = snap?.defaults?.claude ?? '在站内模型列表中选择';
+  const model = safeModelValue(snap?.defaults?.claude, '在站内模型列表中选择');
   return [
-    `export ANTHROPIC_BASE_URL=${site.endpoints.anthropic}`,
-    `export ANTHROPIC_AUTH_TOKEN=你的 API Key`,
-    `export ANTHROPIC_MODEL=${model}`,
+    `export ANTHROPIC_BASE_URL="${escapeBashDoubleQuoted(site.endpoints.anthropic)}"`,
+    `export ANTHROPIC_AUTH_TOKEN="你的 API Key"`,
+    `export ANTHROPIC_MODEL="${escapeBashDoubleQuoted(model)}"`,
     `claude`,
   ].join('\n');
 }

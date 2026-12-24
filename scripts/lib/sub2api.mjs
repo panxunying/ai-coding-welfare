@@ -20,13 +20,16 @@
  * 变过或返回了业务错误，如实写进 error，不当在线证据。
  */
 import { blankSnapshot, fetchJson } from './newapi.mjs';
+import { cleanText } from './sanitize.mjs';
 
 /** HTTP 通了还不够，业务层也得是 code=0 才算数 */
 export function sub2apiState(res) {
-  if (!res?.ok) return { ok: false, error: res?.error ?? 'unreachable' };
+  if (!res?.ok) return { ok: false, error: cleanText(res?.error, 200) || 'unreachable' };
   const payload = res.json;
   if (payload?.code !== 0 || typeof payload?.data !== 'object' || payload.data === null || Array.isArray(payload.data)) {
-    return { ok: false, error: `返回 code=${payload?.code ?? '缺失'}（${payload?.message ?? '无 message'}）` };
+    const code = cleanText(payload?.code, 32) || '缺失';
+    const message = cleanText(payload?.message, 120) || '无 message';
+    return { ok: false, error: `返回 code=${code}（${message}）` };
   }
   return { ok: true, error: null };
 }
@@ -46,8 +49,9 @@ export async function probeSub2Api(site, get = fetchJson) {
   if (!ok) return snapshot;
 
   const d = res.json.data;
-  snapshot.systemName = typeof d.site_name === 'string' && d.site_name.trim() ? d.site_name : null;
-  snapshot.version = typeof d.version === 'string' && d.version.trim() ? d.version : null;
+  const oidcProvider = cleanText(d.oidc_oauth_provider_name, 40).replace(/[[\]()]/g, '').trim();
+  snapshot.systemName = cleanText(d.site_name, 80) || null;
+  snapshot.version = cleanText(d.version, 64) || null;
   snapshot.registerOpen = typeof d.registration_enabled === 'boolean' ? d.registration_enabled : null;
   // sub2api 的内建注册表单就是邮箱 + 密码，registration_enabled 是它与 OAuth 建号共用的总闸
   snapshot.passwordRegister = snapshot.registerOpen;
@@ -58,7 +62,7 @@ export async function probeSub2Api(site, get = fetchJson) {
     d.linuxdo_oauth_enabled && 'LinuxDO',
     d.dingtalk_oauth_enabled && '钉钉',
     (d.wechat_oauth_enabled || d.wechat_oauth_open_enabled || d.wechat_oauth_mp_enabled) && '微信',
-    d.oidc_oauth_enabled && (d.oidc_oauth_provider_name ? `OIDC（${d.oidc_oauth_provider_name}）` : 'OIDC'),
+    d.oidc_oauth_enabled && (oidcProvider ? `OIDC（${oidcProvider}）` : 'OIDC'),
     d.passkey_enabled && 'Passkey',
     // 邮箱 + 密码是 sub2api 的内建登录（/auth/login、password_reset 都是面板固有路由），
     // 不依赖任何开关字段，与各家 OAuth 开关并列登记

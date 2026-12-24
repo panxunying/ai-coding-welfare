@@ -17,6 +17,17 @@ import {
 import { coverage, uptime } from './history.mjs';
 import { plainFaq, faqHtml, faqMarkdown } from './faq.mjs';
 import { reviewOf } from './ratings.mjs';
+import {
+  cleanText,
+  safeModelValue,
+  escapeBashDoubleQuoted,
+  escapeBashSingleQuoted,
+  escapePowerShellDoubleQuoted,
+  escapeTomlString,
+  escapeTomlKey,
+  escapePythonString,
+  escapeMdCode,
+} from './sanitize.mjs';
 
 export const OCTOVERSE_URL = 'https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/';
 
@@ -148,8 +159,8 @@ function siteView(site, snap, catalog, review = null) {
     : snap?.checkinEnabled === true ? ui.checkinUnknown : snap?.checkinEnabled === false ? ui.noCheckin : ui.unpublished;
   const state = shut ? ui.closed : snap?.online === true ? ui.online : snap?.online === false ? ui.offline : ui.unknown;
   const stateEmoji = shut ? '🟡' : snap?.online === true ? '🟢' : snap?.online === false ? '🔴' : '⚪';
-  const oauthProviders = route.oauth.map((m) => localizeLoginMethod(m, ui));
-  const loginList = (snap?.loginMethods ?? []).map((m) => localizeLoginMethod(m, ui));
+  const oauthProviders = route.oauth.map((m) => cleanText(localizeLoginMethod(m, ui), 64));
+  const loginList = (snap?.loginMethods ?? []).map((m) => cleanText(localizeLoginMethod(m, ui), 64)).filter(Boolean);
   const facts = [
     [ui.firstDay, first],
     // The third entry is an address: the rating links to the reviews on the forum.
@@ -162,7 +173,7 @@ function siteView(site, snap, catalog, review = null) {
     plan.inviter ? [ui.inviterBonus, `$${plan.inviter}`] : null,
     [ui.state, state],
     route.state === 'oauth' ? [ui.signup, interpolate(ui.oauth, { providers: oauthProviders.join(' / ') })] : null,
-    snap?.version ? [ui.panelVersion, snap.version] : null,
+    snap?.version ? [ui.panelVersion, cleanText(snap.version, 64)] : null,
     loginList.length ? [ui.loginMethods, loginList.join(' / ')] : null,
     snap?.githubMinAccountAgeDays ? [ui.requirements, interpolate(ui.githubMinAge, { days: snap.githubMinAccountAgeDays })] : null,
     snap?.latencyMs != null ? [ui.latency, `${snap.latencyMs} ms`] : null,
@@ -223,10 +234,10 @@ function endpoints(v) {
 }
 
 function claudeModel(v, ui) {
-  return v.snap?.defaults?.claude ?? ui.modelPlaceholder;
+  return safeModelValue(v.snap?.defaults?.claude, ui.modelPlaceholder);
 }
 function openaiModel(v, ui) {
-  return v.snap?.defaults?.openai ?? v.site.defaultModel ?? ui.modelPlaceholder;
+  return safeModelValue(v.snap?.defaults?.openai, safeModelValue(v.site.defaultModel, ui.modelPlaceholder));
 }
 
 function codeBlocksMarkdown(v, ui) {
@@ -244,17 +255,17 @@ function codeBlocksMarkdown(v, ui) {
       '',
       `${F}bash`,
       '# macOS / Linux',
-      `export ANTHROPIC_BASE_URL=${anth}`,
-      `export ANTHROPIC_AUTH_TOKEN=${ui.apiKeyPlaceholder}`,
-      `export ANTHROPIC_MODEL=${cm}`,
+      `export ANTHROPIC_BASE_URL="${escapeBashDoubleQuoted(anth)}"`,
+      `export ANTHROPIC_AUTH_TOKEN="${escapeBashDoubleQuoted(ui.apiKeyPlaceholder)}"`,
+      `export ANTHROPIC_MODEL="${escapeBashDoubleQuoted(cm)}"`,
       'npm install -g @anthropic-ai/claude-code@latest && claude',
       F,
       '',
       `${F}powershell`,
       '# Windows PowerShell',
-      `$env:ANTHROPIC_BASE_URL = "${anth}"`,
-      `$env:ANTHROPIC_AUTH_TOKEN = "${ui.apiKeyPlaceholder}"`,
-      `$env:ANTHROPIC_MODEL = "${cm}"`,
+      `$env:ANTHROPIC_BASE_URL = "${escapePowerShellDoubleQuoted(anth)}"`,
+      `$env:ANTHROPIC_AUTH_TOKEN = "${escapePowerShellDoubleQuoted(ui.apiKeyPlaceholder)}"`,
+      `$env:ANTHROPIC_MODEL = "${escapePowerShellDoubleQuoted(cm)}"`,
       'claude',
       F,
       '',
@@ -265,17 +276,21 @@ function codeBlocksMarkdown(v, ui) {
 
   if (oai) {
     const mode = responses ? 'OpenAI Responses' : ui.openaiCompatible;
+    const curlUrl = `${oai}/${responses ? 'responses' : 'chat/completions'}`;
+    const curlBody = responses
+      ? JSON.stringify({ model: om, input: 'ping', stream: true })
+      : JSON.stringify({ model: om, messages: [{ role: 'user', content: 'ping' }] });
     out.push(
       `<details><summary><b>${esc(interpolate(ui.codexCliSummary, { mode }))}</b></summary>`,
       '',
       `${F}toml`,
-      `model = "${om}"`,
-      `model_provider = "${v.site.id}"`,
+      `model = "${escapeTomlString(om)}"`,
+      `model_provider = "${escapeTomlString(v.site.id)}"`,
       '',
-      `[model_providers.${v.site.id}]`,
-      `name = "${v.site.name}"`,
-      `base_url = "${oai}"`,
-      `env_key = "${v.site.id.toUpperCase()}_API_KEY"`,
+      `[model_providers.${escapeTomlKey(v.site.id)}]`,
+      `name = "${escapeTomlString(v.site.name)}"`,
+      `base_url = "${escapeTomlString(oai)}"`,
+      `env_key = "${escapeTomlString(`${v.site.id.toUpperCase()}_API_KEY`)}"`,
       `wire_api = "${responses ? 'responses' : 'chat'}"`,
       ...(v.site.openaiAuthRequired ? ['requires_openai_auth = true'] : []),
       F,
@@ -287,24 +302,22 @@ function codeBlocksMarkdown(v, ui) {
       `${F}python`,
       'from openai import OpenAI',
       '',
-      `client = OpenAI(api_key="${ui.apiKeyPlaceholder}", base_url="${oai}")`,
+      `client = OpenAI(api_key="${escapePythonString(ui.apiKeyPlaceholder)}", base_url="${escapePythonString(oai)}")`,
       ...(responses
-        ? [`resp = client.responses.create(model="${om}", input="ping", stream=True)`, 'for event in resp:', '    print(event)']
-        : [`resp = client.chat.completions.create(model="${om}", messages=[{"role": "user", "content": "ping"}])`, 'print(resp.choices[0].message.content)']),
+        ? [`resp = client.responses.create(model="${escapePythonString(om)}", input="ping", stream=True)`, 'for event in resp:', '    print(event)']
+        : [`resp = client.chat.completions.create(model="${escapePythonString(om)}", messages=[{"role": "user", "content": "ping"}])`, 'print(resp.choices[0].message.content)']),
       F,
       '',
-      interpolate(responses ? ui.responsesStreamNote : ui.generalClientNote, { url: `\`${oai}\`` }),
+      interpolate(responses ? ui.responsesStreamNote : ui.generalClientNote, { url: `\`${escapeMdCode(oai)}\`` }),
       '',
       '</details>',
       '',
       `<details><summary><b>${esc(ui.connectivityTest)}</b></summary>`,
       '',
       `${F}bash`,
-      `curl -s ${oai}/${responses ? 'responses' : 'chat/completions'} \\`,
+      `curl -s "${escapeBashDoubleQuoted(curlUrl)}" \\`,
       '  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \\',
-      responses
-        ? `  -d '{"model":"${om}","input":"ping","stream":true}'`
-        : `  -d '{"model":"${om}","messages":[{"role":"user","content":"ping"}]}'`,
+      `  -d '${escapeBashSingleQuoted(curlBody)}'`,
       F,
       '',
       '</details>',
@@ -327,7 +340,10 @@ function siteMarkdown(v, { meta, catalog }) {
     `<a href="${esc(v.site.signupUrl)}"><img src="${B(ui.registerBadge, v.site.name, 'brightgreen?style=for-the-badge')}" alt="${esc(`${ui.registerBadge} ${v.site.name}`)}"></a>`, '',
     `[${v.shut ? ui.visitClosed : ui.visit} ${arrow}](${v.site.signupUrl}) · [${ui.details}](${meta.pagesUrl}${language(catalog.locale).path}sites/${v.site.id}/)${v.review ? ` · [${v.review.count ? `⭐ ${v.review.stars} (${v.review.count}) · ${ui.reviews}` : ui.rate} ${arrow}](${v.review.url})` : ''}`, '',
     ...v.warnings.map((text) => `> ${text}`), '',
-    ...v.facts.map(([label, value, url], i) => `- **${label}**: ${i === 0 && v.shut ? `~~${value}~~` : url ? `[${value}](${url})` : value}`), '',
+    ...v.facts.map(([label, value, url], i) => {
+      const cleanVal = cleanText(value, 0);
+      return `- **${label}**: ${i === 0 && v.shut ? `~~${cleanVal}~~` : url ? `[${cleanVal}](${url})` : cleanVal}`;
+    }), '',
     ...planLines(v, ui).map((text) => `> ${text}`),
     ...(v.sub ? ['', `[${ui.officialPricing}](${v.sub.sourceUrl}) · ${ui.verified}: ${v.sub.verifiedAt}`] : []), '',
     `#### ${ui.requirements}`, '', v.copy.registration, '',
@@ -536,9 +552,9 @@ function modelTable(v, ui) {
 function claudeCardSnippet(v, ui) {
   if (!v.site.endpoints?.anthropic) return '';
   const code = [
-    `export ANTHROPIC_BASE_URL=${v.site.endpoints.anthropic}`,
-    `export ANTHROPIC_AUTH_TOKEN=${ui.apiKeyPlaceholder}`,
-    `export ANTHROPIC_MODEL=${claudeModel(v, ui)}`,
+    `export ANTHROPIC_BASE_URL="${escapeBashDoubleQuoted(v.site.endpoints.anthropic)}"`,
+    `export ANTHROPIC_AUTH_TOKEN="${escapeBashDoubleQuoted(ui.apiKeyPlaceholder)}"`,
+    `export ANTHROPIC_MODEL="${escapeBashDoubleQuoted(claudeModel(v, ui))}"`,
     'claude',
   ].join('\n');
   return `<pre><code>${esc(code)}</code></pre><button class="copy" type="button">${esc(ui.copyConfig)}</button>`;
@@ -576,9 +592,9 @@ function configBlocksHtml(v, ui) {
   if (anth) {
     out.push(`<h3>${esc(ui.claudeCodeSummary)}</h3>
       <pre><code>${esc([
-        `export ANTHROPIC_BASE_URL=${anth}`,
-        `export ANTHROPIC_AUTH_TOKEN=${ui.apiKeyPlaceholder}`,
-        `export ANTHROPIC_MODEL=${cm}`,
+        `export ANTHROPIC_BASE_URL="${escapeBashDoubleQuoted(anth)}"`,
+        `export ANTHROPIC_AUTH_TOKEN="${escapeBashDoubleQuoted(ui.apiKeyPlaceholder)}"`,
+        `export ANTHROPIC_MODEL="${escapeBashDoubleQuoted(cm)}"`,
         'npm install -g @anthropic-ai/claude-code@latest && claude',
       ].join('\n'))}</code></pre><button class="copy" type="button">${esc(ui.copyConfig)}</button>`);
   }
@@ -586,13 +602,13 @@ function configBlocksHtml(v, ui) {
     const mode = responses ? 'OpenAI Responses' : ui.openaiCompatible;
     out.push(`<h3>${esc(interpolate(ui.codexCliSummary, { mode }))}</h3>
       <pre><code>${esc([
-        `model = "${om}"`,
-        `model_provider = "${v.site.id}"`,
+        `model = "${escapeTomlString(om)}"`,
+        `model_provider = "${escapeTomlString(v.site.id)}"`,
         '',
-        `[model_providers.${v.site.id}]`,
-        `name = "${v.site.name}"`,
-        `base_url = "${oai}"`,
-        `env_key = "${v.site.id.toUpperCase()}_API_KEY"`,
+        `[model_providers.${escapeTomlKey(v.site.id)}]`,
+        `name = "${escapeTomlString(v.site.name)}"`,
+        `base_url = "${escapeTomlString(oai)}"`,
+        `env_key = "${escapeTomlString(`${v.site.id.toUpperCase()}_API_KEY`)}"`,
         `wire_api = "${responses ? 'responses' : 'chat'}"`,
         ...(v.site.openaiAuthRequired ? ['requires_openai_auth = true'] : []),
       ].join('\n'))}</code></pre><button class="copy" type="button">${esc(ui.copyConfig)}</button>

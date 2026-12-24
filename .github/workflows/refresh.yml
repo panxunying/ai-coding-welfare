@@ -77,15 +77,20 @@ jobs:
           exit 1
 
       # 只有「影响值不值得注册」的变动才发 Release：
-      # Watch → Custom → Releases 的人会收到邮件，6 小时一次的小抖动不配打扰他们
+      # Watch → Custom → Releases 的人会收到邮件，6 小时一次的小抖动不配打扰他们。
+      # tag / title 一律经 env 传入，绝不在 run 脚本文本里用 ${{ }} 直接拼接，
+      # 避免第三方接口里的异常文本经由 steps.history.outputs 注入 runner shell。
       - name: 发 Release（仅重要变动）
         if: steps.history.outputs.major != '0' && steps.commit.outputs.pushed == '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ steps.history.outputs.tag }}
+          RELEASE_TITLE: ${{ steps.history.outputs.title }}
         run: |
-          gh release create "${{ steps.history.outputs.tag }}" \
-            --title "${{ steps.history.outputs.title }}" \
-            --notes-file .tmp/release-notes.md
+          gh release create \
+            --title "$RELEASE_TITLE" \
+            --notes-file .tmp/release-notes.md \
+            -- "$RELEASE_TAG"
 
       # 没配 secret 时脚本自己安静退出，不会把 CI 弄红
       - name: 推送到 Telegram（可选）

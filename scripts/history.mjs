@@ -21,6 +21,7 @@ import path from 'node:path';
 import { diffSnapshots, majorOnly } from './lib/diff.mjs';
 import { appendSample, ciBaseline, EMPTY_HISTORY } from './lib/history.mjs';
 import { groupByDay, renderChangelogMd, renderReleaseNotes, summarize } from './lib/changelog.mjs';
+import { RELEASE_TAG_RE, formatGithubOutput } from './lib/sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const p = (...s) => path.join(ROOT, ...s);
@@ -123,16 +124,17 @@ console.log(`✔ CHANGELOG.md 已生成（共 ${events.length} 条变动）`);
 const major = majorOnly(BACKFILL ? [] : fresh);
 if (major.length) {
   const stamp = (live.generatedAt ?? new Date().toISOString()).replace(/[-:]/g, '').replace(/T(\d{4}).*/, '-$1');
-  const tag = `data-${stamp}`;
+  const fallbackStamp = new Date().toISOString().replace(/[-:]/g, '').replace(/T(\d{4}).*/, '-$1');
+  const tag = RELEASE_TAG_RE.test(`data-${stamp}`) ? `data-${stamp}` : `data-${fallbackStamp}`;
   const title = summarize(major);
   await mkdir(p('.tmp'), { recursive: true });
   await writeFile(p('.tmp', 'release-notes.md'), `${renderReleaseNotes({ meta, events: major, live })}\n`, 'utf8');
   await writeFile(p('.tmp', 'notify.json'), `${JSON.stringify({ tag, title, events: major })}\n`, 'utf8');
   if (process.env.GITHUB_OUTPUT) {
-    appendFileSync(process.env.GITHUB_OUTPUT, `major=${major.length}\ntag=${tag}\ntitle=${title.replace(/\n/g, ' ')}\n`);
+    appendFileSync(process.env.GITHUB_OUTPUT, formatGithubOutput({ major: String(major.length), tag, title }));
   }
   console.log(`✔ 重要变动 ${major.length} 条 → ${tag}：${title}`);
 } else {
-  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'major=0\n');
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, formatGithubOutput({ major: '0' }));
   console.log('· 本次没有重要变动，不发 Release。');
 }

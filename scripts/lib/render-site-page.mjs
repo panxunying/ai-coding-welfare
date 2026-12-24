@@ -14,6 +14,12 @@ import { isArchived, archivedAt, archivedReason } from './archived.mjs';
 import { subscriptionPlan, renderSubscription } from './subscription.mjs';
 import { siteCheckinBannerHtml } from './ecosystem.mjs';
 import { reviewOf } from './ratings.mjs';
+import {
+  safeModelValue,
+  escapeBashDoubleQuoted,
+  escapeTomlString,
+  escapeTomlKey,
+} from './sanitize.mjs';
 
 const yes = (v) => (v === true ? '✅' : v === false ? '❌' : '—');
 
@@ -66,8 +72,8 @@ function modelsTable(snap) {
 function configBlocks(site, snap) {
   const anth = site.endpoints?.anthropic;
   const oai = site.endpoints?.openai;
-  const cm = snap?.defaults?.claude ?? '<登录后台查看可用模型名>';
-  const om = snap?.defaults?.openai ?? site.defaultModel ?? '<登录后台查看可用模型名>';
+  const cm = safeModelValue(snap?.defaults?.claude, '<登录后台查看可用模型名>');
+  const om = safeModelValue(snap?.defaults?.openai, safeModelValue(site.defaultModel, '<登录后台查看可用模型名>'));
   const responses = site.openaiWireApi === 'responses';
   const out = [];
 
@@ -75,9 +81,9 @@ function configBlocks(site, snap) {
     out.push(`<h3>Claude Code（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</h3>
       <pre><code>${esc(
         [
-          `export ANTHROPIC_BASE_URL=${anth}`,
-          'export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key',
-          `export ANTHROPIC_MODEL=${cm}`,
+          `export ANTHROPIC_BASE_URL="${escapeBashDoubleQuoted(anth)}"`,
+          'export ANTHROPIC_AUTH_TOKEN="你在站点后台创建的 Key"',
+          `export ANTHROPIC_MODEL="${escapeBashDoubleQuoted(cm)}"`,
           'npm install -g @anthropic-ai/claude-code@latest && claude',
         ].join('\n'),
       )}</code></pre><button class="copy" type="button">复制配置</button>`);
@@ -86,13 +92,13 @@ function configBlocks(site, snap) {
     out.push(`<h3>Codex CLI（${responses ? 'OpenAI Responses' : 'OpenAI 兼容'}，写入 <code>~/.codex/config.toml</code>）</h3>
       <pre><code>${esc(
         [
-          `model = "${om}"`,
-          `model_provider = "${site.id}"`,
+          `model = "${escapeTomlString(om)}"`,
+          `model_provider = "${escapeTomlString(site.id)}"`,
           '',
-          `[model_providers.${site.id}]`,
-          `name = "${site.name}"`,
-          `base_url = "${oai}"`,
-          `env_key = "${site.id.toUpperCase()}_API_KEY"`,
+          `[model_providers.${escapeTomlKey(site.id)}]`,
+          `name = "${escapeTomlString(site.name)}"`,
+          `base_url = "${escapeTomlString(oai)}"`,
+          `env_key = "${escapeTomlString(`${site.id.toUpperCase()}_API_KEY`)}"`,
           `wire_api = "${responses ? 'responses' : 'chat'}"`,
           ...(site.openaiAuthRequired ? ['requires_openai_auth = true'] : []),
         ].join('\n'),

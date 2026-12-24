@@ -12,6 +12,17 @@ import { communityReadme } from './community.mjs';
 import { ecosystemReadmeLinks, ecosystemReadmeCallout, siteCheckinReadmeNote } from './ecosystem.mjs';
 import { SEARCH_FAQ, faqMarkdown } from './faq.mjs';
 import { reviewOf } from './ratings.mjs';
+import {
+  cleanText,
+  safeModelValue,
+  escapeBashDoubleQuoted,
+  escapeBashSingleQuoted,
+  escapePowerShellDoubleQuoted,
+  escapeTomlString,
+  escapeTomlKey,
+  escapePythonString,
+  escapeMdCode,
+} from './sanitize.mjs';
 
 /** shields.io 转义：- → --，_ → __，其余走 URI 编码 */
 const shield = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
@@ -27,14 +38,14 @@ function fmtDate(iso) {
   return `${d.getUTCFullYear()}-${p(d.getUTCMonth() + 1)}-${p(d.getUTCDate())} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())} UTC`;
 }
 
-/** 挑一个用于示例配置的 Claude 模型名 */
+/** 挑一个用于示例配置的 Claude 模型名（仅放行合规白名单模型名，否则退回占位符） */
 function claudeModel(snap) {
-  return snap?.defaults?.claude ?? '<登录后台查看可用模型名>';
+  return safeModelValue(snap?.defaults?.claude, '<登录后台查看可用模型名>');
 }
 
-/** 挑一个用于示例配置的 OpenAI 协议模型名 */
+/** 挑一个用于示例配置的 OpenAI 协议模型名（仅放行合规白名单模型名，否则退回占位符） */
 function openaiModel(snap, site) {
-  return snap?.defaults?.openai ?? site?.defaultModel ?? '<登录后台查看可用模型名>';
+  return safeModelValue(snap?.defaults?.openai, safeModelValue(site?.defaultModel, '<登录后台查看可用模型名>'));
 }
 
 function overviewTable(sites, liveById, meta, live) {
@@ -115,7 +126,7 @@ function modelTable(snap) {
     const ratio = fixed ? '按次' : (m.ratio ?? '—');
     const inp = fixed ? `**$${m.fixedPrice} / 次**` : m.inputPerMTok != null ? `$${m.inputPerMTok}` : '—';
     const out = fixed ? '—' : m.outputPerMTok != null ? `$${m.outputPerMTok}` : '—';
-    return `| \`${m.name}\` | ${ratio} | ${inp} | ${out} | ${(m.protocols ?? []).join(' / ') || '—'} |`;
+    return `| \`${escapeMdCode(m.name)}\` | ${ratio} | ${inp} | ${out} | ${tableText((m.protocols ?? []).join(' / ') || '—')} |`;
   });
   return [
     '| 模型 | 倍率 | 输入 / 1M tokens | 输出 / 1M tokens | 协议 |',
@@ -130,13 +141,13 @@ function liveFacts(snap) {
     staleHours(snap) ? `⚠ 接口已连续 ${staleHours(snap)} 小时没抓到新数据，下列信息为 \`${fmtDate(snap.staleFrom)}\` 的快照` : null,
     snap.probeBlocked ? `ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 \`${fmtDate(snap.staleFrom ?? snap.checkedAt)}\` 的成功快照` : null,
     // 站名 / 版本不是每种面板都拿得到（Matrix 只有一个健康检查），拿不到就别摆一行「—」占位
-    snap.systemName ? `站点名称：**${snap.systemName}**` : null,
-    snap.version ? `面板版本：\`${snap.version}\`` : null,
-    snap.services?.length ? `已开放服务：${snap.services.join(' / ')}` : null,
+    snap.systemName ? `站点名称：**${tableText(snap.systemName)}**` : null,
+    snap.version ? `面板版本：\`${escapeMdCode(snap.version)}\`` : null,
+    snap.services?.length ? `已开放服务：${tableText(snap.services.join(' / '))}` : null,
     snap.inviterBonusUsd ? `邀请他人可得：**$${snap.inviterBonusUsd}**` : null,
     snap.checkinEnabled != null ? `每日签到：${yes(snap.checkinEnabled)}` : null,
-    snap.registerOpen != null ? `开放注册：${yes(snap.registerOpen)}${signupRoute(snap).note ? `（${signupRoute(snap).note}）` : ''}` : null,
-    snap.loginMethods?.length ? `登录方式：${snap.loginMethods.join(' / ')}` : null,
+    snap.registerOpen != null ? `开放注册：${yes(snap.registerOpen)}${signupRoute(snap).note ? `（${tableText(signupRoute(snap).note)}）` : ''}` : null,
+    snap.loginMethods?.length ? `登录方式：${tableText(snap.loginMethods.join(' / '))}` : null,
     snap.githubMinAccountAgeDays ? `GitHub 账号需满 **${snap.githubMinAccountAgeDays} 天**` : null,
     snap.latencyMs != null ? `接口延迟：${snap.latencyMs} ms` : null,
   ].filter(Boolean);
@@ -233,7 +244,7 @@ function siteSection(site, snap, meta, live) {
   const ann = (snap?.announcements ?? []).slice(0, 3);
   if (ann.length) {
     parts.push('', '<details><summary><b>站点最新公告</b>（自动同步）</summary>', '');
-    parts.push(ann.map((a) => `- ${a.date ? `\`${a.date}\` ` : ''}${a.text}`).join('\n'));
+    parts.push(ann.map((a) => `- ${a.date ? `\`${escapeMdCode(a.date)}\` ` : ''}${cleanText(a.text, 220)}`).join('\n'));
     parts.push('', '</details>');
   }
   return parts.join('\n');
@@ -269,17 +280,17 @@ function codeBlocks(site, claude, openai) {
       '',
       `${F}bash`,
       '# macOS / Linux',
-      `export ANTHROPIC_BASE_URL=${anth}`,
-      'export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key',
-      `export ANTHROPIC_MODEL=${claude}`,
+      `export ANTHROPIC_BASE_URL="${escapeBashDoubleQuoted(anth)}"`,
+      'export ANTHROPIC_AUTH_TOKEN="你在站点后台创建的 Key"',
+      `export ANTHROPIC_MODEL="${escapeBashDoubleQuoted(claude)}"`,
       'npm install -g @anthropic-ai/claude-code@latest && claude',
       F,
       '',
       `${F}powershell`,
       '# Windows PowerShell',
-      `$env:ANTHROPIC_BASE_URL = "${anth}"`,
+      `$env:ANTHROPIC_BASE_URL = "${escapePowerShellDoubleQuoted(anth)}"`,
       '$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"',
-      `$env:ANTHROPIC_MODEL = "${claude}"`,
+      `$env:ANTHROPIC_MODEL = "${escapePowerShellDoubleQuoted(claude)}"`,
       'claude',
       F,
       '',
@@ -289,17 +300,21 @@ function codeBlocks(site, claude, openai) {
   }
 
   if (oai) {
+    const curlUrl = `${oai}/${responses ? 'responses' : 'chat/completions'}`;
+    const curlBody = responses
+      ? JSON.stringify({ model: openai, input: '只回复 OK', stream: true })
+      : JSON.stringify({ model: openai, messages: [{ role: 'user', content: '只回复 OK' }] });
     out.push(
       `<details><summary><b>Codex CLI</b>（${responses ? 'OpenAI Responses' : 'OpenAI 兼容'}，写入 <code>~/.codex/config.toml</code>）</summary>`,
       '',
       `${F}toml`,
-      `model = "${openai}"`,
-      `model_provider = "${site.id}"`,
+      `model = "${escapeTomlString(openai)}"`,
+      `model_provider = "${escapeTomlString(site.id)}"`,
       '',
-      `[model_providers.${site.id}]`,
-      `name = "${site.name}"`,
-      `base_url = "${oai}"`,
-      `env_key = "${site.id.toUpperCase()}_API_KEY"`,
+      `[model_providers.${escapeTomlKey(site.id)}]`,
+      `name = "${escapeTomlString(site.name)}"`,
+      `base_url = "${escapeTomlString(oai)}"`,
+      `env_key = "${escapeTomlString(`${site.id.toUpperCase()}_API_KEY`)}"`,
       `wire_api = "${responses ? 'responses' : 'chat'}"`,
       ...(site.openaiAuthRequired ? ['requires_openai_auth = true'] : []),
       F,
@@ -311,26 +326,24 @@ function codeBlocks(site, claude, openai) {
       `${F}python`,
       'from openai import OpenAI',
       '',
-      `client = OpenAI(api_key="你的 Key", base_url="${oai}")`,
+      `client = OpenAI(api_key="你的 Key", base_url="${escapePythonString(oai)}")`,
       ...(responses
-        ? [`resp = client.responses.create(model="${openai}", input="ping", stream=True)`, 'for event in resp:', '    print(event)']
-        : [`resp = client.chat.completions.create(model="${openai}", messages=[{"role": "user", "content": "ping"}])`, 'print(resp.choices[0].message.content)']),
+        ? [`resp = client.responses.create(model="${escapePythonString(openai)}", input="ping", stream=True)`, 'for event in resp:', '    print(event)']
+        : [`resp = client.chat.completions.create(model="${escapePythonString(openai)}", messages=[{"role": "user", "content": "ping"}])`, 'print(resp.choices[0].message.content)']),
       F,
       '',
       responses
-        ? 'Responses 接口必须开启流式输出；Base URL 填 `' + oai + '`，API Key 使用站点后台创建的 Key。'
-        : '通用客户端只需填两项：**Base URL** = `' + oai + '`，**API Key** = 站点后台创建的 Key。',
+        ? 'Responses 接口必须开启流式输出；Base URL 填 `' + escapeMdCode(oai) + '`，API Key 使用站点后台创建的 Key。'
+        : '通用客户端只需填两项：**Base URL** = `' + escapeMdCode(oai) + '`，**API Key** = 站点后台创建的 Key。',
       '',
       '</details>',
       '',
       '<details><summary><b>连通性自测</b></summary>',
       '',
       `${F}bash`,
-      `curl -s ${oai}/${responses ? 'responses' : 'chat/completions'} \\`,
+      `curl -s "${escapeBashDoubleQuoted(curlUrl)}" \\`,
       '  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \\',
-      responses
-        ? `  -d '{"model":"${openai}","input":"只回复 OK","stream":true}'`
-        : `  -d '{"model":"${openai}","messages":[{"role":"user","content":"只回复 OK"}]}'`,
+      `  -d '${escapeBashSingleQuoted(curlBody)}'`,
       F,
       '',
       '</details>',
@@ -530,7 +543,7 @@ function changesBlock({ groups, history, pages }) {
       '',
       '最近几条：',
       '',
-      ...events.map((e) => `- \`${String(e.at ?? '').slice(0, 10)}\` ${icon(e.type)} ${e.text}`),
+      ...events.map((e) => `- \`${escapeMdCode(String(e.at ?? '').slice(0, 10))}\` ${icon(e.type)} ${cleanText(e.text, 400)}`),
       '',
       '完整记录见 [CHANGELOG.md](CHANGELOG.md)。',
     );
