@@ -6,33 +6,16 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Site-21%20site-blue" alt="Site">
-  <img src="https://img.shields.io/badge/%C3%87evrimi%C3%A7i-20%2F21-orange" alt="Çevrimiçi">
+  <img src="https://img.shields.io/badge/Ticari%20Relay-11%20site-7c5cff" alt="Ticari Relay">
+  <img src="https://img.shields.io/badge/%C3%9Ccretsiz%20Relay-10%20site-10b981" alt="Ücretsiz Relay">
+  <img src="https://img.shields.io/badge/%C3%87evrimi%C3%A7i-21%2F21-brightgreen" alt="Çevrimiçi">
   <img src="https://img.shields.io/badge/1.%20g%C3%BCn%20maks.-%241000%E2%80%99a%20kadar-success" alt="1. gün maks.">
-  <img src="https://img.shields.io/badge/Anl%C4%B1k%20g%C3%B6r%C3%BCnt%C3%BC%20g%C3%BCncellemesi-2026--12--25%2013.51%20UTC-informational" alt="Anlık görüntü güncellemesi">
+  <img src="https://img.shields.io/badge/Anl%C4%B1k%20g%C3%B6r%C3%BCnt%C3%BC%20g%C3%BCncellemesi-2026--12--25%2021.25%20UTC-informational" alt="Anlık görüntü güncellemesi">
 </p>
 
 <p align="center">
-  <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API Kayıt</b></a> ·
-  <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router Kayıt</b></a> ·
-  <a href="https://docode.cc/register?aff=zMRe"><b>DoCode Kayıt</b></a> ·
-  <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi Kayıt</b></a> ·
-  <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 Kayıt</b></a> ·
-  <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Kayıt</b></a> ·
-  <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Kayıt</b></a> ·
-  <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Kayıt</b></a> ·
-  <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Kayıt</b></a> ·
-  <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Kayıt</b></a> ·
-  <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Kayıt</b></a> ·
-  <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Kayıt</b></a> ·
-  <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Kayıt</b></a> ·
-  <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim Kayıt</b></a> ·
-  <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Kayıt</b></a> ·
-  <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code Kayıt</b></a> ·
-  <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay Kayıt</b></a> ·
-  <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay Kayıt</b></a> ·
-  <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix Kayıt</b></a> ·
-  <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 Kayıt</b></a> ·
-  <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent Kayıt</b></a>
+  <b>💼 Ticari Relay Listesi:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API Kayıt</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router Kayıt</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode Kayıt</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi Kayıt</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim Kayıt</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code Kayıt</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay Kayıt</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay Kayıt</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix Kayıt</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 Kayıt</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent Kayıt</b></a><br>
+  <b>🎁 Ücretsiz Topluluk Relay Listesi:</b> <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 Kayıt</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Kayıt</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Kayıt</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Kayıt</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Kayıt</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Kayıt</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Kayıt</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Kayıt</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Kayıt</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Kayıt</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/tr/">🌐 Web sitesi</a> · <a href="https://ai.6659993.xyz/">💬 Tokenhub FREE Forumu</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 Otomatik check-in eklentisi</a> · <a href="https://space.bilibili.com/430355212">📺 Bilibili Kanalı</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 Fiyat karşılaştırması (Çince)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 Erişilebilirlik geçmişi (Çince)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 Değişiklik günlüğü (Çince)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom akışı (Çince)</a></p>
@@ -65,12 +48,42 @@ Listelenen servislerin Türkçeye çevrilmiş rehberidir. Tutarlar, model kimlik
 
 ## 🚀 Site özeti
 
+### ⚖️ Ticari Relay’ler vs Ücretsiz Topluluk Relay’leri: Artılar ve Eksiler
+
+Bu dizin, her liste içinde mevcut sıralamayı koruyarak iki ayrı listeye ayrılmıştır: Ticari Relay Listesi ve Ücretsiz Topluluk Relay Listesi. Bütçe, gizlilik ve kararlılık ihtiyacınıza göre seçin:
+
+| Kriter | 💼 Ticari Relay Listesi (Ücretli) | 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz / Veri Paylaşımı) |
+| --- | --- | --- |
+| Maliyet | Ücretli / bakiye yükleme gerekir (bazıları küçük deneme veya günlük giriş kredisi verir) | Ücretsiz (kayıt hediyesi, günlük giriş, ücretsiz havuz veya veri lisanslama programları) |
+| Gizlilik ve veri güvenliği | Daha iyi gizlilik koruması; genelde model eğitimi için konuşma toplamaz (yine de üçüncü taraftır; üretim anahtarları ve gizli kod için resmî API kullanın) | Gizlilik genelde zayıftır; bazı servisler verileri model eğitimi veya değerlendirme için kullanır; hassas veri ve şirket kodu asla göndermeyin |
+| Kararlılık | Ticari işletim sayesinde daha kararlı, ani kapanma riski daha düşük | Kararsız; sık ani kesinti, hız sınırı, kural değişikliği veya kapanma yaşanabilir |
+| Hız | Daha hızlı yanıt ve daha yüksek eşzamanlılık | Genelde daha yavaş; yoğun saatlerde kuyruk, hız kısıtlaması veya zaman aşımı sıktır |
+| Uygun kullanım | Günlük ana geliştirme ve hız/kararlılık gerektiren projeler | Sıfır maliyetli deneme, hafif öğrenme ve hassas olmayan kişisel projeler |
+
+### 💼 Ticari Relay Listesi
+
+> **11 site** · Ödeme veya bakiye yükleme gerektirir (bazıları küçük deneme veya günlük giriş kredisi sunar). Daha güçlü gizlilik, daha yüksek kararlılık, hızlı yanıt ve iyi eşzamanlılık ile günlük ana geliştirme için uygundur.
+
 | Site | Durum | Puan | İlk gün kredisi / plan | Kredi dağılımı | Günlük kredi | Protokol | Modeller | Kayıt | Davet kodu | Notlar |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **无限可能 API** | 🟢 Erişilebilir | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site birimi (USD değil)** | Kayıt 0.5 site birimi (USD değil) + İlk check-in 0.5 site birimi (USD değil) | 0.5 site birimi (USD değil)/gün · Günlük check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Görsel** | [Servisi aç / kayıt ol →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Bağlantıda dâhil | Tam referans bağlantısını kullanın (aff=DL3GJB6SVB parametresini koruyun); yalnızca @qq.com e-posta doğrulaması, 1:1 RMB yükleme oranı ve önbellek isabetli faturalandırma ile varsayılan 0.12x metin çarpanı |
 | **OpenDesign Router** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-opendesign-router) | **Herkese açık belirtilmemiş** | — | Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 ve 100+ model** | [Servisi aç / kayıt ol →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | Bağlantıda dâhil | 100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği. |
 | **DoCode** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-docode) | **300 site birimi (USD değil)** | Kayıt 50 site birimi (USD değil) + Referans bonusu 250 site birimi (USD değil) | Ücretsiz çekiliş + bakiye yükleme indirim kuponları | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://docode.cc/register?aff=zMRe) | `zMRe` | Çok daha fazla avantaj açmak için QQ grubuna katılın |
 | **Redapi** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-redapi) | **50 site birimi (USD değil) + 0.5 site birimi (USD değil) genel bakiye** | QQ grubuna katılıp hesabı bağladıktan sonra alın 50 site birimi (USD değil) + 0.5 site birimi (USD değil) genel bakiye | QQ grubunda /签到 ile check-in yapın; ödüller ve koşullar grup kurallarına tabidir | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Çin modelleri** | [Servisi aç / kayıt ol →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | Bağlantıda dâhil | QQ grubu 894796942: almak için “/绑定” ve kayıt e-postanızı gönderin; site hesabı ve QQ hesabı başına bir hak |
+| **Mirasim** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Get started adımını tamamlayın $5 + Referans bonusu $10 | Herkese açık belirtilmemiş | Mirasim istemcisi | **Claude / GPT / Gemini / Kimi / DeepSeek vb.** | [Servisi aç / kayıt ol →](https://mirasim.ai/r/a-yajgc4p8) | Bağlantıda dâhil | Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı |
+| **Happy Code** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-happycode) | **$100** | Kayıt $100 | Herkese açık belirtilmemiş | Panelden bakın | Panelden bakın | [Servisi aç / kayıt ol →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Bağlantıda dâhil | 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin |
+| **Prime Relay** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Kayıt $20 | Günlük check-in desteklenir | OpenAI | **Claude / GPT vb.** | [Servisi aç / kayıt ol →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Bağlantıda dâhil | 239561070 numaralı QQ grubuna katılmak zorunludur |
+| **Codex Relay** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Kayıt $10 | Herkese açık belirtilmemiş | Panelden bakın | Panelden bakın | [Servisi aç / kayıt ol →](https://codex-relay.codes/register?aff=6jAq) | Bağlantıda dâhil | — |
+| **Matrix** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-matrix) | **600 puan** | Referans bonusu 600 puan | Herkese açık belirtilmemiş | OpenAI uyumlu | Panelden bakın | [Servisi aç / kayıt ol →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | Bağlantıda dâhil | — |
+| **万家灯火** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 site birimi (USD değil) + ¥2 genel deneme kredisi** | QQ grubuna katılıp hesabı bağladıktan sonra alın 50 site birimi (USD değil) + ¥2 genel deneme kredisi | 10 CNY yüklemeden sonra: günlük check-in başına genel bakiyeye rastgele 0.1–1 CNY | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Çin modelleri** | [Servisi aç / kayıt ol →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Bağlantıda dâhil | Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir |
+| **Claude Agent** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-claudeagent) | **Herkese açık belirtilmemiş** | — | Check-in yok | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Servisi aç / kayıt ol →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Bağlantıda dâhil | Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir. |
+
+### 🎁 Ücretsiz Topluluk Relay Listesi
+
+> **10 site** · Kayıt hediyeleri, günlük giriş, ücretsiz havuzlar veya veri lisanslama programlarıyla ücretsiz kullanılır. Ancak gizlilik genelde zayıftır (veriler model eğitimi/değerlendirmesi için kullanılabilir), ani kesintiler sıktır ve hız genelde daha yavaştır — yalnızca ücretsiz deneme ve hassas olmayan kişisel işler için önerilir.
+
+| Site | Durum | Puan | İlk gün kredisi / plan | Kredi dağılımı | Günlük kredi | Protokol | Modeller | Kayıt | Davet kodu | Notlar |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Pirten 开发者计划** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-pirten) | **Herkese açık belirtilmemiş** | — | Varsayılan sınırsız kota (oturum geçme oranına göre 2–32 dinamik eşzamanlılık; günlük check-in yok). | Anthropic + OpenAI | **gpt-6.3-astra** | [Servisi aç / kayıt ol →](https://free.pirten.com/?ref=4U3XBEMP) | Bağlantıda dâhil | https://free.pirten.com/?ref=4U3XBEMP kullanın (ref=4U3XBEMP korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık |
 | **12ZX** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-12zx) | **≈400 site birimi (USD değil)** | Referans bonusu 300 site birimi (USD değil) + İlk check-in ≈100 site birimi (USD değil) | ≈100 site birimi (USD değil)/gün · Günlük check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Servisi aç / kayıt ol →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Bağlantıda dâhil | https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main üzerinden kayıt olun (ref=2RC5XYZJ parametresini koruyun) ve https://api.12zx.net üzerinde ana site OIDC ile oturum açın; yalnızca OpenAI /v1/responses (/v1/messages ve /v1/chat/completions kapalı); yalnızca kodlama amaçlı, varsayılan veri toplamalı ve dönüşüm sonrası 24h token süreli |
 | **ChatflowsAI** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-chatflowsai) | **50 site birimi (USD değil)** | İlk check-in 50 site birimi (USD değil) | 50 site birimi (USD değil)/gün · Günlük check-in | Panelden bakın | **GPT-6.2 serisi** | [Servisi aç / kayıt ol →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Bağlantıda dâhil | Kayıt davet kodu için https://t.me/+FSgo-MTBEN5hNGY0 Telegram grubuna katılıp bota özel mesaj atın; bu sayfadaki aff yalnızca referansı bağlar. Yeni kullanıcı kredisi ve saatlik check-in (3 birim/saat, günde 24 kez; grupta spam yok) için bota yazın; konsol ayrıca Pekin saatiyle 12:00'den itibaren günlük 50 site birimi check-in sunar |
@@ -80,16 +93,9 @@ Listelenen servislerin Türkçeye çevrilmiş rehberidir. Tutarlar, model kimlik
 | **KEY RUO** | 🟢 Erişilebilir | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 puan** | Telegram grubundan kullanım kodu 100 puan + İlk check-in 100 puan | 100 puan/gün · Günlük check-in | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Bu sayfanın bağlantısıyla “keyruo公益” Telegram grubuna katılıp bottan 100 puanlık kod alın, ardından https://www.keyruo.com adresinde kayıt olun (veya LINUX DO ile giriş yapın) ve “兑换” sayfasında kullanın |
 | **OpenMinds** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-openminds) | **200 site birimi (USD değil)** | Günlük havuz (sıfırlanır; devretmez) 200 site birimi (USD değil) | 200 site birimi (USD değil)/gün · Günlük havuz (sıfırlanır; devretmez) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Servisi aç / kayıt ol →](https://openminds.one/register?aff=DH5NKGA3YEFR) | Bağlantıda dâhil | Pekin saatiyle 00:00'da yenilenir: “每日领取” bakiyenizi günün kotasına tamamlar (en az 200 site birimi, devretmez); 16:00 ve 20:00'de https://t.me/openminds_one kanalında bonus kodları |
 | **AgentRouter** | 🟢 Erişilebilir | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Kayıt $100 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | 4 açık | [Servisi aç / kayıt ol →](https://agentrouter.org/register?aff=szt3) | Bağlantıda dâhil | Kayıt için en az 1 yıllık GitHub hesabı gerekir |
-| **Mirasim** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Get started adımını tamamlayın $5 + Referans bonusu $10 | Herkese açık belirtilmemiş | Mirasim istemcisi | **Claude / GPT / Gemini / Kimi / DeepSeek vb.** | [Servisi aç / kayıt ol →](https://mirasim.ai/r/a-yajgc4p8) | Bağlantıda dâhil | Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı |
 | **AnyRouter** | 🟢 Erişilebilir | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Kayıt $75 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://anyrouter.top/register?aff=Z24N) | Bağlantıda dâhil | Kayıt için seviye 2 LinuxDO hesabı gerekir |
-| **Happy Code** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-happycode) | **$100** | Kayıt $100 | Herkese açık belirtilmemiş | Panelden bakın | Panelden bakın | [Servisi aç / kayıt ol →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Bağlantıda dâhil | 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin |
-| **Prime Relay** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Kayıt $20 | Günlük check-in desteklenir | OpenAI | **Claude / GPT vb.** | [Servisi aç / kayıt ol →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Bağlantıda dâhil | 239561070 numaralı QQ grubuna katılmak zorunludur |
-| **Codex Relay** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Kayıt $10 | Herkese açık belirtilmemiş | Panelden bakın | Panelden bakın | [Servisi aç / kayıt ol →](https://codex-relay.codes/register?aff=6jAq) | Bağlantıda dâhil | — |
-| **Matrix** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-matrix) | **600 puan** | Referans bonusu 600 puan | Herkese açık belirtilmemiş | OpenAI uyumlu | Panelden bakın | [Servisi aç / kayıt ol →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | Bağlantıda dâhil | — |
-| **万家灯火** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 site birimi (USD değil) + ¥2 genel deneme kredisi** | QQ grubuna katılıp hesabı bağladıktan sonra alın 50 site birimi (USD değil) + ¥2 genel deneme kredisi | 10 CNY yüklemeden sonra: günlük check-in başına genel bakiyeye rastgele 0.1–1 CNY | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Çin modelleri** | [Servisi aç / kayıt ol →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Bağlantıda dâhil | Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir |
-| **Claude Agent** | 🔴 Yoklama başarısız | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-claudeagent) | **Herkese açık belirtilmemiş** | — | Check-in yok | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Servisi aç / kayıt ol →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Bağlantıda dâhil | Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir. |
 
-> **Anlık görüntü güncellemesi:** `2026-12-25 13:51 UTC` · İlk gün kredisi = kayıt + referans + ilk check-in (veya bir günlük havuz). Krediler ayrı servis bakiyeleridir, nakit değildir. Puanlar, site birimleri, ücretli planlar, arşivlenen servisler ve kayıtları kapalı siteler USD toplamına dahil edilmez. Koşullar ve fiilî ödüller değişebilir.
+> **Anlık görüntü güncellemesi:** `2026-12-25 21:25 UTC` · İlk gün kredisi = kayıt + referans + ilk check-in (veya bir günlük havuz). Krediler ayrı servis bakiyeleridir, nakit değildir. Puanlar, site birimleri, ücretli planlar, arşivlenen servisler ve kayıtları kapalı siteler USD toplamına dahil edilmez. Koşullar ve fiilî ödüller değişebilir.
 >
 > “Kullanıcı puanı” [Tokenhub FREE Forumu](https://ai.6659993.xyz/ratings) üzerinden yalnızca doğrulanmış üyelerin oylarından hesaplanır ve bu sayfayla birlikte yenilenir. İşletmeciler kendi servislerini oylayamaz veya ücretle puan değiştiremez.
 >
@@ -121,11 +127,15 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 📚 Servis ayrıntıları
 
+> **💼 Ticari Relay Listesi — ayrıntılar (11 site)** — Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı
+
 ### 🟢 无限可能 API
 
 > Kayıtta 0.5 site birimi, günlük check-in'de 0.5 site birimi, varsayılan 0.12x metin grubu çarpanı, OpenAI Responses API ve görsel modeller sunan Sub2API platformu.
 
 <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="Kayıt ol 无限可能 API"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
 
 [Servisi aç / kayıt ol →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/wuxiankeneng/) · [⭐ 5 (3) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
@@ -137,8 +147,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.27
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 637 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 498 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Tam referans bağlantısını kullanın (aff=DL3GJB6SVB parametresini koruyun); yalnızca @qq.com e-posta doğrulaması, 1:1 RMB yükleme oranı ve önbellek isabetli faturalandırma ile varsayılan 0.12x metin çarpanı
 
 
@@ -214,6 +224,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-OpenDesign%20Router-brightgreen?style=for-the-badge" alt="Kayıt ol OpenDesign Router"></a>
 
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
 [Servisi aç / kayıt ol →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/opendesign-router/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-opendesign-router)
 
 
@@ -221,8 +233,8 @@ Herkese açık belirtilmemiş
 - **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Günlük kredi**: Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir.
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 141 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 260 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: 100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği.
 
 
@@ -317,6 +329,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://docode.cc/register?aff=zMRe"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-DoCode-brightgreen?style=for-the-badge" alt="Kayıt ol DoCode"></a>
 
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
 [Servisi aç / kayıt ol →](https://docode.cc/register?aff=zMRe) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/docode/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-docode)
 
 
@@ -327,8 +341,8 @@ Herkese açık belirtilmemiş
 - **Günlük kredi**: Ücretsiz çekiliş + bakiye yükleme indirim kuponları
 - **Durum**: Erişilebilir
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 682 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 534 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Çok daha fazla avantaj açmak için QQ grubuna katılın
 
 
@@ -425,6 +439,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Redapi-brightgreen?style=for-the-badge" alt="Kayıt ol Redapi"></a>
 
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
 [Servisi aç / kayıt ol →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/redapi/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-redapi)
 
 
@@ -435,8 +451,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 2.32.1
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 649 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 824 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: QQ grubu 894796942: almak için “/绑定” ve kayıt e-postanızı gönderin; site hesabı ve QQ hesabı başına bir hak
 
 
@@ -524,11 +540,496 @@ Herkese açık belirtilmemiş
 
 ---
 
+### 🟢 Mirasim
+
+> Çok ajanlı kodlama çalışma alanı. Referans kademeleri 300 krediye kadar birikir (1 kredi = US$1); sınırlı süreli 10× GPT-6.2 token oranıyla bu yaklaşık US$3.000 değerinde GPT kullanımına denk gelir. Bu bağlantıyla katılan yeni kullanıcılar en fazla 15 kredi kazanabilir.
+
+<a href="https://mirasim.ai/r/a-yajgc4p8"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Mirasim-brightgreen?style=for-the-badge" alt="Kayıt ol Mirasim"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
+[Servisi aç / kayıt ol →](https://mirasim.ai/r/a-yajgc4p8) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/mirasim/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-mirasim)
+
+
+- **İlk gün kredisi / plan**: $15
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-mirasim)
+- **Get started adımını tamamlayın**: $5
+- **Referans bonusu**: $10
+- **Günlük kredi**: Herkese açık belirtilmemiş
+- **Durum**: Erişilebilir
+- **API gecikmesi**: 2924 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
+- **Notlar**: Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı
+
+
+#### Kayıt gereksinimleri
+
+Tam referans bağlantısıyla Apple, GitHub, Google, X, geçiş anahtarı veya e-posta kodu kullanarak kayıt olun. Bağlantısız katıldıysanız 7 gün içinde uygulamada bir kez davet edenin bağlantısını veya kodunu ekleyebilirsiniz. 30 gün içinde Get started adımını tamamlamak 5 kredi (7 gün geçerli), kendi ajan hesabınız veya API anahtarınızla 2 sohbet turu tamamlamak ise 10 kredi daha verir (30 gün geçerli; davet eden gerektirir). Cihazdaki yalnızca ilk hesap Get started ödülünü alır ve yaygın olmayan alan adlarından e-posta koduyla kayıtlara hoş geldin hediyesi verilmez.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+300 kredi sınırı bir kayıt bonusu değil, davet edenin kademeli ödülüdür (1/3/5/10/20/50 başarılı davet toplamda 5/15/25/50/110/300 krediye ulaşır). Kendi davet bağlantınız 3 gün içinde 3 sohbet turundan sonra açılır. Ödüller tanımlandıktan 90 gün sonra sona erer ve nakde çevrilemez; olağan dışı büyüme manuel inceleme tetikler ve askıya alınan davetlilerin ödülleri geri alınır. US$3.000 tahmini, fiyatlandırma sayfasındaki Cursor ve OpenCode ile sınırlı süreli 10× GPT-6.2 token karşılaştırmasına dayanır; Claude modelleri yaklaşık 1.4–2× alır. Referans kuralları v9, 2026-11-20 tarihinde yürürlüğe girdi ve değişebilir. Krediler Claude Code ve Codex ajanları dahil Mirasim istemcisi içinde kullanılır; genel bir aktarım temel URL'si yayımlanmaz. Robots kuralları referans yolunu değil fiyatlandırma sayfasını yoklamaya izin verir; çevrimiçi durum kayıt, kredi veya model çalışmasını doğrulamaz.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+- [Kontrol paneli](https://mirasim.ai/account)
+- [Sağlayıcı belgeleri (Çince olabilir)](https://mirasim.ai/docs/zh/quickstart)
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/)
+
+---
+
+### 🟢 Happy Code
+
+> $100 kredi almak için Happy Code'a kayıt olun. 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin.
+
+<a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Happy%20Code-brightgreen?style=for-the-badge" alt="Kayıt ol Happy Code"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
+[Servisi aç / kayıt ol →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/happycode/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-happycode)
+
+
+- **İlk gün kredisi / plan**: $100
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-happycode)
+- **Kayıt**: $100
+- **Günlük kredi**: Herkese açık belirtilmemiş
+- **Durum**: Erişilebilir
+- **Panel sürümü**: 0.0.160
+- **Giriş yöntemleri**: OIDC (NodeLoc) / E-posta / Şifre
+- **API gecikmesi**: 2402 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
+- **Notlar**: 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin
+
+
+#### Kayıt gereksinimleri
+
+Tam referans bağlantısını açın ve aff=5KUZBJEE7FYT parametresini koruyun. Desteklenen bir e-posta adresi ve doğrulama kodu ile veya NodeLoc kullanarak kayıt olun. Ardından 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+Kayıttan sonra grup sahibinden $100 değerindeki yeni kullanıcı deneme paketini talep edin. Modeller, fiyatlar, API anahtarları ve kurulum talimatları için kontrol panelini kontrol edin.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+- [Kontrol paneli](https://happycodeai.com)
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/happycode/)
+
+---
+
+### 🟢 Prime Relay
+
+> Prime Relay, kaydın ilk gününde $20 kredi sunar ve günlük check-in'i destekler.
+
+<a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Prime%20Relay-brightgreen?style=for-the-badge" alt="Kayıt ol Prime Relay"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
+[Servisi aç / kayıt ol →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/primerelay/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-primerelay)
+
+
+- **İlk gün kredisi / plan**: $20
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-primerelay)
+- **Kayıt**: $20
+- **Günlük kredi**: Günlük check-in desteklenir
+- **Durum**: Erişilebilir
+- **API gecikmesi**: 2385 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
+- **Notlar**: 239561070 numaralı QQ grubuna katılmak zorunludur
+
+
+#### Kayıt gereksinimleri
+
+aff=2FXZ7SBATLN2 parametreli tam referans bağlantısını kullanın. Genel kayıt ayarları şu anda @qq.com e-posta adresi ve e-posta doğrulaması gerektirir. Kredi bakiyenizi ve check-in girişini görmek için oturum açın.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+$20 kayıt fırsatı ve günlük check-in bilgileri bakımcı tarafından sağlanmıştır. Günlük ödül tutarı belirtilmemiştir ve ilk gün toplamına dahil edilmez. Modeller ve fiyatlar için herkese açık model meydanına bakın. Ayrı referans kampanyaları QQ grubuna katılmayı gerektirebilir; ödülleri $20 toplamına eklenmez. Resmî QQ grubu: 239561070.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+<details><summary><b>Codex CLI (OpenAI uyumlu, ~/.codex/config.toml dosyasına ekleyin)</b></summary>
+
+```toml
+model = "<panelden geçerli model kimliğine bakın>"
+model_provider = "primerelay"
+
+[model_providers.primerelay]
+name = "Prime Relay"
+base_url = "https://primerelay.online/v1"
+env_key = "PRIMERELAY_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor ve genel istemciler</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="API_ANAHTARINIZ", base_url="https://primerelay.online/v1")
+resp = client.chat.completions.create(model="<panelden geçerli model kimliğine bakın>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Base URL = `https://primerelay.online/v1` ve API Key = panelinizde oluşturduğunuz anahtarı ayarlayın.
+
+</details>
+
+<details><summary><b>Bağlantı testi</b></summary>
+
+```bash
+curl -s "https://primerelay.online/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- OpenAI Base URL: `https://primerelay.online/v1`
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/primerelay/)
+
+---
+
+### 🟢 Codex Relay
+
+> $10 API kredisi almak için Codex Relay'e kayıt olun.
+
+<a href="https://codex-relay.codes/register?aff=6jAq"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Codex%20Relay-brightgreen?style=for-the-badge" alt="Kayıt ol Codex Relay"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
+[Servisi aç / kayıt ol →](https://codex-relay.codes/register?aff=6jAq) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/codex-relay/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-codex-relay)
+
+
+- **İlk gün kredisi / plan**: $10
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-codex-relay)
+- **Kayıt**: $10
+- **Günlük kredi**: Herkese açık belirtilmemiş
+- **Durum**: Erişilebilir
+- **API gecikmesi**: 2923 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
+
+
+#### Kayıt gereksinimleri
+
+Tam referans bağlantısını açın, aff=6jAq parametresini koruyun ve kayıt adımlarını izleyin. $10 kayıt kredisi bakiyenizi görmek için oturum açın.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+Mevcut modeller, fiyatlar, API anahtarları, uç noktalar ve istemci kurulum talimatları için konsolu kontrol edin.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+- [Kontrol paneli](https://codex-relay.codes)
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/codex-relay/)
+
+---
+
+### 🟢 Matrix
+
+> Referans ve isteğe bağlı kimlik doğrulama ödülleriyle dahili puan kullanan OpenAI uyumlu ağ geçidi ve uygulama mağazası.
+
+<a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Matrix-brightgreen?style=for-the-badge" alt="Kayıt ol Matrix"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
+[Servisi aç / kayıt ol →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/matrix/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-matrix)
+
+
+- **İlk gün kredisi / plan**: 600 puan
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-matrix)
+- **Referans bonusu**: 600 puan
+- **Günlük kredi**: Herkese açık belirtilmemiş
+- **Durum**: Erişilebilir
+- **API gecikmesi**: 210 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
+
+
+#### Kayıt gereksinimleri
+
+Tam davet URL'sini kullanın. Giriş seçenekleri arasında Hangzhou Dianzi University SSO, telefon kodları veya e-posta/parola bulunur. Referans ödülleri ilk kez katılan kullanıcılar içindir ve kimlik doğrulaması gerektirmez. Panelde bir mat- anahtarı oluşturun; güncel ağ geçidi adresiyle birlikte yalnızca bir kez gösterilir.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+Puanlar USD değildir. İsteğe bağlı kimlik doğrulaması tek seferlik 2.000 puan verir ancak kişisel kimlik bilgileri gerektirir; buna değip değmeyeceğine kendiniz karar verin. Büyüme kampanyasının 2026-12-31 tarihine kadar süreceği belirtilir. Hediye puanlar yalnızca uygun servislerde çalışır. Belgelenmiş yerel Anthropic uç noktası yoktur, bu nedenle Claude Code doğrudan bağlanamaz. Çalışan uygulama kapsayıcıları kredi tüketmeye devam eder: kullanımdan sonra durdurun veya silin. Ücretli abonelikler ve yüklemeler ayrıdır.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+- [Kontrol paneli](https://matrix.mzsjai.com/app/apikey)
+- [Sağlayıcı belgeleri (Çince olabilir)](https://matrix.mzsjai.com/docs/matrix/intro/)
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/matrix/)
+
+---
+
+### 🟢 万家灯火
+
+> 1064350952 numaralı QQ grubuna katılıp QQ ve site hesaplarınızı bağlayarak bir aylık 50 dahili birim GPT abonelik kullanımı ve 2 CNY genel deneme kredisi alın. 10 CNY yükledikten sonra günlük check-in 0.1–1 CNY verir; uygun referanslar her iki tarafa 5 CNY kazandırır.
+
+<a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E4%B8%87%E5%AE%B6%E7%81%AF%E7%81%AB-brightgreen?style=for-the-badge" alt="Kayıt ol 万家灯火"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
+[Servisi aç / kayıt ol →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/wanjiadenghuo/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-wanjiadenghuo)
+
+
+- **İlk gün kredisi / plan**: 50 site birimi (USD değil) + ¥2 genel deneme kredisi
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-wanjiadenghuo)
+- **QQ grubuna katılıp hesabı bağladıktan sonra alın**: 50 site birimi (USD değil) + ¥2 genel deneme kredisi
+- **Günlük kredi**: 10 CNY yüklemeden sonra: günlük check-in başına genel bakiyeye rastgele 0.1–1 CNY
+- **Durum**: Erişilebilir
+- **Panel sürümü**: 2.32.1
+- **Giriş yöntemleri**: E-posta / Şifre
+- **API gecikmesi**: 2679 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
+- **Notlar**: Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir
+
+
+#### Kayıt gereksinimleri
+
+Tam referans bağlantısını kullanın ve aff=H6QJLZT5GQHW parametresini koruyun. E-posta doğrulaması gerekir; şu anda QQ, 126, 163 ve Gmail adresleri kabul edilmektedir. Her iki yeni kullanıcı kredisini almak için 1064350952 numaralı QQ grubuna katılın ve QQ ile site hesaplarınızı bağlayın. 50 birimlik abonelik “我的订阅” (Aboneliklerim) altında listelenir. Check-in için 10 CNY yükleme gerekir. Referans ödülleri için davetlinin kaydolması, gruba katılması, hesabını bağlaması ve bir check-in yapması gerekir; her iki taraf da hesaplarını bağlamalıdır.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+Yeni kullanıcı kampanyası ve check-in koşulu 2026-11-09 tarihinde güncellendi. Model bilgileri işletmecinin Issue #46 bildiriminden alınmıştır. Genel ayarlar ve sağlık durumu kontrol edildi; gerçek ödüller ve model çağrıları test edilmedi. 50 birimlik aboneliğin günlük sınırı yoktur, bir ay sonra sona erer ve yalnızca belirlenen GPT grubunu kapsar. 2 CNY deneme kredisi ve check-in/referans ödülleri model grupları genelinde kullanılabilen genel bakiyedir. 1 CNY ile 1 dahili birim alınır ancak bu bakiyeler ayrı gösterilir; duyurulan $50 nakit USD değildir ve her iki kredi de USD toplamlarına dahil edilmez. Check-in için 10 CNY yükleme gerekir; check-in ve referans ödülleri ilk gün kredilerinden hariç tutulur. GPT fiyatlandırması belirli bir grup için 0.06x'ten başlar; güncel modelleri, grupları ve oranları konsoldan doğrulayın.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+<details open><summary><b>Claude Code (Anthropic uyumlu, /v1 olmadan Base URL)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://wjapi.vip"
+$env:ANTHROPIC_AUTH_TOKEN = "API_ANAHTARINIZ"
+$env:ANTHROPIC_MODEL = "<panelden geçerli model kimliğine bakın>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI uyumlu, ~/.codex/config.toml dosyasına ekleyin)</b></summary>
+
+```toml
+model = "<panelden geçerli model kimliğine bakın>"
+model_provider = "wanjiadenghuo"
+
+[model_providers.wanjiadenghuo]
+name = "万家灯火"
+base_url = "https://wjapi.vip/v1"
+env_key = "WANJIADENGHUO_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor ve genel istemciler</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="API_ANAHTARINIZ", base_url="https://wjapi.vip/v1")
+resp = client.chat.completions.create(model="<panelden geçerli model kimliğine bakın>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Base URL = `https://wjapi.vip/v1` ve API Key = panelinizde oluşturduğunuz anahtarı ayarlayın.
+
+</details>
+
+<details><summary><b>Bağlantı testi</b></summary>
+
+```bash
+curl -s "https://wjapi.vip/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://wjapi.vip`
+- OpenAI Base URL: `https://wjapi.vip/v1`
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/)
+
+---
+
+### 🟢 Claude Agent
+
+> Sınırlı süreli promosyon grubu DeepSeek, GLM ve MiniMax Flash modellerini sunar. Claude ayrı bir kullandıkça öde aktarımı üzerinden mevcuttur (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
+
+<a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Claude%20Agent-brightgreen?style=for-the-badge" alt="Kayıt ol Claude Agent"></a>
+
+**Liste**: 💼 Ticari Relay Listesi (Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı)
+
+[Servisi aç / kayıt ol →](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/claudeagent/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-claudeagent)
+
+
+- **İlk gün kredisi / plan**: Herkese açık belirtilmemiş
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-claudeagent)
+- **Günlük kredi**: Check-in yok
+- **Durum**: Erişilebilir
+- **Panel sürümü**: v1.0.0-rc.21-rentals-v94-20261224
+- **Giriş yöntemleri**: E-posta / Şifre
+- **API gecikmesi**: 2958 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
+- **Notlar**: Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir.
+
+
+#### Kayıt gereksinimleri
+
+Referans bağlantısı kodu otomatik doldurur. Kullanıcı adı ve parola belirleyin, ardından e-postanıza gönderilen doğrulama kodunu girin.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+Model rehberinde 福利组 grubunu arayın ve güncel sınırlar ile tarihler için siteyi kontrol edin. Claude için API anahtarı oluştururken claude官转 seçeneğini seçin. Kullanım bakiyenizden düşülür.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+<details open><summary><b>Claude Code (Anthropic uyumlu, /v1 olmadan Base URL)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://claudeagent.com.cn"
+$env:ANTHROPIC_AUTH_TOKEN = "API_ANAHTARINIZ"
+$env:ANTHROPIC_MODEL = "<panelden geçerli model kimliğine bakın>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI uyumlu, ~/.codex/config.toml dosyasına ekleyin)</b></summary>
+
+```toml
+model = "<panelden geçerli model kimliğine bakın>"
+model_provider = "claudeagent"
+
+[model_providers.claudeagent]
+name = "Claude Agent"
+base_url = "https://claudeagent.com.cn/v1"
+env_key = "CLAUDEAGENT_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor ve genel istemciler</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="API_ANAHTARINIZ", base_url="https://claudeagent.com.cn/v1")
+resp = client.chat.completions.create(model="<panelden geçerli model kimliğine bakın>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Base URL = `https://claudeagent.com.cn/v1` ve API Key = panelinizde oluşturduğunuz anahtarı ayarlayın.
+
+</details>
+
+<details><summary><b>Bağlantı testi</b></summary>
+
+```bash
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://claudeagent.com.cn`
+- OpenAI Base URL: `https://claudeagent.com.cn/v1`
+- [Sağlayıcı belgeleri (Çince olabilir)](https://claudeagent.com.cn/guides/models/)
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
+
+---
+
+> **🎁 Ücretsiz Topluluk Relay Listesi — ayrıntılar (10 site)** — Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş
+
 ### 🟢 Pirten 开发者计划
 
 > Anthropic Messages ve OpenAI Responses (HTTP ve WebSocket) üzerinden ücretsiz ve varsayılan olarak sınırsız gpt-6.3-astra sunan ticari kodlama diyaloğu veri ortaklığı (hayır amaçlı relay değildir); yalnızca @qq.com kaydı ve veri lisanslama onayı gerekir.
 
 <a href="https://free.pirten.com/?ref=4U3XBEMP"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Kayıt ol Pirten 开发者计划"></a>
+
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
 
 [Servisi aç / kayıt ol →](https://free.pirten.com/?ref=4U3XBEMP) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/pirten/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-pirten)
 
@@ -538,8 +1039,8 @@ Herkese açık belirtilmemiş
 - **Günlük kredi**: Varsayılan sınırsız kota (oturum geçme oranına göre 2–32 dinamik eşzamanlılık; günlük check-in yok).
 - **Durum**: Erişilebilir
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 556 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 1454 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: https://free.pirten.com/?ref=4U3XBEMP kullanın (ref=4U3XBEMP korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık
 
 
@@ -636,6 +1137,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-12ZX-brightgreen?style=for-the-badge" alt="Kayıt ol 12ZX"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/12zx/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-12zx)
 
 
@@ -644,8 +1147,8 @@ Herkese açık belirtilmemiş
 - **Referans bonusu**: 300 site birimi (USD değil)
 - **Günlük kredi**: ≈100 site birimi (USD değil)/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 749 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 972 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main üzerinden kayıt olun (ref=2RC5XYZJ parametresini koruyun) ve https://api.12zx.net üzerinde ana site OIDC ile oturum açın; yalnızca OpenAI /v1/responses (/v1/messages ve /v1/chat/completions kapalı); yalnızca kodlama amaçlı, varsayılan veri toplamalı ve dönüşüm sonrası 24h token süreli
 
 
@@ -721,6 +1224,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-ChatflowsAI-brightgreen?style=for-the-badge" alt="Kayıt ol ChatflowsAI"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/chatflowsai/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-chatflowsai)
 
 
@@ -730,8 +1235,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.18
 - **Giriş yöntemleri**: LinuxDO / E-posta / Şifre
-- **API gecikmesi**: 609 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 952 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Kayıt davet kodu için https://t.me/+FSgo-MTBEN5hNGY0 Telegram grubuna katılıp bota özel mesaj atın; bu sayfadaki aff yalnızca referansı bağlar. Yeni kullanıcı kredisi ve saatlik check-in (3 birim/saat, günde 24 kez; grupta spam yok) için bota yazın; konsol ayrıca Pekin saatiyle 12:00'den itibaren günlük 50 site birimi check-in sunar
 
 
@@ -767,6 +1272,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-OmniAI-brightgreen?style=for-the-badge" alt="Kayıt ol OmniAI"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/omniai/) · [⭐ 4 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-omniai)
 
 
@@ -777,8 +1284,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.18-upstreamhdr-keylimit
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 625 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 1007 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın
 
 
@@ -814,6 +1321,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Kayıt ol 星驰管家"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://t.me/xingchi66bot?start=inv_8111640723) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/xingchi/) · [⭐ 3.7 (6) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-xingchi)
 
 
@@ -822,8 +1331,8 @@ Herkese açık belirtilmemiş
 - **Bu referans bağlantısıyla kayıt olun**: $1000
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 841 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 1419 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: 0.25 çarpanı, GPT6a ve cömert krediler; kayıt ödülünü almak için bu referans bağlantısını kullanın
 
 
@@ -858,6 +1367,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="Kayıt ol 贾维斯"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/jarvis/) · [⭐ 2 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-jarvis)
 
 
@@ -867,8 +1378,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.29
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 632 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 1116 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Tam referans bağlantısıyla kayıt olun, aff=EAP5TEKHSWUR parametresini koruyun, önce check-in yapın ve https://jarvisai.to/v1 OpenAI Responses uç noktasını kullanın
 
 
@@ -946,6 +1457,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-KEY%20RUO-brightgreen?style=for-the-badge" alt="Kayıt ol KEY RUO"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://t.me/+D78ZY7g6x4MzNDBh) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/keyruo/) · [⭐ 3 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-keyruo)
 
 
@@ -956,8 +1469,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.30
 - **Giriş yöntemleri**: LinuxDO / E-posta / Şifre
-- **API gecikmesi**: 1189 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 1167 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Bu sayfanın bağlantısıyla “keyruo公益” Telegram grubuna katılıp bottan 100 puanlık kod alın, ardından https://www.keyruo.com adresinde kayıt olun (veya LINUX DO ile giriş yapın) ve “兑换” sayfasında kullanın
 
 
@@ -1053,6 +1566,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-OpenMinds-brightgreen?style=for-the-badge" alt="Kayıt ol OpenMinds"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://openminds.one/register?aff=DH5NKGA3YEFR) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/openminds/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-openminds)
 
 
@@ -1062,8 +1577,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.29
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 642 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 1138 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Pekin saatiyle 00:00'da yenilenir: “每日领取” bakiyenizi günün kotasına tamamlar (en az 200 site birimi, devretmez); 16:00 ve 20:00'de https://t.me/openminds_one kanalında bonus kodları
 
 
@@ -1097,6 +1612,8 @@ Herkese açık belirtilmemiş
 
 <a href="https://agentrouter.org/register?aff=szt3"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-AgentRouter-brightgreen?style=for-the-badge" alt="Kayıt ol AgentRouter"></a>
 
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
+
 [Servisi aç / kayıt ol →](https://agentrouter.org/register?aff=szt3) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/agentrouter/) · [⭐ 4.5 (2) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Önbellekli veri: son yoklama güncel bir görüntü alamadı. Son başarılı görüntü: 2026-09-23 14:55 UTC.
@@ -1110,7 +1627,7 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: init-20260918-cbda758f
 - **Giriş yöntemleri**: GitHub / LinuxDO
-- **API gecikmesi**: 294 ms
+- **API gecikmesi**: 233 ms
 - **Anlık görüntü güncellemesi**: 2026-09-23 14:55 UTC
 - **Notlar**: Kayıt için en az 1 yıllık GitHub hesabı gerekir
 
@@ -1208,56 +1725,13 @@ Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelen
 
 ---
 
-### 🟢 Mirasim
-
-> Çok ajanlı kodlama çalışma alanı. Referans kademeleri 300 krediye kadar birikir (1 kredi = US$1); sınırlı süreli 10× GPT-6.2 token oranıyla bu yaklaşık US$3.000 değerinde GPT kullanımına denk gelir. Bu bağlantıyla katılan yeni kullanıcılar en fazla 15 kredi kazanabilir.
-
-<a href="https://mirasim.ai/r/a-yajgc4p8"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Mirasim-brightgreen?style=for-the-badge" alt="Kayıt ol Mirasim"></a>
-
-[Servisi aç / kayıt ol →](https://mirasim.ai/r/a-yajgc4p8) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/mirasim/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-mirasim)
-
-
-- **İlk gün kredisi / plan**: $15
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-mirasim)
-- **Get started adımını tamamlayın**: $5
-- **Referans bonusu**: $10
-- **Günlük kredi**: Herkese açık belirtilmemiş
-- **Durum**: Erişilebilir
-- **API gecikmesi**: 2928 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
-- **Notlar**: Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı
-
-
-#### Kayıt gereksinimleri
-
-Tam referans bağlantısıyla Apple, GitHub, Google, X, geçiş anahtarı veya e-posta kodu kullanarak kayıt olun. Bağlantısız katıldıysanız 7 gün içinde uygulamada bir kez davet edenin bağlantısını veya kodunu ekleyebilirsiniz. 30 gün içinde Get started adımını tamamlamak 5 kredi (7 gün geçerli), kendi ajan hesabınız veya API anahtarınızla 2 sohbet turu tamamlamak ise 10 kredi daha verir (30 gün geçerli; davet eden gerektirir). Cihazdaki yalnızca ilk hesap Get started ödülünü alır ve yaygın olmayan alan adlarından e-posta koduyla kayıtlara hoş geldin hediyesi verilmez.
-
-#### Ödüller, sınırlar ve önemli uyarılar
-
-300 kredi sınırı bir kayıt bonusu değil, davet edenin kademeli ödülüdür (1/3/5/10/20/50 başarılı davet toplamda 5/15/25/50/110/300 krediye ulaşır). Kendi davet bağlantınız 3 gün içinde 3 sohbet turundan sonra açılır. Ödüller tanımlandıktan 90 gün sonra sona erer ve nakde çevrilemez; olağan dışı büyüme manuel inceleme tetikler ve askıya alınan davetlilerin ödülleri geri alınır. US$3.000 tahmini, fiyatlandırma sayfasındaki Cursor ve OpenCode ile sınırlı süreli 10× GPT-6.2 token karşılaştırmasına dayanır; Claude modelleri yaklaşık 1.4–2× alır. Referans kuralları v9, 2026-11-20 tarihinde yürürlüğe girdi ve değişebilir. Krediler Claude Code ve Codex ajanları dahil Mirasim istemcisi içinde kullanılır; genel bir aktarım temel URL'si yayımlanmaz. Robots kuralları referans yolunu değil fiyatlandırma sayfasını yoklamaya izin verir; çevrimiçi durum kayıt, kredi veya model çalışmasını doğrulamaz.
-
-#### İstemci kurulumu
-
-Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
-
-- [Kontrol paneli](https://mirasim.ai/account)
-- [Sağlayıcı belgeleri (Çince olabilir)](https://mirasim.ai/docs/zh/quickstart)
-
-#### Herkese açık model görüntüsü
-
-Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
-
-Herkese açık belirtilmemiş
-
-[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/)
-
----
-
 ### 🟢 AnyRouter
 
 > Kayıt/referans kredisi, günlük check-in ve Anthropic/OpenAI uyumlu rotalar sunan New API ağ geçidi.
 
 <a href="https://anyrouter.top/register?aff=Z24N"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-AnyRouter-brightgreen?style=for-the-badge" alt="Kayıt ol AnyRouter"></a>
+
+**Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
 
 [Servisi aç / kayıt ol →](https://anyrouter.top/register?aff=Z24N) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/anyrouter/) · [⭐ 5 (2) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-anyrouter)
 
@@ -1268,8 +1742,8 @@ Herkese açık belirtilmemiş
 - **Referans bonusu**: $50
 - **Günlük kredi**: $25/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 200 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
+- **API gecikmesi**: 149 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 21:25 UTC
 - **Notlar**: Kayıt için seviye 2 LinuxDO hesabı gerekir
 
 
@@ -1359,429 +1833,6 @@ Herkese açık belirtilmemiş
 
 ---
 
-### 🟢 Happy Code
-
-> $100 kredi almak için Happy Code'a kayıt olun. 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin.
-
-<a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Happy%20Code-brightgreen?style=for-the-badge" alt="Kayıt ol Happy Code"></a>
-
-[Servisi aç / kayıt ol →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/happycode/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-happycode)
-
-
-- **İlk gün kredisi / plan**: $100
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-happycode)
-- **Kayıt**: $100
-- **Günlük kredi**: Herkese açık belirtilmemiş
-- **Durum**: Erişilebilir
-- **Panel sürümü**: 0.0.160
-- **Giriş yöntemleri**: OIDC (NodeLoc) / E-posta / Şifre
-- **API gecikmesi**: 2119 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
-- **Notlar**: 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin
-
-
-#### Kayıt gereksinimleri
-
-Tam referans bağlantısını açın ve aff=5KUZBJEE7FYT parametresini koruyun. Desteklenen bir e-posta adresi ve doğrulama kodu ile veya NodeLoc kullanarak kayıt olun. Ardından 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin.
-
-#### Ödüller, sınırlar ve önemli uyarılar
-
-Kayıttan sonra grup sahibinden $100 değerindeki yeni kullanıcı deneme paketini talep edin. Modeller, fiyatlar, API anahtarları ve kurulum talimatları için kontrol panelini kontrol edin.
-
-#### İstemci kurulumu
-
-Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
-
-- [Kontrol paneli](https://happycodeai.com)
-
-#### Herkese açık model görüntüsü
-
-Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
-
-Herkese açık belirtilmemiş
-
-[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/happycode/)
-
----
-
-### 🟢 Prime Relay
-
-> Prime Relay, kaydın ilk gününde $20 kredi sunar ve günlük check-in'i destekler.
-
-<a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Prime%20Relay-brightgreen?style=for-the-badge" alt="Kayıt ol Prime Relay"></a>
-
-[Servisi aç / kayıt ol →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/primerelay/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-primerelay)
-
-
-- **İlk gün kredisi / plan**: $20
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-primerelay)
-- **Kayıt**: $20
-- **Günlük kredi**: Günlük check-in desteklenir
-- **Durum**: Erişilebilir
-- **API gecikmesi**: 1934 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
-- **Notlar**: 239561070 numaralı QQ grubuna katılmak zorunludur
-
-
-#### Kayıt gereksinimleri
-
-aff=2FXZ7SBATLN2 parametreli tam referans bağlantısını kullanın. Genel kayıt ayarları şu anda @qq.com e-posta adresi ve e-posta doğrulaması gerektirir. Kredi bakiyenizi ve check-in girişini görmek için oturum açın.
-
-#### Ödüller, sınırlar ve önemli uyarılar
-
-$20 kayıt fırsatı ve günlük check-in bilgileri bakımcı tarafından sağlanmıştır. Günlük ödül tutarı belirtilmemiştir ve ilk gün toplamına dahil edilmez. Modeller ve fiyatlar için herkese açık model meydanına bakın. Ayrı referans kampanyaları QQ grubuna katılmayı gerektirebilir; ödülleri $20 toplamına eklenmez. Resmî QQ grubu: 239561070.
-
-#### İstemci kurulumu
-
-Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
-
-<details><summary><b>Codex CLI (OpenAI uyumlu, ~/.codex/config.toml dosyasına ekleyin)</b></summary>
-
-```toml
-model = "<panelden geçerli model kimliğine bakın>"
-model_provider = "primerelay"
-
-[model_providers.primerelay]
-name = "Prime Relay"
-base_url = "https://primerelay.online/v1"
-env_key = "PRIMERELAY_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor ve genel istemciler</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="API_ANAHTARINIZ", base_url="https://primerelay.online/v1")
-resp = client.chat.completions.create(model="<panelden geçerli model kimliğine bakın>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Base URL = `https://primerelay.online/v1` ve API Key = panelinizde oluşturduğunuz anahtarı ayarlayın.
-
-</details>
-
-<details><summary><b>Bağlantı testi</b></summary>
-
-```bash
-curl -s "https://primerelay.online/v1/chat/completions" \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
-```
-
-</details>
-
-- OpenAI Base URL: `https://primerelay.online/v1`
-
-#### Herkese açık model görüntüsü
-
-Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
-
-Herkese açık belirtilmemiş
-
-[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/primerelay/)
-
----
-
-### 🟢 Codex Relay
-
-> $10 API kredisi almak için Codex Relay'e kayıt olun.
-
-<a href="https://codex-relay.codes/register?aff=6jAq"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Codex%20Relay-brightgreen?style=for-the-badge" alt="Kayıt ol Codex Relay"></a>
-
-[Servisi aç / kayıt ol →](https://codex-relay.codes/register?aff=6jAq) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/codex-relay/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-codex-relay)
-
-
-- **İlk gün kredisi / plan**: $10
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-codex-relay)
-- **Kayıt**: $10
-- **Günlük kredi**: Herkese açık belirtilmemiş
-- **Durum**: Erişilebilir
-- **API gecikmesi**: 2226 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
-
-
-#### Kayıt gereksinimleri
-
-Tam referans bağlantısını açın, aff=6jAq parametresini koruyun ve kayıt adımlarını izleyin. $10 kayıt kredisi bakiyenizi görmek için oturum açın.
-
-#### Ödüller, sınırlar ve önemli uyarılar
-
-Mevcut modeller, fiyatlar, API anahtarları, uç noktalar ve istemci kurulum talimatları için konsolu kontrol edin.
-
-#### İstemci kurulumu
-
-Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
-
-- [Kontrol paneli](https://codex-relay.codes)
-
-#### Herkese açık model görüntüsü
-
-Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
-
-Herkese açık belirtilmemiş
-
-[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/codex-relay/)
-
----
-
-### 🟢 Matrix
-
-> Referans ve isteğe bağlı kimlik doğrulama ödülleriyle dahili puan kullanan OpenAI uyumlu ağ geçidi ve uygulama mağazası.
-
-<a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Matrix-brightgreen?style=for-the-badge" alt="Kayıt ol Matrix"></a>
-
-[Servisi aç / kayıt ol →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/matrix/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-matrix)
-
-
-- **İlk gün kredisi / plan**: 600 puan
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-matrix)
-- **Referans bonusu**: 600 puan
-- **Günlük kredi**: Herkese açık belirtilmemiş
-- **Durum**: Erişilebilir
-- **API gecikmesi**: 266 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
-
-
-#### Kayıt gereksinimleri
-
-Tam davet URL'sini kullanın. Giriş seçenekleri arasında Hangzhou Dianzi University SSO, telefon kodları veya e-posta/parola bulunur. Referans ödülleri ilk kez katılan kullanıcılar içindir ve kimlik doğrulaması gerektirmez. Panelde bir mat- anahtarı oluşturun; güncel ağ geçidi adresiyle birlikte yalnızca bir kez gösterilir.
-
-#### Ödüller, sınırlar ve önemli uyarılar
-
-Puanlar USD değildir. İsteğe bağlı kimlik doğrulaması tek seferlik 2.000 puan verir ancak kişisel kimlik bilgileri gerektirir; buna değip değmeyeceğine kendiniz karar verin. Büyüme kampanyasının 2026-12-31 tarihine kadar süreceği belirtilir. Hediye puanlar yalnızca uygun servislerde çalışır. Belgelenmiş yerel Anthropic uç noktası yoktur, bu nedenle Claude Code doğrudan bağlanamaz. Çalışan uygulama kapsayıcıları kredi tüketmeye devam eder: kullanımdan sonra durdurun veya silin. Ücretli abonelikler ve yüklemeler ayrıdır.
-
-#### İstemci kurulumu
-
-Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
-
-- [Kontrol paneli](https://matrix.mzsjai.com/app/apikey)
-- [Sağlayıcı belgeleri (Çince olabilir)](https://matrix.mzsjai.com/docs/matrix/intro/)
-
-#### Herkese açık model görüntüsü
-
-Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
-
-Herkese açık belirtilmemiş
-
-[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/matrix/)
-
----
-
-### 🟢 万家灯火
-
-> 1064350952 numaralı QQ grubuna katılıp QQ ve site hesaplarınızı bağlayarak bir aylık 50 dahili birim GPT abonelik kullanımı ve 2 CNY genel deneme kredisi alın. 10 CNY yükledikten sonra günlük check-in 0.1–1 CNY verir; uygun referanslar her iki tarafa 5 CNY kazandırır.
-
-<a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E4%B8%87%E5%AE%B6%E7%81%AF%E7%81%AB-brightgreen?style=for-the-badge" alt="Kayıt ol 万家灯火"></a>
-
-[Servisi aç / kayıt ol →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/wanjiadenghuo/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-wanjiadenghuo)
-
-
-- **İlk gün kredisi / plan**: 50 site birimi (USD değil) + ¥2 genel deneme kredisi
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-wanjiadenghuo)
-- **QQ grubuna katılıp hesabı bağladıktan sonra alın**: 50 site birimi (USD değil) + ¥2 genel deneme kredisi
-- **Günlük kredi**: 10 CNY yüklemeden sonra: günlük check-in başına genel bakiyeye rastgele 0.1–1 CNY
-- **Durum**: Erişilebilir
-- **Panel sürümü**: 2.32.1
-- **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 2746 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 13:51 UTC
-- **Notlar**: Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir
-
-
-#### Kayıt gereksinimleri
-
-Tam referans bağlantısını kullanın ve aff=H6QJLZT5GQHW parametresini koruyun. E-posta doğrulaması gerekir; şu anda QQ, 126, 163 ve Gmail adresleri kabul edilmektedir. Her iki yeni kullanıcı kredisini almak için 1064350952 numaralı QQ grubuna katılın ve QQ ile site hesaplarınızı bağlayın. 50 birimlik abonelik “我的订阅” (Aboneliklerim) altında listelenir. Check-in için 10 CNY yükleme gerekir. Referans ödülleri için davetlinin kaydolması, gruba katılması, hesabını bağlaması ve bir check-in yapması gerekir; her iki taraf da hesaplarını bağlamalıdır.
-
-#### Ödüller, sınırlar ve önemli uyarılar
-
-Yeni kullanıcı kampanyası ve check-in koşulu 2026-11-09 tarihinde güncellendi. Model bilgileri işletmecinin Issue #46 bildiriminden alınmıştır. Genel ayarlar ve sağlık durumu kontrol edildi; gerçek ödüller ve model çağrıları test edilmedi. 50 birimlik aboneliğin günlük sınırı yoktur, bir ay sonra sona erer ve yalnızca belirlenen GPT grubunu kapsar. 2 CNY deneme kredisi ve check-in/referans ödülleri model grupları genelinde kullanılabilen genel bakiyedir. 1 CNY ile 1 dahili birim alınır ancak bu bakiyeler ayrı gösterilir; duyurulan $50 nakit USD değildir ve her iki kredi de USD toplamlarına dahil edilmez. Check-in için 10 CNY yükleme gerekir; check-in ve referans ödülleri ilk gün kredilerinden hariç tutulur. GPT fiyatlandırması belirli bir grup için 0.06x'ten başlar; güncel modelleri, grupları ve oranları konsoldan doğrulayın.
-
-#### İstemci kurulumu
-
-Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
-
-<details open><summary><b>Claude Code (Anthropic uyumlu, /v1 olmadan Base URL)</b></summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL="https://wjapi.vip"
-export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
-export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://wjapi.vip"
-$env:ANTHROPIC_AUTH_TOKEN = "API_ANAHTARINIZ"
-$env:ANTHROPIC_MODEL = "<panelden geçerli model kimliğine bakın>"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI (OpenAI uyumlu, ~/.codex/config.toml dosyasına ekleyin)</b></summary>
-
-```toml
-model = "<panelden geçerli model kimliğine bakın>"
-model_provider = "wanjiadenghuo"
-
-[model_providers.wanjiadenghuo]
-name = "万家灯火"
-base_url = "https://wjapi.vip/v1"
-env_key = "WANJIADENGHUO_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor ve genel istemciler</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="API_ANAHTARINIZ", base_url="https://wjapi.vip/v1")
-resp = client.chat.completions.create(model="<panelden geçerli model kimliğine bakın>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Base URL = `https://wjapi.vip/v1` ve API Key = panelinizde oluşturduğunuz anahtarı ayarlayın.
-
-</details>
-
-<details><summary><b>Bağlantı testi</b></summary>
-
-```bash
-curl -s "https://wjapi.vip/v1/chat/completions" \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
-```
-
-</details>
-
-- Anthropic Base URL: `https://wjapi.vip`
-- OpenAI Base URL: `https://wjapi.vip/v1`
-
-#### Herkese açık model görüntüsü
-
-Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
-
-Herkese açık belirtilmemiş
-
-[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/)
-
----
-
-### 🔴 Claude Agent
-
-> Sınırlı süreli promosyon grubu DeepSeek, GLM ve MiniMax Flash modellerini sunar. Claude ayrı bir kullandıkça öde aktarımı üzerinden mevcuttur (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
-
-<a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Claude%20Agent-brightgreen?style=for-the-badge" alt="Kayıt ol Claude Agent"></a>
-
-[Servisi aç / kayıt ol →](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/claudeagent/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-claudeagent)
-
-> Önbellekli veri: son yoklama güncel bir görüntü alamadı. Son başarılı görüntü: 2026-12-25 06:04 UTC.
-
-- **İlk gün kredisi / plan**: Herkese açık belirtilmemiş
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-claudeagent)
-- **Günlük kredi**: Check-in yok
-- **Durum**: Yoklama başarısız
-- **Panel sürümü**: v1.0.0-rc.21-rentals-v94-20261224
-- **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 10493 ms
-- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
-- **Notlar**: Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir.
-
-
-#### Kayıt gereksinimleri
-
-Referans bağlantısı kodu otomatik doldurur. Kullanıcı adı ve parola belirleyin, ardından e-postanıza gönderilen doğrulama kodunu girin.
-
-#### Ödüller, sınırlar ve önemli uyarılar
-
-Model rehberinde 福利组 grubunu arayın ve güncel sınırlar ile tarihler için siteyi kontrol edin. Claude için API anahtarı oluştururken claude官转 seçeneğini seçin. Kullanım bakiyenizden düşülür.
-
-#### İstemci kurulumu
-
-Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
-
-<details open><summary><b>Claude Code (Anthropic uyumlu, /v1 olmadan Base URL)</b></summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
-export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
-export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://claudeagent.com.cn"
-$env:ANTHROPIC_AUTH_TOKEN = "API_ANAHTARINIZ"
-$env:ANTHROPIC_MODEL = "<panelden geçerli model kimliğine bakın>"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI (OpenAI uyumlu, ~/.codex/config.toml dosyasına ekleyin)</b></summary>
-
-```toml
-model = "<panelden geçerli model kimliğine bakın>"
-model_provider = "claudeagent"
-
-[model_providers.claudeagent]
-name = "Claude Agent"
-base_url = "https://claudeagent.com.cn/v1"
-env_key = "CLAUDEAGENT_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor ve genel istemciler</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="API_ANAHTARINIZ", base_url="https://claudeagent.com.cn/v1")
-resp = client.chat.completions.create(model="<panelden geçerli model kimliğine bakın>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Base URL = `https://claudeagent.com.cn/v1` ve API Key = panelinizde oluşturduğunuz anahtarı ayarlayın.
-
-</details>
-
-<details><summary><b>Bağlantı testi</b></summary>
-
-```bash
-curl -s "https://claudeagent.com.cn/v1/chat/completions" \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
-```
-
-</details>
-
-- Anthropic Base URL: `https://claudeagent.com.cn`
-- OpenAI Base URL: `https://claudeagent.com.cn/v1`
-- [Sağlayıcı belgeleri (Çince olabilir)](https://claudeagent.com.cn/guides/models/)
-
-#### Herkese açık model görüntüsü
-
-Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
-
-Herkese açık belirtilmemiş
-
-[Tam kaynak notları (Çince)](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
-
----
-
 ## 📦 Arşivlenen servisler
 
 Artık kayıt için önerilmez, toplamlara katılmaz ve yoklanmaz. Orijinal gerekçeler ve geçmiş kayıtlar Çince sürümde mevcuttur.
@@ -1804,7 +1855,7 @@ Artık kayıt için önerilmez, toplamlara katılmaz ve yoklanmaz. Orijinal gere
 
 ## 🔔 Krediler değiştiğinde bildirim alın
 
-CI her 6 saatte bir genel uç noktaları kontrol eder ve her alanı önceki görüntüyle karşılaştırır (şimdiye dek ≈126.2 günde 474 örnek). Kredi değişiklikleri, kesintiler, geri dönüşler ve fiyat güncellemeleri otomatik kaydedilir:
+CI her 6 saatte bir genel uç noktaları kontrol eder ve her alanı önceki görüntüyle karşılaştırır (şimdiye dek ≈126.5 günde 475 örnek). Kredi değişiklikleri, kesintiler, geri dönüşler ve fiyat güncellemeleri otomatik kaydedilir:
 
 - Önemli değişikliklerde e-posta almak için GitHub sağ üstten Watch → Custom → Releases seçin
 - Herhangi bir RSS okuyucu, Feedly veya Telegram botunda [Atom akışı (Çince)](https://panxunying.github.io/ai-coding-welfare/feed.xml) ile abone olun
@@ -1850,7 +1901,7 @@ Her relay üzerinden geçen tüm istekleri (istemler ve kod dâhil) görebilir; 
 
 <details><summary><b>Ücretsiz topluluk relay’i ile ticari relay arasındaki fark nedir?</b></summary>
 
-Topluluk relay’leri genelde kayıt kredisi ve günlük check-in sunar (çoğunlukla New API tabanlı); ticari relay’ler ise ücretli bakiye yüklemeye odaklanır ve deneme kredisi verir. İkisi de kuralları değiştirebilir veya kapanabilir.
+Temel fark maliyet, gizlilik ve kararlılık dengesidir: Ticari relay’ler ödeme veya yükleme gerektirir (sınırlı deneme kredisiyle), ancak daha iyi gizlilik, kararlılık ve hız sunarak günlük geliştirmeye uygundur. Ücretsiz topluluk relay’leri kayıt hediyesi, günlük giriş veya veri programlarıyla ücretsiz kullanılabilir; ancak gizlilik genelde zayıftır (veriler model eğitimi/değerlendirmesinde kullanılabilir), sık ani kesinti yaşanır ve daha yavaştır — yalnızca ücretsiz deneme ve hassas olmayan kişisel projeler için kullanın. İkisi de üçüncü taraftır; üretim sırları ve şirket kodu için resmî API’leri tercih edin.
 
 </details>
 

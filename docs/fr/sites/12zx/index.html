@@ -256,7 +256,7 @@ footer a { color: var(--accent-2); }
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
-.localized a:not(.btn):not(.navlink) { color: var(--accent-2); }
+.localized a:not(.btn):not(.navlink):not(.pill-board):not(.board-jump) { color: var(--accent-2); }
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
@@ -378,6 +378,68 @@ section.ecosystem { padding: 18px 0 12px; }
 @media (max-width: 540px) {
   .eco-links { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- 双榜分类（中转站榜单 vs 公益站榜单） ---------- */
+.pill-board { text-decoration: none; transition: border-color 0.15s ease, background 0.15s ease; }
+.pill-relay { border-color: rgba(124, 92, 255, 0.45); background: rgba(124, 92, 255, 0.1); color: #ddd6fe; }
+.pill-relay:hover { border-color: var(--accent); background: rgba(124, 92, 255, 0.18); }
+.pill-public { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); color: #a7f3d0; }
+.pill-public:hover { border-color: var(--ok); background: rgba(52, 211, 153, 0.18); }
+
+.tag-board { font-weight: 600; vertical-align: middle; }
+.tag-relay { background: rgba(124, 92, 255, 0.18); color: #c4b5fd; border: 1px solid rgba(124, 92, 255, 0.35); }
+.tag-public { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.35); }
+
+.board-compare {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  margin: 0 0 22px;
+}
+.board-compare-card {
+  padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg-soft); display: flex; flex-direction: column; gap: 10px;
+}
+.board-compare-relay { border-color: rgba(124, 92, 255, 0.42); background: linear-gradient(155deg, rgba(124, 92, 255, 0.09), var(--bg-soft) 60%); }
+.board-compare-public { border-color: rgba(52, 211, 153, 0.38); background: linear-gradient(155deg, rgba(52, 211, 153, 0.08), var(--bg-soft) 60%); }
+.board-compare-card h3 { margin: 0; font-size: 18px; color: var(--fg); }
+.board-compare-tag { margin: 0; font-size: 13px; color: var(--fg-dim); }
+.board-pros-cons { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; margin: 4px 0 0; font-size: 13.5px; line-height: 1.6; }
+.board-pros-cons dt {
+  align-self: start; padding: 1px 8px; border-radius: 6px; font-size: 12px; font-weight: 650; white-space: nowrap;
+}
+.board-pros-cons dt.pro { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; }
+.board-pros-cons dt.con { background: rgba(248, 113, 113, 0.14); color: #fca5a5; }
+.board-pros-cons dt.fit { background: rgba(34, 211, 238, 0.14); color: #67e8f9; }
+.board-pros-cons dd { margin: 0; color: var(--fg-dim); }
+
+.board-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.board-jump {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft);
+  color: var(--fg); text-decoration: none; font-size: 14px; font-weight: 600;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.board-jump span { font-size: 12px; color: var(--fg-dim); font-weight: 500; }
+.board-jump-relay { border-color: rgba(124, 92, 255, 0.45); }
+.board-jump-relay:hover { border-color: var(--accent); transform: translateY(-1px); }
+.board-jump-public { border-color: rgba(52, 211, 153, 0.42); }
+.board-jump-public:hover { border-color: var(--ok); transform: translateY(-1px); }
+
+.board-group { margin-top: 28px; scroll-margin-top: 72px; }
+.board-group:first-of-type { margin-top: 12px; }
+.board-header { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.board-header h3 {
+  margin: 0 0 6px; font-size: clamp(18px, 2.4vw, 22px);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.board-count {
+  font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); color: var(--fg-dim);
+}
+.board-desc { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.6; }
+
+@media (max-width: 720px) {
+  .board-compare { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
@@ -388,11 +450,12 @@ section.ecosystem { padding: 18px 0 12px; }
     <header class="hero"><p class="crumb"><a href="../../">Aperçu des sites</a> / 12ZX</p>
       <h1>12ZX</h1><p class="sub">Relais public réservé au codage prenant en charge OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1) : environ 300 unités internes à l'inscription par parrainage plus des points de check-in quotidien sur le site principal échangés à 1:10 en tokens IA (environ 100 à 1 000 unités internes/jour ; plancher prudent de 400 unités internes le premier jour).</p>
       <div class="pills">
+        <a class="pill pill-board pill-public" href="../../#public-board">🎁 Classement des Relais Publics Gratuits</a>
         <span class="pill"><span class="dot up"></span> Accessible</span>
 
         <span class="pill">Crédits du premier jour / forfait: <b>≈400 unités internes (non USD)</b></span>
 
-        <span class="pill">Instantané mis à jour: <b>2026-12-25 13:51 UTC</b></span>
+        <span class="pill">Instantané mis à jour: <b>2026-12-25 21:25 UTC</b></span>
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main" target="_blank" rel="noopener">Ouvrir le service / s'inscrire →</a>
@@ -400,7 +463,7 @@ section.ecosystem { padding: 18px 0 12px; }
         <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-12zx">Avis et discussions →</a>
       </div>
       </header>
-    <section><h2>Crédits du premier jour / forfait</h2><dl class="kv"><dt>Crédits du premier jour / forfait</dt><dd><b>≈400 unités internes (non USD)</b></dd><dt>Note</dt><dd><a href="https://ai.6659993.xyz/t/site-12zx">Écrire un avis</a></dd><dt>Bonus de parrainage</dt><dd>300 unités internes (non USD)</dd><dt>Crédits quotidiens</dt><dd>≈100 unités internes (non USD)/jour · Check-in quotidien</dd><dt>Statut</dt><dd>Accessible</dd><dt>Latence API</dt><dd>749 ms</dd><dt>Instantané mis à jour</dt><dd>2026-12-25 13:51 UTC</dd><dt>Remarques</dt><dd>Inscrivez-vous via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange</dd></dl><p class="section-copy">Les règles de crédit sont relevées manuellement d'après les annonces des fournisseurs ; les points d'accès publics ne les exposent pas toujours. Les modèles, tarifs et la disponibilité sont actualisés automatiquement lorsque c'est autorisé. L'accessibilité d'un site ne prouve pas que l'inscription ou l'accès aux modèles fonctionne.</p></section>
+    <section><h2>Crédits du premier jour / forfait</h2><dl class="kv"><dt>Crédits du premier jour / forfait</dt><dd><b>≈400 unités internes (non USD)</b></dd><dt>Note</dt><dd><a href="https://ai.6659993.xyz/t/site-12zx">Écrire un avis</a></dd><dt>Bonus de parrainage</dt><dd>300 unités internes (non USD)</dd><dt>Crédits quotidiens</dt><dd>≈100 unités internes (non USD)/jour · Check-in quotidien</dd><dt>Statut</dt><dd>Accessible</dd><dt>Latence API</dt><dd>972 ms</dd><dt>Instantané mis à jour</dt><dd>2026-12-25 21:25 UTC</dd><dt>Remarques</dt><dd>Inscrivez-vous via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange</dd></dl><p class="section-copy">Les règles de crédit sont relevées manuellement d'après les annonces des fournisseurs ; les points d'accès publics ne les exposent pas toujours. Les modèles, tarifs et la disponibilité sont actualisés automatiquement lorsque c'est autorisé. L'accessibilité d'un site ne prouve pas que l'inscription ou l'accès aux modèles fonctionne.</p></section>
     <section><h2>Conditions d'inscription</h2><p class="section-copy">Ouvrez le lien de parrainage complet du site principal https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main en conservant ref=2RC5XYZJ&amp;via=main (le formulaire associe automatiquement le parrainage 2RC5XYZJ). Finalisez l'inscription avec vérification par e-mail et captcha sur www.12zx.net, puis rendez-vous sur https://api.12zx.net pour vous connecter via OIDC SSO du site principal 12ZX (l'inscription locale par mot de passe sur api.12zx.net est désactivée). Gagnez des points de calcul par check-in quotidien et tâches sur www.12zx.net, puis échangez-les sur https://www.12zx.net/products/exchange (1 point = 10 tokens IA).</p>
       </section>
     <section><h2>Récompenses, limites et remarques importantes</h2><p class="section-copy">Les vérifications en direct du 2026-12-21 ont confirmé que /api/user/exchange (rate=10), /v1/models et /v1/responses répondent HTTP 401 (authentification en ligne), tandis que /v1/messages et /v1/chat/completions renvoient HTTP 403 (désactivés) ; Claude Code et les clients Chat Completions ne fonctionnent donc pas. Utilisez la Base URL https://api.12zx.net/v1 avec wire_api = &quot;responses&quot; (ignorez les anciens exemples ai.12zx.net / chat.completions sur la page d'accueil). Le bonus de parrainage de 300 unités (et la mention de 1 000 en bêta fermée) ainsi que les 10 à 100 points de check-in quotidien proviennent de l'Issue #184 (des retours communautaires du 12-15 citent 50 à 100 points/jour), n'ont pas été testés avec un compte connecté et sont suivis en unités internes exclues des totaux en USD. L'avis du site limite explicitement l'usage au codage/débogage et précise que toutes les données de requête sont collectées par défaut : n'envoyez jamais de code sensible ni de secrets. Les tokens IA échangés expirent après 24 heures s'ils ne sont pas renouvelés ou reconvertis en points du site principal, et les comptes Lv.1–2 disposent d'une concurrence de 1 avec des limites strictes 429/503. Comme robots.txt interdit /auth/ sur www.12zx.net et /api/ sur api.12zx.net, les sondes automatiques vérifient https://api.12zx.net et /v1/models.</p></section>
@@ -422,7 +485,7 @@ requires_openai_auth = true</code></pre><button class="copy" type="button">Copie
       </section>
 
     <section><h2>Instantané public des modèles</h2><p class="section-copy">Seuls les modèles renvoyés par l'instantané public sont listés ; l'absence de données ne signifie pas l'absence de modèles. Vérifiez les prix actuels, les groupes de votre compte et la disponibilité dans le tableau de bord. Les tarifs par requête ne sont pas des tarifs par token.</p><p class="section-copy">Non précisé publiquement</p></section>
-    <section><h2>Disponibilité sur 7 jours</h2><p class="hint">26 sondes automatiques ces 7 derniers jours, 26 en ligne (100%).</p>
+    <section><h2>Disponibilité sur 7 jours</h2><p class="hint">27 sondes automatiques ces 7 derniers jours, 27 en ligne (100%).</p>
     <p><a class="navlink" href="../../../status/">Voir la disponibilité de tous les services →</a></p></section>
     <section><h2>Questions fréquentes</h2>
       <details><summary>Pourquoi mes crédits n’apparaissent-ils pas après l’inscription sur 12ZX ?</summary><p>Les relais créditent souvent le bonus à la connexion. Déconnectez-vous et reconnectez-vous, ou actualisez la page après un instant.</p></details>
@@ -463,7 +526,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
 </script>
   <footer>
     <h2>Sécurité et transparence</h2><ul><li>Les liens peuvent contenir des codes de parrainage. Les récompenses et l'éligibilité sont définies par chaque fournisseur ; s'inscrire ne garantit pas l'obtention d'un bonus.</li><li>Ce répertoire est indépendant : il n'exploite aucun de ces services et ne garantit pas leur disponibilité. Les offres gratuites, tarifs et règles peuvent changer ou disparaître.</li><li>N'envoyez jamais de secrets de production, de données privées ni de code d'entreprise à des passerelles inconnues. Utilisez les API officielles pour les tâches importantes.</li><li>Respectez les conditions des fournisseurs et des services en amont. Ne créez pas de comptes en masse, n'abusez pas des promotions et ne revendez pas de crédits.</li><li>Les propositions dans les Issues proviennent de la communauté et peuvent ne pas être vérifiées. Évaluez-les par vous-même avant de vous inscrire.</li></ul>
-    <p>Instantané mis à jour: 2026-12-25 13:51 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">Dépôt GitHub</a> · <a href="https://ai.6659993.xyz/">Forum Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Extension de check-in automatique</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Chaîne Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Flux Atom (chinois)</a></p>
+    <p>Instantané mis à jour: 2026-12-25 21:25 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">Dépôt GitHub</a> · <a href="https://ai.6659993.xyz/">Forum Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Extension de check-in automatique</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Chaîne Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Flux Atom (chinois)</a></p>
   </footer>
 </div>
 </body>

@@ -256,7 +256,7 @@ footer a { color: var(--accent-2); }
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
-.localized a:not(.btn):not(.navlink) { color: var(--accent-2); }
+.localized a:not(.btn):not(.navlink):not(.pill-board):not(.board-jump) { color: var(--accent-2); }
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
@@ -378,6 +378,68 @@ section.ecosystem { padding: 18px 0 12px; }
 @media (max-width: 540px) {
   .eco-links { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- 双榜分类（中转站榜单 vs 公益站榜单） ---------- */
+.pill-board { text-decoration: none; transition: border-color 0.15s ease, background 0.15s ease; }
+.pill-relay { border-color: rgba(124, 92, 255, 0.45); background: rgba(124, 92, 255, 0.1); color: #ddd6fe; }
+.pill-relay:hover { border-color: var(--accent); background: rgba(124, 92, 255, 0.18); }
+.pill-public { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); color: #a7f3d0; }
+.pill-public:hover { border-color: var(--ok); background: rgba(52, 211, 153, 0.18); }
+
+.tag-board { font-weight: 600; vertical-align: middle; }
+.tag-relay { background: rgba(124, 92, 255, 0.18); color: #c4b5fd; border: 1px solid rgba(124, 92, 255, 0.35); }
+.tag-public { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.35); }
+
+.board-compare {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  margin: 0 0 22px;
+}
+.board-compare-card {
+  padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg-soft); display: flex; flex-direction: column; gap: 10px;
+}
+.board-compare-relay { border-color: rgba(124, 92, 255, 0.42); background: linear-gradient(155deg, rgba(124, 92, 255, 0.09), var(--bg-soft) 60%); }
+.board-compare-public { border-color: rgba(52, 211, 153, 0.38); background: linear-gradient(155deg, rgba(52, 211, 153, 0.08), var(--bg-soft) 60%); }
+.board-compare-card h3 { margin: 0; font-size: 18px; color: var(--fg); }
+.board-compare-tag { margin: 0; font-size: 13px; color: var(--fg-dim); }
+.board-pros-cons { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; margin: 4px 0 0; font-size: 13.5px; line-height: 1.6; }
+.board-pros-cons dt {
+  align-self: start; padding: 1px 8px; border-radius: 6px; font-size: 12px; font-weight: 650; white-space: nowrap;
+}
+.board-pros-cons dt.pro { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; }
+.board-pros-cons dt.con { background: rgba(248, 113, 113, 0.14); color: #fca5a5; }
+.board-pros-cons dt.fit { background: rgba(34, 211, 238, 0.14); color: #67e8f9; }
+.board-pros-cons dd { margin: 0; color: var(--fg-dim); }
+
+.board-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.board-jump {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft);
+  color: var(--fg); text-decoration: none; font-size: 14px; font-weight: 600;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.board-jump span { font-size: 12px; color: var(--fg-dim); font-weight: 500; }
+.board-jump-relay { border-color: rgba(124, 92, 255, 0.45); }
+.board-jump-relay:hover { border-color: var(--accent); transform: translateY(-1px); }
+.board-jump-public { border-color: rgba(52, 211, 153, 0.42); }
+.board-jump-public:hover { border-color: var(--ok); transform: translateY(-1px); }
+
+.board-group { margin-top: 28px; scroll-margin-top: 72px; }
+.board-group:first-of-type { margin-top: 12px; }
+.board-header { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.board-header h3 {
+  margin: 0 0 6px; font-size: clamp(18px, 2.4vw, 22px);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.board-count {
+  font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); color: var(--fg-dim);
+}
+.board-desc { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.6; }
+
+@media (max-width: 720px) {
+  .board-compare { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
@@ -388,6 +450,7 @@ section.ecosystem { padding: 18px 0 12px; }
     <header class="hero"><p class="crumb"><a href="../../">Site overview</a> / AgentRouter</p>
       <h1>AgentRouter</h1><p class="sub">Community gateway with signup, referral and daily check-in credits; Anthropic and OpenAI-compatible endpoints.</p>
       <div class="pills">
+        <a class="pill pill-board pill-public" href="../../#public-board">🎁 Public Free Relays Board</a>
         <span class="pill"><span class="dot up"></span> Reachable</span>
 
         <span class="pill">First-day credits / plan: <b>$175</b></span>
@@ -400,7 +463,7 @@ section.ecosystem { padding: 18px 0 12px; }
         <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2) · Reviews &amp; discussion →</a>
       </div>
       <p class="notice">Cached data: the latest probe did not obtain a fresh snapshot. Last successful snapshot: 2026-09-23 14:55 UTC.</p></header>
-    <section><h2>First-day credits / plan</h2><dl class="kv"><dt>First-day credits / plan</dt><dd><b>$175</b></dd><dt>User rating</dt><dd><a href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2)</a></dd><dt>Signup</dt><dd>$100</dd><dt>Referral bonus</dt><dd>$50</dd><dt>Daily credits</dt><dd>$25/day · Daily check-in</dd><dt>Referrer bonus</dt><dd>$50</dd><dt>Status</dt><dd>Reachable</dd><dt>Panel version</dt><dd>init-20260918-cbda758f</dd><dt>Login methods</dt><dd>GitHub / LinuxDO</dd><dt>API latency</dt><dd>294 ms</dd><dt>Snapshot updated</dt><dd>2026-09-23 14:55 UTC</dd><dt>Remarks</dt><dd>Registration requires a GitHub account at least 1 year old</dd></dl><p class="section-copy">Credit policies are manually recorded from provider notices; public endpoints do not always expose them. Models, pricing and reachability are refreshed automatically where permitted. Reachability does not prove successful signup or model access.</p></section>
+    <section><h2>First-day credits / plan</h2><dl class="kv"><dt>First-day credits / plan</dt><dd><b>$175</b></dd><dt>User rating</dt><dd><a href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2)</a></dd><dt>Signup</dt><dd>$100</dd><dt>Referral bonus</dt><dd>$50</dd><dt>Daily credits</dt><dd>$25/day · Daily check-in</dd><dt>Referrer bonus</dt><dd>$50</dd><dt>Status</dt><dd>Reachable</dd><dt>Panel version</dt><dd>init-20260918-cbda758f</dd><dt>Login methods</dt><dd>GitHub / LinuxDO</dd><dt>API latency</dt><dd>233 ms</dd><dt>Snapshot updated</dt><dd>2026-09-23 14:55 UTC</dd><dt>Remarks</dt><dd>Registration requires a GitHub account at least 1 year old</dd></dl><p class="section-copy">Credit policies are manually recorded from provider notices; public endpoints do not always expose them. Models, pricing and reachability are refreshed automatically where permitted. Reachability does not prove successful signup or model access.</p></section>
     <section><h2>Registration requirements</h2><p class="section-copy">Use the referral link with GitHub or LinuxDO. GitHub accounts must be at least 1 year old. Sign out and sign in again if awarded credits do not appear.</p>
       </section>
     <section><h2>Rewards, limits and important caveats</h2><p class="section-copy">Check in through the dashboard; provider events and referrals may offer more credits. No SLA or top-ups are promised. Request content is restricted to Chinese, English, French, German and Russian: prompts in other languages, such as Hindi, Spanish, Portuguese, Japanese or Korean, may return HTTP 400. This translated directory does not change that restriction. Bulk accounts, abuse and fake referrals can lead to a ban.</p></section>
@@ -438,7 +501,7 @@ wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">Copy 
     <section><h2>Public model snapshot</h2><p class="section-copy">Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Public model snapshot"><table>
     <caption>AgentRouter — Public model snapshot</caption><thead><tr><th scope="col">Model</th><th scope="col">Multiplier</th><th scope="col">Input / 1M tokens</th><th scope="col">Output / 1M tokens</th><th scope="col">Per request</th><th scope="col">Protocol</th></tr></thead>
     <tbody><tr><td><code>claude-opus-4-8</code></td><td>4</td><td>$8</td><td>$40</td><td>—</td><td>anthropic / openai</td></tr><tr><td><code>claude-opus-5</code></td><td>3</td><td>$6</td><td>$30</td><td>—</td><td>anthropic / openai</td></tr><tr><td><code>deepseek-v4-flash</code></td><td>2</td><td>$4</td><td>$12</td><td>—</td><td>openai / anthropic</td></tr><tr><td><code>gpt-6-astra</code></td><td>2</td><td>$4</td><td>$20</td><td>—</td><td>openai</td></tr></tbody></table></div></section>
-    <section><h2>7-day availability</h2><p class="hint">39 automated probes in the last 7 days, 39 online (100%).</p>
+    <section><h2>7-day availability</h2><p class="hint">40 automated probes in the last 7 days, 40 online (100%).</p>
     <p><a class="navlink" href="../../../status/">View availability across all services →</a></p></section>
     <section><h2>Frequently Asked Questions</h2>
       <details><summary>Why don’t my credits show up right after signing up on AgentRouter?</summary><p>Community relays often settle welcome credits on login. Sign out and sign back in; a brief $0 display is usually a frontend cache delay—refresh after a moment.</p></details>
@@ -479,7 +542,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
 </script>
   <footer>
     <h2>Safety and disclosure</h2><ul><li>Links may contain referral codes. Rewards and eligibility are set by each provider; signup alone does not guarantee a reward.</li><li>This is an independent directory, not a service operator or a guarantee of uptime. Free offers, prices and policies can change or disappear.</li><li>Do not send production secrets, private data or company code to unknown gateways. Use official APIs for important work.</li><li>Follow provider and upstream terms. Do not mass-register accounts, abuse promotions or resell credits.</li><li>Issue submissions are posted by community members and may be unverified. Assess them independently before registering.</li></ul>
-    <p>Snapshot updated: 2026-12-25 13:51 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub repository</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in Extension</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili Channel</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom feed (Chinese)</a></p>
+    <p>Snapshot updated: 2026-12-25 21:25 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub repository</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto Check-in Extension</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili Channel</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom feed (Chinese)</a></p>
   </footer>
 </div>
 </body>

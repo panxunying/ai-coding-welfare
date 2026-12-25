@@ -6,33 +6,16 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-21%20%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-blue" alt="साइटें">
-  <img src="https://img.shields.io/badge/%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-20%2F21-orange" alt="ऑनलाइन">
+  <img src="https://img.shields.io/badge/%E0%A4%95%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%B2%20%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A5%87-11%20%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-7c5cff" alt="कमर्शियल रिले">
+  <img src="https://img.shields.io/badge/%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%AA%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%95%20%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A5%87-10%20%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-10b981" alt="मुफ़्त पब्लिक रिले">
+  <img src="https://img.shields.io/badge/%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-21%2F21-brightgreen" alt="ऑनलाइन">
   <img src="https://img.shields.io/badge/%E0%A4%A6%E0%A4%BF%E0%A4%A8%201%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%AE-%241000%20%E0%A4%A4%E0%A4%95-success" alt="दिन 1 अधिकतम">
-  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--25%2013.51%20UTC-informational" alt="डेटा अपडेट">
+  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--25%2021.25%20UTC-informational" alt="डेटा अपडेट">
 </p>
 
 <p align="center">
-  <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API रजिस्टर</b></a> ·
-  <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router रजिस्टर</b></a> ·
-  <a href="https://docode.cc/register?aff=zMRe"><b>DoCode रजिस्टर</b></a> ·
-  <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi रजिस्टर</b></a> ·
-  <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 रजिस्टर</b></a> ·
-  <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX रजिस्टर</b></a> ·
-  <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI रजिस्टर</b></a> ·
-  <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI रजिस्टर</b></a> ·
-  <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 रजिस्टर</b></a> ·
-  <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 रजिस्टर</b></a> ·
-  <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO रजिस्टर</b></a> ·
-  <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds रजिस्टर</b></a> ·
-  <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter रजिस्टर</b></a> ·
-  <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim रजिस्टर</b></a> ·
-  <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter रजिस्टर</b></a> ·
-  <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code रजिस्टर</b></a> ·
-  <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay रजिस्टर</b></a> ·
-  <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay रजिस्टर</b></a> ·
-  <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix रजिस्टर</b></a> ·
-  <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 रजिस्टर</b></a> ·
-  <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent रजिस्टर</b></a>
+  <b>💼 कमर्शियल रिले बोर्ड:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API रजिस्टर</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router रजिस्टर</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode रजिस्टर</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi रजिस्टर</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim रजिस्टर</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code रजिस्टर</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay रजिस्टर</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay रजिस्टर</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix रजिस्टर</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 रजिस्टर</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent रजिस्टर</b></a><br>
+  <b>🎁 मुफ़्त पब्लिक रिले बोर्ड:</b> <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 रजिस्टर</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX रजिस्टर</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI रजिस्टर</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI रजिस्टर</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 रजिस्टर</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 रजिस्टर</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO रजिस्टर</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds रजिस्टर</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter रजिस्टर</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter रजिस्टर</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/hi/">🌐 वेबसाइट</a> · <a href="https://ai.6659993.xyz/">💬 Tokenhub FREE फ़ोरम</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 ऑटो चेक-इन एक्सटेंशन</a> · <a href="https://space.bilibili.com/430355212">📺 Bilibili चैनल</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 कीमतों की तुलना (चीनी)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 उपलब्धता का इतिहास (चीनी)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 बदलावों का रिकॉर्ड (चीनी)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom फ़ीड (चीनी)</a></p>
@@ -65,12 +48,42 @@
 
 ## 🚀 सेवाओं की सूची
 
+### ⚖️ कमर्शियल रिले बनाम मुफ़्त पब्लिक रिले: फ़ायदे और नुकसान
+
+यह सूची दो अलग बोर्ड में बाँटी गई है—कमर्शियल रिले और मुफ़्त पब्लिक रिले—प्रत्येक बोर्ड में मूल रैंकिंग क्रम सुरक्षित रखा गया है। बजट, प्राइवेसी और स्थिरता की ज़रूरत के अनुसार चुनें:
+
+| मानदंड | 💼 कमर्शियल रिले (पेड / व्यावसायिक) | 🎁 मुफ़्त पब्लिक रिले (फ़्री / कम्युनिटी / डेटा-सहयोग) |
+| --- | --- | --- |
+| लागत | भुगतान / टॉप-अप आवश्यक (कुछ साइटें छोटा ट्रायल या चेक-इन क्रेडिट देती हैं) | मुफ़्त उपयोग (साइनअप गिफ़्ट, डेली चेक-इन, मुफ़्त डेली पूल या डेटा-लाइसेंस प्लान) |
+| प्राइवेसी व डेटा सुरक्षा | बेहतर प्राइवेसी सुरक्षा; आमतौर पर मॉडल ट्रेनिंग के लिए डेटा इकट्ठा नहीं किया जाता (फिर भी थर्ड-पार्टी है—प्रोडक्शन की और गोपनीय कोड के लिए ऑफिशियल API उपयोग करें) | आमतौर पर कमज़ोर प्राइवेसी; कई साइटें डेटा लॉग करती हैं या मॉडल ट्रेनिंग/मूल्यांकन में उपयोग करती हैं; संवेदनशील डेटा या कंपनी कोड कभी न भेजें |
+| स्थिरता | अधिक स्थिर, व्यावसायिक रखरखाव और अचानक बंद होने का कम जोखिम | अस्थिर, बार-बार अचानक डाउनटाइम, रेट-लिमिट, नियम बदलाव या बंद होने का ख़तरा |
+| गति | तेज़ रिस्पॉन्स और बेहतर कॉनकरेंसी | आमतौर पर धीमी गति; पीक समय में कतार, थ्रॉटलिंग या टाइमआउट आम हैं |
+| किसके लिए उपयुक्त | दैनिक मुख्य डेवलपमेंट और गति व स्थिरता चाहने वाले प्रोजेक्ट्स | शून्य-लागत ट्रायल, हल्की प्रैक्टिस और गैर-संवेदनशील निजी प्रोजेक्ट्स |
+
+### 💼 कमर्शियल रिले बोर्ड
+
+> **11 साइटें** · भुगतान या टॉप-अप आवश्यक है (कुछ साइटें सीमित ट्रायल या चेक-इन क्रेडिट देती हैं)। बेहतर प्राइवेसी सुरक्षा, अधिक स्थिरता और तेज़ गति के कारण दैनिक मुख्य डेवलपमेंट के लिए उपयुक्त।
+
 | सेवा | स्थिति | रेटिंग | पहले दिन के क्रेडिट / प्लान | क्रेडिट विवरण | दैनिक क्रेडिट | प्रोटोकॉल | मॉडल | रजिस्टर | इनवाइट कोड | टिप्पणी |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **无限可能 API** | 🟢 पहुँच योग्य | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 साइट की इकाइयाँ (USD नहीं)** | पंजीकरण 0.5 साइट की इकाइयाँ (USD नहीं) + पहला चेक-इन 0.5 साइट की इकाइयाँ (USD नहीं) | 0.5 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini इमेज** | [सेवा खोलें / पंजीकरण करें →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | लिंक में शामिल | पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग |
 | **OpenDesign Router** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-opendesign-router) | **सार्वजनिक रूप से नहीं बताया गया** | — | Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर। | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 और 100+ मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | लिंक में शामिल | 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध। |
 | **DoCode** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-docode) | **300 साइट की इकाइयाँ (USD नहीं)** | पंजीकरण 50 साइट की इकाइयाँ (USD नहीं) + रेफ़रल बोनस 250 साइट की इकाइयाँ (USD नहीं) | मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन | Anthropic + OpenAI | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://docode.cc/register?aff=zMRe) | `zMRe` | QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ |
 | **Redapi** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-redapi) | **50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस** | QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस | QQ समूह में /签到 से चेक-इन; इनाम और शर्तें समूह के अनुसार | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / चीनी मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | लिंक में शामिल | QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार |
+| **Mirasim** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Get started पूरा करें $5 + रेफ़रल बोनस $10 | सार्वजनिक रूप से नहीं बताया गया | Mirasim क्लाइंट | **Claude / GPT / Gemini / Kimi / DeepSeek आदि** | [सेवा खोलें / पंजीकरण करें →](https://mirasim.ai/r/a-yajgc4p8) | लिंक में शामिल | रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग |
+| **Happy Code** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-happycode) | **$100** | पंजीकरण $100 | सार्वजनिक रूप से नहीं बताया गया | डैशबोर्ड में देखें | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | लिंक में शामिल | QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें |
+| **Prime Relay** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-primerelay) | **$20** | पंजीकरण $20 | दैनिक चेक-इन उपलब्ध | OpenAI | **Claude / GPT आदि** | [सेवा खोलें / पंजीकरण करें →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | लिंक में शामिल | QQ समूह 239561070 में शामिल होना आवश्यक है |
+| **Codex Relay** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | पंजीकरण $10 | सार्वजनिक रूप से नहीं बताया गया | डैशबोर्ड में देखें | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://codex-relay.codes/register?aff=6jAq) | लिंक में शामिल | — |
+| **Matrix** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-matrix) | **600 अंक** | रेफ़रल बोनस 600 अंक | सार्वजनिक रूप से नहीं बताया गया | OpenAI-संगत | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | लिंक में शामिल | — |
+| **万家灯火** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट** | QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट | CNY 10 रिचार्ज के बाद: प्रत्येक दैनिक चेक-इन पर सामान्य शेष राशि में यादृच्छिक CNY 0.1–1 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / चीनी मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | लिंक में शामिल | लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं |
+| **Claude Agent** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-claudeagent) | **सार्वजनिक रूप से नहीं बताया गया** | — | चेक-इन नहीं | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [सेवा खोलें / पंजीकरण करें →](https://claudeagent.com.cn/sign-up?aff=MW5x) | लिंक में शामिल | एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं। |
+
+### 🎁 मुफ़्त पब्लिक रिले बोर्ड
+
+> **10 साइटें** · साइनअप क्रेडिट, डेली चेक-इन, मुफ़्त पूल या डेटा-लाइसेंस प्लान के ज़रिए मुफ़्त उपयोग। लेकिन प्राइवेसी आमतौर पर कमज़ोर होती है (डेटा मॉडल ट्रेनिंग/मूल्यांकन में उपयोग हो सकता है), बार-बार अचानक बंद होते हैं और गति धीमी होती है—केवल मुफ़्त परीक्षण और गैर-संवेदनशील निजी काम के लिए उपयोग करें।
+
+| सेवा | स्थिति | रेटिंग | पहले दिन के क्रेडिट / प्लान | क्रेडिट विवरण | दैनिक क्रेडिट | प्रोटोकॉल | मॉडल | रजिस्टर | इनवाइट कोड | टिप्पणी |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Pirten 开发者计划** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-pirten) | **सार्वजनिक रूप से नहीं बताया गया** | — | डिफ़ॉल्ट असीमित कोटा (सत्र पास दर के अनुसार समवर्ती सीमा 2 से 32 तक स्वतः बदलती है; कोई चेक-इन नहीं) | Anthropic + OpenAI | **gpt-6.3-astra** | [सेवा खोलें / पंजीकरण करें →](https://free.pirten.com/?ref=4U3XBEMP) | लिंक में शामिल | https://free.pirten.com/?ref=4U3XBEMP (ref=4U3XBEMP सहित) उपयोग करें; केवल @qq.com, 18+ व टाइप की गई डेटा-लाइसेंसिंग सहमति आवश्यक (OVH फ़्रांस/अमेरिका संग्रहण); केवल टेक्स्ट, केवल गैर-संवेदनशील निजी प्रोजेक्ट, 2–32 समवर्ती सीमा |
 | **12ZX** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-12zx) | **≈400 साइट की इकाइयाँ (USD नहीं)** | रेफ़रल बोनस 300 साइट की इकाइयाँ (USD नहीं) + पहला चेक-इन ≈100 साइट की इकाइयाँ (USD नहीं) | ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [सेवा खोलें / पंजीकरण करें →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | लिंक में शामिल | https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (ref=2RC5XYZJ सहित) पर पंजीकरण कर https://api.12zx.net में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता |
 | **ChatflowsAI** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-chatflowsai) | **50 साइट की इकाइयाँ (USD नहीं)** | पहला चेक-इन 50 साइट की इकाइयाँ (USD नहीं) | 50 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | डैशबोर्ड में देखें | **GPT-6.2 सीरीज़** | [सेवा खोलें / पंजीकरण करें →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | लिंक में शामिल | पंजीकरण आमंत्रण कोड Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 में जुड़कर बॉट को निजी संदेश भेजकर लें; इस पेज का aff केवल रेफ़रर जोड़ता है। बॉट को DM करने पर नए सदस्य का क्रेडिट व हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार; समूह में स्पैम न करें) भी है; कंसोल में रोज़ बीजिंग समय 12:00 से 50 साइट इकाइयों का चेक-इन है |
@@ -80,16 +93,9 @@
 | **KEY RUO** | 🟢 पहुँच योग्य | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 अंक** | Telegram समूह का रिडेम्पशन कोड 100 अंक + पहला चेक-इन 100 अंक | 100 अंक/दिन · दैनिक चेक-इन | Anthropic + OpenAI | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://t.me/+D78ZY7g6x4MzNDBh) | — | इस पेज के लिंक से Telegram समूह “keyruo公益” से जुड़ें और बॉट को DM करके 100 अंक का रिडेम्पशन कोड लें, फिर https://www.keyruo.com पर पंजीकरण करें (या LINUX DO से लॉगिन करें) और “兑换” पेज पर रिडीम करें |
 | **OpenMinds** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-openminds) | **200 साइट की इकाइयाँ (USD नहीं)** | दैनिक कोटा (रीसेट होता है; आगे नहीं जुड़ता) 200 साइट की इकाइयाँ (USD नहीं) | 200 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक कोटा (रीसेट होता है; आगे नहीं जुड़ता) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [सेवा खोलें / पंजीकरण करें →](https://openminds.one/register?aff=DH5NKGA3YEFR) | लिंक में शामिल | बीजिंग समय 00:00 पर रीसेट: “每日领取” बैलेंस को दैनिक कोटे तक भरता है (कम से कम 200 साइट इकाइयाँ, आगे नहीं जुड़ता); बोनस कोड 16:00 और 20:00 बजे https://t.me/openminds_one पर |
 | **AgentRouter** | 🟢 पहुँच योग्य | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | पंजीकरण $100 + रेफ़रल बोनस $50 + पहला चेक-इन $25 | $25/दिन · दैनिक चेक-इन | Anthropic + OpenAI | 4 सार्वजनिक | [सेवा खोलें / पंजीकरण करें →](https://agentrouter.org/register?aff=szt3) | लिंक में शामिल | पंजीकरण के लिए कम से कम 1 वर्ष पुराना GitHub खाता चाहिए |
-| **Mirasim** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Get started पूरा करें $5 + रेफ़रल बोनस $10 | सार्वजनिक रूप से नहीं बताया गया | Mirasim क्लाइंट | **Claude / GPT / Gemini / Kimi / DeepSeek आदि** | [सेवा खोलें / पंजीकरण करें →](https://mirasim.ai/r/a-yajgc4p8) | लिंक में शामिल | रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग |
 | **AnyRouter** | 🟢 पहुँच योग्य | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | पंजीकरण $75 + रेफ़रल बोनस $50 + पहला चेक-इन $25 | $25/दिन · दैनिक चेक-इन | Anthropic + OpenAI | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://anyrouter.top/register?aff=Z24N) | लिंक में शामिल | पंजीकरण के लिए स्तर 2 का LinuxDO खाता चाहिए |
-| **Happy Code** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-happycode) | **$100** | पंजीकरण $100 | सार्वजनिक रूप से नहीं बताया गया | डैशबोर्ड में देखें | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | लिंक में शामिल | QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें |
-| **Prime Relay** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-primerelay) | **$20** | पंजीकरण $20 | दैनिक चेक-इन उपलब्ध | OpenAI | **Claude / GPT आदि** | [सेवा खोलें / पंजीकरण करें →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | लिंक में शामिल | QQ समूह 239561070 में शामिल होना आवश्यक है |
-| **Codex Relay** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | पंजीकरण $10 | सार्वजनिक रूप से नहीं बताया गया | डैशबोर्ड में देखें | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://codex-relay.codes/register?aff=6jAq) | लिंक में शामिल | — |
-| **Matrix** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-matrix) | **600 अंक** | रेफ़रल बोनस 600 अंक | सार्वजनिक रूप से नहीं बताया गया | OpenAI-संगत | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | लिंक में शामिल | — |
-| **万家灯火** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट** | QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट | CNY 10 रिचार्ज के बाद: प्रत्येक दैनिक चेक-इन पर सामान्य शेष राशि में यादृच्छिक CNY 0.1–1 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / चीनी मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | लिंक में शामिल | लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं |
-| **Claude Agent** | 🔴 जाँच विफल | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-claudeagent) | **सार्वजनिक रूप से नहीं बताया गया** | — | चेक-इन नहीं | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [सेवा खोलें / पंजीकरण करें →](https://claudeagent.com.cn/sign-up?aff=MW5x) | लिंक में शामिल | एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं। |
 
-> **डेटा अपडेट:** `2026-12-25 13:51 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
+> **डेटा अपडेट:** `2026-12-25 21:25 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
 >
 > “उपयोगकर्ता रेटिंग” [Tokenhub FREE फ़ोरम](https://ai.6659993.xyz/ratings) से ली जाती है, इसमें केवल सत्यापित सदस्यों की रेटिंग गिनी जाती है और यह इस पेज के साथ अपडेट होती है। संचालक अपनी सेवा को रेट या भुगतान करके स्कोर नहीं बदल सकते।
 >
@@ -121,11 +127,15 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 📚 सेवा विवरण
 
+> **💼 कमर्शियल रिले बोर्ड — विवरण (11 साइटें)** — पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़
+
 ### 🟢 无限可能 API
 
 > Sub2API प्लेटफ़ॉर्म: पंजीकरण पर 0.5 और दैनिक चेक-इन पर 0.5 साइट इकाइयाँ, टेक्स्ट ग्रुप पर 0.12x गुणक, OpenAI Responses API और इमेज मॉडल।
 
 <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="साइन अप करें 无限可能 API"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
 
 [सेवा खोलें / पंजीकरण करें →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/wuxiankeneng/) · [⭐ 5 (3) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
@@ -137,8 +147,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.27
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 637 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 498 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग
 
 
@@ -214,6 +224,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 
 <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-OpenDesign%20Router-brightgreen?style=for-the-badge" alt="साइन अप करें OpenDesign Router"></a>
 
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
 [सेवा खोलें / पंजीकरण करें →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/opendesign-router/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-opendesign-router)
 
 
@@ -221,8 +233,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-opendesign-router)
 - **दैनिक क्रेडिट**: Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर।
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 141 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 260 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध।
 
 
@@ -317,6 +329,8 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 
 <a href="https://docode.cc/register?aff=zMRe"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-DoCode-brightgreen?style=for-the-badge" alt="साइन अप करें DoCode"></a>
 
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
 [सेवा खोलें / पंजीकरण करें →](https://docode.cc/register?aff=zMRe) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/docode/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-docode)
 
 
@@ -327,8 +341,8 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 - **दैनिक क्रेडिट**: मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन
 - **स्थिति**: पहुँच योग्य
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 682 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 534 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ
 
 
@@ -425,6 +439,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 
 <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Redapi-brightgreen?style=for-the-badge" alt="साइन अप करें Redapi"></a>
 
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
 [सेवा खोलें / पंजीकरण करें →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/redapi/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-redapi)
 
 
@@ -435,8 +451,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 2.32.1
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 649 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 824 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार
 
 
@@ -524,11 +540,496 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 
 ---
 
+### 🟢 Mirasim
+
+> कोडिंग के लिए मल्टी-एजेंट कार्यक्षेत्र। रेफ़रल के चरणबद्ध इनाम कुल 300 क्रेडिट तक पहुँचते हैं (1 क्रेडिट = 1 अमेरिकी डॉलर); GPT-6.2 पर सीमित समय के 10 गुना टोकन के हिसाब से यह लगभग 3,000 अमेरिकी डॉलर के GPT उपयोग के बराबर है। इस लिंक से जुड़ने वाले नए उपयोगकर्ताओं को अधिकतम 15 क्रेडिट मिल सकते हैं।
+
+<a href="https://mirasim.ai/r/a-yajgc4p8"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Mirasim-brightgreen?style=for-the-badge" alt="साइन अप करें Mirasim"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
+[सेवा खोलें / पंजीकरण करें →](https://mirasim.ai/r/a-yajgc4p8) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/mirasim/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-mirasim)
+
+
+- **पहले दिन के क्रेडिट / प्लान**: $15
+- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-mirasim)
+- **Get started पूरा करें**: $5
+- **रेफ़रल बोनस**: $10
+- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
+- **स्थिति**: पहुँच योग्य
+- **API लेटेंसी**: 2924 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
+- **टिप्पणी**: रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग
+
+
+#### पंजीकरण की शर्तें
+
+पूरे रेफ़रल लिंक से साइन अप करें — Apple, GitHub, Google, X, पासकी या ईमेल कोड से। अगर आपने लिंक के बिना साइन अप किया है, तो 7 दिनों के भीतर ऐप में एक बार इनवाइट लिंक या कोड डाल सकते हैं। 30 दिनों के भीतर Get started पूरा करने पर 5 क्रेडिट (7 दिन वैध) मिलते हैं, और अपने एजेंट अकाउंट या API कुंजी से 2 चैट टर्न पूरे करने पर 10 और क्रेडिट (30 दिन वैध; इनवाइट करने वाला ज़रूरी) मिलते हैं। एक डिवाइस पर सिर्फ़ पहले अकाउंट को Get started इनाम मिलता है, और असामान्य डोमेन वाले ईमेल कोड से बने अकाउंट को वेलकम गिफ़्ट नहीं मिलता।
+
+#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
+
+300 क्रेडिट की सीमा इनवाइट करने वाले का चरणबद्ध इनाम है (1/3/5/10/20/50 सफल इनवाइट पर कुल 5/15/25/50/110/300 क्रेडिट), साइन-अप बोनस नहीं। 3 दिनों के भीतर 3 चैट टर्न पूरे करने पर आपका अपना इनवाइट लिंक खुलता है। इनाम जमा होने के 90 दिन बाद समाप्त हो जाते हैं और नकद नहीं निकाले जा सकते; असामान्य बढ़ोतरी की मैन्युअल समीक्षा होती है और निलंबित आमंत्रितों के इनाम वापस ले लिए जाते हैं। 3,000 अमेरिकी डॉलर का अनुमान मूल्य पृष्ठ पर Cursor और OpenCode से GPT-6.2 के सीमित समय वाले 10 गुना टोकन की तुलना पर आधारित है; Claude मॉडल पर लगभग 1.4–2 गुना मिलता है। रेफ़रल नियमों का संस्करण 9, 2026-11-20 से लागू है और बदल सकता है। क्रेडिट Mirasim क्लाइंट के अंदर इस्तेमाल होते हैं, Claude Code और Codex एजेंट सहित; कोई सामान्य रिले Base URL प्रकाशित नहीं है। robots नियम केवल मूल्य पृष्ठ जाँचने की अनुमति देते हैं, रेफ़रल पथ नहीं; ऑनलाइन स्थिति साइन-अप, क्रेडिट या इन्फ़रेंस की पुष्टि नहीं करती।
+
+#### क्लाइंट सेटअप
+
+सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
+
+- [डैशबोर्ड](https://mirasim.ai/account)
+- [प्रदाता के दस्तावेज़ (चीनी में हो सकते हैं)](https://mirasim.ai/docs/zh/quickstart)
+
+#### सार्वजनिक मॉडल डेटा
+
+केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
+
+सार्वजनिक रूप से नहीं बताया गया
+
+[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/)
+
+---
+
+### 🟢 Happy Code
+
+> Happy Code पर रजिस्टर करके $100 क्रेडिट पाएँ। QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें।
+
+<a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Happy%20Code-brightgreen?style=for-the-badge" alt="साइन अप करें Happy Code"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
+[सेवा खोलें / पंजीकरण करें →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/happycode/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-happycode)
+
+
+- **पहले दिन के क्रेडिट / प्लान**: $100
+- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-happycode)
+- **पंजीकरण**: $100
+- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
+- **स्थिति**: पहुँच योग्य
+- **पैनल संस्करण**: 0.0.160
+- **लॉगिन तरीके**: OIDC (NodeLoc) / ईमेल / पासवर्ड
+- **API लेटेंसी**: 2402 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
+- **टिप्पणी**: QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें
+
+
+#### पंजीकरण की शर्तें
+
+पूरा रेफ़रल लिंक खोलें और aff=5KUZBJEE7FYT बनाए रखें। समर्थित ईमेल पते और सत्यापन कोड से रजिस्टर करें या NodeLoc का उपयोग करें। फिर QQ ग्रुप 367746547 जॉइन करके ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें।
+
+#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
+
+रजिस्ट्रेशन के बाद ग्रुप के मालिक से $100 का ट्रायल पैक लें। मॉडल, कीमतें, API कुंजियाँ और सेटअप निर्देश डैशबोर्ड में देखें।
+
+#### क्लाइंट सेटअप
+
+सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
+
+- [डैशबोर्ड](https://happycodeai.com)
+
+#### सार्वजनिक मॉडल डेटा
+
+केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
+
+सार्वजनिक रूप से नहीं बताया गया
+
+[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/happycode/)
+
+---
+
+### 🟢 Prime Relay
+
+> Prime Relay पर पंजीकरण के पहले दिन $20 क्रेडिट मिलते हैं और आगे दैनिक चेक-इन उपलब्ध है।
+
+<a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Prime%20Relay-brightgreen?style=for-the-badge" alt="साइन अप करें Prime Relay"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
+[सेवा खोलें / पंजीकरण करें →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/primerelay/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-primerelay)
+
+
+- **पहले दिन के क्रेडिट / प्लान**: $20
+- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-primerelay)
+- **पंजीकरण**: $20
+- **दैनिक क्रेडिट**: दैनिक चेक-इन उपलब्ध
+- **स्थिति**: पहुँच योग्य
+- **API लेटेंसी**: 2385 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
+- **टिप्पणी**: QQ समूह 239561070 में शामिल होना आवश्यक है
+
+
+#### पंजीकरण की शर्तें
+
+aff=2FXZ7SBATLN2 वाला पूरा रेफ़रल लिंक इस्तेमाल करें। सार्वजनिक पंजीकरण सेटिंग के अनुसार अभी @qq.com ईमेल और ईमेल सत्यापन आवश्यक हैं। लॉग इन करके बैलेंस और चेक-इन विकल्प देखें।
+
+#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
+
+$20 पंजीकरण क्रेडिट और दैनिक चेक-इन की जानकारी परियोजना के रखरखावकर्ता ने दी है। दैनिक पुरस्कार की राशि निर्दिष्ट नहीं है और पहले दिन के कुल में शामिल नहीं है। मॉडल और कीमतें सार्वजनिक मॉडल सूची में देखें। अलग रेफ़रल प्रचार में QQ समूह में शामिल होना आवश्यक हो सकता है; उसका पुरस्कार $20 के ऊपर नहीं जोड़ा गया है। आधिकारिक QQ समूह: 239561070।
+
+#### क्लाइंट सेटअप
+
+सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
+
+<details><summary><b>Codex CLI (OpenAI-संगत, ~/.codex/config.toml में जोड़ें)</b></summary>
+
+```toml
+model = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
+model_provider = "primerelay"
+
+[model_providers.primerelay]
+name = "Prime Relay"
+base_url = "https://primerelay.online/v1"
+env_key = "PRIMERELAY_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor और सामान्य क्लाइंट</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="आपकी_API_KEY", base_url="https://primerelay.online/v1")
+resp = client.chat.completions.create(model="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Base URL = `https://primerelay.online/v1` और API Key = डैशबोर्ड में बनाई गई कुंजी सेट करें।
+
+</details>
+
+<details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
+
+```bash
+curl -s "https://primerelay.online/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- OpenAI Base URL: `https://primerelay.online/v1`
+
+#### सार्वजनिक मॉडल डेटा
+
+केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
+
+सार्वजनिक रूप से नहीं बताया गया
+
+[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/primerelay/)
+
+---
+
+### 🟢 Codex Relay
+
+> Codex Relay पर पंजीकरण करके $10 का API क्रेडिट पाएँ।
+
+<a href="https://codex-relay.codes/register?aff=6jAq"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Codex%20Relay-brightgreen?style=for-the-badge" alt="साइन अप करें Codex Relay"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
+[सेवा खोलें / पंजीकरण करें →](https://codex-relay.codes/register?aff=6jAq) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/codex-relay/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-codex-relay)
+
+
+- **पहले दिन के क्रेडिट / प्लान**: $10
+- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-codex-relay)
+- **पंजीकरण**: $10
+- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
+- **स्थिति**: पहुँच योग्य
+- **API लेटेंसी**: 2923 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
+
+
+#### पंजीकरण की शर्तें
+
+पूरा रेफ़रल लिंक खोलें, aff=6jAq बनाए रखें और पंजीकरण के निर्देशों का पालन करें। अपना $10 पंजीकरण क्रेडिट बैलेंस देखने के लिए लॉग इन करें।
+
+#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
+
+उपलब्ध मॉडल, कीमतें, API कुंजियाँ, एंडपॉइंट और क्लाइंट सेटअप के निर्देश कंसोल में देखें।
+
+#### क्लाइंट सेटअप
+
+सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
+
+- [डैशबोर्ड](https://codex-relay.codes)
+
+#### सार्वजनिक मॉडल डेटा
+
+केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
+
+सार्वजनिक रूप से नहीं बताया गया
+
+[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/codex-relay/)
+
+---
+
+### 🟢 Matrix
+
+> आंतरिक अंकों, रेफ़रल और वैकल्पिक पहचान सत्यापन पुरस्कारों वाला OpenAI-संगत गेटवे व ऐप स्टोर।
+
+<a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Matrix-brightgreen?style=for-the-badge" alt="साइन अप करें Matrix"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
+[सेवा खोलें / पंजीकरण करें →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/matrix/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-matrix)
+
+
+- **पहले दिन के क्रेडिट / प्लान**: 600 अंक
+- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-matrix)
+- **रेफ़रल बोनस**: 600 अंक
+- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
+- **स्थिति**: पहुँच योग्य
+- **API लेटेंसी**: 210 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
+
+
+#### पंजीकरण की शर्तें
+
+पूरा आमंत्रण URL इस्तेमाल करें। Hangzhou Dianzi University SSO, फ़ोन कोड या ईमेल/पासवर्ड से लॉगिन है। रेफ़रल पुरस्कार नए उपयोगकर्ता को पहचान सत्यापन के बिना मिलता है। डैशबोर्ड में mat- कुंजी बनाएँ; वह केवल एक बार, मौजूदा गेटवे पते के साथ दिखाई जाती है।
+
+#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
+
+अंक USD नहीं हैं। वैकल्पिक पहचान सत्यापन से एक बार 2,000 अंक मिलते हैं, लेकिन व्यक्तिगत पहचान की जानकारी देनी होती है; लाभ और गोपनीयता का निर्णय स्वयं लें। अभियान की घोषित अवधि 2026-12-31 तक है। उपहार अंक केवल पात्र सेवाओं में चलते हैं। मूल Anthropic endpoint दस्तावेज़ों में नहीं है, इसलिए Claude Code सीधे नहीं जुड़ सकता। चलते ऐप कंटेनर क्रेडिट खर्च करते रहते हैं: उपयोग के बाद रोकें या हटाएँ। सशुल्क सदस्यता और टॉप-अप अलग हैं।
+
+#### क्लाइंट सेटअप
+
+सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
+
+- [डैशबोर्ड](https://matrix.mzsjai.com/app/apikey)
+- [प्रदाता के दस्तावेज़ (चीनी में हो सकते हैं)](https://matrix.mzsjai.com/docs/matrix/intro/)
+
+#### सार्वजनिक मॉडल डेटा
+
+केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
+
+सार्वजनिक रूप से नहीं बताया गया
+
+[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/matrix/)
+
+---
+
+### 🟢 万家灯火
+
+> QQ समूह 1064350952 में शामिल होकर अपना QQ और साइट खाता लिंक करने पर एक महीने की GPT सदस्यता के लिए 50 आंतरिक इकाइयाँ और CNY 2 का सामान्य परीक्षण क्रेडिट मिलता है। CNY 10 रिचार्ज करने के बाद दैनिक चेक-इन से CNY 0.1–1 और शर्तें पूरी करने वाले रेफ़रल से दोनों प्रतिभागियों को CNY 5 मिलते हैं।
+
+<a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E4%B8%87%E5%AE%B6%E7%81%AF%E7%81%AB-brightgreen?style=for-the-badge" alt="साइन अप करें 万家灯火"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
+[सेवा खोलें / पंजीकरण करें →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/wanjiadenghuo/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-wanjiadenghuo)
+
+
+- **पहले दिन के क्रेडिट / प्लान**: 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट
+- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-wanjiadenghuo)
+- **QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें**: 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट
+- **दैनिक क्रेडिट**: CNY 10 रिचार्ज के बाद: प्रत्येक दैनिक चेक-इन पर सामान्य शेष राशि में यादृच्छिक CNY 0.1–1
+- **स्थिति**: पहुँच योग्य
+- **पैनल संस्करण**: 2.32.1
+- **लॉगिन तरीके**: ईमेल / पासवर्ड
+- **API लेटेंसी**: 2679 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
+- **टिप्पणी**: लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं
+
+
+#### पंजीकरण की शर्तें
+
+पूरा रेफ़रल लिंक इस्तेमाल करें और aff=H6QJLZT5GQHW बनाए रखें। ईमेल सत्यापन आवश्यक है; फिलहाल QQ, 126, 163 और Gmail स्वीकार किए जाते हैं। दोनों नए उपयोगकर्ता लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर अपना QQ और साइट खाता लिंक करें। 50 इकाइयों की सदस्यता “我的订阅” (मेरी सदस्यताएँ) में मिलेगी। चेक-इन के लिए CNY 10 रिचार्ज करना आवश्यक है। रेफ़रल पुरस्कार के लिए आमंत्रित व्यक्ति को पंजीकरण, समूह में शामिल होना, खाता लिंक करना और चेक-इन पूरा करना होगा; दोनों प्रतिभागियों के खाते लिंक होने चाहिए।
+
+#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
+
+नए उपयोगकर्ता लाभ और चेक-इन की शर्त 2026-11-09 को अपडेट की गई। मॉडल संबंधी जानकारी संचालक के Issue #46 से ली गई है। सार्वजनिक सेटिंग और स्वास्थ्य जाँच की गई; वास्तविक पुरस्कार मिलने या मॉडल कॉल का परीक्षण नहीं किया गया। 50 इकाइयों की सदस्यता की दैनिक सीमा नहीं है, एक महीने में समाप्त होती है और केवल निर्धारित GPT समूह पर लागू है। CNY 2 परीक्षण क्रेडिट और चेक-इन/रेफ़रल पुरस्कार सामान्य शेष राशि हैं, जिनका उपयोग सभी मॉडल समूहों में किया जा सकता है। CNY 1 में 1 आंतरिक इकाई मिलती है, पर दोनों प्रकार की राशि अलग दिखाई जाती हैं; विज्ञापित $50 अमेरिकी डॉलर नकद नहीं हैं और दोनों क्रेडिट USD कुल से बाहर हैं। चेक-इन के लिए CNY 10 रिचार्ज आवश्यक है; चेक-इन और रेफ़रल पुरस्कार पहले दिन की राशि में नहीं जोड़े गए। GPT का 0.06x शुरुआती गुणक एक विशेष समूह के लिए है; वर्तमान मॉडल, समूह और दरें कंसोल में जाँचें।
+
+#### क्लाइंट सेटअप
+
+सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
+
+<details open><summary><b>Claude Code (Anthropic-संगत, Base URL बिना /v1 के)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://wjapi.vip"
+$env:ANTHROPIC_AUTH_TOKEN = "आपकी_API_KEY"
+$env:ANTHROPIC_MODEL = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI-संगत, ~/.codex/config.toml में जोड़ें)</b></summary>
+
+```toml
+model = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
+model_provider = "wanjiadenghuo"
+
+[model_providers.wanjiadenghuo]
+name = "万家灯火"
+base_url = "https://wjapi.vip/v1"
+env_key = "WANJIADENGHUO_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor और सामान्य क्लाइंट</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="आपकी_API_KEY", base_url="https://wjapi.vip/v1")
+resp = client.chat.completions.create(model="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Base URL = `https://wjapi.vip/v1` और API Key = डैशबोर्ड में बनाई गई कुंजी सेट करें।
+
+</details>
+
+<details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
+
+```bash
+curl -s "https://wjapi.vip/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://wjapi.vip`
+- OpenAI Base URL: `https://wjapi.vip/v1`
+
+#### सार्वजनिक मॉडल डेटा
+
+केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
+
+सार्वजनिक रूप से नहीं बताया गया
+
+[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/)
+
+---
+
+### 🟢 Claude Agent
+
+> सीमित समय के ऑफ़र में DeepSeek, GLM और MiniMax के Flash मॉडल उपलब्ध हैं। Claude के लिए अलग रिले है जिसका शुल्क इस्तेमाल के हिसाब से लगता है (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5)।
+
+<a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Claude%20Agent-brightgreen?style=for-the-badge" alt="साइन अप करें Claude Agent"></a>
+
+**बोर्ड**: 💼 कमर्शियल रिले बोर्ड (पेड / टॉप-अप · बेहतर प्राइवेसी, अधिक स्थिर और तेज़)
+
+[सेवा खोलें / पंजीकरण करें →](https://claudeagent.com.cn/sign-up?aff=MW5x) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/claudeagent/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-claudeagent)
+
+
+- **पहले दिन के क्रेडिट / प्लान**: सार्वजनिक रूप से नहीं बताया गया
+- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-claudeagent)
+- **दैनिक क्रेडिट**: चेक-इन नहीं
+- **स्थिति**: पहुँच योग्य
+- **पैनल संस्करण**: v1.0.0-rc.21-rentals-v94-20261224
+- **लॉगिन तरीके**: ईमेल / पासवर्ड
+- **API लेटेंसी**: 2958 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
+- **टिप्पणी**: एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं।
+
+
+#### पंजीकरण की शर्तें
+
+रेफ़रल लिंक खोलने पर आमंत्रण कोड अपने आप भर जाता है। उपयोगकर्ता नाम और पासवर्ड चुनें और ईमेल से मिला सत्यापन कोड दर्ज करें।
+
+#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
+
+मॉडल सूची में ऑफ़र वाला समूह 福利组 नाम से दिखता है। इसकी अवधि और उपलब्ध कोटा साइट पर देखें। Claude के लिए API कुंजी बनाते समय claude官转 चुनें। शुल्क आपके बैलेंस से कटता है।
+
+#### क्लाइंट सेटअप
+
+सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
+
+<details open><summary><b>Claude Code (Anthropic-संगत, Base URL बिना /v1 के)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
+export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://claudeagent.com.cn"
+$env:ANTHROPIC_AUTH_TOKEN = "आपकी_API_KEY"
+$env:ANTHROPIC_MODEL = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI-संगत, ~/.codex/config.toml में जोड़ें)</b></summary>
+
+```toml
+model = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
+model_provider = "claudeagent"
+
+[model_providers.claudeagent]
+name = "Claude Agent"
+base_url = "https://claudeagent.com.cn/v1"
+env_key = "CLAUDEAGENT_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor और सामान्य क्लाइंट</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="आपकी_API_KEY", base_url="https://claudeagent.com.cn/v1")
+resp = client.chat.completions.create(model="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Base URL = `https://claudeagent.com.cn/v1` और API Key = डैशबोर्ड में बनाई गई कुंजी सेट करें।
+
+</details>
+
+<details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
+
+```bash
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://claudeagent.com.cn`
+- OpenAI Base URL: `https://claudeagent.com.cn/v1`
+- [प्रदाता के दस्तावेज़ (चीनी में हो सकते हैं)](https://claudeagent.com.cn/guides/models/)
+
+#### सार्वजनिक मॉडल डेटा
+
+केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
+
+सार्वजनिक रूप से नहीं बताया गया
+
+[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
+
+---
+
+> **🎁 मुफ़्त पब्लिक रिले बोर्ड — विवरण (10 साइटें)** — मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा
+
 ### 🟢 Pirten 开发者计划
 
 > व्यावसायिक कोडिंग-संवाद डेटा साझेदारी कार्यक्रम (यह चैरिटी रिले नहीं है) जो Anthropic Messages और OpenAI Responses (HTTP व WebSocket) के ज़रिए मुफ़्त व डिफ़ॉल्ट असीमित gpt-6.3-astra देता है; केवल @qq.com पंजीकरण और डेटा लाइसेंसिंग सहमति आवश्यक।
 
 <a href="https://free.pirten.com/?ref=4U3XBEMP"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="साइन अप करें Pirten 开发者计划"></a>
+
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
 
 [सेवा खोलें / पंजीकरण करें →](https://free.pirten.com/?ref=4U3XBEMP) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/pirten/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-pirten)
 
@@ -538,8 +1039,8 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **दैनिक क्रेडिट**: डिफ़ॉल्ट असीमित कोटा (सत्र पास दर के अनुसार समवर्ती सीमा 2 से 32 तक स्वतः बदलती है; कोई चेक-इन नहीं)
 - **स्थिति**: पहुँच योग्य
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 556 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 1454 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: https://free.pirten.com/?ref=4U3XBEMP (ref=4U3XBEMP सहित) उपयोग करें; केवल @qq.com, 18+ व टाइप की गई डेटा-लाइसेंसिंग सहमति आवश्यक (OVH फ़्रांस/अमेरिका संग्रहण); केवल टेक्स्ट, केवल गैर-संवेदनशील निजी प्रोजेक्ट, 2–32 समवर्ती सीमा
 
 
@@ -636,6 +1137,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 
 <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-12ZX-brightgreen?style=for-the-badge" alt="साइन अप करें 12ZX"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/12zx/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-12zx)
 
 
@@ -644,8 +1147,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **रेफ़रल बोनस**: 300 साइट की इकाइयाँ (USD नहीं)
 - **दैनिक क्रेडिट**: ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 749 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 972 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (ref=2RC5XYZJ सहित) पर पंजीकरण कर https://api.12zx.net में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता
 
 
@@ -721,6 +1224,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 
 <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-ChatflowsAI-brightgreen?style=for-the-badge" alt="साइन अप करें ChatflowsAI"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/chatflowsai/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-chatflowsai)
 
 
@@ -730,8 +1235,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 609 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 952 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: पंजीकरण आमंत्रण कोड Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 में जुड़कर बॉट को निजी संदेश भेजकर लें; इस पेज का aff केवल रेफ़रर जोड़ता है। बॉट को DM करने पर नए सदस्य का क्रेडिट व हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार; समूह में स्पैम न करें) भी है; कंसोल में रोज़ बीजिंग समय 12:00 से 50 साइट इकाइयों का चेक-इन है
 
 
@@ -767,6 +1272,8 @@ Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 से जुड़ने �
 
 <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-OmniAI-brightgreen?style=for-the-badge" alt="साइन अप करें OmniAI"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/omniai/) · [⭐ 4 (1) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-omniai)
 
 
@@ -777,8 +1284,8 @@ Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 से जुड़ने �
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18-upstreamhdr-keylimit
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 625 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 1007 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) से आमंत्रण कोड लें; इस पेज के लिंक से पंजीकरण करें: पहली मान्य कॉल के बाद 800 साइट इकाइयाँ, 500 मान्य खर्च पर 1000 और
 
 
@@ -814,6 +1321,8 @@ OmniAI GPT-6 सीरीज़ API मुफ़्त और असीमित
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="साइन अप करें 星驰管家"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://t.me/xingchi66bot?start=inv_8111640723) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/xingchi/) · [⭐ 3.7 (6) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-xingchi)
 
 
@@ -822,8 +1331,8 @@ OmniAI GPT-6 सीरीज़ API मुफ़्त और असीमित
 - **इस रेफ़रल लिंक से पंजीकरण करें**: $1000
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 841 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 1419 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: 0.25 गुणक, GPT6a और भरपूर क्रेडिट; पंजीकरण बोनस पाने के लिए इसी रेफ़रल लिंक का उपयोग करें
 
 
@@ -858,6 +1367,8 @@ Telegram में पूरा रेफ़रल लिंक खोलें,
 
 <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="साइन अप करें 贾维斯"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/jarvis/) · [⭐ 2 (1) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-jarvis)
 
 
@@ -867,8 +1378,8 @@ Telegram में पूरा रेफ़रल लिंक खोलें,
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 632 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 1116 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक खोलें, aff=EAP5TEKHSWUR बनाए रखें, पहले check-in करें और https://jarvisai.to/v1 का OpenAI Responses endpoint इस्तेमाल करें
 
 
@@ -946,6 +1457,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-KEY%20RUO-brightgreen?style=for-the-badge" alt="साइन अप करें KEY RUO"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://t.me/+D78ZY7g6x4MzNDBh) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/keyruo/) · [⭐ 3 (1) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-keyruo)
 
 
@@ -956,8 +1469,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.30
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 1189 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 1167 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: इस पेज के लिंक से Telegram समूह “keyruo公益” से जुड़ें और बॉट को DM करके 100 अंक का रिडेम्पशन कोड लें, फिर https://www.keyruo.com पर पंजीकरण करें (या LINUX DO से लॉगिन करें) और “兑换” पेज पर रिडीम करें
 
 
@@ -1053,6 +1566,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 
 <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-OpenMinds-brightgreen?style=for-the-badge" alt="साइन अप करें OpenMinds"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://openminds.one/register?aff=DH5NKGA3YEFR) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/openminds/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-openminds)
 
 
@@ -1062,8 +1577,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 642 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 1138 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: बीजिंग समय 00:00 पर रीसेट: “每日领取” बैलेंस को दैनिक कोटे तक भरता है (कम से कम 200 साइट इकाइयाँ, आगे नहीं जुड़ता); बोनस कोड 16:00 और 20:00 बजे https://t.me/openminds_one पर
 
 
@@ -1097,6 +1612,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 
 <a href="https://agentrouter.org/register?aff=szt3"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-AgentRouter-brightgreen?style=for-the-badge" alt="साइन अप करें AgentRouter"></a>
 
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
+
 [सेवा खोलें / पंजीकरण करें →](https://agentrouter.org/register?aff=szt3) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/agentrouter/) · [⭐ 4.5 (2) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > पुराना सुरक्षित डेटा: पिछली जाँच में ताज़ा डेटा नहीं मिला। अंतिम सफल रिकॉर्ड: 2026-09-23 14:55 UTC।
@@ -1110,7 +1627,7 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: init-20260918-cbda758f
 - **लॉगिन तरीके**: GitHub / LinuxDO
-- **API लेटेंसी**: 294 ms
+- **API लेटेंसी**: 233 ms
 - **डेटा अपडेट**: 2026-09-23 14:55 UTC
 - **टिप्पणी**: पंजीकरण के लिए कम से कम 1 वर्ष पुराना GitHub खाता चाहिए
 
@@ -1208,56 +1725,13 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 
 ---
 
-### 🟢 Mirasim
-
-> कोडिंग के लिए मल्टी-एजेंट कार्यक्षेत्र। रेफ़रल के चरणबद्ध इनाम कुल 300 क्रेडिट तक पहुँचते हैं (1 क्रेडिट = 1 अमेरिकी डॉलर); GPT-6.2 पर सीमित समय के 10 गुना टोकन के हिसाब से यह लगभग 3,000 अमेरिकी डॉलर के GPT उपयोग के बराबर है। इस लिंक से जुड़ने वाले नए उपयोगकर्ताओं को अधिकतम 15 क्रेडिट मिल सकते हैं।
-
-<a href="https://mirasim.ai/r/a-yajgc4p8"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Mirasim-brightgreen?style=for-the-badge" alt="साइन अप करें Mirasim"></a>
-
-[सेवा खोलें / पंजीकरण करें →](https://mirasim.ai/r/a-yajgc4p8) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/mirasim/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-mirasim)
-
-
-- **पहले दिन के क्रेडिट / प्लान**: $15
-- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-mirasim)
-- **Get started पूरा करें**: $5
-- **रेफ़रल बोनस**: $10
-- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
-- **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 2928 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
-- **टिप्पणी**: रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग
-
-
-#### पंजीकरण की शर्तें
-
-पूरे रेफ़रल लिंक से साइन अप करें — Apple, GitHub, Google, X, पासकी या ईमेल कोड से। अगर आपने लिंक के बिना साइन अप किया है, तो 7 दिनों के भीतर ऐप में एक बार इनवाइट लिंक या कोड डाल सकते हैं। 30 दिनों के भीतर Get started पूरा करने पर 5 क्रेडिट (7 दिन वैध) मिलते हैं, और अपने एजेंट अकाउंट या API कुंजी से 2 चैट टर्न पूरे करने पर 10 और क्रेडिट (30 दिन वैध; इनवाइट करने वाला ज़रूरी) मिलते हैं। एक डिवाइस पर सिर्फ़ पहले अकाउंट को Get started इनाम मिलता है, और असामान्य डोमेन वाले ईमेल कोड से बने अकाउंट को वेलकम गिफ़्ट नहीं मिलता।
-
-#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
-
-300 क्रेडिट की सीमा इनवाइट करने वाले का चरणबद्ध इनाम है (1/3/5/10/20/50 सफल इनवाइट पर कुल 5/15/25/50/110/300 क्रेडिट), साइन-अप बोनस नहीं। 3 दिनों के भीतर 3 चैट टर्न पूरे करने पर आपका अपना इनवाइट लिंक खुलता है। इनाम जमा होने के 90 दिन बाद समाप्त हो जाते हैं और नकद नहीं निकाले जा सकते; असामान्य बढ़ोतरी की मैन्युअल समीक्षा होती है और निलंबित आमंत्रितों के इनाम वापस ले लिए जाते हैं। 3,000 अमेरिकी डॉलर का अनुमान मूल्य पृष्ठ पर Cursor और OpenCode से GPT-6.2 के सीमित समय वाले 10 गुना टोकन की तुलना पर आधारित है; Claude मॉडल पर लगभग 1.4–2 गुना मिलता है। रेफ़रल नियमों का संस्करण 9, 2026-11-20 से लागू है और बदल सकता है। क्रेडिट Mirasim क्लाइंट के अंदर इस्तेमाल होते हैं, Claude Code और Codex एजेंट सहित; कोई सामान्य रिले Base URL प्रकाशित नहीं है। robots नियम केवल मूल्य पृष्ठ जाँचने की अनुमति देते हैं, रेफ़रल पथ नहीं; ऑनलाइन स्थिति साइन-अप, क्रेडिट या इन्फ़रेंस की पुष्टि नहीं करती।
-
-#### क्लाइंट सेटअप
-
-सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
-
-- [डैशबोर्ड](https://mirasim.ai/account)
-- [प्रदाता के दस्तावेज़ (चीनी में हो सकते हैं)](https://mirasim.ai/docs/zh/quickstart)
-
-#### सार्वजनिक मॉडल डेटा
-
-केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
-
-सार्वजनिक रूप से नहीं बताया गया
-
-[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/)
-
----
-
 ### 🟢 AnyRouter
 
 > पंजीकरण/रेफ़रल क्रेडिट, दैनिक चेक-इन और Anthropic/OpenAI-संगत रूट वाला New API गेटवे।
 
 <a href="https://anyrouter.top/register?aff=Z24N"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-AnyRouter-brightgreen?style=for-the-badge" alt="साइन अप करें AnyRouter"></a>
+
+**बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
 
 [सेवा खोलें / पंजीकरण करें →](https://anyrouter.top/register?aff=Z24N) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/anyrouter/) · [⭐ 5 (2) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-anyrouter)
 
@@ -1268,8 +1742,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **रेफ़रल बोनस**: $50
 - **दैनिक क्रेडिट**: $25/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 200 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
+- **API लेटेंसी**: 149 ms
+- **डेटा अपडेट**: 2026-12-25 21:25 UTC
 - **टिप्पणी**: पंजीकरण के लिए स्तर 2 का LinuxDO खाता चाहिए
 
 
@@ -1359,429 +1833,6 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ---
 
-### 🟢 Happy Code
-
-> Happy Code पर रजिस्टर करके $100 क्रेडिट पाएँ। QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें।
-
-<a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Happy%20Code-brightgreen?style=for-the-badge" alt="साइन अप करें Happy Code"></a>
-
-[सेवा खोलें / पंजीकरण करें →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/happycode/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-happycode)
-
-
-- **पहले दिन के क्रेडिट / प्लान**: $100
-- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-happycode)
-- **पंजीकरण**: $100
-- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
-- **स्थिति**: पहुँच योग्य
-- **पैनल संस्करण**: 0.0.160
-- **लॉगिन तरीके**: OIDC (NodeLoc) / ईमेल / पासवर्ड
-- **API लेटेंसी**: 2119 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
-- **टिप्पणी**: QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें
-
-
-#### पंजीकरण की शर्तें
-
-पूरा रेफ़रल लिंक खोलें और aff=5KUZBJEE7FYT बनाए रखें। समर्थित ईमेल पते और सत्यापन कोड से रजिस्टर करें या NodeLoc का उपयोग करें। फिर QQ ग्रुप 367746547 जॉइन करके ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें।
-
-#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
-
-रजिस्ट्रेशन के बाद ग्रुप के मालिक से $100 का ट्रायल पैक लें। मॉडल, कीमतें, API कुंजियाँ और सेटअप निर्देश डैशबोर्ड में देखें।
-
-#### क्लाइंट सेटअप
-
-सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
-
-- [डैशबोर्ड](https://happycodeai.com)
-
-#### सार्वजनिक मॉडल डेटा
-
-केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
-
-सार्वजनिक रूप से नहीं बताया गया
-
-[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/happycode/)
-
----
-
-### 🟢 Prime Relay
-
-> Prime Relay पर पंजीकरण के पहले दिन $20 क्रेडिट मिलते हैं और आगे दैनिक चेक-इन उपलब्ध है।
-
-<a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Prime%20Relay-brightgreen?style=for-the-badge" alt="साइन अप करें Prime Relay"></a>
-
-[सेवा खोलें / पंजीकरण करें →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/primerelay/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-primerelay)
-
-
-- **पहले दिन के क्रेडिट / प्लान**: $20
-- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-primerelay)
-- **पंजीकरण**: $20
-- **दैनिक क्रेडिट**: दैनिक चेक-इन उपलब्ध
-- **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1934 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
-- **टिप्पणी**: QQ समूह 239561070 में शामिल होना आवश्यक है
-
-
-#### पंजीकरण की शर्तें
-
-aff=2FXZ7SBATLN2 वाला पूरा रेफ़रल लिंक इस्तेमाल करें। सार्वजनिक पंजीकरण सेटिंग के अनुसार अभी @qq.com ईमेल और ईमेल सत्यापन आवश्यक हैं। लॉग इन करके बैलेंस और चेक-इन विकल्प देखें।
-
-#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
-
-$20 पंजीकरण क्रेडिट और दैनिक चेक-इन की जानकारी परियोजना के रखरखावकर्ता ने दी है। दैनिक पुरस्कार की राशि निर्दिष्ट नहीं है और पहले दिन के कुल में शामिल नहीं है। मॉडल और कीमतें सार्वजनिक मॉडल सूची में देखें। अलग रेफ़रल प्रचार में QQ समूह में शामिल होना आवश्यक हो सकता है; उसका पुरस्कार $20 के ऊपर नहीं जोड़ा गया है। आधिकारिक QQ समूह: 239561070।
-
-#### क्लाइंट सेटअप
-
-सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
-
-<details><summary><b>Codex CLI (OpenAI-संगत, ~/.codex/config.toml में जोड़ें)</b></summary>
-
-```toml
-model = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
-model_provider = "primerelay"
-
-[model_providers.primerelay]
-name = "Prime Relay"
-base_url = "https://primerelay.online/v1"
-env_key = "PRIMERELAY_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor और सामान्य क्लाइंट</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="आपकी_API_KEY", base_url="https://primerelay.online/v1")
-resp = client.chat.completions.create(model="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Base URL = `https://primerelay.online/v1` और API Key = डैशबोर्ड में बनाई गई कुंजी सेट करें।
-
-</details>
-
-<details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
-
-```bash
-curl -s "https://primerelay.online/v1/chat/completions" \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
-```
-
-</details>
-
-- OpenAI Base URL: `https://primerelay.online/v1`
-
-#### सार्वजनिक मॉडल डेटा
-
-केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
-
-सार्वजनिक रूप से नहीं बताया गया
-
-[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/primerelay/)
-
----
-
-### 🟢 Codex Relay
-
-> Codex Relay पर पंजीकरण करके $10 का API क्रेडिट पाएँ।
-
-<a href="https://codex-relay.codes/register?aff=6jAq"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Codex%20Relay-brightgreen?style=for-the-badge" alt="साइन अप करें Codex Relay"></a>
-
-[सेवा खोलें / पंजीकरण करें →](https://codex-relay.codes/register?aff=6jAq) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/codex-relay/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-codex-relay)
-
-
-- **पहले दिन के क्रेडिट / प्लान**: $10
-- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-codex-relay)
-- **पंजीकरण**: $10
-- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
-- **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 2226 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
-
-
-#### पंजीकरण की शर्तें
-
-पूरा रेफ़रल लिंक खोलें, aff=6jAq बनाए रखें और पंजीकरण के निर्देशों का पालन करें। अपना $10 पंजीकरण क्रेडिट बैलेंस देखने के लिए लॉग इन करें।
-
-#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
-
-उपलब्ध मॉडल, कीमतें, API कुंजियाँ, एंडपॉइंट और क्लाइंट सेटअप के निर्देश कंसोल में देखें।
-
-#### क्लाइंट सेटअप
-
-सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
-
-- [डैशबोर्ड](https://codex-relay.codes)
-
-#### सार्वजनिक मॉडल डेटा
-
-केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
-
-सार्वजनिक रूप से नहीं बताया गया
-
-[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/codex-relay/)
-
----
-
-### 🟢 Matrix
-
-> आंतरिक अंकों, रेफ़रल और वैकल्पिक पहचान सत्यापन पुरस्कारों वाला OpenAI-संगत गेटवे व ऐप स्टोर।
-
-<a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Matrix-brightgreen?style=for-the-badge" alt="साइन अप करें Matrix"></a>
-
-[सेवा खोलें / पंजीकरण करें →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/matrix/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-matrix)
-
-
-- **पहले दिन के क्रेडिट / प्लान**: 600 अंक
-- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-matrix)
-- **रेफ़रल बोनस**: 600 अंक
-- **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
-- **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 266 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
-
-
-#### पंजीकरण की शर्तें
-
-पूरा आमंत्रण URL इस्तेमाल करें। Hangzhou Dianzi University SSO, फ़ोन कोड या ईमेल/पासवर्ड से लॉगिन है। रेफ़रल पुरस्कार नए उपयोगकर्ता को पहचान सत्यापन के बिना मिलता है। डैशबोर्ड में mat- कुंजी बनाएँ; वह केवल एक बार, मौजूदा गेटवे पते के साथ दिखाई जाती है।
-
-#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
-
-अंक USD नहीं हैं। वैकल्पिक पहचान सत्यापन से एक बार 2,000 अंक मिलते हैं, लेकिन व्यक्तिगत पहचान की जानकारी देनी होती है; लाभ और गोपनीयता का निर्णय स्वयं लें। अभियान की घोषित अवधि 2026-12-31 तक है। उपहार अंक केवल पात्र सेवाओं में चलते हैं। मूल Anthropic endpoint दस्तावेज़ों में नहीं है, इसलिए Claude Code सीधे नहीं जुड़ सकता। चलते ऐप कंटेनर क्रेडिट खर्च करते रहते हैं: उपयोग के बाद रोकें या हटाएँ। सशुल्क सदस्यता और टॉप-अप अलग हैं।
-
-#### क्लाइंट सेटअप
-
-सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
-
-- [डैशबोर्ड](https://matrix.mzsjai.com/app/apikey)
-- [प्रदाता के दस्तावेज़ (चीनी में हो सकते हैं)](https://matrix.mzsjai.com/docs/matrix/intro/)
-
-#### सार्वजनिक मॉडल डेटा
-
-केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
-
-सार्वजनिक रूप से नहीं बताया गया
-
-[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/matrix/)
-
----
-
-### 🟢 万家灯火
-
-> QQ समूह 1064350952 में शामिल होकर अपना QQ और साइट खाता लिंक करने पर एक महीने की GPT सदस्यता के लिए 50 आंतरिक इकाइयाँ और CNY 2 का सामान्य परीक्षण क्रेडिट मिलता है। CNY 10 रिचार्ज करने के बाद दैनिक चेक-इन से CNY 0.1–1 और शर्तें पूरी करने वाले रेफ़रल से दोनों प्रतिभागियों को CNY 5 मिलते हैं।
-
-<a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E4%B8%87%E5%AE%B6%E7%81%AF%E7%81%AB-brightgreen?style=for-the-badge" alt="साइन अप करें 万家灯火"></a>
-
-[सेवा खोलें / पंजीकरण करें →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/wanjiadenghuo/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-wanjiadenghuo)
-
-
-- **पहले दिन के क्रेडिट / प्लान**: 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट
-- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-wanjiadenghuo)
-- **QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें**: 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट
-- **दैनिक क्रेडिट**: CNY 10 रिचार्ज के बाद: प्रत्येक दैनिक चेक-इन पर सामान्य शेष राशि में यादृच्छिक CNY 0.1–1
-- **स्थिति**: पहुँच योग्य
-- **पैनल संस्करण**: 2.32.1
-- **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 2746 ms
-- **डेटा अपडेट**: 2026-12-25 13:51 UTC
-- **टिप्पणी**: लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं
-
-
-#### पंजीकरण की शर्तें
-
-पूरा रेफ़रल लिंक इस्तेमाल करें और aff=H6QJLZT5GQHW बनाए रखें। ईमेल सत्यापन आवश्यक है; फिलहाल QQ, 126, 163 और Gmail स्वीकार किए जाते हैं। दोनों नए उपयोगकर्ता लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर अपना QQ और साइट खाता लिंक करें। 50 इकाइयों की सदस्यता “我的订阅” (मेरी सदस्यताएँ) में मिलेगी। चेक-इन के लिए CNY 10 रिचार्ज करना आवश्यक है। रेफ़रल पुरस्कार के लिए आमंत्रित व्यक्ति को पंजीकरण, समूह में शामिल होना, खाता लिंक करना और चेक-इन पूरा करना होगा; दोनों प्रतिभागियों के खाते लिंक होने चाहिए।
-
-#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
-
-नए उपयोगकर्ता लाभ और चेक-इन की शर्त 2026-11-09 को अपडेट की गई। मॉडल संबंधी जानकारी संचालक के Issue #46 से ली गई है। सार्वजनिक सेटिंग और स्वास्थ्य जाँच की गई; वास्तविक पुरस्कार मिलने या मॉडल कॉल का परीक्षण नहीं किया गया। 50 इकाइयों की सदस्यता की दैनिक सीमा नहीं है, एक महीने में समाप्त होती है और केवल निर्धारित GPT समूह पर लागू है। CNY 2 परीक्षण क्रेडिट और चेक-इन/रेफ़रल पुरस्कार सामान्य शेष राशि हैं, जिनका उपयोग सभी मॉडल समूहों में किया जा सकता है। CNY 1 में 1 आंतरिक इकाई मिलती है, पर दोनों प्रकार की राशि अलग दिखाई जाती हैं; विज्ञापित $50 अमेरिकी डॉलर नकद नहीं हैं और दोनों क्रेडिट USD कुल से बाहर हैं। चेक-इन के लिए CNY 10 रिचार्ज आवश्यक है; चेक-इन और रेफ़रल पुरस्कार पहले दिन की राशि में नहीं जोड़े गए। GPT का 0.06x शुरुआती गुणक एक विशेष समूह के लिए है; वर्तमान मॉडल, समूह और दरें कंसोल में जाँचें।
-
-#### क्लाइंट सेटअप
-
-सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
-
-<details open><summary><b>Claude Code (Anthropic-संगत, Base URL बिना /v1 के)</b></summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL="https://wjapi.vip"
-export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
-export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://wjapi.vip"
-$env:ANTHROPIC_AUTH_TOKEN = "आपकी_API_KEY"
-$env:ANTHROPIC_MODEL = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI (OpenAI-संगत, ~/.codex/config.toml में जोड़ें)</b></summary>
-
-```toml
-model = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
-model_provider = "wanjiadenghuo"
-
-[model_providers.wanjiadenghuo]
-name = "万家灯火"
-base_url = "https://wjapi.vip/v1"
-env_key = "WANJIADENGHUO_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor और सामान्य क्लाइंट</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="आपकी_API_KEY", base_url="https://wjapi.vip/v1")
-resp = client.chat.completions.create(model="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Base URL = `https://wjapi.vip/v1` और API Key = डैशबोर्ड में बनाई गई कुंजी सेट करें।
-
-</details>
-
-<details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
-
-```bash
-curl -s "https://wjapi.vip/v1/chat/completions" \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
-```
-
-</details>
-
-- Anthropic Base URL: `https://wjapi.vip`
-- OpenAI Base URL: `https://wjapi.vip/v1`
-
-#### सार्वजनिक मॉडल डेटा
-
-केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
-
-सार्वजनिक रूप से नहीं बताया गया
-
-[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/wanjiadenghuo/)
-
----
-
-### 🔴 Claude Agent
-
-> सीमित समय के ऑफ़र में DeepSeek, GLM और MiniMax के Flash मॉडल उपलब्ध हैं। Claude के लिए अलग रिले है जिसका शुल्क इस्तेमाल के हिसाब से लगता है (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5)।
-
-<a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-Claude%20Agent-brightgreen?style=for-the-badge" alt="साइन अप करें Claude Agent"></a>
-
-[सेवा खोलें / पंजीकरण करें →](https://claudeagent.com.cn/sign-up?aff=MW5x) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/claudeagent/) · [रिव्यू लिखें →](https://ai.6659993.xyz/t/site-claudeagent)
-
-> पुराना सुरक्षित डेटा: पिछली जाँच में ताज़ा डेटा नहीं मिला। अंतिम सफल रिकॉर्ड: 2026-12-25 06:04 UTC।
-
-- **पहले दिन के क्रेडिट / प्लान**: सार्वजनिक रूप से नहीं बताया गया
-- **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-claudeagent)
-- **दैनिक क्रेडिट**: चेक-इन नहीं
-- **स्थिति**: जाँच विफल
-- **पैनल संस्करण**: v1.0.0-rc.21-rentals-v94-20261224
-- **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 10493 ms
-- **डेटा अपडेट**: 2026-12-25 06:04 UTC
-- **टिप्पणी**: एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं।
-
-
-#### पंजीकरण की शर्तें
-
-रेफ़रल लिंक खोलने पर आमंत्रण कोड अपने आप भर जाता है। उपयोगकर्ता नाम और पासवर्ड चुनें और ईमेल से मिला सत्यापन कोड दर्ज करें।
-
-#### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
-
-मॉडल सूची में ऑफ़र वाला समूह 福利组 नाम से दिखता है। इसकी अवधि और उपलब्ध कोटा साइट पर देखें। Claude के लिए API कुंजी बनाते समय claude官转 चुनें। शुल्क आपके बैलेंस से कटता है।
-
-#### क्लाइंट सेटअप
-
-सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
-
-<details open><summary><b>Claude Code (Anthropic-संगत, Base URL बिना /v1 के)</b></summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
-export ANTHROPIC_AUTH_TOKEN="आपकी_API_KEY"
-export ANTHROPIC_MODEL="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://claudeagent.com.cn"
-$env:ANTHROPIC_AUTH_TOKEN = "आपकी_API_KEY"
-$env:ANTHROPIC_MODEL = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI (OpenAI-संगत, ~/.codex/config.toml में जोड़ें)</b></summary>
-
-```toml
-model = "<डैशबोर्ड में उपलब्ध मॉडल ID देखें>"
-model_provider = "claudeagent"
-
-[model_providers.claudeagent]
-name = "Claude Agent"
-base_url = "https://claudeagent.com.cn/v1"
-env_key = "CLAUDEAGENT_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor और सामान्य क्लाइंट</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="आपकी_API_KEY", base_url="https://claudeagent.com.cn/v1")
-resp = client.chat.completions.create(model="<डैशबोर्ड में उपलब्ध मॉडल ID देखें>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Base URL = `https://claudeagent.com.cn/v1` और API Key = डैशबोर्ड में बनाई गई कुंजी सेट करें।
-
-</details>
-
-<details><summary><b>कनेक्टिविटी स्व-जाँच</b></summary>
-
-```bash
-curl -s "https://claudeagent.com.cn/v1/chat/completions" \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<डैशबोर्ड में उपलब्ध मॉडल ID देखें>","messages":[{"role":"user","content":"ping"}]}'
-```
-
-</details>
-
-- Anthropic Base URL: `https://claudeagent.com.cn`
-- OpenAI Base URL: `https://claudeagent.com.cn/v1`
-- [प्रदाता के दस्तावेज़ (चीनी में हो सकते हैं)](https://claudeagent.com.cn/guides/models/)
-
-#### सार्वजनिक मॉडल डेटा
-
-केवल सार्वजनिक डेटा में मिले मॉडल दिखाए गए हैं; डेटा न मिलने का अर्थ मॉडल न होना नहीं है। मौजूदा कीमतें, खाता समूह और उपलब्धता डैशबोर्ड में जाँचें। प्रति अनुरोध की कीमत टोकन की कीमत नहीं है।
-
-सार्वजनिक रूप से नहीं बताया गया
-
-[पूरी मूल जानकारी (चीनी)](https://panxunying.github.io/ai-coding-welfare/sites/claudeagent/)
-
----
-
 ## 📦 संग्रहित सेवाएँ
 
 अब पंजीकरण के लिए अनुशंसित नहीं, कुल में शामिल नहीं और स्वचालित जाँच भी नहीं होती। मूल कारण और इतिहास चीनी संस्करण में उपलब्ध हैं।
@@ -1804,7 +1855,7 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 
 ## 🔔 क्रेडिट बदलने पर सूचना पाएँ
 
-CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈126.2 दिनों में 474 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
+CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈126.5 दिनों में 475 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
 
 - बड़े बदलावों के ईमेल अलर्ट के लिए GitHub के ऊपरी दाएँ कोने में Watch → Custom → Releases चुनें
 - किसी भी RSS रीडर, Feedly या Telegram बॉट में [Atom फ़ीड (चीनी)](https://panxunying.github.io/ai-coding-welfare/feed.xml) सब्सक्राइब करें
@@ -1850,7 +1901,7 @@ Claude Code के लिए `ANTHROPIC_BASE_URL` (`/v1` के बिना स
 
 <details><summary><b>मुफ़्त कम्युनिटी रिले और कमर्शियल रिले में क्या अंतर है?</b></summary>
 
-कम्युनिटी रिले आमतौर पर साइनअप क्रेडिट और दैनिक चेक-इन देते हैं (अक्सर New API पर), जबकि कमर्शियल रिले पेड टॉप-अप पर केंद्रित होते हैं और शुरुआत में प्रोमो क्रेडिट देते हैं। दोनों कभी भी नियम बदल सकते हैं या बंद हो सकते हैं।
+मुख्य अंतर लागत, प्राइवेसी और स्थिरता का है: कमर्शियल रिले में भुगतान या टॉप-अप लगता है (सीमित ट्रायल क्रेडिट के साथ), लेकिन बेहतर प्राइवेसी, स्थिरता और तेज़ गति मिलती है—दैनिक डेवलपमेंट के लिए बेहतर। मुफ़्त पब्लिक रिले साइनअप गिफ़्ट, डेली चेक-इन या डेटा-सहयोग से मुफ़्त चलते हैं, पर इनकी प्राइवेसी कमज़ोर होती है (डेटा मॉडल ट्रेनिंग या मूल्यांकन में जा सकता है), बार-बार अचानक डाउन होते हैं और धीमे चलते हैं—केवल मुफ़्त ट्रायल और गैर-संवेदनशील निजी प्रोजेक्ट्स के लिए उपयोग करें। दोनों थर्ड-पार्टी गेटवे हैं; प्रोडक्शन सीक्रेट्स और कंपनी कोड के लिए ऑफिशियल API इस्तेमाल करें।
 
 </details>
 

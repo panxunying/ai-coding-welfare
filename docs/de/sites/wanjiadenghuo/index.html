@@ -256,7 +256,7 @@ footer a { color: var(--accent-2); }
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
-.localized a:not(.btn):not(.navlink) { color: var(--accent-2); }
+.localized a:not(.btn):not(.navlink):not(.pill-board):not(.board-jump) { color: var(--accent-2); }
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
@@ -378,6 +378,68 @@ section.ecosystem { padding: 18px 0 12px; }
 @media (max-width: 540px) {
   .eco-links { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- 双榜分类（中转站榜单 vs 公益站榜单） ---------- */
+.pill-board { text-decoration: none; transition: border-color 0.15s ease, background 0.15s ease; }
+.pill-relay { border-color: rgba(124, 92, 255, 0.45); background: rgba(124, 92, 255, 0.1); color: #ddd6fe; }
+.pill-relay:hover { border-color: var(--accent); background: rgba(124, 92, 255, 0.18); }
+.pill-public { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); color: #a7f3d0; }
+.pill-public:hover { border-color: var(--ok); background: rgba(52, 211, 153, 0.18); }
+
+.tag-board { font-weight: 600; vertical-align: middle; }
+.tag-relay { background: rgba(124, 92, 255, 0.18); color: #c4b5fd; border: 1px solid rgba(124, 92, 255, 0.35); }
+.tag-public { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.35); }
+
+.board-compare {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  margin: 0 0 22px;
+}
+.board-compare-card {
+  padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg-soft); display: flex; flex-direction: column; gap: 10px;
+}
+.board-compare-relay { border-color: rgba(124, 92, 255, 0.42); background: linear-gradient(155deg, rgba(124, 92, 255, 0.09), var(--bg-soft) 60%); }
+.board-compare-public { border-color: rgba(52, 211, 153, 0.38); background: linear-gradient(155deg, rgba(52, 211, 153, 0.08), var(--bg-soft) 60%); }
+.board-compare-card h3 { margin: 0; font-size: 18px; color: var(--fg); }
+.board-compare-tag { margin: 0; font-size: 13px; color: var(--fg-dim); }
+.board-pros-cons { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; margin: 4px 0 0; font-size: 13.5px; line-height: 1.6; }
+.board-pros-cons dt {
+  align-self: start; padding: 1px 8px; border-radius: 6px; font-size: 12px; font-weight: 650; white-space: nowrap;
+}
+.board-pros-cons dt.pro { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; }
+.board-pros-cons dt.con { background: rgba(248, 113, 113, 0.14); color: #fca5a5; }
+.board-pros-cons dt.fit { background: rgba(34, 211, 238, 0.14); color: #67e8f9; }
+.board-pros-cons dd { margin: 0; color: var(--fg-dim); }
+
+.board-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.board-jump {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft);
+  color: var(--fg); text-decoration: none; font-size: 14px; font-weight: 600;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.board-jump span { font-size: 12px; color: var(--fg-dim); font-weight: 500; }
+.board-jump-relay { border-color: rgba(124, 92, 255, 0.45); }
+.board-jump-relay:hover { border-color: var(--accent); transform: translateY(-1px); }
+.board-jump-public { border-color: rgba(52, 211, 153, 0.42); }
+.board-jump-public:hover { border-color: var(--ok); transform: translateY(-1px); }
+
+.board-group { margin-top: 28px; scroll-margin-top: 72px; }
+.board-group:first-of-type { margin-top: 12px; }
+.board-header { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.board-header h3 {
+  margin: 0 0 6px; font-size: clamp(18px, 2.4vw, 22px);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.board-count {
+  font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); color: var(--fg-dim);
+}
+.board-desc { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.6; }
+
+@media (max-width: 720px) {
+  .board-compare { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
@@ -388,11 +450,12 @@ section.ecosystem { padding: 18px 0 12px; }
     <header class="hero"><p class="crumb"><a href="../../">Anbieterübersicht</a> / 万家灯火</p>
       <h1>万家灯火</h1><p class="sub">Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen, um 50 interne Einheiten eines GPT-Abonnements für einen Monat sowie CNY 2 allgemeines Testguthaben zu erhalten. Nach einer Aufladung von CNY 10 bringen tägliche Check-ins CNY 0,1–1; qualifizierte Empfehlungen bringen beiden Beteiligten je CNY 5.</p>
       <div class="pills">
+        <a class="pill pill-board pill-relay" href="../../#relay-board">💼 Kommerzielle Relays</a>
         <span class="pill"><span class="dot up"></span> Erreichbar</span>
 
         <span class="pill">Guthaben am ersten Tag / Tarif: <b>50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben</b></span>
 
-        <span class="pill">Datenstand: <b>2026-12-25 13:51 UTC</b></span>
+        <span class="pill">Datenstand: <b>2026-12-25 21:25 UTC</b></span>
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://wjapi.vip/register?aff=H6QJLZT5GQHW" target="_blank" rel="noopener">Dienst öffnen / registrieren →</a>
@@ -400,7 +463,7 @@ section.ecosystem { padding: 18px 0 12px; }
         <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-wanjiadenghuo">Bewertungen und Diskussion →</a>
       </div>
       </header>
-    <section><h2>Guthaben am ersten Tag / Tarif</h2><dl class="kv"><dt>Guthaben am ersten Tag / Tarif</dt><dd><b>50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben</b></dd><dt>Bewertung</dt><dd><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">Bewertung schreiben</a></dd><dt>Nach QQ-Beitritt und Kontoverknüpfung erhalten</dt><dd>50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben</dd><dt>Tägliches Guthaben</dt><dd>Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in</dd><dt>Status</dt><dd>Erreichbar</dd><dt>Panel-Version</dt><dd>2.32.1</dd><dt>Anmeldemethoden</dt><dd>E-Mail / Passwort</dd><dt>API-Latenz</dt><dd>2746 ms</dd><dt>Datenstand</dt><dd>2026-12-25 13:51 UTC</dd><dt>Hinweise</dt><dd>Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben</dd></dl><p class="section-copy">Guthabenregeln werden manuell aus Anbieterankündigungen erfasst; öffentliche Schnittstellen liefern sie nicht immer. Modelle, Preise und Erreichbarkeit werden, soweit erlaubt, automatisch aktualisiert. Erreichbarkeit belegt weder eine erfolgreiche Registrierung noch Modellzugriff.</p></section>
+    <section><h2>Guthaben am ersten Tag / Tarif</h2><dl class="kv"><dt>Guthaben am ersten Tag / Tarif</dt><dd><b>50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben</b></dd><dt>Bewertung</dt><dd><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">Bewertung schreiben</a></dd><dt>Nach QQ-Beitritt und Kontoverknüpfung erhalten</dt><dd>50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben</dd><dt>Tägliches Guthaben</dt><dd>Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in</dd><dt>Status</dt><dd>Erreichbar</dd><dt>Panel-Version</dt><dd>2.32.1</dd><dt>Anmeldemethoden</dt><dd>E-Mail / Passwort</dd><dt>API-Latenz</dt><dd>2679 ms</dd><dt>Datenstand</dt><dd>2026-12-25 21:25 UTC</dd><dt>Hinweise</dt><dd>Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben</dd></dl><p class="section-copy">Guthabenregeln werden manuell aus Anbieterankündigungen erfasst; öffentliche Schnittstellen liefern sie nicht immer. Modelle, Preise und Erreichbarkeit werden, soweit erlaubt, automatisch aktualisiert. Erreichbarkeit belegt weder eine erfolgreiche Registrierung noch Modellzugriff.</p></section>
     <section><h2>Voraussetzungen für die Registrierung</h2><p class="section-copy">Den vollständigen Empfehlungslink mit aff=H6QJLZT5GQHW verwenden. Eine E-Mail-Bestätigung ist erforderlich; derzeit werden QQ, 126, 163 und Gmail akzeptiert. Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen, um beide Neukundenguthaben zu erhalten. Die 50 Abonnement-Einheiten sind unter „我的订阅“ (Meine Abonnements) zu finden. Check-ins erfordern eine Aufladung von CNY 10. Die eingeladene Person muss sich registrieren, der Gruppe beitreten, das Konto verknüpfen und einen Check-in abschließen; beide Beteiligten müssen ihre Konten verknüpfen.</p>
       </section>
     <section><h2>Prämien, Einschränkungen und wichtige Hinweise</h2><p class="section-copy">Das Neukundenangebot und die Check-in-Voraussetzung wurden am 2026-11-09 aktualisiert. Modellangaben stammen vom Betreiber aus Issue #46. Öffentliche Einstellungen und der Dienststatus wurden geprüft; tatsächliche Gutschriften und Modellaufrufe wurden nicht getestet. Die 50 Abonnement-Einheiten haben kein Tageslimit, verfallen nach einem Monat und gelten nur für die vorgesehene GPT-Gruppe. Die CNY 2 Testguthaben sowie Check-in-/Empfehlungsprämien sind allgemeines Guthaben für alle Modellgruppen. CNY 1 kauft 1 interne Einheit, die Guthaben werden jedoch getrennt angezeigt; die beworbenen $50 sind kein Bargeld in US-Dollar und beide Guthaben werden nicht in USD-Summen eingerechnet. Check-ins erfordern eine Aufladung von CNY 10; Check-in-/Empfehlungsprämien sind nicht im Guthaben des ersten Tages enthalten. GPT-Preise ab 0.06x gelten für eine bestimmte Gruppe; aktuelle Modelle, Gruppen und Preise im Dashboard prüfen.</p></section>
@@ -426,7 +489,7 @@ wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">Konfi
       </section>
 
     <section><h2>Öffentlicher Modell-Datenstand</h2><p class="section-copy">Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.</p><p class="section-copy">Nicht öffentlich angegeben</p></section>
-    <section><h2>7-Tage-Verfügbarkeit</h2><p class="hint">39 automatische Prüfungen in den letzten 7 Tagen, 39 online (100%).</p>
+    <section><h2>7-Tage-Verfügbarkeit</h2><p class="hint">40 automatische Prüfungen in den letzten 7 Tagen, 40 online (100%).</p>
     <p><a class="navlink" href="../../../status/">Verfügbarkeit aller Dienste ansehen →</a></p></section>
     <section><h2>Häufige Fragen</h2>
       <details><summary>Warum wird mein Guthaben nach der Registrierung bei 万家灯火 nicht angezeigt?</summary><p>Viele Relays verbuchen Startguthaben beim erneuten Login. Melde dich ab und wieder an oder lade die Seite nach einem Moment neu.</p></details>
@@ -467,7 +530,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
 </script>
   <footer>
     <h2>Sicherheit und Transparenz</h2><ul><li>Links können Empfehlungscodes enthalten. Prämien und Teilnahmebedingungen legt der jeweilige Anbieter fest; eine Registrierung allein garantiert keine Prämie.</li><li>Dies ist ein unabhängiges Verzeichnis, kein Dienstbetreiber und keine Verfügbarkeitsgarantie. Kostenlose Angebote, Preise und Regeln können sich ändern oder entfallen.</li><li>Keine Produktionsschlüssel, privaten Daten oder Unternehmenscodes an unbekannte Gateways senden. Für wichtige Aufgaben offizielle APIs verwenden.</li><li>Bedingungen der Anbieter und vorgelagerten Dienste beachten. Keine Massenregistrierungen, keinen Missbrauch von Aktionen und keinen Weiterverkauf von Guthaben.</li><li>Issue-Beiträge stammen aus der Community und können ungeprüft sein. Vor einer Registrierung eigenständig bewerten.</li></ul>
-    <p>Datenstand: 2026-12-25 13:51 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub-Repository</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto-Check-in-Erweiterung</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili-Kanal</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom-Feed (Chinesisch)</a></p>
+    <p>Datenstand: 2026-12-25 21:25 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub-Repository</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forum</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Auto-Check-in-Erweiterung</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili-Kanal</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom-Feed (Chinesisch)</a></p>
   </footer>
 </div>
 </body>

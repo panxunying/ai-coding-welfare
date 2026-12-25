@@ -256,7 +256,7 @@ footer a { color: var(--accent-2); }
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
-.localized a:not(.btn):not(.navlink) { color: var(--accent-2); }
+.localized a:not(.btn):not(.navlink):not(.pill-board):not(.board-jump) { color: var(--accent-2); }
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
@@ -378,6 +378,68 @@ section.ecosystem { padding: 18px 0 12px; }
 @media (max-width: 540px) {
   .eco-links { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- 双榜分类（中转站榜单 vs 公益站榜单） ---------- */
+.pill-board { text-decoration: none; transition: border-color 0.15s ease, background 0.15s ease; }
+.pill-relay { border-color: rgba(124, 92, 255, 0.45); background: rgba(124, 92, 255, 0.1); color: #ddd6fe; }
+.pill-relay:hover { border-color: var(--accent); background: rgba(124, 92, 255, 0.18); }
+.pill-public { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); color: #a7f3d0; }
+.pill-public:hover { border-color: var(--ok); background: rgba(52, 211, 153, 0.18); }
+
+.tag-board { font-weight: 600; vertical-align: middle; }
+.tag-relay { background: rgba(124, 92, 255, 0.18); color: #c4b5fd; border: 1px solid rgba(124, 92, 255, 0.35); }
+.tag-public { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.35); }
+
+.board-compare {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  margin: 0 0 22px;
+}
+.board-compare-card {
+  padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg-soft); display: flex; flex-direction: column; gap: 10px;
+}
+.board-compare-relay { border-color: rgba(124, 92, 255, 0.42); background: linear-gradient(155deg, rgba(124, 92, 255, 0.09), var(--bg-soft) 60%); }
+.board-compare-public { border-color: rgba(52, 211, 153, 0.38); background: linear-gradient(155deg, rgba(52, 211, 153, 0.08), var(--bg-soft) 60%); }
+.board-compare-card h3 { margin: 0; font-size: 18px; color: var(--fg); }
+.board-compare-tag { margin: 0; font-size: 13px; color: var(--fg-dim); }
+.board-pros-cons { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; margin: 4px 0 0; font-size: 13.5px; line-height: 1.6; }
+.board-pros-cons dt {
+  align-self: start; padding: 1px 8px; border-radius: 6px; font-size: 12px; font-weight: 650; white-space: nowrap;
+}
+.board-pros-cons dt.pro { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; }
+.board-pros-cons dt.con { background: rgba(248, 113, 113, 0.14); color: #fca5a5; }
+.board-pros-cons dt.fit { background: rgba(34, 211, 238, 0.14); color: #67e8f9; }
+.board-pros-cons dd { margin: 0; color: var(--fg-dim); }
+
+.board-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.board-jump {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft);
+  color: var(--fg); text-decoration: none; font-size: 14px; font-weight: 600;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.board-jump span { font-size: 12px; color: var(--fg-dim); font-weight: 500; }
+.board-jump-relay { border-color: rgba(124, 92, 255, 0.45); }
+.board-jump-relay:hover { border-color: var(--accent); transform: translateY(-1px); }
+.board-jump-public { border-color: rgba(52, 211, 153, 0.42); }
+.board-jump-public:hover { border-color: var(--ok); transform: translateY(-1px); }
+
+.board-group { margin-top: 28px; scroll-margin-top: 72px; }
+.board-group:first-of-type { margin-top: 12px; }
+.board-header { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.board-header h3 {
+  margin: 0 0 6px; font-size: clamp(18px, 2.4vw, 22px);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.board-count {
+  font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); color: var(--fg-dim);
+}
+.board-desc { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.6; }
+
+@media (max-width: 720px) {
+  .board-compare { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
@@ -388,11 +450,12 @@ section.ecosystem { padding: 18px 0 12px; }
     <header class="hero"><p class="crumb"><a href="../../">站點總覽</a> / OmniAI</p>
       <h1>OmniAI</h1><p class="sub">提供免費且不限額度的 GPT-6 系列 API 存取。先透過 Telegram 機器人領取註冊邀請碼，再由本頁推薦連結註冊。</p>
       <div class="pills">
+        <a class="pill pill-board pill-public" href="../../#public-board">🎁 公益站榜單</a>
         <span class="pill"><span class="dot up"></span> 可連線</span>
 
         <span class="pill">首日額度 / 方案: <b>800 站內單位（非美元）</b></span>
 
-        <span class="pill">快照更新時間: <b>2026-12-25 13:51 UTC</b></span>
+        <span class="pill">快照更新時間: <b>2026-12-25 21:25 UTC</b></span>
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8" target="_blank" rel="noopener">前往服務 / 註冊 →</a>
@@ -400,7 +463,7 @@ section.ecosystem { padding: 18px 0 12px; }
         <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1) · 評價與討論 →</a>
       </div>
       </header>
-    <section><h2>首日額度 / 方案</h2><dl class="kv"><dt>首日額度 / 方案</dt><dd><b>800 站內單位（非美元）</b></dd><dt>使用者評分</dt><dd><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></dd><dt>推薦獎勵</dt><dd>800 站內單位（非美元）</dd><dt>每日額度</dt><dd>未公開說明</dd><dt>狀態</dt><dd>可連線</dd><dt>面板版本</dt><dd>0.2.18-upstreamhdr-keylimit</dd><dt>登入方式</dt><dd>帳號密碼</dd><dt>介面延遲</dt><dd>625 ms</dd><dt>快照更新時間</dt><dd>2026-12-25 13:51 UTC</dd><dt>備註</dt><dd>先至 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）領取邀請碼；透過本頁連結註冊，首次有效呼叫可得 800 站內單位，累積有效消費滿 500 再得 1000</dd></dl><p class="section-copy">額度政策係依據供應商公告人工整理，公開介面未必完整揭露；模型、價格與可連線狀態會在允許範圍內自動更新。可連線並不保證註冊成功或模型可用。</p></section>
+    <section><h2>首日額度 / 方案</h2><dl class="kv"><dt>首日額度 / 方案</dt><dd><b>800 站內單位（非美元）</b></dd><dt>使用者評分</dt><dd><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></dd><dt>推薦獎勵</dt><dd>800 站內單位（非美元）</dd><dt>每日額度</dt><dd>未公開說明</dd><dt>狀態</dt><dd>可連線</dd><dt>面板版本</dt><dd>0.2.18-upstreamhdr-keylimit</dd><dt>登入方式</dt><dd>帳號密碼</dd><dt>介面延遲</dt><dd>1007 ms</dd><dt>快照更新時間</dt><dd>2026-12-25 21:25 UTC</dd><dt>備註</dt><dd>先至 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）領取邀請碼；透過本頁連結註冊，首次有效呼叫可得 800 站內單位，累積有效消費滿 500 再得 1000</dd></dl><p class="section-copy">額度政策係依據供應商公告人工整理，公開介面未必完整揭露；模型、價格與可連線狀態會在允許範圍內自動更新。可連線並不保證註冊成功或模型可用。</p></section>
     <section><h2>註冊條件</h2><p class="section-copy">先向 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）取得註冊邀請碼，再開啟本頁完整推薦連結，系統將自動帶入並鎖定推薦碼 CWPJYJMPCYJ8。填寫信箱、密碼與註冊邀請碼即可完成註冊。推薦碼僅用於關聯推薦人，無法取代註冊邀請碼。</p>
       </section>
     <section><h2>獎勵、限制與重要提醒</h2><p class="section-copy">OmniAI 提供免費、不限額度的 GPT-6 系列 API 存取，讓開發者專注於創意與程式碼而非 token 成本。透過本頁推薦連結註冊的帳號，完成首次有效 API 呼叫（產生實際扣費的呼叫）後可得 800 站內單位餘額，累積有效消費滿 500 後再得 1000 站內單位。實際發放依營運方推薦頁面規則為準（已於 2026-12-06 核對），推薦或使用紀錄處於審核期間時獎勵可能遭凍結或取消。餘額雖以 $ 顯示，但 OmniAI 稱其為站內 API 餘額且未開放儲值，故以站內單位登記且不計入美元總計。可用模型與 API 設定請至 https://sub.omniai.cc 主控台查看，或加入 https://t.me/omniai_zh 追蹤最新動態。</p></section>
@@ -421,7 +484,7 @@ section.ecosystem { padding: 18px 0 12px; }
     </div>
   </section>
     <section><h2>公開模型快照</h2><p class="section-copy">僅列出公開快照回傳的模型；缺少資料不代表沒有可用模型。請於主控台確認即時價格、帳號分組與可用性。按次計價與按 token 計價並不相同。</p><p class="section-copy">未公開說明</p></section>
-    <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自動探測 39 次，線上 39 次（100%）。</p>
+    <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自動探測 40 次，線上 40 次（100%）。</p>
     <p><a class="navlink" href="../../../status/">查看全部站點的可用性 →</a></p></section>
     <section><h2>常見問題</h2>
       <details><summary>OmniAI 註冊完為什麼看不到額度？</summary><p>公益站額度多在登入時結算，登出後重新登入一次通常就會入帳；餘額短暫顯示 $0 屬於前端展示問題，稍後重新整理即可。</p></details>
@@ -462,7 +525,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
 </script>
   <footer>
     <h2>安全與免責聲明</h2><ul><li>連結可能包含推薦碼。獎勵與資格由各供應商決定，單純完成註冊並不保證必然獲得獎勵。</li><li>本專案為獨立整理清單，並非服務營運方，亦不提供可用性保證。免費優惠、價格與政策隨時可能變更或終止。</li><li>切勿將正式環境密鑰、個人機密資料或公司程式碼傳送至不明中轉站；重要工作請使用官方 API。</li><li>請遵守供應商與上游服務條款，禁止批次註冊帳號、濫用優惠或轉售額度。</li><li>Issue 投稿由社群成員發布，可能未經完整核驗，註冊前請自行評估風險。</li></ul>
-    <p>快照更新時間: 2026-12-25 13:51 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub 儲存庫</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE 社群</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自動簽到擴充功能</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站頻道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 訂閱源（簡體中文）</a></p>
+    <p>快照更新時間: 2026-12-25 21:25 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub 儲存庫</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE 社群</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">自動簽到擴充功能</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">B 站頻道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom 訂閱源（簡體中文）</a></p>
   </footer>
 </div>
 </body>

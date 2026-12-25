@@ -256,7 +256,7 @@ footer a { color: var(--accent-2); }
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
-.localized a:not(.btn):not(.navlink) { color: var(--accent-2); }
+.localized a:not(.btn):not(.navlink):not(.pill-board):not(.board-jump) { color: var(--accent-2); }
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
@@ -378,6 +378,68 @@ section.ecosystem { padding: 18px 0 12px; }
 @media (max-width: 540px) {
   .eco-links { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- 双榜分类（中转站榜单 vs 公益站榜单） ---------- */
+.pill-board { text-decoration: none; transition: border-color 0.15s ease, background 0.15s ease; }
+.pill-relay { border-color: rgba(124, 92, 255, 0.45); background: rgba(124, 92, 255, 0.1); color: #ddd6fe; }
+.pill-relay:hover { border-color: var(--accent); background: rgba(124, 92, 255, 0.18); }
+.pill-public { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); color: #a7f3d0; }
+.pill-public:hover { border-color: var(--ok); background: rgba(52, 211, 153, 0.18); }
+
+.tag-board { font-weight: 600; vertical-align: middle; }
+.tag-relay { background: rgba(124, 92, 255, 0.18); color: #c4b5fd; border: 1px solid rgba(124, 92, 255, 0.35); }
+.tag-public { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.35); }
+
+.board-compare {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  margin: 0 0 22px;
+}
+.board-compare-card {
+  padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg-soft); display: flex; flex-direction: column; gap: 10px;
+}
+.board-compare-relay { border-color: rgba(124, 92, 255, 0.42); background: linear-gradient(155deg, rgba(124, 92, 255, 0.09), var(--bg-soft) 60%); }
+.board-compare-public { border-color: rgba(52, 211, 153, 0.38); background: linear-gradient(155deg, rgba(52, 211, 153, 0.08), var(--bg-soft) 60%); }
+.board-compare-card h3 { margin: 0; font-size: 18px; color: var(--fg); }
+.board-compare-tag { margin: 0; font-size: 13px; color: var(--fg-dim); }
+.board-pros-cons { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; margin: 4px 0 0; font-size: 13.5px; line-height: 1.6; }
+.board-pros-cons dt {
+  align-self: start; padding: 1px 8px; border-radius: 6px; font-size: 12px; font-weight: 650; white-space: nowrap;
+}
+.board-pros-cons dt.pro { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; }
+.board-pros-cons dt.con { background: rgba(248, 113, 113, 0.14); color: #fca5a5; }
+.board-pros-cons dt.fit { background: rgba(34, 211, 238, 0.14); color: #67e8f9; }
+.board-pros-cons dd { margin: 0; color: var(--fg-dim); }
+
+.board-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.board-jump {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft);
+  color: var(--fg); text-decoration: none; font-size: 14px; font-weight: 600;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.board-jump span { font-size: 12px; color: var(--fg-dim); font-weight: 500; }
+.board-jump-relay { border-color: rgba(124, 92, 255, 0.45); }
+.board-jump-relay:hover { border-color: var(--accent); transform: translateY(-1px); }
+.board-jump-public { border-color: rgba(52, 211, 153, 0.42); }
+.board-jump-public:hover { border-color: var(--ok); transform: translateY(-1px); }
+
+.board-group { margin-top: 28px; scroll-margin-top: 72px; }
+.board-group:first-of-type { margin-top: 12px; }
+.board-header { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.board-header h3 {
+  margin: 0 0 6px; font-size: clamp(18px, 2.4vw, 22px);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.board-count {
+  font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); color: var(--fg-dim);
+}
+.board-desc { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.6; }
+
+@media (max-width: 720px) {
+  .board-compare { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
@@ -388,11 +450,12 @@ section.ecosystem { padding: 18px 0 12px; }
     <header class="hero"><p class="crumb"><a href="../../">Site özeti</a> / OmniAI</p>
       <h1>OmniAI</h1><p class="sub">Ücretsiz ve sınırsız GPT-6 serisi API erişimi. Telegram botundan kayıt davet kodu alın, ardından bu sayfanın referans bağlantısıyla kaydolun.</p>
       <div class="pills">
+        <a class="pill pill-board pill-public" href="../../#public-board">🎁 Ücretsiz Topluluk Relay Listesi</a>
         <span class="pill"><span class="dot up"></span> Erişilebilir</span>
 
         <span class="pill">İlk gün kredisi / plan: <b>800 site birimi (USD değil)</b></span>
 
-        <span class="pill">Anlık görüntü güncellemesi: <b>2026-12-25 13:51 UTC</b></span>
+        <span class="pill">Anlık görüntü güncellemesi: <b>2026-12-25 21:25 UTC</b></span>
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8" target="_blank" rel="noopener">Servisi aç / kayıt ol →</a>
@@ -400,7 +463,7 @@ section.ecosystem { padding: 18px 0 12px; }
         <a class="btn btn-ghost" data-tokenhub="discussion" href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1) · Yorumlar ve tartışma →</a>
       </div>
       </header>
-    <section><h2>İlk gün kredisi / plan</h2><dl class="kv"><dt>İlk gün kredisi / plan</dt><dd><b>800 site birimi (USD değil)</b></dd><dt>Puan</dt><dd><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></dd><dt>Referans bonusu</dt><dd>800 site birimi (USD değil)</dd><dt>Günlük kredi</dt><dd>Herkese açık belirtilmemiş</dd><dt>Durum</dt><dd>Erişilebilir</dd><dt>Panel sürümü</dt><dd>0.2.18-upstreamhdr-keylimit</dd><dt>Giriş yöntemleri</dt><dd>E-posta / Şifre</dd><dt>API gecikmesi</dt><dd>625 ms</dd><dt>Anlık görüntü güncellemesi</dt><dd>2026-12-25 13:51 UTC</dd><dt>Notlar</dt><dd>Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın</dd></dl><p class="section-copy">Kredi politikaları sağlayıcı duyurularından elle kaydedilir; herkese açık uç noktalar bunları her zaman sunmaz. Modeller, fiyatlar ve erişilebilirlik izin verildiği ölçüde otomatik yenilenir. Erişilebilirlik, kayıt veya model erişiminin başarılı olacağını kanıtlamaz.</p></section>
+    <section><h2>İlk gün kredisi / plan</h2><dl class="kv"><dt>İlk gün kredisi / plan</dt><dd><b>800 site birimi (USD değil)</b></dd><dt>Puan</dt><dd><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></dd><dt>Referans bonusu</dt><dd>800 site birimi (USD değil)</dd><dt>Günlük kredi</dt><dd>Herkese açık belirtilmemiş</dd><dt>Durum</dt><dd>Erişilebilir</dd><dt>Panel sürümü</dt><dd>0.2.18-upstreamhdr-keylimit</dd><dt>Giriş yöntemleri</dt><dd>E-posta / Şifre</dd><dt>API gecikmesi</dt><dd>1007 ms</dd><dt>Anlık görüntü güncellemesi</dt><dd>2026-12-25 21:25 UTC</dd><dt>Notlar</dt><dd>Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın</dd></dl><p class="section-copy">Kredi politikaları sağlayıcı duyurularından elle kaydedilir; herkese açık uç noktalar bunları her zaman sunmaz. Modeller, fiyatlar ve erişilebilirlik izin verildiği ölçüde otomatik yenilenir. Erişilebilirlik, kayıt veya model erişiminin başarılı olacağını kanıtlamaz.</p></section>
     <section><h2>Kayıt gereksinimleri</h2><p class="section-copy">@OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan bir kayıt davet kodu alın, ardından bu sayfanın tam referans bağlantısını açın: CWPJYJMPCYJ8 referans kodunu otomatik doldurur ve kilitler. Kaydolmak için e-postanızı, parolanızı ve davet kodunu girin. Referans kodu yalnızca hesabınızı davet edene bağlar ve davet kodunun yerini tutmaz.</p>
       </section>
     <section><h2>Ödüller, sınırlar ve önemli uyarılar</h2><p class="section-copy">OmniAI ücretsiz ve sınırsız GPT-6 serisi API erişimi sunar. Servis bunun geliştiricilerin token maliyetleri yerine yaratıcılığa ve koda odaklanmasını sağladığını belirtir. Bu sayfanın referans bağlantısıyla açılan hesaplar ilk geçerli API çağrısından (gerçek ücret doğuran çağrı) sonra 800 site birimi bakiye, geçerli harcama 500'e ulaştığında ise 1000 site birimi daha alır. İşletmecinin referans sayfasındaki kurallar geçerlidir (2026-12-06 kontrol edildi) ve referans veya kullanım kayıtları incelenirken ödüller dondurulabilir veya iptal edilebilir. Bakiyeler $ ile gösterilse de OmniAI bunları site API bakiyesi olarak adlandırır ve yükleme sunmaz; bu yüzden site birimi olarak listelenir ve USD toplamlarından hariç tutulur. Modeller ve API kurulumu için https://sub.omniai.cc konsoluna bakın veya güncellemeler için https://t.me/omniai_zh kanalına katılın.</p></section>
@@ -421,7 +484,7 @@ section.ecosystem { padding: 18px 0 12px; }
     </div>
   </section>
     <section><h2>Herkese açık model görüntüsü</h2><p class="section-copy">Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.</p><p class="section-copy">Herkese açık belirtilmemiş</p></section>
-    <section><h2>7 günlük erişilebilirlik</h2><p class="hint">Son 7 günde 39 otomatik kontrol, 39 kez çevrimiçi (%100).</p>
+    <section><h2>7 günlük erişilebilirlik</h2><p class="hint">Son 7 günde 40 otomatik kontrol, 40 kez çevrimiçi (%100).</p>
     <p><a class="navlink" href="../../../status/">Tüm servislerin erişilebilirliğini gör →</a></p></section>
     <section><h2>Sık Sorulan Sorular</h2>
       <details><summary>OmniAI kaydından hemen sonra kredilerim neden görünmüyor?</summary><p>Hoş geldin kredileri çoğunlukla girişte eklenir. Çıkış yapıp yeniden giriş yapın veya biraz bekleyip sayfayı yenileyin.</p></details>
@@ -462,7 +525,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
 </script>
   <footer>
     <h2>Güvenlik ve bilgilendirme</h2><ul><li>Bağlantılar referans kodları içerebilir. Ödüller ve uygunluk her sağlayıcı tarafından belirlenir; yalnızca kayıt olmak ödülü garanti etmez.</li><li>Bu bağımsız bir dizindir; servis işletmecisi değildir ve kesintisiz çalışma garantisi vermez. Ücretsiz fırsatlar, fiyatlar ve politikalar değişebilir veya sona erebilir.</li><li>Üretim gizli anahtarlarını, özel verileri veya şirket kodlarını bilinmeyen ağ geçitlerine göndermeyin. Önemli işler için resmî API'leri kullanın.</li><li>Sağlayıcı ve kaynak kullanım şartlarına uyun. Toplu hesap açmayın, kampanyaları kötüye kullanmayın veya kredileri yeniden satmayın.</li><li>Issue gönderimleri topluluk üyeleri tarafından paylaşılır ve doğrulanmamış olabilir. Kayıt olmadan önce bağımsız olarak değerlendirin.</li></ul>
-    <p>Anlık görüntü güncellemesi: 2026-12-25 13:51 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub deposu</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forumu</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Otomatik check-in eklentisi</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili Kanalı</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom akışı (Çince)</a></p>
+    <p>Anlık görüntü güncellemesi: 2026-12-25 21:25 UTC · <a href="https://github.com/panxunying/ai-coding-welfare">GitHub deposu</a> · <a href="https://ai.6659993.xyz/">Tokenhub FREE Forumu</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin" target="_blank" rel="noopener noreferrer">Otomatik check-in eklentisi</a> · <a href="https://space.bilibili.com/430355212" target="_blank" rel="noopener noreferrer">Bilibili Kanalı</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">Atom akışı (Çince)</a></p>
   </footer>
 </div>
 </body>
