@@ -231,7 +231,7 @@
       ],
       [
         "Was ist der Unterschied zwischen kostenlosen Community- und kommerziellen Relays?",
-        "Community-Relays bieten meist Startguthaben und tägliche Check-ins (oft auf Basis von New API), während kommerzielle Relays auf bezahltes Aufladen mit Aktionsguthaben setzen. Beide können Regeln ändern oder jederzeit schließen."
+        "Der Hauptunterschied liegt bei Kosten, Datenschutz und Stabilität: Kommerzielle Relays sind kostenpflichtig (mit kleinem Testguthaben), bieten dafür besseren Datenschutz, höhere Stabilität und mehr Tempo für die tägliche Entwicklung. Kostenlose Community-Relays lassen sich gratis über Startguthaben, Check-ins oder Datenprogramme nutzen, haben aber meist schwachen Datenschutz (Daten können zum Trainieren oder Bewerten von Modellen verwendet werden), fallen häufig plötzlich aus und sind langsamer — daher nur für kostenlose Tests und unkritische Privatprojekte. Beide bleiben Drittanbieter; für Produktionsgeheimnisse offizielle APIs nutzen."
       ],
       [
         "Warum sehe ich mein Guthaben direkt nach der Registrierung nicht?",
@@ -271,7 +271,59 @@
     "listedBadgeLabel": "Gelistet auf",
     "otherSitesTitle": "Weitere gelistete Dienste",
     "otherSitesHint": "Wenn das Guthaben eines Dienstes aufgebraucht ist, probiere einfach den nächsten—alle Konten sind unabhängig.",
-    "starFooter": "Hilfreich? Vergib gerne einen ⭐ Star — das Verzeichnis aktualisiert sich automatisch bei Angebotsänderungen."
+    "starFooter": "Hilfreich? Vergib gerne einen ⭐ Star — das Verzeichnis aktualisiert sich automatisch bei Angebotsänderungen.",
+    "boardCompareTitle": "Kommerzielle Relays vs. Kostenlose Community-Relays: Vor- und Nachteile",
+    "boardCompareIntro": "Dieses Verzeichnis ist in zwei Ranglisten unterteilt — Kommerzielle Relays und Kostenlose Community-Relays — unter Beibehaltung der bisherigen Reihenfolge innerhalb jeder Liste. Wähle nach Budget, Datenschutz und Stabilitätsbedarf:",
+    "boardCompareColDim": "Kriterium",
+    "boardCompareColRelay": "💼 Kommerzielle Relays (Kostenpflichtig)",
+    "boardCompareColPublic": "🎁 Kostenlose Community-Relays (Gratis / Datenmodell)",
+    "boardCompareRows": [
+      [
+        "Kosten",
+        "Kostenpflichtig / Aufladung nötig (teils kleine Test- oder Check-in-Guthaben)",
+        "Kostenlos nutzbar (Anmeldebonus, täglicher Check-in, Tageskontingent oder Datenprogramm)"
+      ],
+      [
+        "Datenschutz & Sicherheit",
+        "Besserer Datenschutz; in der Regel nicht auf das Sammeln von Prompts zum Modelltraining ausgelegt (bleibt Drittanbieter — für Produktionsgeheimnisse offizielle APIs nutzen)",
+        "Meist schwacher Datenschutz; manche Dienste speichern oder nutzen Anfragen zum Modelltraining/zur Auswertung; niemals sensible Daten oder Firmencode senden"
+      ],
+      [
+        "Stabilität",
+        "Stabiler dank kommerziellem Betrieb und geringerem Ausfallrisiko",
+        "Instabil mit häufigen plötzlichen Ausfällen, Drosselungen, Regeländerungen oder Abschaltungen"
+      ],
+      [
+        "Geschwindigkeit",
+        "Schnellere Antworten und bessere Parallelität",
+        "Meist langsamer, zu Stoßzeiten oft Warteschlangen, Rate-Limits oder Timeouts"
+      ],
+      [
+        "Geeignet für",
+        "Tägliche Hauptentwicklung und Projekte mit Bedarf an Tempo und Stabilität",
+        "Kostenloses Ausprobieren, leichtes Lernen und unkritische Privatprojekte"
+      ]
+    ],
+    "boardProsLabel": "Vorteile",
+    "boardConsLabel": "Nachteile",
+    "boardFitLabel": "Geeignet für",
+    "boardBelongsTo": "Rangliste",
+    "boardCount": "{count} Dienste",
+    "boardDetailsHeader": "{title} — Details ({count} Dienste)",
+    "boardRelayTitle": "Kommerzielle Relays",
+    "boardRelayShort": "Kommerziell",
+    "boardRelayTagline": "Kostenpflichtig · Besserer Datenschutz, stabiler & schneller",
+    "boardRelaySummary": "Erfordert Bezahlung oder Aufladung (teilweise mit kleinem Test- oder Check-in-Guthaben). Bietet besseren Datenschutz, höhere Stabilität, schnellere Antworten und mehr Parallelität für die tägliche Entwicklung.",
+    "boardRelayPros": "Besserer Datenschutz (üblicherweise kein Sammeln von Prompts für Modelltraining), stabilerer Betrieb, schnellere Antworten und höhere Parallelität",
+    "boardRelayCons": "Kostenpflichtig / Aufladung erforderlich (Gratisguthaben begrenzt); bleibt ein Drittanbieter-Proxy — für Produktions-Keys und Firmencode offizielle APIs nutzen",
+    "boardRelayFit": "Tägliche Hauptentwicklung und Projekte mit Anspruch an Tempo und Verlässlichkeit",
+    "boardPublicTitle": "Kostenlose Community-Relays",
+    "boardPublicShort": "Kostenlos",
+    "boardPublicTagline": "Gratis · Schwacher Datenschutz (Daten ggf. für Training), instabil & langsamer",
+    "boardPublicSummary": "Kostenlos per Startguthaben, täglichem Check-in, Tageskontingent oder Datenlizenz-Programm nutzbar. Datenschutz ist jedoch meist schwach (Anfragen können protokolliert oder für Modelltraining genutzt werden), Ausfälle sind häufig und die Geschwindigkeit meist geringer — nur für kostenlose Tests und unkritische Privatprojekte.",
+    "boardPublicPros": "Kostenlos nutzbar (Anmeldebonus, täglicher Check-in, Tageskontingente oder Gratispläne) ohne Einstiegskosten",
+    "boardPublicCons": "Meist schwacher Datenschutz (teils Nutzung der Daten für Modelltraining/Evaluation), instabil mit häufigen Ausfällen / Regeländerungen / Abschaltungen und meist langsamer bei Stoßzeiten",
+    "boardPublicFit": "Kostenloses Testen, leichtes Lernen und unkritische Privatprojekte (keine sensiblen Daten oder Firmencode)"
   },
   "sites": {
     "pirten": {

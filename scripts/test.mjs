@@ -25,6 +25,7 @@ import { renderLlmsTxt } from './lib/render-llms.mjs';
 import { validKey, keyFile, sitemapUrls, indexNowPayload } from './lib/indexnow.mjs';
 import { signupRoute, acceptsNew, signupProbeUrl } from './lib/signup.mjs';
 import { isArchived, activeSites, archivedSites, archivedAt, archivedReason } from './lib/archived.mjs';
+import { BOARDS, BOARD_META, BOARD_COMPARE_ROWS, siteBoard, splitBoards, boardOrderedSites, nonEmptyBoardGroups, auditBoards } from './lib/boards.mjs';
 import { telegramText } from './lib/telegram.mjs';
 import { subscriptionPlan, renderSubscription } from './lib/subscription.mjs';
 import { LANGUAGES, TRANSLATED_LANGUAGES, language, languageNav } from './lib/locales.mjs';
@@ -1461,10 +1462,10 @@ test('贾维斯排在在架站点第 6 位，使用指定邀请链接并按 Resp
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[9].split('|')[1].trim(), '**贾维斯**');
-  assert.ok(rows[9].includes('**≈$300**') && rows[9].includes('≈$300/天'));
-  assert.ok(rows[9].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
-  assert.ok(rows[9].includes('OpenAI') && !rows[9].includes('Anthropic'));
+  assert.equal(rows[16].split('|')[1].trim(), '**贾维斯**');
+  assert.ok(rows[16].includes('**≈$300**') && rows[16].includes('≈$300/天'));
+  assert.ok(rows[16].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
+  assert.ok(rows[16].includes('OpenAI') && !rows[16].includes('Anthropic'));
   const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
   const jarvisMd = renderReadme(args);
   const site = renderSitePage({ ...args, site: JARVIS });
@@ -1662,8 +1663,8 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[7].split('|')[1].trim(), '**OmniAI**');
-  const row = rows[7];
+  assert.equal(rows[14].split('|')[1].trim(), '**OmniAI**');
+  const row = rows[14];
   assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
   assert.ok(row.includes('本页邀请 800 站内刀'));
@@ -1730,8 +1731,8 @@ test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[6].split('|')[1].trim(), '**ChatflowsAI**');
-  const row = rows[6];
+  assert.equal(rows[13].split('|')[1].trim(), '**ChatflowsAI**');
+  const row = rows[13];
   assert.ok(row.includes('**50 站内刀**') && row.includes('50 站内刀/天'));
   assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
@@ -1797,8 +1798,8 @@ test('OpenMinds 在总表第十一行，首页、详情和横评都写清每日�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[11].split('|')[1].trim(), '**OpenMinds**');
-  const row = rows[11];
+  assert.equal(rows[18].split('|')[1].trim(), '**OpenMinds**');
+  const row = rows[18];
   assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
   assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
@@ -1864,8 +1865,8 @@ test('KEY RUO 在总表第十行，首页、详情和横评都写清进群领兑
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[10].split('|')[1].trim(), '**KEY RUO**');
-  const row = rows[10];
+  assert.equal(rows[17].split('|')[1].trim(), '**KEY RUO**');
+  const row = rows[17];
   assert.ok(row.includes('**200 积分**') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -2181,8 +2182,8 @@ test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[5].split('|')[1].trim(), '**12ZX**');
-  const row = rows[5];
+  assert.equal(rows[12].split('|')[1].trim(), '**12ZX**');
+  const row = rows[12];
   assert.ok(row.includes('**≈400 站内刀**') && row.includes('≈100 站内刀/天'));
   assert.ok(row.includes('本页邀请 300 站内刀 + 首签 ≈100 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
@@ -2280,8 +2281,8 @@ test('Pirten 开发者计划在总表第五行，首页、详情和横评都写�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[4].split('|')[1].trim(), '**Pirten 开发者计划**');
-  const row = rows[4];
+  assert.equal(rows[11].split('|')[1].trim(), '**Pirten 开发者计划**');
+  const row = rows[11];
   assert.ok(row.includes('默认无限额度'));
   assert.ok(row.includes('Anthropic + OpenAI'));
   assert.ok(row.includes('**gpt-6.3-astra**'));
@@ -2370,8 +2371,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 14).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**Pirten 开发者计划**', '**12ZX**', '**ChatflowsAI**', '**OmniAI**', '**星驰管家**', '**贾维斯**', '**KEY RUO**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**']);
-  const row = rows[13];
+  assert.deepEqual(rows.slice(0, 5).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**Mirasim**']);
+  const row = rows[4];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');
@@ -2435,15 +2436,16 @@ test('README 总表的未归档订阅样例直接呈现 $1 月费与三档用量
   const sites = CATALOG.map((site) => site.id === 'mirasim' ? GO_SAMPLE : site);
   const md = renderReadme({ meta: META, sites, live: LIVE, groups: [], history: HIST });
   const table = md.split('\n').filter((l) => l.startsWith('| '));
+  const header = table.find((l) => l.startsWith('| 站点 |'));
   const row = table.find((l) => l.startsWith('| **Mirasim**'));
-  assert.match(table[0], /首日可得 \/ 套餐/);
+  assert.match(header, /首日可得 \/ 套餐/);
   assert.equal(row.split('|')[3].trim(), '**Go套餐 $1/月**');
   assert.ok(!md.includes('标价 $18'));
   for (const label of ['Kimi K3', '≈130 次', 'GLM 5.3 Flash', '≈1,900 次', 'DS 4.1 Flash', '≈7,800 次', '每 5 小时', '共享额度']) assert.ok(row.includes(label), label);
   assert.ok(!row.includes('需登录查看'));
   assert.ok(!row.includes('自带 Key 免费'));
   assert.ok(row.includes('[查看 Go →](https://mirasim.ai/r/go-kx9cd5)'));
-  assert.equal(row.split('|').length, table[0].split('|').length);
+  assert.equal(row.split('|').length, header.split('|').length);
   const intro = md.slice(0, md.indexOf('## 📚 站点详情'));
   assert.match(intro, /各模型次数不可相加/);
   assert.match(intro, /付费套餐不计入下方免费额度合计/);
@@ -2649,7 +2651,7 @@ for (const catalog of TRANSLATIONS) {
     const rawLd = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
     const listLd = (Array.isArray(rawLd) ? rawLd : [rawLd]).find((x) => x['@type'] === 'ItemList');
     const faqSchema = (Array.isArray(rawLd) ? rawLd : [rawLd]).find((x) => x['@type'] === 'FAQPage');
-    assert.deepEqual(listLd.itemListElement.map((item) => item.name), activeSites(CATALOG).map((site) => site.name));
+    assert.deepEqual(listLd.itemListElement.map((item) => item.name), boardOrderedSites(activeSites(CATALOG)).map((site) => site.name));
     assert.equal(listLd.numberOfItems, activeSites(CATALOG).length);
     assert.equal(faqSchema.mainEntity.length, catalog.ui.faq.length);
     assert.ok(readme.includes('$1770') && homepage.includes('$1770'));
@@ -2917,8 +2919,8 @@ test('全部 15 个非简体中文语种与中文版结构全量对齐：生态�
   };
   const agentrouter = REAL.sites.find((s) => s.id === 'agentrouter');
   const docode = REAL.sites.find((s) => s.id === 'docode');
-  const forbiddenZh = ['多端直连与配套开源工具', '自动签到插件', '免梯子下载', '控制台内查看', '机器人内查看'];
-  const placeholderRe = /\{(?:providers|count|amount|inviteCode|hours|at|version|name|reviewsLink|risksLink|links|days|samples|percent|total|up|blocked|site|invite|mode|url|forumLink|formLink|forumReq|changelogLink|statusLink|atomLink|changelogFile|coverage|codes|host)\}/;
+  const forbiddenZh = ['多端直连与配套开源工具', '自动签到插件', '免梯子下载', '控制台内查看', '机器人内查看', '中转站榜单', '公益站榜单', '对比维度'];
+  const placeholderRe = /\{(?:providers|count|amount|inviteCode|hours|at|version|name|reviewsLink|risksLink|links|days|samples|percent|total|up|blocked|site|invite|mode|url|forumLink|formLink|forumReq|changelogLink|statusLink|atomLink|changelogFile|coverage|codes|host|title)\}/;
 
   for (const catalog of TRANSLATIONS) {
     const md = renderLocalizedReadme({ meta: REAL.meta, sites: REAL.sites, live: ecoLive, catalog, history: HIST });
@@ -3600,6 +3602,145 @@ console.log('安全边界（Issue #265）：工作流防注入、入库白名单
       assert.equal(secPwned, false);
     });
   }
+}
+
+console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名顺序及利弊说明');
+{
+  const EXPECTED_RELAY_IDS = [
+    'wuxiankeneng',
+    'opendesign-router',
+    'docode',
+    'redapi',
+    'mirasim',
+    'happycode',
+    'primerelay',
+    'codex-relay',
+    'matrix',
+    'wanjiadenghuo',
+    'claudeagent',
+  ];
+  const EXPECTED_PUBLIC_IDS = [
+    'pirten',
+    '12zx',
+    'chatflowsai',
+    'omniai',
+    'xingchi',
+    'jarvis',
+    'keyruo',
+    'openminds',
+    'agentrouter',
+    'anyrouter',
+  ];
+
+  test('所有在架站点均显式登记合法 board，并按既定名单和原相对顺序拆入中转站榜单（11）与公益站榜单（10）', () => {
+    const active = activeSites(CATALOG);
+    assert.deepEqual(auditBoards(active), []);
+    const grouped = splitBoards(active);
+    assert.deepEqual(grouped.relay.map((s) => s.id), EXPECTED_RELAY_IDS);
+    assert.deepEqual(grouped.public.map((s) => s.id), EXPECTED_PUBLIC_IDS);
+    assert.equal(grouped.relay.length + grouped.public.length, active.length);
+    assert.deepEqual(boardOrderedSites(active).map((s) => s.id), [...EXPECTED_RELAY_IDS, ...EXPECTED_PUBLIC_IDS]);
+    assert.deepEqual(nonEmptyBoardGroups(active).map((g) => g.id), BOARDS);
+    assert.equal(siteBoard({ id: 'fallback' }), 'public');
+    assert.throws(() => siteBoard({ id: 'bad', board: 'vip' }), /未知榜单类型/);
+    assert.equal(auditBoards([{ id: 'no-board', name: '未标注站' }]).length, 1);
+  });
+
+  test('中文 README 展示中转站 vs 公益站利弊对比与双榜分表，各自保留原排名顺序且列数对齐', () => {
+    const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+    const md = renderReadme({ meta: REAL.meta, sites: CATALOG, live, groups: [], history: HIST });
+    const cmpPos = md.indexOf('### ⚖️ 中转站 vs 公益站：各自利弊与怎么选');
+    const relayPos = md.indexOf('### 💼 中转站榜单');
+    const publicPos = md.indexOf('### 🎁 公益站榜单');
+    const detailsPos = md.indexOf('## 📚 站点详情');
+    assert.ok(cmpPos > 0 && relayPos > cmpPos && publicPos > relayPos && detailsPos > publicPos);
+
+    const compareBlock = md.slice(cmpPos, relayPos);
+    for (const phrase of ['需要付费 / 充值', '隐私保护相对较好', '较稳定', '速度较快', '免费使用', '隐私保护普遍较差', '训练模型', '经常拉闸', '速度一般较慢']) {
+      assert.ok(compareBlock.includes(phrase), `利弊对比表应包含「${phrase}」`);
+    }
+    assert.equal(BOARD_COMPARE_ROWS.length, 5);
+
+    const relaySection = md.slice(relayPos, publicPos);
+    const publicSection = md.slice(publicPos, detailsPos);
+    const relayRows = relaySection.split('\n').filter((l) => l.startsWith('| **'));
+    const publicRows = publicSection.split('\n').filter((l) => l.startsWith('| **'));
+    assert.deepEqual(
+      relayRows.map((l) => l.split('|')[1].trim().replace(/\*\*/g, '').replace(/\s*🔥$/, '')),
+      ['无限可能 API', 'OpenDesign Router', 'DoCode', 'Redapi', 'Mirasim', 'Happy Code', 'Prime Relay', 'Codex Relay', 'Matrix', '万家灯火', 'Claude Agent'],
+    );
+    assert.deepEqual(
+      publicRows.map((l) => l.split('|')[1].trim().replace(/\*\*/g, '').replace(/\s*🔥$/, '')),
+      ['Pirten 开发者计划', '12ZX', 'ChatflowsAI', 'OmniAI', '星驰管家', '贾维斯', 'KEY RUO', 'OpenMinds', 'AgentRouter', 'AnyRouter'],
+    );
+    const relayHeader = relaySection.split('\n').find((l) => l.startsWith('| 站点 |'));
+    const publicHeader = publicSection.split('\n').find((l) => l.startsWith('| 站点 |'));
+    assert.equal(relayHeader, publicHeader, '两张榜单表头列结构应一致');
+    const expectedCols = relayHeader.split('|').length;
+    for (const row of [...relayRows, ...publicRows]) {
+      assert.equal(row.replace(/\\\|/g, '').split('|').length, expectedCols, `表行列数应一致：${row}`);
+    }
+    assert.ok(md.includes(`> **💼 中转站榜单详情（${EXPECTED_RELAY_IDS.length} 站）**`));
+    assert.ok(md.includes(`> **🎁 公益站榜单详情（${EXPECTED_PUBLIC_IDS.length} 站）**`));
+  });
+
+  test('中文落地页、详情页、横评/状态页与 llms.txt 同步呈现双榜分类与利弊说明', () => {
+    const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+    const html = renderHtml({ meta: REAL.meta, sites: CATALOG, live, css: '', groups: [], history: HIST });
+    const cmpIdx = html.indexOf('class="board-compare"');
+    const relayIdx = html.indexOf('id="relay-board"');
+    const publicIdx = html.indexOf('id="public-board"');
+    assert.ok(cmpIdx > 0 && relayIdx > cmpIdx && publicIdx > relayIdx);
+    assert.ok(html.includes(BOARD_META.relay.pros) && html.includes(BOARD_META.public.cons));
+    assert.ok(html.includes('href="#relay-board"') && html.includes('href="#public-board"'));
+    const relayHtml = html.slice(relayIdx, publicIdx);
+    const publicHtml = html.slice(publicIdx, html.indexOf('</section>', publicIdx));
+    assert.ok(relayHtml.includes('无限可能 API') && relayHtml.includes('Claude Agent') && !relayHtml.includes('Pirten 开发者计划'));
+    assert.ok(publicHtml.includes('Pirten 开发者计划') && publicHtml.includes('AnyRouter') && !publicHtml.includes('无限可能 API'));
+
+    const relaySitePage = renderSitePage({ meta: REAL.meta, site: CATALOG.find((s) => s.id === 'wuxiankeneng'), snap: live.sites[0], live, css: '', history: HIST, siblings: [] });
+    const publicSitePage = renderSitePage({ meta: REAL.meta, site: CATALOG.find((s) => s.id === 'pirten'), snap: live.sites[4], live, css: '', history: HIST, siblings: [] });
+    assert.ok(relaySitePage.includes('href="../../#relay-board"') && relaySitePage.includes('中转站榜单'));
+    assert.ok(publicSitePage.includes('href="../../#public-board"') && publicSitePage.includes('公益站榜单'));
+
+    const llms = renderLlmsTxt({ meta: REAL.meta, sites: CATALOG, live });
+    assert.ok(llms.indexOf('## 中转站榜单') > 0 && llms.indexOf('## 公益站榜单') > llms.indexOf('## 中转站榜单'));
+    assert.ok(llms.includes('训练或评估模型') && llms.includes('经常拉闸'));
+  });
+
+  test('全部 15 个非简体中文语种同步渲染双榜、利弊对比且两表列数与站点顺序完全对齐', () => {
+    const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+    const wuxian = CATALOG.find((s) => s.id === 'wuxiankeneng');
+    const pirten = CATALOG.find((s) => s.id === 'pirten');
+    for (const catalog of TRANSLATIONS) {
+      const ui = catalog.ui;
+      const md = renderLocalizedReadme({ meta: REAL.meta, sites: CATALOG, live, catalog, history: HIST });
+      const home = renderLocalizedHome({ meta: REAL.meta, sites: CATALOG, live, css: '', catalog, history: HIST });
+      const relayPos = md.indexOf(`### 💼 ${ui.boardRelayTitle}`);
+      const publicPos = md.indexOf(`### 🎁 ${ui.boardPublicTitle}`);
+      const detailsPos = md.indexOf(`## 📚 ${ui.siteDetails}`);
+      assert.ok(md.includes(`### ⚖️ ${ui.boardCompareTitle}`), `${catalog.locale}: README 应含利弊对比标题`);
+      assert.ok(relayPos > 0 && publicPos > relayPos && detailsPos > publicPos, `${catalog.locale}: 双榜顺序应为中转站在前、公益站在后`);
+
+      const relayTableLines = md.slice(relayPos, publicPos).split('\n').filter((l) => l.startsWith('| '));
+      const publicTableLines = md.slice(publicPos, detailsPos).split('\n').filter((l) => l.startsWith('| '));
+      assert.equal(relayTableLines.length, EXPECTED_RELAY_IDS.length + 2, `${catalog.locale}: 中转站表应有 11 个站点`);
+      assert.equal(publicTableLines.length, EXPECTED_PUBLIC_IDS.length + 2, `${catalog.locale}: 公益站表应有 10 个站点`);
+      assert.equal(new Set(relayTableLines.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, `${catalog.locale}: 中转站表每行列数一致`);
+      assert.equal(new Set(publicTableLines.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, `${catalog.locale}: 公益站表每行列数一致`);
+
+      assert.ok(home.includes('class="board-compare"') && home.includes('id="relay-board"') && home.includes('id="public-board"'), `${catalog.locale}: 首页应渲染双榜与利弊对比卡片`);
+      assert.ok(home.indexOf('id="relay-board"') < home.indexOf('id="public-board"'), `${catalog.locale}: 首页中转站应排在公益站前面`);
+
+      const relaySiteHtml = renderLocalizedSite({ meta: REAL.meta, site: wuxian, snap: live.sites[0], live, css: '', catalog, history: HIST });
+      const publicSiteHtml = renderLocalizedSite({ meta: REAL.meta, site: pirten, snap: live.sites[4], live, css: '', catalog, history: HIST });
+      assert.ok(relaySiteHtml.includes('href="../../#relay-board"') && relaySiteHtml.includes(ui.boardRelayTitle), `${catalog.locale}: 中转站详情页应显示所属榜单`);
+      assert.ok(publicSiteHtml.includes('href="../../#public-board"') && publicSiteHtml.includes(ui.boardPublicTitle), `${catalog.locale}: 公益站详情页应显示所属榜单`);
+      if (catalog.locale !== 'en') {
+        assert.ok(!md.includes('Commercial Relays Board') && !home.includes('Public Free Relays Board'), `${catalog.locale}: 不应泄漏英文榜单标题`);
+      }
+    }
+  });
 }
 
 console.log(`\n${process.exitCode ? '✘ 有用例失败' : `✔ 全部通过（${passed} 项）`}`);

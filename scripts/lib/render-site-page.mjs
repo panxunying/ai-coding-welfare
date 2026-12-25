@@ -11,6 +11,7 @@ import { staleHours } from './newapi.mjs';
 import { esc, fmt, pageShell, breadcrumb, faqLd, COPY_SCRIPT } from './layout.mjs';
 import { uptime } from './history.mjs';
 import { isArchived, archivedAt, archivedReason } from './archived.mjs';
+import { BOARD_META, siteBoard } from './boards.mjs';
 import { subscriptionPlan, renderSubscription } from './subscription.mjs';
 import { siteCheckinBannerHtml } from './ecosystem.mjs';
 import { reviewOf } from './ratings.mjs';
@@ -151,6 +152,8 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
     });
   }
   const review = reviewOf(meta, live, site.id);
+  const board = siteBoard(site);
+  const boardMeta = BOARD_META[board];
   const p = creditPlan(site, snap);
   const up = Boolean(snap?.online);
   const sub = subscriptionPlan(site);
@@ -180,6 +183,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, siblings 
     <h1>${esc(site.name)}</h1>
     <p class="sub">${esc(site.subtitle)}</p>
     <div class="pills">
+      <a class="pill pill-board pill-${board}" href="../../#${board}-board">${boardMeta.icon} ${esc(boardMeta.title)}</a>
       <span class="pill"><span class="dot ${up ? 'up' : 'down'}"></span> ${up ? '在线' : '探测异常'}</span>
       ${shut ? '<span class="pill warn">暂停注册</span>' : ''}
       ${sub ? `<span class="pill"><b>${esc(sub.label)}</b></span>` : ''}

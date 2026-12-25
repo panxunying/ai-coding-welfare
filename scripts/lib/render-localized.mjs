@@ -2,6 +2,7 @@
 import { staleHours } from './newapi.mjs';
 import { creditPlan, usdTotals, formatTokenCount } from './credits.mjs';
 import { activeSites, archivedSites, isArchived, archivedAt } from './archived.mjs';
+import { BOARDS, BOARD_META, siteBoard } from './boards.mjs';
 import { signupRoute, acceptsNew } from './signup.mjs';
 import { esc, fmt, pageShell, breadcrumb, faqLd, copyScript } from './layout.mjs';
 import { language, readmeLanguagesCentered, forwardArrow } from './locales.mjs';
@@ -328,9 +329,63 @@ function codeBlocksMarkdown(v, ui) {
   return out;
 }
 
+function boardCopy(board, ui) {
+  const relay = board === 'relay';
+  return {
+    id: board,
+    icon: BOARD_META[board].icon,
+    badgeColor: BOARD_META[board].badgeColor,
+    title: relay ? ui.boardRelayTitle : ui.boardPublicTitle,
+    short: relay ? ui.boardRelayShort : ui.boardPublicShort,
+    tagline: relay ? ui.boardRelayTagline : ui.boardPublicTagline,
+    summary: relay ? ui.boardRelaySummary : ui.boardPublicSummary,
+    pros: relay ? ui.boardRelayPros : ui.boardPublicPros,
+    cons: relay ? ui.boardRelayCons : ui.boardPublicCons,
+    fitFor: relay ? ui.boardRelayFit : ui.boardPublicFit,
+  };
+}
+
+function boardGroupsOf(items, ui) {
+  const grouped = { relay: [], public: [] };
+  for (const v of items) grouped[siteBoard(v.site)].push(v);
+  return BOARDS
+    .filter((id) => grouped[id].length > 0)
+    .map((id) => ({ id, copy: boardCopy(id, ui), items: grouped[id] }));
+}
+
+function boardsCompareMarkdownLocalized(ui) {
+  return [
+    `### ⚖️ ${ui.boardCompareTitle}`,
+    '',
+    ui.boardCompareIntro,
+    '',
+    markdownTable(
+      [ui.boardCompareColDim, ui.boardCompareColRelay, ui.boardCompareColPublic],
+      ui.boardCompareRows.map((row) => row.map(md)),
+    ),
+  ].join('\n');
+}
+
+function boardsCompareHtmlLocalized(ui) {
+  const cards = BOARDS.map((id) => {
+    const b = boardCopy(id, ui);
+    return `<div class="board-compare-card board-compare-${id}">
+      <h3>${b.icon} ${esc(b.title)}</h3>
+      <p class="board-compare-tag">${esc(b.tagline)}</p>
+      <dl class="board-pros-cons">
+        <dt class="pro">${esc(ui.boardProsLabel)}</dt><dd>${esc(b.pros)}</dd>
+        <dt class="con">${esc(ui.boardConsLabel)}</dt><dd>${esc(b.cons)}</dd>
+        <dt class="fit">${esc(ui.boardFitLabel)}</dt><dd>${esc(b.fitFor)}</dd>
+      </dl>
+    </div>`;
+  });
+  return `<div class="board-compare" aria-label="${esc(ui.boardCompareTitle)}">${cards.join('')}</div>`;
+}
+
 function siteMarkdown(v, { meta, catalog }) {
   const ui = catalog.ui;
   const arrow = forwardArrow(catalog.locale);
+  const b = boardCopy(siteBoard(v.site), ui);
   const source = `${meta.pagesUrl}sites/${v.site.id}/`;
   const checkinTip = siteCheckinReadmeNote(meta, v.site.id, ui);
   const rows = modelRows(v, ui);
@@ -338,6 +393,7 @@ function siteMarkdown(v, { meta, catalog }) {
     `### ${v.stateEmoji} ${v.site.name}${v.site.recommended ? ` 🔥 ${ui.recommended}` : ''}`, '',
     `> ${v.copy.summary}`, '',
     `<a href="${esc(v.site.signupUrl)}"><img src="${B(ui.registerBadge, v.site.name, 'brightgreen?style=for-the-badge')}" alt="${esc(`${ui.registerBadge} ${v.site.name}`)}"></a>`, '',
+    `**${ui.boardBelongsTo}**: ${b.icon} ${b.title} (${b.tagline})`, '',
     `[${v.shut ? ui.visitClosed : ui.visit} ${arrow}](${v.site.signupUrl}) · [${ui.details}](${meta.pagesUrl}${language(catalog.locale).path}sites/${v.site.id}/)${v.review ? ` · [${v.review.count ? `⭐ ${v.review.stars} (${v.review.count}) · ${ui.reviews}` : ui.rate} ${arrow}](${v.review.url})` : ''}`, '',
     ...v.warnings.map((text) => `> ${text}`), '',
     ...v.facts.map(([label, value, url], i) => {
@@ -385,8 +441,9 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
   const hasCode = codeItems.length > 0;
   const hasRemarks = items.some((v) => v.site.remarks);
   const hasReviews = Boolean(meta.forumUrl);
+  const boardGroups = boardGroupsOf(items, ui);
 
-  const rows = items.map((v) => [
+  const toRows = (list) => list.map((v) => [
     `**${md(v.site.name)}**${v.site.recommended ? ' 🔥' : ''}`,
     `${v.stateEmoji} ${md(v.state)}`,
     ...(v.review ? [`[${md(v.review.count ? `⭐ ${v.review.stars} (${v.review.count})` : ui.rate)}](${v.review.url})`] : []),
@@ -404,6 +461,23 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
     ui.site, ui.state, ...(hasReviews ? [ui.rating] : []), ui.firstDay, ui.breakdown, ui.daily,
     ui.protocol, ui.modelsCol, ui.registerShort, ...(hasCode ? [ui.inviteCodeCol] : []), ...(hasRemarks ? [ui.remarks] : []),
   ];
+
+  const quickLinks = boardGroups.length > 1
+    ? boardGroups.map((g) => `  <b>${g.copy.icon} ${esc(g.copy.title)}:</b> ` + g.items.map((v) => `<a href="${esc(v.site.signupUrl)}"><b>${esc(v.site.name)} ${esc(ui.registerShort)}</b></a>`).join(' · ')).join('<br>\n')
+    : items.map((v) => `  <a href="${esc(v.site.signupUrl)}"><b>${esc(v.site.name)} ${esc(ui.registerShort)}</b></a>`).join(' ·\n');
+
+  const boardTables = boardGroups.flatMap((g) => [
+    `### ${g.copy.icon} ${g.copy.title}`, '',
+    `> **${interpolate(ui.boardCount, { count: g.items.length })}** · ${g.copy.summary}`, '',
+    markdownTable(headers, toRows(g.items)), '',
+  ]);
+
+  const boardDetailSections = boardGroups.map((g) => {
+    const header = boardGroups.length > 1
+      ? `> **${g.copy.icon} ${interpolate(ui.boardDetailsHeader, { title: g.copy.title, count: g.items.length })}** — ${g.copy.tagline}\n\n`
+      : '';
+    return header + g.items.map((v) => siteMarkdown(v, { meta, catalog })).join('\n\n---\n\n');
+  }).join('\n\n---\n\n');
 
   const cov = coverage(history ?? { samples: [] });
   const covText = cov.samples ? interpolate(ui.changesCoverage, { samples: cov.samples, days: cov.days }) : '';
@@ -448,13 +522,16 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
     `<p align="center">${esc(ui.tagline)}</p>`, '',
     '<p align="center">',
     `  <img src="${B(ui.badgeSites, interpolate(ui.badgeSitesCount, { count: items.length }), 'blue')}" alt="${esc(ui.badgeSites)}">`,
+    ...(boardGroups.length > 1
+      ? boardGroups.map((g) => `  <img src="${B(g.copy.short, interpolate(ui.badgeSitesCount, { count: g.items.length }), g.copy.badgeColor)}" alt="${esc(g.copy.short)}">`)
+      : []),
     `  <img src="${B(ui.badgeOnline, `${onlineCount}/${items.length}`, onlineCount === items.length ? 'brightgreen' : 'orange')}" alt="${esc(ui.badgeOnline)}">`,
     ...(closedItems.length ? [`  <img src="${B(ui.badgeOpen, `${openItems.length}/${items.length}`, 'yellow')}" alt="${esc(ui.badgeOpen)}">`] : []),
     ...(totalInfo.best > 0 ? [`  <img src="${B(ui.badgeBest, interpolate(ui.badgeUpTo, { amount: `$${totalInfo.best}` }), 'success')}" alt="${esc(ui.badgeBest)}">`] : []),
     `  <img src="${B(ui.updated, date(live?.generatedAt, ui).replace(/:/g, '.'), 'informational')}" alt="${esc(ui.updated)}">`,
     '</p>', '',
     '<p align="center">',
-    items.map((v) => `  <a href="${esc(v.site.signupUrl)}"><b>${esc(v.site.name)} ${esc(ui.registerShort)}</b></a>`).join(' ·\n'),
+    quickLinks,
     '</p>', '',
     `<p align="center">${navLinks.join(' · ')}</p>`, '',
     ...close,
@@ -466,7 +543,8 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
     '---', '',
     ui.intro, '',
     `## 🚀 ${ui.overview}`, '',
-    markdownTable(headers, rows), '',
+    ...(boardGroups.length ? [boardsCompareMarkdownLocalized(ui), ''] : []),
+    ...boardTables,
     tableNotes.join('\n>\n'), '',
     `## ⚡ ${ui.quickstart}`, '',
     ...ui.steps.map((s, i) => `${i + 1}. ${s}`), '',
@@ -481,7 +559,7 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
     'powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1',
     F, '',
     `## 📚 ${ui.siteDetails}`, '',
-    items.map((v) => siteMarkdown(v, { meta, catalog })).join('\n\n---\n\n'), '',
+    boardDetailSections, '',
     '---', '',
     `## 📦 ${ui.archive}`, '', ui.archiveNote, '',
     ...archivedSites(sites).map((s) => `- **${s.name ?? s.id}** ([${s.id}](${pages}sites/${s.id}/)) · ${s.archived.at ?? ''}`), '',
@@ -640,6 +718,8 @@ function uptimeBlockHtml(site, history, ui, arrow) {
 export function renderLocalizedHome({ meta, sites, live, css, catalog, groups = [], history = null }) {
   const ui = catalog.ui;
   const items = views(sites, live, catalog, meta);
+  const boardGroups = boardGroupsOf(items, ui);
+  const orderedItems = boardGroups.flatMap((g) => g.items);
   const prefix = language(catalog.locale).path;
   const arrow = forwardArrow(catalog.locale);
   const onlineCount = items.filter((v) => v.snap?.online).length;
@@ -650,11 +730,25 @@ export function renderLocalizedHome({ meta, sites, live, css, catalog, groups = 
   const cov = coverage(history ?? { samples: [] });
   const covText = cov.samples ? interpolate(ui.changesCoverage, { samples: cov.samples, days: cov.days }) : '';
 
+  const renderCard = (v, boardId, boardShort) => {
+    const up = Boolean(v.snap?.online);
+    return `<article class="card${v.site.recommended ? ' featured' : ''}${v.shut ? ' shut' : ''}" id="${esc(v.site.id)}">
+        <h3><span class="dot ${up ? 'up' : 'down'}" title="${esc(v.state)}"></span>${link(`sites/${v.site.id}/`, v.site.name)}<span class="tag tag-board tag-${boardId}">${esc(boardShort)}</span>${
+          v.site.recommended ? `<span class="tag">${esc(ui.recommended)}</span>` : ''
+        }${v.shut ? `<span class="tag warn">${esc(ui.closed)}</span>` : ''}</h3>
+        <p class="desc">${esc(v.copy.summary)}</p>
+        ${supportsAutoCheckin(meta, v.site.id) ? `<div class="tags"><a class="tag tag-auto" href="#checkin-plugin">🤖 ${esc(ui.ecoAutoCheckinBadge)}</a></div>` : ''}
+        ${factsHtml(v)}${planHtml(v, ui)}${v.warnings.map((s) => paragraph(s, 'notice')).join('')}
+        ${claudeCardSnippet(v, ui)}
+        <div class="cta-row mt-auto">${button(v, ui, arrow, v.shut ? 'btn-ghost' : 'btn-primary')}${link(`sites/${v.site.id}/`, `${ui.details} ${arrow}`)}${(v.site.mirrors ?? []).map((m) => link(m.signupUrl, `${ui.mirrors}: ${m.homeUrl}`)).join('')}</div></article>`;
+  };
+
   const body = `<main class="localized">
     <header class="hero">${communityBanner(meta, ui, '../')}${callout(meta, ui)}<h1>${esc(ui.title)}</h1><p class="sub">${esc(ui.tagline)}</p>
     ${paragraph(ui.intro)}
     <div class="pills">
       <span class="pill">${esc(ui.badgeSites)} <b>${items.length}</b></span>
+      ${boardGroups.length > 1 ? boardGroups.map((g) => `<a class="pill pill-board pill-${g.id}" href="#${g.id}-board">${g.copy.icon} ${esc(g.copy.short)} <b>${g.items.length}</b></a>`).join('\n      ') : ''}
       <span class="pill">${esc(ui.badgeOnline)} <b>${onlineCount}/${items.length}</b></span>
       ${closedItems.length ? `<span class="pill">${esc(ui.badgeOpen)} <b>${openItems.length}/${items.length}</b></span>` : ''}
       ${totalInfo.best > 0 ? `<span class="pill">${esc(ui.badgeBest)} <b>$${totalInfo.best}</b></span>` : ''}
@@ -672,21 +766,19 @@ export function renderLocalizedHome({ meta, sites, live, css, catalog, groups = 
     </div></header>
     ${ecosystemSectionHtml(meta, '../', ui)}
     <section aria-labelledby="overview"><h2 id="overview">${esc(ui.overview)}</h2>
+      ${paragraph(ui.boardCompareIntro)}
+      ${boardGroups.length ? boardsCompareHtmlLocalized(ui) : ''}
+      ${boardGroups.length > 1 ? `<nav class="board-nav" aria-label="${esc(ui.boardCompareTitle)}">${boardGroups.map((g) => `<a class="board-jump board-jump-${g.id}" href="#${g.id}-board">${g.copy.icon} ${esc(g.copy.title)} <span>${esc(interpolate(ui.boardCount, { count: g.items.length }))}</span></a>`).join('')}</nav>` : ''}
       ${paragraph(ui.totalsNote)}${paragraph(ui.dataNote)}
-      <div class="grid">${items.map((v) => {
-        const up = Boolean(v.snap?.online);
-        return `<article class="card${v.site.recommended ? ' featured' : ''}${v.shut ? ' shut' : ''}" id="${esc(v.site.id)}">
-        <h3><span class="dot ${up ? 'up' : 'down'}" title="${esc(v.state)}"></span>${link(`sites/${v.site.id}/`, v.site.name)}${
-          v.site.recommended ? `<span class="tag">${esc(ui.recommended)}</span>` : ''
-        }${v.shut ? `<span class="tag warn">${esc(ui.closed)}</span>` : ''}</h3>
-        <p class="desc">${esc(v.copy.summary)}</p>
-        ${supportsAutoCheckin(meta, v.site.id) ? `<div class="tags"><a class="tag tag-auto" href="#checkin-plugin">🤖 ${esc(ui.ecoAutoCheckinBadge)}</a></div>` : ''}
-        ${factsHtml(v)}${planHtml(v, ui)}${v.warnings.map((s) => paragraph(s, 'notice')).join('')}
-        ${claudeCardSnippet(v, ui)}
-        <div class="cta-row mt-auto">${button(v, ui, arrow, v.shut ? 'btn-ghost' : 'btn-primary')}${link(`sites/${v.site.id}/`, `${ui.details} ${arrow}`)}${(v.site.mirrors ?? []).map((m) => link(m.signupUrl, `${ui.mirrors}: ${m.homeUrl}`)).join('')}</div></article>`;
-      }).join('')}</div>
+      ${boardGroups.map((g) => `<div class="board-group" id="${g.id}-board">
+        <div class="board-header">
+          <h3>${g.copy.icon} ${esc(g.copy.title)} <span class="board-count">${esc(interpolate(ui.boardCount, { count: g.items.length }))}</span></h3>
+          <p class="board-desc">${esc(g.copy.summary)}</p>
+        </div>
+        <div class="grid">${g.items.map((v) => renderCard(v, g.id, g.copy.short)).join('')}</div>
+      </div>`).join('')}
     </section>
-    ${globalModelsTable(items, ui)}
+    ${globalModelsTable(orderedItems, ui)}
     <section id="quickstart"><h2>${esc(ui.quickstart)}</h2>${list(ui.steps, 'ol')}</section>
     <section id="changes"><h2>${esc(ui.changesTitle)}</h2>
       <p class="hint">${esc(interpolate(ui.changesDesc, { coverage: covText }))}</p>
@@ -706,7 +798,7 @@ export function renderLocalizedHome({ meta, sites, live, css, catalog, groups = 
     ${copyScript(ui.copied, ui.copyFallback)}`;
   const itemList = {
     '@context': 'https://schema.org', '@type': 'ItemList', name: ui.title, inLanguage: catalog.locale,
-    numberOfItems: items.length, itemListElement: items.map((v, i) => ({
+    numberOfItems: orderedItems.length, itemListElement: orderedItems.map((v, i) => ({
       '@type': 'ListItem', position: i + 1, name: v.site.name,
       description: v.copy.summary, url: `${meta.pagesUrl}${prefix}sites/${v.site.id}/`,
     })),
@@ -729,6 +821,8 @@ export function renderLocalizedSite({ meta, site, snap, live, css, catalog, hist
     <p>${esc(ui.archive)} · ${esc(archivedAt(site) ?? '')}</p></header>${paragraph(ui.archiveNote)}
     ${paragraphLink(`${meta.pagesUrl}sites/${site.id}/`, ui.sourceZh)}</main>` });
   const v = siteView(site, snap, catalog, reviewOf(meta, live, site.id));
+  const board = siteBoard(site);
+  const b = boardCopy(board, ui);
   const arrow = forwardArrow(catalog.locale);
   const up = Boolean(snap?.online);
   const inviteText = v.plan.invite != null ? amount(v.plan.invite, v.plan, ui) : ui.siteFaq.referralDefault;
@@ -741,6 +835,7 @@ export function renderLocalizedSite({ meta, site, snap, live, css, catalog, hist
     <header class="hero"><p class="crumb">${link('../../', ui.overview)} / ${esc(site.name)}</p>
       <h1>${esc(site.name)}</h1><p class="sub">${esc(v.copy.summary)}</p>
       <div class="pills">
+        <a class="pill pill-board pill-${board}" href="../../#${board}-board">${b.icon} ${esc(b.title)}</a>
         <span class="pill"><span class="dot ${up ? 'up' : 'down'}"></span> ${esc(v.state)}</span>
         ${v.shut ? `<span class="pill warn">${esc(ui.closed)}</span>` : ''}
         <span class="pill">${esc(ui.firstDay)}: <b>${esc(v.first)}</b></span>

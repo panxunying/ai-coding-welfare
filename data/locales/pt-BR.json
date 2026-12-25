@@ -231,7 +231,7 @@
       ],
       [
         "Qual a diferença entre relay comunitário gratuito e comercial?",
-        "Relays comunitários costumam dar créditos no cadastro e check-in diário recorrente (muitos usando New API), enquanto os comerciais focam em recargas pagas com bônus promocional inicial. Ambos podem mudar regras ou encerrar sem aviso."
+        "A diferença central está em custo, privacidade e estabilidade: relays comerciais exigem pagamento ou recarga (com créditos de teste limitados), mas oferecem melhor privacidade, maior estabilidade e velocidade para desenvolvimento diário. Relays públicos gratuitos permitem uso sem custo via bônus, check-in ou licenciamento de dados, porém geralmente têm privacidade fraca (seus dados podem ser usados para treinar ou avaliar modelos), sofrem quedas frequentes e são mais lentos — indicados apenas para testes e projetos pessoais não sensíveis. Ambos são intermediários: use APIs oficiais para segredos e código confidencial."
       ],
       [
         "Por que meus créditos não aparecem logo após o cadastro?",
@@ -271,7 +271,59 @@
     "listedBadgeLabel": "Listado em",
     "otherSitesTitle": "Outros serviços listados",
     "otherSitesHint": "Quando os créditos de um serviço acabarem, experimente outro—os saldos são independentes.",
-    "starFooter": "Achou útil? Deixe uma ⭐ Star — o diretório é atualizado automaticamente quando as ofertas mudam."
+    "starFooter": "Achou útil? Deixe uma ⭐ Star — o diretório é atualizado automaticamente quando as ofertas mudam.",
+    "boardCompareTitle": "Relays comerciais vs. Relays públicos gratuitos: prós e contras",
+    "boardCompareIntro": "Este diretório está dividido em dois rankings — Relays comerciais e Relays públicos gratuitos — mantendo a ordem original em cada lista. Escolha conforme orçamento, privacidade e estabilidade:",
+    "boardCompareColDim": "Critério",
+    "boardCompareColRelay": "💼 Relays comerciais (Pago)",
+    "boardCompareColPublic": "🎁 Relays públicos gratuitos (Grátis / Comunidade / Dados)",
+    "boardCompareRows": [
+      [
+        "Custo",
+        "Pago / recarga (alguns oferecem pequenos créditos de teste ou check-in)",
+        "Gratuito (bônus de cadastro, check-in diário, cotas gratuitas ou planos de dados)"
+      ],
+      [
+        "Privacidade e segurança",
+        "Melhor proteção de privacidade; geralmente não coleta conversas para treinar modelos (ainda é um terceiro — use APIs oficiais para segredos e código corporativo)",
+        "Privacidade geralmente fraca; alguns serviços registram ou usam dados para treinar/avaliar modelos; nunca envie dados sensíveis ou código da empresa"
+      ],
+      [
+        "Estabilidade",
+        "Mais estável, com operação comercial e menor risco de interrupção súbita",
+        "Instável, com quedas frequentes, bloqueios repentinos, mudanças de regra ou encerramento"
+      ],
+      [
+        "Velocidade",
+        "Respostas mais rápidas e melhor concorrência",
+        "Geralmente mais lento, sujeito a filas, limite de taxa e timeouts no horário de pico"
+      ],
+      [
+        "Indicado para",
+        "Desenvolvimento principal diário e projetos que exigem velocidade e estabilidade",
+        "Testes sem custo, aprendizado leve e projetos pessoais não sensíveis"
+      ]
+    ],
+    "boardProsLabel": "Prós",
+    "boardConsLabel": "Contras",
+    "boardFitLabel": "Indicado para",
+    "boardBelongsTo": "Ranking",
+    "boardCount": "{count} sites",
+    "boardDetailsHeader": "{title} — detalhes ({count} sites)",
+    "boardRelayTitle": "Ranking de Relays Comerciais",
+    "boardRelayShort": "Relay comercial",
+    "boardRelayTagline": "Pago · Melhor privacidade, mais estável e mais rápido",
+    "boardRelaySummary": "Exige pagamento ou recarga (alguns dão pequenos créditos iniciais ou check-in). Oferece melhor privacidade, mais estabilidade, respostas mais rápidas e melhor concorrência para uso diário.",
+    "boardRelayPros": "Melhor proteção de privacidade (normalmente não coleta prompts para treinar modelos), maior estabilidade, respostas rápidas e boa concorrência",
+    "boardRelayCons": "Exige pagamento / recarga (créditos grátis limitados); continua sendo um proxy de terceiros — use APIs oficiais para segredos de produção",
+    "boardRelayFit": "Desenvolvimento principal diário e projetos que precisam de velocidade e estabilidade",
+    "boardPublicTitle": "Ranking de Relays Públicos Gratuitos",
+    "boardPublicShort": "Relay gratuito",
+    "boardPublicTagline": "Grátis · Privacidade baixa (dados podem treinar modelos), instável e mais lento",
+    "boardPublicSummary": "Uso gratuito com créditos de cadastro, check-in diário, cotas gratuitas ou planos de licenciamento de dados. Porém, a privacidade costuma ser fraca (dados podem ser usados para treinar modelos), cai com frequência e costuma ser mais lento — use apenas para testes sem custo e projetos pessoais não sensíveis.",
+    "boardPublicPros": "Uso gratuito (bônus de cadastro, check-in diário, cotas gratuitas ou planos grátis) sem custo inicial",
+    "boardPublicCons": "Privacidade geralmente fraca (alguns usam requisições para treinar ou avaliar modelos), instável com quedas súbitas / mudanças de regras / fechamentos, e velocidade geralmente mais baixa",
+    "boardPublicFit": "Testes sem custo, estudo leve e projetos pessoais não sensíveis (nunca envie dados privados ou código corporativo)"
   },
   "sites": {
     "pirten": {

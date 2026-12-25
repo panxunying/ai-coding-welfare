@@ -231,7 +231,7 @@
       ],
       [
         "What is a community free relay vs a commercial relay?",
-        "Community free relays usually provide signup credits and recurring daily check-ins maintained by operators or communities (often built on New API), whereas commercial relays focus on paid top-ups with introductory promo credits. Both may change rules or shut down at any time."
+        "The core trade-off is cost vs. privacy, stability, and speed: Commercial relays require payment or top-up (with limited trial credits), but offer better privacy protection, stronger stability, and faster speeds for daily development. Public free relays are free to use via signup gifts, daily check-ins, or data-licensing programs, but generally have poor privacy (request data may be used to train or evaluate models), suffer frequent sudden outages or rule changes, and run slower—use them only for zero-cost testing and non-sensitive personal projects. Both remain third-party gateways; use official APIs for production secrets and proprietary code."
       ],
       [
         "Why don’t my credits appear right after signing up?",
@@ -271,7 +271,59 @@
     "listedBadgeLabel": "Listed on",
     "otherSitesTitle": "Other listed services",
     "otherSitesHint": "When one service runs out of credits, try another—balances are independent.",
-    "starFooter": "Found this useful? Give it a ⭐ Star — the directory updates automatically whenever offers change."
+    "starFooter": "Found this useful? Give it a ⭐ Star — the directory updates automatically whenever offers change.",
+    "boardCompareTitle": "Commercial Relays vs. Public Free Relays: Pros & Cons",
+    "boardCompareIntro": "This directory is split into two boards—Commercial Relays and Public Free Relays—preserving the original ranking order within each board. Choose based on your budget, privacy requirements, and stability needs:",
+    "boardCompareColDim": "Dimension",
+    "boardCompareColRelay": "💼 Commercial Relays (Paid / Commercial)",
+    "boardCompareColPublic": "🎁 Public Free Relays (Free / Community / Data-Exchange)",
+    "boardCompareRows": [
+      [
+        "Cost",
+        "Paid / top-up required (some offer small signup or check-in trial credits)",
+        "Free to use (signup gifts, daily check-ins, free daily pools, or data-licensing programs)"
+      ],
+      [
+        "Privacy & data security",
+        "Better privacy protection—generally not operated to collect prompts for model training (still third-party; use official APIs for production secrets and proprietary code)",
+        "Generally poor privacy—some services log or use prompts/code to evaluate or train models; never send sensitive data or company code"
+      ],
+      [
+        "Stability",
+        "More stable with commercial operations and lower risk of sudden shutdowns",
+        "Unstable with frequent sudden outages, rate limits, rule changes, or shutdowns"
+      ],
+      [
+        "Speed",
+        "Faster response speed with better concurrency and throughput",
+        "Generally slower, with frequent queuing, throttling, or timeouts at peak hours"
+      ],
+      [
+        "Best for",
+        "Daily primary development and projects requiring steady speed and uptime",
+        "Zero-cost trials, lightweight learning, and non-sensitive personal projects"
+      ]
+    ],
+    "boardProsLabel": "Pros",
+    "boardConsLabel": "Cons",
+    "boardFitLabel": "Best for",
+    "boardBelongsTo": "Board",
+    "boardCount": "{count} sites",
+    "boardDetailsHeader": "{title} — details ({count} sites)",
+    "boardRelayTitle": "Commercial Relays Board",
+    "boardRelayShort": "Commercial Relay",
+    "boardRelayTagline": "Paid / top-up · Better privacy, more stable & faster",
+    "boardRelaySummary": "Requires payment or top-up (some provide small welcome or check-in trial credits). Stronger privacy protection, higher stability, faster response speed, and better concurrency—well suited for daily primary development.",
+    "boardRelayPros": "Better privacy protection (typically not collecting prompts to train models), more stable operation, faster response speed, and higher concurrency",
+    "boardRelayCons": "Requires payment / top-up (free trial credits are limited); still a third-party proxy—use official APIs for production keys and confidential code",
+    "boardRelayFit": "Daily primary development and projects needing consistent speed and stability",
+    "boardPublicTitle": "Public Free Relays Board",
+    "boardPublicShort": "Public Free Relay",
+    "boardPublicTagline": "Free to use · Poorer privacy (data may train models), unstable & slower",
+    "boardPublicSummary": "Free to use via welcome credits, daily check-ins, free pools, or data-licensing programs. However, privacy is generally poor (prompts/code may be logged or used for model training/evaluation), outages are frequent, and speed is usually slower—use only for zero-cost testing and non-sensitive personal work.",
+    "boardPublicPros": "Free to use (welcome gifts, daily check-ins, free daily pools, or free developer plans) with zero upfront cost",
+    "boardPublicCons": "Generally poor privacy (some collect request data to train or evaluate models), unstable with frequent sudden outages / rule changes / shutdowns, and generally slower with peak-hour rate limits",
+    "boardPublicFit": "Zero-cost exploration, lightweight practice, and non-sensitive personal projects (never send private or company code)"
   },
   "sites": {
     "pirten": {

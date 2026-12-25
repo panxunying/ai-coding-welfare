@@ -5,6 +5,7 @@ import { signupRoute, acceptsNew } from './signup.mjs';
 import { icon } from './changelog.mjs';
 import { coverage } from './history.mjs';
 import { activeSites, archivedSites, archivedAt, archivedReason } from './archived.mjs';
+import { BOARD_META, BOARD_COMPARE_ROWS, siteBoard, splitBoards, nonEmptyBoardGroups } from './boards.mjs';
 import { subscriptionPlan } from './subscription.mjs';
 import { readmeLanguagesCentered } from './locales.mjs';
 import { esc } from './layout.mjs';
@@ -48,12 +49,12 @@ function openaiModel(snap, site) {
   return safeModelValue(snap?.defaults?.openai, safeModelValue(site?.defaultModel, '<登录后台查看可用模型名>'));
 }
 
-function overviewTable(sites, liveById, meta, live) {
+function overviewTable(sites, liveById, meta, live, opts = {}) {
   // 多数站的邀请额度是邀请链接自己带的，用户不用手打；只有个别站（DoCode）注册表单里
   // 有一栏「邀请码」要自己填，漏填就只拿注册额度。没有任何站需要手填时不出这一列。
-  const hasCode = sites.some((s) => s.inviteCode);
-  const hasRemarks = sites.some((s) => s.remarks);
-  const hasSubscription = sites.some((s) => s.subscription);
+  const hasCode = opts.hasCode ?? sites.some((s) => s.inviteCode);
+  const hasRemarks = opts.hasRemarks ?? sites.some((s) => s.remarks);
+  const hasSubscription = opts.hasSubscription ?? sites.some((s) => s.subscription);
   const hasReviews = Boolean(meta?.forumUrl);
   const rows = sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
@@ -188,8 +189,24 @@ function creditFacts(site, snap) {
     .join('\n');
 }
 
+function boardsCompareMarkdown() {
+  const rows = BOARD_COMPARE_ROWS.map(
+    ([dim, relay, pub]) => `| ${tableText(dim)} | ${tableText(relay)} | ${tableText(pub)} |`,
+  );
+  return [
+    '### ⚖️ 中转站 vs 公益站：各自利弊与怎么选',
+    '',
+    '本清单按运营与计费模式拆分为 **💼 中转站榜单** 与 **🎁 公益站榜单**，各榜内均按原有推荐顺序排列。请按需求与隐私敏感度选择：',
+    '',
+    '| 对比维度 | 💼 中转站榜单（商业 / 付费为主） | 🎁 公益站榜单（免费 / 公益 / 数据合作） |',
+    '| :-- | :-- | :-- |',
+    ...rows,
+  ].join('\n');
+}
+
 function siteSection(site, snap, meta, live) {
   const review = reviewOf(meta, live, site.id);
+  const boardMeta = BOARD_META[siteBoard(site)];
   const cm = claudeModel(snap);
   const om = openaiModel(snap, site);
   const models = modelTable(snap);
@@ -203,6 +220,8 @@ function siteSection(site, snap, meta, live) {
     `> ${site.subtitle}`,
     '',
     `<a href="${site.signupUrl}"><img src="${B('立即注册', site.name, 'brightgreen?style=for-the-badge')}" alt="注册 ${site.name}"></a>`,
+    '',
+    `**所属榜单**：${boardMeta.icon} ${boardMeta.title}（${boardMeta.tagline}）`,
     '',
     ...(review ? [`[${review.count ? `⭐ ${review.stars}（${review.count} 位用户评分）· 查看评价和讨论` : '还没有用户评分，来论坛写第一条'} →](${review.url})`, ''] : []),
     `**为什么值得注册**`,
@@ -390,6 +409,32 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
   const scope = `${usdCount} 个有明确美元额度、且还收新用户的站`;
   const pages = (meta.pagesUrl ?? '').replace(/\/?$/, '/');
   const repoName = String(meta.repoUrl ?? '').replace(/\/+$/, '').split('/').pop();
+  const grouped = splitBoards(sites);
+  const boardGroups = nonEmptyBoardGroups(sites);
+  const tableOpts = {
+    hasCode: sites.some((s) => s.inviteCode),
+    hasRemarks: sites.some((s) => s.remarks),
+    hasSubscription: sites.some((s) => s.subscription),
+  };
+  const quickLinks =
+    boardGroups.length > 1
+      ? boardGroups
+          .map(
+            (g) =>
+              `  <b>${g.meta.icon} ${g.meta.title}：</b>` +
+              g.sites.map((s) => `<a href="${s.signupUrl}"><b>${s.name} 注册</b></a>`).join(' · '),
+          )
+          .join('<br>\n')
+      : sites.map((s) => `  <a href="${s.signupUrl}"><b>${s.name} 注册</b></a>`).join(' ·\n');
+
+  const boardTables = boardGroups.flatMap((g, idx) => [
+    ...(idx > 0 ? [''] : []),
+    `### ${g.meta.icon} ${g.meta.title}`,
+    '',
+    `> **共 ${g.sites.length} 站** · ${g.meta.summary}`,
+    '',
+    overviewTable(g.sites, byId, meta, live, tableOpts),
+  ]);
 
   const head = [
     `<h1 align="center">${meta.title}</h1>`,
@@ -400,6 +445,8 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '',
     '<p align="center">',
     `  <img src="${B('收录站点', `${sites.length} 个`, 'blue')}" alt="收录站点">`,
+    boardGroups.length > 1 ? `  <img src="${B('中转站', `${grouped.relay.length} 个`, BOARD_META.relay.badgeColor)}" alt="中转站">` : null,
+    boardGroups.length > 1 ? `  <img src="${B('公益站', `${grouped.public.length} 个`, BOARD_META.public.badgeColor)}" alt="公益站">` : null,
     `  <img src="${B('在线', `${onlineCount}/${sites.length}`, onlineCount === sites.length ? 'brightgreen' : 'orange')}" alt="在线">`,
     closedSites.length
       ? `  <img src="${B('可注册', `${openSites.length}/${sites.length}`, 'yellow')}" alt="可注册">`
@@ -409,7 +456,7 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '</p>',
     '',
     '<p align="center">',
-    sites.map((s) => `  <a href="${s.signupUrl}"><b>${s.name} 注册</b></a>`).join(' ·\n'),
+    quickLinks,
     '</p>',
     '',
     `<p align="center">${[
@@ -428,7 +475,8 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '',
     '## 🚀 一分钟上车',
     '',
-    overviewTable(sites, byId, meta, live),
+    ...(boardGroups.length ? [boardsCompareMarkdown(), ''] : []),
+    ...boardTables,
     ...sites.filter((s) => s.subscription).flatMap((s) => {
       const sub = subscriptionPlan(s);
       return ['', `> **${s.name} ${sub.label}：用量按${sub.window}估算，不是每月总次数。** ${sub.note} 付费套餐不计入下方免费额度合计。[官网定价](${sub.sourceUrl})（${sub.verifiedAt} 核对）。`];
@@ -486,7 +534,15 @@ export function renderReadme({ meta, sites: allSites, live, groups = [], history
     '',
   ];
 
-  const body = sites.map((s) => siteSection(s, byId.get(s.id), meta, live)).join('\n\n---\n\n');
+  const body = boardGroups
+    .map((g) => {
+      const header =
+        boardGroups.length > 1
+          ? `> **${g.meta.icon} ${g.meta.title}详情（${g.sites.length} 站）** — ${g.meta.tagline}\n\n`
+          : '';
+      return header + g.sites.map((s) => siteSection(s, byId.get(s.id), meta, live)).join('\n\n---\n\n');
+    })
+    .join('\n\n---\n\n');
   return [
     head.filter((l) => l !== null).join('\n'),
     body,
