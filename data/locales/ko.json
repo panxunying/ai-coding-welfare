@@ -274,6 +274,13 @@
     "starFooter": "도움이 되셨다면 ⭐ Star를 눌러 주세요. 혜택이 바뀌면 자동으로 업데이트됩니다."
   },
   "sites": {
+    "pirten": {
+      "summary": "상업적 코딩 대화 데이터 제휴 프로그램(공익 릴레이 아님)으로 gpt-6.3-astra를 기본 무제한 무료 제공. Anthropic Messages 및 OpenAI Responses(HTTP / WebSocket) 지원, @qq.com 가입 전용 및 데이터 라이선스 동의 필수.",
+      "registration": "전체 추천 링크 https://free.pirten.com/?ref=4U3XBEMP(ref=4U3XBEMP 유지)로 접속해 가입하세요(별도 초대 코드 입력 불필요). @qq.com 이메일 인증과 Cloudflare Turnstile만 지원하며 외부 OAuth는 비활성화되어 있습니다. 로그인 후 표시되는 /contribute 동의 페이지에서 만 18세 이상 확인, 4개 항목 체크, 동의 문구 직접 입력(붙여넣기 불가)을 완료하면 API 키가 자동 생성됩니다.",
+      "notes": "운영 측이 공익 서비스가 아닌 상업적 협력 모델임을 명시합니다. 무료·기본 무제한 gpt-6.3-astra(충전 기능 없음)를 받는 대신, 비식별화된 코딩 대화가 AI 모델 학습·평가 및 제3자 유상 라이선스에 사용됩니다(현금 보상·수익 분배 없음, 동의 철회 가능). 데이터는 프랑스 OVH 및 미국 버지니아 OVH-US에 저장됩니다. 회사 코드, 고객 자료, 비밀번호·키 등 민감 정보는 절대 전송하지 말고 격리된 컨테이너나 폴더에서 유출되어도 무방한 개인 프로젝트에만 사용하세요. OpenAI/Codex Responses(https://free.pirten.com/v1, HTTP/WebSocket, /v1/chat/completions 기본 비활성화)와 Anthropic Messages(https://free.pirten.com)를 지원하며 Codex CLI, Claude Code, OpenCode, Cline 등 정식 코딩 클라이언트를 사용해야 합니다. 텍스트 전용이므로 이미지·오디오·파일 첨부는 거부됩니다. 동시성은 세션 심사 통과율에 따라 2에서 최대 32까지 자동 조정됩니다(심사 완료 5건 및 통과율 80% 이상 시 4로 상향, 세션당 최대 100회 호출). 추천 보상은 유효 초대 1명(멀티턴 10세션 달성)당 JD 기프트카드 교환 한도 +¥2(수동 심사, 현금 출금 불가)이며 USD 합계에서 제외됩니다. 2026-12-25 공개 설정과 비인증 /v1 엔드포인트를 확인했으며, 무제한 한도와 심사 규칙은 공식 안내와 Issue #267 기준입니다.",
+      "dailyNote": "기본 무제한 한도(통과율에 따라 동시성 2~32 자동 조정; 출석 체크 없음)",
+      "remarks": "https://free.pirten.com/?ref=4U3XBEMP(ref=4U3XBEMP 유지) 사용; @qq.com 전용, 만 18세 이상 및 데이터 라이선스 동의 문구 직접 입력 필수(OVH 프랑스/미국 저장); 텍스트 전용, 비민감 개인 프로젝트 한정, 동시성 2–32"
+    },
     "12zx": {
       "summary": "코딩 전용 공익 중계 서비스로 OpenAI Responses(GPT-6.3-Astra / 6.2 / 6.1)를 지원합니다. 추천 가입 시 약 300 사이트 단위, 메인 사이트 일일 출석 포인트를 1:10 비율로 AI 토큰으로 교환할 수 있습니다(일 약 100–1,000 사이트 단위, 첫날 보수적 기준 400 사이트 단위).",
       "registration": "전체 메인 사이트 추천 링크 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main을 열고 ref=2RC5XYZJ&via=main을 유지하세요(추천 코드 2RC5XYZJ가 자동 연결됩니다). www.12zx.net에서 이메일 인증 및 캡차로 가입을 마친 뒤 https://api.12zx.net에서 12ZX 메인 사이트 OIDC SSO로 로그인합니다(api.12zx.net의 자체 비밀번호 가입은 비활성화됨). www.12zx.net에서 일일 출석과 미션으로 연산 포인트를 모아 https://www.12zx.net/products/exchange에서 교환하세요(1포인트 = 10 AI 토큰).",

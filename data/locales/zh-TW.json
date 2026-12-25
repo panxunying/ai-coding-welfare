@@ -274,6 +274,13 @@
     "starFooter": "覺得實用請點個 ⭐ Star，福利站有變動時這裡會自動更新。"
   },
   "sites": {
+    "pirten": {
+      "summary": "免費無限額度 gpt-6.3-astra · 商業編程對話資料授權合作模式（非公益站），支援 Anthropic Messages 與 OpenAI Responses（HTTP / WS），僅支援 QQ 信箱註冊。",
+      "registration": "請開啟本頁完整邀請連結 https://free.pirten.com/?ref=4U3XBEMP（保留 ref=4U3XBEMP，無需手填註冊邀請碼）。僅接受 @qq.com 信箱並須完成信箱驗證碼與 Cloudflare Turnstile 人機驗證，未開放第三方 OAuth 登入。登入後會自動跳出 /contribute 授權協議頁，完成年滿 18 週歲核驗、勾選四項並親手逐字輸入同意聲明（不可貼上）後，系統將自動產生可用 API 金鑰。",
+      "notes": "站方明確標註為「商業合作模式，而非公益服務」：免費提供預設無限額度的 gpt-6.3-astra 算力（無儲值入口），作為對價，脫敏後的編程對話將用於 AI 模型訓練、評測及向第三方有償授權（無現金報酬亦不參與分成，可隨時撤回同意）。資料存放於法國 OVH 與美國維吉尼亞 OVH-US 機房，嚴禁傳送公司程式碼、客戶資料、他人隱私或金鑰，僅限在隔離容器或目錄中執行非敏感個人小專案。支援 OpenAI / Codex Responses（https://free.pirten.com/v1，HTTP 與 WebSocket，/v1/chat/completions 預設關閉）與 Anthropic Messages（https://free.pirten.com），請使用 Codex CLI、Claude Code、OpenCode、Cline 等正規編程用戶端；介面僅收純文字，傳送圖片、音訊或檔案附件會被攔截。並發依判卷通過率由 2 自動升降至最高 32（完成 5 條已判會話且通過率 ≥ 80% 升至 4，單會話上限 100 次呼叫）。邀請有禮每有效邀請 1 位好友（滿 10 條多輪會話）可得 +¥2 禮品卡兌換額度（僅限兌換京東 E 卡 ¥10 / ¥30 / ¥50，人工核驗發卡、不可提現），不計入跨站美元合計。2026-12-25 已實測公開設定與未鑑權 /v1 端點；無限額度與判卷規則核對自官方首頁公示與 Issue #267。",
+      "dailyNote": "預設無限額度（初始 2 並發，依通過率最高自動升至 32 並發；無簽到）",
+      "remarks": "使用完整邀請連結（保留 ref=4U3XBEMP）；僅支援 @qq.com 信箱，須年滿 18 週歲並手打簽署編程對話錄製與第三方有償授權協議（資料存於法/美 OVH 機房）；僅收純文字、僅限個人非敏感專案，動態 2–32 並發"
+    },
     "12zx": {
       "summary": "僅限程式開發用途的公益中轉站，支援 OpenAI Responses（GPT-6.3-Astra / 6.2 / 6.1）：透過推薦連結註冊可得約 300 站內單位，另可於主站每日簽到領取算力並以 1:10 兌換為 AI 代幣（約 100–1,000 站內單位/天；首日保守起算 400 站內單位）。",
       "registration": "請開啟完整的主站推薦連結 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main 並保留 ref=2RC5XYZJ&via=main（表單會自動綁定推薦碼 2RC5XYZJ）。在 www.12zx.net 完成信箱驗證碼與圖形驗證註冊後，再前往 https://api.12zx.net 選擇 12ZX 主站 OIDC 單一登入（api.12zx.net 已關閉本地密碼註冊）。在 www.12zx.net 透過每日簽到與任務累積算力後，前往 https://www.12zx.net/products/exchange 兌換（1 算力 = 10 AI 代幣）。",
