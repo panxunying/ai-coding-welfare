@@ -1461,10 +1461,10 @@ test('贾维斯排在在架站点第 6 位，使用指定邀请链接并按 Resp
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[8].split('|')[1].trim(), '**贾维斯**');
-  assert.ok(rows[8].includes('**≈$300**') && rows[8].includes('≈$300/天'));
-  assert.ok(rows[8].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
-  assert.ok(rows[8].includes('OpenAI') && !rows[8].includes('Anthropic'));
+  assert.equal(rows[9].split('|')[1].trim(), '**贾维斯**');
+  assert.ok(rows[9].includes('**≈$300**') && rows[9].includes('≈$300/天'));
+  assert.ok(rows[9].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
+  assert.ok(rows[9].includes('OpenAI') && !rows[9].includes('Anthropic'));
   const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
   const jarvisMd = renderReadme(args);
   const site = renderSitePage({ ...args, site: JARVIS });
@@ -1629,8 +1629,8 @@ const GO_SAMPLE = {
     ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
   ],
 };
-test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Router 第二、12ZX 第五、ChatflowsAI 第六、OmniAI 第七、贾维斯第九、KEY RUO 第十、OpenMinds 第十一、Mirasim 第十三，Claude Agent 排末位，Penguin Go 与 Muse 等归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Router 第二、Pirten 开发者计划 第五、12ZX 第六、ChatflowsAI 第七、OmniAI 第八、贾维斯第十、KEY RUO 第十一、OpenMinds 第十二、Mirasim 第十四，Claude Agent 排末位，Penguin Go 与 Muse 等归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', 'pirten', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx', 'penguin', 'muse']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1662,8 +1662,8 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[6].split('|')[1].trim(), '**OmniAI**');
-  const row = rows[6];
+  assert.equal(rows[7].split('|')[1].trim(), '**OmniAI**');
+  const row = rows[7];
   assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
   assert.ok(row.includes('本页邀请 800 站内刀'));
@@ -1730,8 +1730,8 @@ test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[5].split('|')[1].trim(), '**ChatflowsAI**');
-  const row = rows[5];
+  assert.equal(rows[6].split('|')[1].trim(), '**ChatflowsAI**');
+  const row = rows[6];
   assert.ok(row.includes('**50 站内刀**') && row.includes('50 站内刀/天'));
   assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
@@ -1797,8 +1797,8 @@ test('OpenMinds 在总表第十一行，首页、详情和横评都写清每日�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[10].split('|')[1].trim(), '**OpenMinds**');
-  const row = rows[10];
+  assert.equal(rows[11].split('|')[1].trim(), '**OpenMinds**');
+  const row = rows[11];
   assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
   assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
@@ -1864,8 +1864,8 @@ test('KEY RUO 在总表第十行，首页、详情和横评都写清进群领兑
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[9].split('|')[1].trim(), '**KEY RUO**');
-  const row = rows[9];
+  assert.equal(rows[10].split('|')[1].trim(), '**KEY RUO**');
+  const row = rows[10];
   assert.ok(row.includes('**200 积分**') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -2181,8 +2181,8 @@ test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[4].split('|')[1].trim(), '**12ZX**');
-  const row = rows[4];
+  assert.equal(rows[5].split('|')[1].trim(), '**12ZX**');
+  const row = rows[5];
   assert.ok(row.includes('**≈400 站内刀**') && row.includes('≈100 站内刀/天'));
   assert.ok(row.includes('本页邀请 300 站内刀 + 首签 ≈100 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
@@ -2216,6 +2216,101 @@ for (const locale of TRANSLATED_LANGUAGES) {
     assert.ok(copy.remarks.includes('ref=2RC5XYZJ'));
     assert.ok(!JSON.stringify(copy).includes('QUTFJ4P2'));
     assert.ok(!copy.notes.includes('$') && !copy.summary.includes('$') && !copy.registration.includes('$') && !copy.remarks.includes('$'), '站内单位不能写成美元');
+  });
+}
+const PIRTEN = CATALOG.find((s) => s.id === 'pirten');
+// Pirten 开发者计划（Issue #267，https://free.pirten.com）：sub2api 面板，商业编程对话数据授权合作模式（非公益站），
+// 默认无限额度使用唯一模型 gpt-6.3-astra，按通过率自动升降并发（初始 2 并发，最高 32 并发）；
+// 仅支持 @qq.com 邮箱注册并须在 /contribute 完成年满 18 周岁核验与手动签署授权协议，接口仅收纯文本；
+// 开放 Anthropic Messages（https://free.pirten.com）与 OpenAI Responses（https://free.pirten.com/v1，/v1/chat/completions 默认关闭）。
+test('Pirten 开发者计划排第五：无限额度说明不计入美元合计，使用 sub2api 探测与 Anthropic + OpenAI Responses 双协议', async () => {
+  assert.equal(PIRTEN.signupUrl, 'https://free.pirten.com/?ref=4U3XBEMP');
+  assert.equal(signupProbeUrl(PIRTEN), PIRTEN.signupUrl);
+  assert.equal(PIRTEN.homeUrl, 'https://free.pirten.com');
+  assert.equal(PIRTEN.docsUrl, 'https://free.pirten.com/contribute');
+  assert.equal(PIRTEN.panel, 'sub2api');
+  assert.equal(PIRTEN.statusApi, 'https://free.pirten.com/api/v1/settings/public');
+  assert.equal(PIRTEN.inviteCode, undefined, 'ref 参数在注册链接中自带，公开配置 invitation_code_enabled=false');
+  assert.deepEqual(PIRTEN.endpoints, { anthropic: 'https://free.pirten.com', openai: 'https://free.pirten.com/v1' });
+  assert.equal(PIRTEN.openaiWireApi, 'responses');
+  assert.equal(PIRTEN.openaiAuthRequired, true);
+  assert.equal(PIRTEN.defaultModel, 'gpt-6.3-astra');
+  const probed = await probeSite(PIRTEN, async (url) =>
+    url === 'https://free.pirten.com/api/v1/settings/public'
+      ? {
+          ok: true,
+          status: 200,
+          ms: 150,
+          json: {
+            code: 0,
+            message: 'success',
+            data: {
+              site_name: 'Pirten 开发者计划',
+              registration_enabled: true,
+              email_verify_enabled: true,
+              turnstile_enabled: true,
+              payment_enabled: false,
+              registration_email_suffix_whitelist: ['@qq.com'],
+            },
+          },
+        }
+      : { ok: false, error: 'unexpected' },
+  );
+  assert.equal(probed.apiOk, true);
+  assert.equal(probed.systemName, 'Pirten 开发者计划');
+  assert.equal(probed.registerOpen, true);
+  assert.equal(probed.topupEnabled, false);
+  const plan = creditPlan(PIRTEN);
+  assert.equal(plan.firstDay, null, '无限额度商业合作模式不捏造美元数值');
+  assert.equal(plan.invite, null, '邀请奖励为站内礼品卡兑换额度，不计入新人首日 API 额度');
+  assert.equal(plan.daily, null);
+  assert.match(plan.note, /默认无限额度/);
+  assert.match(perDay(plan), /2 并发.*32 并发/);
+  const all = activeSites(CATALOG);
+  const usdOnly = ({ count, best, total }) => ({ count, best, total });
+  const withSite = usdTotals(all.map((s) => creditPlan(s)));
+  const withoutSite = usdTotals(all.filter((s) => s.id !== 'pirten').map((s) => creditPlan(s)));
+  assert.deepEqual(usdOnly(withSite), usdOnly(withoutSite), '美元合计、站数和首日最高都不因 Pirten 开发者计划变化');
+  assert.deepEqual(auditCredits([PIRTEN], LIVE), []);
+  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: PIRTEN.id }] }, [PIRTEN]);
+  assert.equal(event.text, `新收录 Pirten 开发者计划：${PIRTEN.credits.note}`);
+  assert.ok(!event.text.includes('$'), '不能写成美元金额');
+});
+test('Pirten 开发者计划在总表第五行，首页、详情和横评都写清数据授权合作、纯文本限制与双协议配置', () => {
+  const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
+  assert.equal(rows[4].split('|')[1].trim(), '**Pirten 开发者计划**');
+  const row = rows[4];
+  assert.ok(row.includes('默认无限额度'));
+  assert.ok(row.includes('Anthropic + OpenAI'));
+  assert.ok(row.includes('**gpt-6.3-astra**'));
+  assert.ok(row.includes('[点此注册 →](https://free.pirten.com/?ref=4U3XBEMP)'));
+  assert.ok(row.includes('注册链接中已自带'), 'ref 参数由链接自带');
+  assert.ok(!row.includes('$'), '不能写成美元金额');
+  const args = { meta: META, sites: [PIRTEN], live: LIVE, css: '', groups: [], history: HIST };
+  const site = renderSitePage({ ...args, site: PIRTEN });
+  for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('默认无限额度'));
+  assert.ok(site.includes(`href="${PIRTEN.signupUrl}"`));
+  assert.ok(site.includes('export ANTHROPIC_BASE_URL=&quot;https://free.pirten.com&quot;'));
+  assert.ok(site.includes('wire_api = &quot;responses&quot;') && site.includes('base_url = &quot;https://free.pirten.com/v1&quot;'));
+  assert.ok(site.includes('ref=4U3XBEMP') && site.includes('OVH') && site.includes('只收文本'));
+  const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
+  assert.equal(faq.mainEntity.length, PIRTEN.faq.length);
+});
+for (const locale of TRANSLATED_LANGUAGES) {
+  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
+  test(`${locale.id}：Pirten 开发者计划保留邀请链接、@qq.com 与数据授权合作提醒`, () => {
+    const args = { meta: META, sites: [PIRTEN], site: PIRTEN, live: { sites: [] }, css: '', catalog };
+    const copy = catalog.sites.pirten;
+    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(output.includes(PIRTEN.signupUrl));
+      assert.ok(output.includes(copy.dailyNote));
+      assert.ok(output.includes('gpt-6.3-astra'));
+    }
+    assert.ok(copy.registration.includes('ref=4U3XBEMP'));
+    assert.ok(copy.remarks.includes('ref=4U3XBEMP'));
+    assert.ok(!copy.notes.includes('$') && !copy.summary.includes('$') && !copy.registration.includes('$') && !copy.remarks.includes('$'));
   });
 }
 const DOCODE = CATALOG.find((s) => s.id === 'docode');
@@ -2275,8 +2370,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 13).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**12ZX**', '**ChatflowsAI**', '**OmniAI**', '**星驰管家**', '**贾维斯**', '**KEY RUO**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**']);
-  const row = rows[12];
+  assert.deepEqual(rows.slice(0, 14).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**Pirten 开发者计划**', '**12ZX**', '**ChatflowsAI**', '**OmniAI**', '**星驰管家**', '**贾维斯**', '**KEY RUO**', '**OpenMinds**', '**AgentRouter**', '**Mirasim**']);
+  const row = rows[13];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');

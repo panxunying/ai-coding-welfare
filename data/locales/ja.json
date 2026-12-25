@@ -274,6 +274,13 @@
     "starFooter": "役に立ったら ⭐ Star をどうぞ。特典が更新されると自動で反映されます。"
   },
   "sites": {
+    "pirten": {
+      "summary": "商用コーディング対話データ提供パートナーシップ（公益リレーではありません）として gpt-6.3-astra を無料でデフォルト無制限提供。Anthropic Messages・OpenAI Responses（HTTP / WebSocket）対応、@qq.com 登録専用・データライセンス同意必須。",
+      "registration": "紹介リンク https://free.pirten.com/?ref=4U3XBEMP（ref=4U3XBEMP を保持）から登録してください（招待コードの手入力は不要）。@qq.com メールアドレス・メール認証コード・Cloudflare Turnstile のみ対応で、外部 OAuth は無効です。ログイン後に表示される /contribute 同意画面で 18 歳以上確認・4 項目のチェック・同意文の手入力（貼り付け不可）を完了すると、API キーが自動生成されます。",
+      "notes": "公式に「公益サービスではなく商用協力モデル」と明記されています。gpt-6.3-astra の無料・無制限枠（チャージ機能なし）と引き換えに、匿名化されたコーディング対話が AI モデルの学習・評価および第三者への有償ライセンス提供に利用されます（現金報酬・収益分配なし、同意撤回可）。データはフランス OVH および米国バージニア OVH-US に保存されます。業務コード・顧客情報・機密鍵・個人情報は絶対に送信せず、隔離コンテナや専用ディレクトリで公開されても構わない個人用小規模プロジェクトのみに使用してください。OpenAI / Codex Responses（https://free.pirten.com/v1、HTTP / WebSocket、/v1/chat/completions は既定で無効）と Anthropic Messages（https://free.pirten.com）に対応し、Codex CLI、Claude Code、OpenCode、Cline などの正規クライアントが必須です。純テキスト専用で画像・音声・ファイル添付は拒否されます。同時実行数は審査通過率に応じて 2 から最大 32 まで自動増減します（審査済み 5 セッションかつ通過率 80% 以上で 4 へ昇格、1 セッション上限 100 回）。紹介特典は有効招待 1 名（複数ターン 10 セッション達成）ごとに JD ギフトカード交換枠 +¥2（手動審査・換金不可）で、USD 合計には含まれません。2026-12-25 に公開設定と未認証 /v1 エンドポイントを確認済み；無制限枠と審査ルールは公式案内および Issue #267 に基づきます。",
+      "dailyNote": "デフォルト無制限（審査通過率により同時実行数 2〜32 が自動変動；サインイン特典なし）",
+      "remarks": "紹介リンク https://free.pirten.com/?ref=4U3XBEMP（ref=4U3XBEMP を保持）を使用；@qq.com 専用・18 歳以上・データライセンス同意文の手入力必須（OVH 仏/米保存）；純テキスト限定・非機密の個人案件専用、同時実行 2〜32"
+    },
     "12zx": {
       "summary": "開発用途限定の公益リレー（OpenAI Responses 対応・GPT-6.3-Astra / 6.2 / 6.1）：招待リンク登録で約 300 サイト内単位、さらに本体サイトの毎日チェックインで貯めた算力を 1:10 で AI トークンへ交換（1日あたり約 100〜1,000 サイト内単位、初日控えめ計上約 400）。",
       "registration": "完全な本体サイト招待リンク https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main を開き、ref=2RC5XYZJ&via=main を保持したまま登録してください（招待コード 2RC5XYZJ が自動連携されます）。www.12zx.net でメール認証と人間確認を済ませて登録した後、https://api.12zx.net にアクセスして本体サイト OIDC SSO でログインします（公益サイト側の独自パスワード登録は停止中）。本体サイトで毎日チェックインとタスクを行い、https://www.12zx.net/products/exchange で交換します（1 算力 = 10 AI トークン）。",
