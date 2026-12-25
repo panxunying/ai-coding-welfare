@@ -69,6 +69,7 @@
     {
       "id": "wuxiankeneng",
       "name": "无限可能 API",
+      "board": "relay",
       "subtitle": "Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图",
       "remarks": "使用本页完整邀请链接（保留 aff=DL3GJB6SVB）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费",
       "recommended": false,
@@ -155,6 +156,7 @@
     {
       "id": "opendesign-router",
       "name": "OpenDesign Router",
+      "board": "relay",
       "subtitle": "GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折",
       "remarks": "GitHub 100K+ Star 开源团队出品；本页链接首单送 1 张额度重置卡，支持 CC Switch 一键接入 Claude Code / Codex，支持支付宝与 Visa / Mastercard 信用卡",
       "recommended": false,
@@ -233,6 +235,7 @@
     {
       "id": "docode",
       "name": "DoCode",
+      "board": "relay",
       "subtitle": "New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上",
       "recommended": false,
       "credits": {
@@ -308,6 +311,7 @@
     {
       "id": "redapi",
       "name": "Redapi",
+      "board": "relay",
       "subtitle": "进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议",
       "remarks": "QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次",
       "recommended": false,
@@ -401,6 +405,7 @@
     {
       "id": "pirten",
       "name": "Pirten 开发者计划",
+      "board": "public",
       "subtitle": "免费无限额度 gpt-6.3-astra · 商业编程对话数据授权合作模式（非公益站），支持 Anthropic Messages + OpenAI Responses（HTTP / WS），仅 QQ 邮箱注册",
       "remarks": "使用本页完整邀请链接（保留 ref=4U3XBEMP）；仅支持 @qq.com 邮箱注册，须年满 18 周岁并手打签署编程对话录制与第三方有偿许可协议（数据存于法/美 OVH 机房）；仅收纯文本，仅限个人非敏感项目，按通过率自动升降并发（初始 2 并发，最高 32 并发）",
       "recommended": false,
@@ -491,6 +496,7 @@
     {
       "id": "12zx",
       "name": "12ZX",
+      "board": "public",
       "subtitle": "限编程用途公益中转 · OpenAI Responses 协议（GPT-6.3-Astra / 6.2 / 6.1）· 邀请注册送约 300 站内刀，主站每日签到领算力按 1:10 兑换（约 100–1,000 站内刀/天）",
       "remarks": "使用本页完整主站链接 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main（保留 ref=2RC5XYZJ）注册后，前往 https://api.12zx.net 选择 12ZX 主站登录；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期",
       "recommended": false,
@@ -579,6 +585,7 @@
     {
       "id": "chatflowsai",
       "name": "ChatflowsAI",
+      "board": "public",
       "subtitle": "GPT-6.2 系列公益站 · 加 TG 群私聊机器人领注册邀请码、新人额度与定时签到（3 额度/小时，每天 24 次）· 站内每日 12:00 签到领 50 站内刀",
       "remarks": "注册邀请码通过加入 TG 群 https://t.me/+FSgo-MTBEN5hNGY0 后私聊群机器人获取，本页链接的 aff 只绑定推荐人；进群私聊机器人还可「领取额度」（新人一键到账）与「立即签到」（3 额度/小时，一天可签 24 次，群里不刷屏），站内控制台每天北京时间 12:00 起亦可签到领 50 站内刀",
       "recommended": false,
@@ -675,6 +682,7 @@
     {
       "id": "omniai",
       "name": "OmniAI",
+      "board": "public",
       "subtitle": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取注册邀请码",
       "remarks": "注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取；用本页链接注册，首次有效调用得 800 站内刀，累计有效消费满 500 站内刀再得 1000 站内刀",
       "recommended": false,
@@ -762,6 +770,7 @@
     {
       "id": "xingchi",
       "name": "星驰管家",
+      "board": "public",
       "subtitle": "通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足",
       "remarks": "倍率 0.25，可用 GPT6a，额度充足；通过本页邀请链接注册领取",
       "recommended": false,
@@ -838,6 +847,7 @@
     {
       "id": "jarvis",
       "name": "贾维斯",
+      "board": "public",
       "subtitle": "Codex 专用公益站 · 通过邀请链接注册后每日签到约 $300，支持 GPT-6.1 Sol / GPT-6.3 Astra",
       "remarks": "使用本页完整邀请链接（保留 aff=EAP5TEKHSWUR）；仅支持 Codex Responses，注册后先到「签到 · 战甲补给」签到",
       "recommended": false,
@@ -1024,6 +1034,7 @@
     {
       "id": "keyruo",
       "name": "KEY RUO",
+      "board": "public",
       "subtitle": "keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录",
       "remarks": "先从本页链接进 TG 群「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，再到 https://www.keyruo.com 注册（或 LINUX DO 登录）后在「兑换」页兑换",
       "recommended": false,
@@ -1220,6 +1231,7 @@
     {
       "id": "openminds",
       "name": "OpenMinds",
+      "board": "public",
       "subtitle": "Codex（GPT）公益站 · 每天北京时间 0 点起「每日领取」把余额补满到 200 站内刀（不累积）· 每天两场 TG 福利码 · 无需邀请码",
       "remarks": "每天北京时间 0 点刷新，在左侧「每日领取」把余额补满到当日额度（最低 200 站内刀，不累积）；TG 频道 https://t.me/openminds_one 每天 16:00、20:00 发福利码",
       "recommended": false,
@@ -1321,6 +1333,7 @@
     {
       "id": "agentrouter",
       "name": "AgentRouter",
+      "board": "public",
       "remarks": "注册需要满 1 年的 GitHub 账号",
       "subtitle": "AI Coding 公益站 · 注册即送额度，签到每日续命",
       "recommended": false,
@@ -1389,6 +1402,7 @@
     {
       "id": "mirasim",
       "name": "Mirasim",
+      "board": "relay",
       "subtitle": "邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度",
       "remarks": "邀请好友最高累计 300 额度，按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量",
       "recommended": false,
@@ -1495,6 +1509,7 @@
     {
       "id": "anyrouter",
       "name": "AnyRouter",
+      "board": "public",
       "remarks": "注册需要 2 级 LinuxDO 账号",
       "subtitle": "New API 中转站 · 注册送 $75，本页邀请码再加 $50，Anthropic 与 OpenAI 两条原生路由都开着",
       "recommended": false,
@@ -1557,6 +1572,7 @@
     {
       "id": "happycode",
       "name": "Happy Code",
+      "board": "relay",
       "subtitle": "注册可获得 $100 额度，加入 QQ 群领取新人体验包",
       "remarks": "需要加 QQ 群 367746547 找群主获取新人体验包",
       "recommended": false,
@@ -1626,6 +1642,7 @@
     {
       "id": "primerelay",
       "name": "Prime Relay",
+      "board": "relay",
       "subtitle": "注册首日可获得 $20 额度，后续支持每日签到",
       "remarks": "需要进qq群,239561070",
       "recommended": false,
@@ -1757,6 +1774,7 @@
     {
       "id": "codex-relay",
       "name": "Codex Relay",
+      "board": "relay",
       "subtitle": "注册可获得 $10 API 额度",
       "recommended": false,
       "panel": "relay",
@@ -2035,6 +2053,7 @@
     {
       "id": "matrix",
       "name": "Matrix",
+      "board": "relay",
       "subtitle": "统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000",
       "recommended": false,
       "panel": "matrix",
@@ -2247,6 +2266,7 @@
     {
       "id": "wanjiadenghuo",
       "name": "万家灯火",
+      "board": "relay",
       "subtitle": "进群绑定 QQ 赠 50 站内刀 GPT 订阅（1 个月）+ ¥2 通用体验额度 · 充值 ¥10 后可每日签到",
       "remarks": "QQ 群 1064350952；50 站内刀仅限 GPT「不降智」分组（1 个月）；体验与签到额度为通用余额",
       "recommended": false,
@@ -2690,6 +2710,7 @@
     {
       "id": "claudeagent",
       "name": "Claude Agent",
+      "board": "relay",
       "subtitle": "限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转（可用 Fable 5.2、Opus 5.5、Sonnet 5.5），有用户反馈回答质量好。",
       "remarks": "Claude 官转按量计费，有用户反馈回答质量好。",
       "recommended": false,

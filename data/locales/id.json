@@ -231,7 +231,7 @@
       ],
       [
         "Apa bedanya relay komunitas gratis dan relay komersial?",
-        "Relay komunitas biasanya memberi kredit pendaftaran dan check-in harian (sering memakai New API), sedangkan relay komersial berfokus pada top-up berbayar dengan promo awal. Keduanya dapat mengubah aturan atau tutup kapan saja."
+        "Perbedaan utamanya ada pada biaya, privasi, dan stabilitas: relay komersial memerlukan pembayaran atau isi saldo (dengan kredit uji coba terbatas), tetapi menawarkan privasi lebih baik, lebih stabil, dan lebih cepat untuk pengembangan harian. Relay publik gratis dapat dipakai tanpa biaya lewat bonus daftar, check-in, atau program data, namun privasinya umumnya lemah (data bisa dipakai untuk melatih atau mengevaluasi model), sering down mendadak, dan lebih lambat — gunakan hanya untuk uji coba gratis dan proyek pribadi non-sensitif. Keduanya tetap perantara pihak ketiga; pakai API resmi untuk rahasia produksi dan kode perusahaan."
       ],
       [
         "Mengapa kredit belum muncul tepat setelah mendaftar?",
@@ -271,7 +271,59 @@
     "listedBadgeLabel": "Terdaftar di",
     "otherSitesTitle": "Layanan terdaftar lainnya",
     "otherSitesHint": "Saat kredit satu layanan habis, coba yang lain—saldo tiap layanan terpisah.",
-    "starFooter": "Merasa terbantu? Beri ⭐ Star — direktori ini diperbarui otomatis setiap kali penawaran berubah."
+    "starFooter": "Merasa terbantu? Beri ⭐ Star — direktori ini diperbarui otomatis setiap kali penawaran berubah.",
+    "boardCompareTitle": "Relay Komersial vs Relay Publik Gratis: Kelebihan & Kekurangan",
+    "boardCompareIntro": "Direktori ini dipisah menjadi dua papan — Relay Komersial dan Relay Publik Gratis — dengan tetap mempertahankan urutan peringkat asli di dalam masing-masing papan. Pilih sesuai anggaran, privasi, dan kebutuhan stabilitas Anda:",
+    "boardCompareColDim": "Aspek",
+    "boardCompareColRelay": "💼 Papan Relay Komersial (Berbayar)",
+    "boardCompareColPublic": "🎁 Papan Relay Publik Gratis (Gratis / Komunitas / Data)",
+    "boardCompareRows": [
+      [
+        "Biaya",
+        "Berbayar / isi saldo (sebagian memberi kredit coba atau check-in terbatas)",
+        "Gratis (bonus daftar, check-in harian, kuota harian gratis, atau program lisensi data)"
+      ],
+      [
+        "Privasi & keamanan data",
+        "Perlindungan privasi lebih baik; umumnya tidak mengumpulkan percakapan untuk melatih model (tetap pihak ketiga — gunakan API resmi untuk rahasia produksi & kode perusahaan)",
+        "Privasi umumnya lemah; sebagian layanan mencatat atau memakai data untuk melatih/mengevaluasi model; jangan pernah kirim data sensitif atau kode perusahaan"
+      ],
+      [
+        "Stabilitas",
+        "Lebih stabil dengan operasional komersial dan risiko mati mendadak lebih rendah",
+        "Tidak stabil; sering gangguan mendadak, pembatasan, perubahan aturan, atau tutup"
+      ],
+      [
+        "Kecepatan",
+        "Respons lebih cepat dengan konkurensi lebih baik",
+        "Umumnya lebih lambat; jam sibuk sering antre, kena rate limit, atau timeout"
+      ],
+      [
+        "Cocok untuk",
+        "Pengembangan utama harian dan proyek yang butuh kecepatan & stabilitas",
+        "Coba gratis, belajar ringan, dan proyek pribadi non-sensitif"
+      ]
+    ],
+    "boardProsLabel": "Kelebihan",
+    "boardConsLabel": "Kekurangan",
+    "boardFitLabel": "Cocok untuk",
+    "boardBelongsTo": "Papan",
+    "boardCount": "{count} situs",
+    "boardDetailsHeader": "{title} — detail ({count} situs)",
+    "boardRelayTitle": "Papan Relay Komersial",
+    "boardRelayShort": "Relay Komersial",
+    "boardRelayTagline": "Berbayar · Privasi lebih baik, lebih stabil & lebih cepat",
+    "boardRelaySummary": "Memerlukan pembayaran atau isi saldo (sebagian menyediakan kredit coba atau check-in kecil). Menawarkan privasi lebih baik, stabilitas lebih tinggi, respons cepat, dan konkurensi lebih baik untuk pengembangan harian.",
+    "boardRelayPros": "Perlindungan privasi lebih baik (umumnya tidak mengumpulkan prompt untuk melatih model), lebih stabil, respons cepat, dan konkurensi lebih baik",
+    "boardRelayCons": "Memerlukan pembayaran / isi saldo (kredit gratis terbatas); tetap proxy pihak ketiga — gunakan API resmi untuk kunci produksi dan kode rahasia",
+    "boardRelayFit": "Pengembangan utama harian dan proyek yang memerlukan kecepatan serta stabilitas konsisten",
+    "boardPublicTitle": "Papan Relay Publik Gratis",
+    "boardPublicShort": "Relay Gratis",
+    "boardPublicTagline": "Gratis · Privasi lemah (data bisa dipakai latih model), sering down & lebih lambat",
+    "boardPublicSummary": "Gratis melalui bonus daftar, check-in harian, kuota gratis, atau program lisensi data. Namun privasi umumnya lemah (data permintaan dapat dicatat atau dipakai melatih/mengevaluasi model), sering down mendadak, dan kecepatan cenderung lambat — hanya untuk uji coba gratis dan proyek pribadi non-sensitif.",
+    "boardPublicPros": "Gratis digunakan (bonus daftar, check-in harian, kuota harian gratis, atau paket gratis) tanpa biaya awal",
+    "boardPublicCons": "Privasi umumnya lemah (sebagian mengumpulkan data untuk melatih atau mengevaluasi model), tidak stabil dengan gangguan mendadak / ubah aturan / tutup, serta umumnya lebih lambat saat jam sibuk",
+    "boardPublicFit": "Uji coba tanpa biaya, latihan ringan, dan proyek pribadi non-sensitif (jangan pernah kirim data pribadi atau kode perusahaan)"
   },
   "sites": {
     "pirten": {

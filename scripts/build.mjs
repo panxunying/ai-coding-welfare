@@ -23,6 +23,7 @@ import { renderComparePage, renderStatusPage, renderChangelogPage } from './lib/
 import { groupByDay, renderAtom } from './lib/changelog.mjs';
 import { EMPTY_HISTORY } from './lib/history.mjs';
 import { auditCredits } from './lib/credits.mjs';
+import { auditBoards } from './lib/boards.mjs';
 import { activeSites, archivedSites } from './lib/archived.mjs';
 import { TRANSLATED_LANGUAGES } from './lib/locales.mjs';
 import { validateCatalog, renderLocalizedReadme, renderLocalizedHome, renderLocalizedSite } from './lib/render-localized.mjs';
@@ -62,6 +63,7 @@ for (const catalog of catalogs) validateCatalog(catalog, reference, allSites);
 // 额度是手工登记的，站点改政策时不会自己变；和接口实测值对不上就提醒一声
 // 归档站已死、不再探测，登记值与接口值对不上也没有意义，跳过
 for (const w of auditCredits(sites, live)) console.warn(`⚠ ${w}`);
+for (const w of auditBoards(sites)) console.warn(`⚠ ${w}`);
 
 await writeFile(p('README.md'), renderReadme({ meta, sites: allSites, live, groups, history }), 'utf8');
 

@@ -11,6 +11,7 @@ import { esc, fmt, pageShell, faqLd, COPY_SCRIPT } from './layout.mjs';
 import { icon } from './changelog.mjs';
 import { coverage } from './history.mjs';
 import { activeSites, archivedSites, archivedAt, archivedReason } from './archived.mjs';
+import { BOARD_META, siteBoard, splitBoards, boardOrderedSites, nonEmptyBoardGroups } from './boards.mjs';
 import { subscriptionPlan, renderSubscription } from './subscription.mjs';
 import { communityBanner } from './community.mjs';
 import { supportsAutoCheckin, ecosystemSectionHtml } from './ecosystem.mjs';
@@ -44,6 +45,8 @@ function accessBlock(site, snap) {
 function siteCard(site, snap, meta, live) {
   const review = reviewOf(meta, live, site.id);
   const sub = subscriptionPlan(site);
+  const board = siteBoard(site);
+  const boardMeta = BOARD_META[board];
   const up = Boolean(snap?.online);
   const p = creditPlan(site, snap);
   const route = signupRoute(snap);
@@ -84,7 +87,7 @@ function siteCard(site, snap, meta, live) {
 
   return `
       <article class="card${site.recommended ? ' featured' : ''}${shut ? ' shut' : ''}">
-        <h3><span class="dot ${up ? 'up' : 'down'}" title="${up ? '在线' : '异常'}"></span>${esc(site.name)}${
+        <h3><span class="dot ${up ? 'up' : 'down'}" title="${up ? '在线' : '异常'}"></span>${esc(site.name)}<span class="tag tag-board tag-${board}">${esc(boardMeta.short)}</span>${
           site.recommended ? '<span class="tag">首推</span>' : ''
         }${shut ? '<span class="tag warn">暂停注册</span>' : ''}</h3>
         <p class="desc">${esc(site.subtitle)}</p>
@@ -198,9 +201,31 @@ function graveyardSection(sites) {
     </section>`;
 }
 
+function boardsCompareHtml() {
+  const cards = ['relay', 'public'].map((id) => {
+    const m = BOARD_META[id];
+    return `
+      <div class="board-compare-card board-compare-${id}">
+        <h3>${m.icon} ${esc(m.title)}</h3>
+        <p class="board-compare-tag">${esc(m.tagline)}</p>
+        <dl class="board-pros-cons">
+          <dt class="pro">优势</dt><dd>${esc(m.pros)}</dd>
+          <dt class="con">劣势</dt><dd>${esc(m.cons)}</dd>
+          <dt class="fit">适用</dt><dd>${esc(m.fitFor)}</dd>
+        </dl>
+      </div>`;
+  });
+  return `
+    <div class="board-compare" aria-label="中转站与公益站利弊对比">${cards.join('')}
+    </div>`;
+}
+
 export function renderHtml({ meta, sites: allSites, live, css, groups = [], history }) {
   // 挂掉的站点不进主列表、不计入任何合计与 ItemList，只进底部坟场区块
   const sites = activeSites(allSites);
+  const grouped = splitBoards(sites);
+  const boardGroups = nonEmptyBoardGroups(sites);
+  const orderedSites = boardOrderedSites(sites);
   const byId = new Map((live?.sites ?? []).map((s) => [s.id, s]));
   const online = sites.filter((s) => byId.get(s.id)?.online).length;
   // 停注的站点不进「新用户能拿多少」的口径，也不当首屏主按钮（详见 lib/signup.mjs）
@@ -213,7 +238,7 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
   const first = openSites.find((s) => s.recommended) ?? openSites[0] ?? null;
   const firstSub = subscriptionPlan(first);
   const deadCount = archivedSites(allSites).length;
-  const desc = `${meta.tagline}。当前收录 ${sites.length} 个站点，${online} 个在线${
+  const desc = `${meta.tagline}。当前收录 ${sites.length} 个站点（中转站 ${grouped.relay.length} 个、公益站 ${grouped.public.length} 个），${online} 个在线${
     closedSites.length ? `、${openSites.length} 个还收新用户` : ''
   }${best ? `，单站首日最高可得 $${best} 免费额度，还收新用户的美元站全注册约 $${total}` : ''}${extra ? `；${extra}` : ''}${
     deadCount ? `；另有 ${deadCount} 个站已停用归档` : ''
@@ -232,6 +257,8 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
     <p class="sub">${esc(meta.tagline)}</p>
     <div class="pills">
       <span class="pill">收录 <b>${sites.length}</b> 站</span>
+      ${boardGroups.length > 1 ? `<a class="pill pill-board pill-relay" href="#relay-board">💼 中转站 <b>${grouped.relay.length}</b> 站</a>` : ''}
+      ${boardGroups.length > 1 ? `<a class="pill pill-board pill-public" href="#public-board">🎁 公益站 <b>${grouped.public.length}</b> 站</a>` : ''}
       <span class="pill">在线 <b>${online}/${sites.length}</b></span>
       ${closedSites.length ? `<span class="pill">可注册 <b>${openSites.length}/${sites.length}</b></span>` : ''}
       ${best ? `<span class="pill">首日最高 <b>$${best}</b></span>` : ''}
@@ -253,8 +280,19 @@ export function renderHtml({ meta, sites: allSites, live, css, groups = [], hist
 ${ecosystemSectionHtml(meta, '')}
 
   <section id="sites">
-    <h2>站点一览</h2>
-    <p class="hint">额度、模型、在线状态由脚本定时抓取站点公开接口自动更新。</p>
+    <h2>站点一览 · 双榜分类</h2>
+    <p class="hint">按「中转站榜单」与「公益站榜单」分组展示，各榜内均按原有推荐顺序排列；额度、模型、在线状态由脚本定时抓取公开接口自动更新。</p>
+    ${boardGroups.length ? boardsCompareHtml() : ''}
+    ${
+      boardGroups.length > 1
+        ? `<nav class="board-nav" aria-label="快速跳转榜单">${boardGroups
+            .map(
+              (g) =>
+                `<a class="board-jump board-jump-${g.id}" href="#${g.id}-board">${g.meta.icon} ${esc(g.meta.title)} <span>${g.sites.length} 站</span></a>`,
+            )
+            .join('')}</nav>`
+        : ''
+    }
     ${
       closedSites.length
         ? `<p class="hint">🟡 ${esc(
@@ -263,10 +301,21 @@ ${ecosystemSectionHtml(meta, '')}
         : ''
     }
     ${extra ? `<p class="hint">${esc(extra)}——各站自有计量单位与美元没有公开换算关系，未计入上面的美元合计。</p>` : ''}
-    <div class="grid">${sites.map((s) => siteCard(s, byId.get(s.id), meta, live)).join('')}
-    </div>
+    ${boardGroups
+      .map(
+        (g) => `
+    <div class="board-group" id="${g.id}-board">
+      <div class="board-header">
+        <h3>${g.meta.icon} ${esc(g.meta.title)} <span class="board-count">${g.sites.length} 站</span></h3>
+        <p class="board-desc">${esc(g.meta.summary)}</p>
+      </div>
+      <div class="grid">${g.sites.map((s) => siteCard(s, byId.get(s.id), meta, live)).join('')}
+      </div>
+    </div>`,
+      )
+      .join('')}
   </section>
-${modelsTable(sites, byId)}
+${modelsTable(orderedSites, byId)}
 ${recentSection(groups, history, sites.map((s) => s.id))}
 ${graveyardSection(allSites)}
   <section id="faq">
@@ -281,8 +330,8 @@ ${COPY_SCRIPT}`;
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: meta.title,
-    numberOfItems: sites.length,
-    itemListElement: sites.map((s, i) => ({
+    numberOfItems: orderedSites.length,
+    itemListElement: orderedSites.map((s, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: s.name,

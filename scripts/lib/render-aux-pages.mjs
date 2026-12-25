@@ -12,6 +12,7 @@ import { esc, fmt, pageShell, breadcrumb, faqLd } from './layout.mjs';
 import { uptime, byDay, coverage } from './history.mjs';
 import { icon } from './changelog.mjs';
 import { activeSites, isArchived } from './archived.mjs';
+import { BOARD_META, siteBoard, boardOrderedSites } from './boards.mjs';
 import { subscriptionPlan } from './subscription.mjs';
 
 /** 一次 Claude Code 往返的 token 量级：系统提示 + 工具结果吃掉大部分输入 */
@@ -64,7 +65,9 @@ function compareRows(sites, byId) {
           : p.note && p.firstDay == null ? '不按赠送额度折算' : '需登录查看';
     // 停注的站点留在表里（老用户还用得上，也方便看它什么时候回来），但额度划掉、不参与「最耐用」排序
     const shut = !acceptsNew(snap);
-    return `<tr${shut ? ' class="shut"' : ''}><td><a href="../sites/${esc(s.id)}/">${esc(s.name)}</a>${
+    const board = siteBoard(s);
+    const boardMeta = BOARD_META[board];
+    return `<tr${shut ? ' class="shut"' : ''}><td><a href="../sites/${esc(s.id)}/">${esc(s.name)}</a> <span class="tag tag-board tag-${board}">${esc(boardMeta.short)}</span>${
       shut ? ' <span class="tag warn">停注</span>' : ''
     }</td><td>${esc(billing)}</td><td>${
       sub ? `<b>${esc(sub.label)}</b>${sub.listPrice ? `<br>官网标价 ${esc(sub.listPrice)}` : ''}<br><small>${esc(p.note ?? '')}</small>` : p.firstDay != null ? `${shut ? '<s>' : ''}${esc(firstDayLabel(p))}${shut ? '</s>' : ''}` : esc(p.note ?? '—')
@@ -73,7 +76,7 @@ function compareRows(sites, byId) {
 }
 
 export function renderComparePage({ meta, sites: allSites, live, css }) {
-  const sites = activeSites(allSites);
+  const sites = boardOrderedSites(activeSites(allSites));
   const byId = new Map((live?.sites ?? []).map((s) => [s.id, s]));
   const url = `${meta.pagesUrl}compare/`;
   // 「最划算」得是新用户真能注册上的站，否则这页给出的答案是个死链
@@ -176,7 +179,7 @@ function dayBars(history, siteId, days) {
 const pct = (u) => (u.enough ? `${u.percent}%` : `样本不足（${u.total} 次）`);
 
 export function renderStatusPage({ meta, sites: allSites, live, css, history }) {
-  const sites = activeSites(allSites);
+  const sites = boardOrderedSites(activeSites(allSites));
   const byId = new Map((live?.sites ?? []).map((s) => [s.id, s]));
   const cov = coverage(history);
   const url = `${meta.pagesUrl}status/`;
@@ -184,8 +187,10 @@ export function renderStatusPage({ meta, sites: allSites, live, css, history }) 
     const snap = byId.get(s.id);
     const u7 = uptime(history, s.id, 7);
     const u30 = uptime(history, s.id, 30);
+    const board = siteBoard(s);
+    const boardMeta = BOARD_META[board];
     return `<tr>
-      <td><a href="../sites/${esc(s.id)}/">${esc(s.name)}</a></td>
+      <td><a href="../sites/${esc(s.id)}/">${esc(s.name)}</a> <span class="tag tag-board tag-${board}">${esc(boardMeta.short)}</span></td>
       <td><span class="dot ${snap?.online ? 'up' : 'down'}"></span> ${snap?.online ? '在线' : '异常'}${
         // 在线 ≠ 收新用户，两件事分开显示，否则这页会被当成「能不能注册」的依据
         acceptsNew(snap) ? '' : ' <span class="tag warn">停注</span>'

@@ -211,7 +211,7 @@ footer a { color: var(--accent-2); }
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--accent-2); outline-offset: 4px;
 }
-.localized a:not(.btn):not(.navlink) { color: var(--accent-2); }
+.localized a:not(.btn):not(.navlink):not(.pill-board):not(.board-jump) { color: var(--accent-2); }
 .localized .card h3 { line-height: 1.5; }
 .localized .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
 .localized .notice { margin: 12px 0; }
@@ -332,4 +332,66 @@ section.ecosystem { padding: 18px 0 12px; }
 }
 @media (max-width: 540px) {
   .eco-links { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- 双榜分类（中转站榜单 vs 公益站榜单） ---------- */
+.pill-board { text-decoration: none; transition: border-color 0.15s ease, background 0.15s ease; }
+.pill-relay { border-color: rgba(124, 92, 255, 0.45); background: rgba(124, 92, 255, 0.1); color: #ddd6fe; }
+.pill-relay:hover { border-color: var(--accent); background: rgba(124, 92, 255, 0.18); }
+.pill-public { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); color: #a7f3d0; }
+.pill-public:hover { border-color: var(--ok); background: rgba(52, 211, 153, 0.18); }
+
+.tag-board { font-weight: 600; vertical-align: middle; }
+.tag-relay { background: rgba(124, 92, 255, 0.18); color: #c4b5fd; border: 1px solid rgba(124, 92, 255, 0.35); }
+.tag-public { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.35); }
+
+.board-compare {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  margin: 0 0 22px;
+}
+.board-compare-card {
+  padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg-soft); display: flex; flex-direction: column; gap: 10px;
+}
+.board-compare-relay { border-color: rgba(124, 92, 255, 0.42); background: linear-gradient(155deg, rgba(124, 92, 255, 0.09), var(--bg-soft) 60%); }
+.board-compare-public { border-color: rgba(52, 211, 153, 0.38); background: linear-gradient(155deg, rgba(52, 211, 153, 0.08), var(--bg-soft) 60%); }
+.board-compare-card h3 { margin: 0; font-size: 18px; color: var(--fg); }
+.board-compare-tag { margin: 0; font-size: 13px; color: var(--fg-dim); }
+.board-pros-cons { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; margin: 4px 0 0; font-size: 13.5px; line-height: 1.6; }
+.board-pros-cons dt {
+  align-self: start; padding: 1px 8px; border-radius: 6px; font-size: 12px; font-weight: 650; white-space: nowrap;
+}
+.board-pros-cons dt.pro { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; }
+.board-pros-cons dt.con { background: rgba(248, 113, 113, 0.14); color: #fca5a5; }
+.board-pros-cons dt.fit { background: rgba(34, 211, 238, 0.14); color: #67e8f9; }
+.board-pros-cons dd { margin: 0; color: var(--fg-dim); }
+
+.board-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.board-jump {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft);
+  color: var(--fg); text-decoration: none; font-size: 14px; font-weight: 600;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.board-jump span { font-size: 12px; color: var(--fg-dim); font-weight: 500; }
+.board-jump-relay { border-color: rgba(124, 92, 255, 0.45); }
+.board-jump-relay:hover { border-color: var(--accent); transform: translateY(-1px); }
+.board-jump-public { border-color: rgba(52, 211, 153, 0.42); }
+.board-jump-public:hover { border-color: var(--ok); transform: translateY(-1px); }
+
+.board-group { margin-top: 28px; scroll-margin-top: 72px; }
+.board-group:first-of-type { margin-top: 12px; }
+.board-header { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.board-header h3 {
+  margin: 0 0 6px; font-size: clamp(18px, 2.4vw, 22px);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.board-count {
+  font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); color: var(--fg-dim);
+}
+.board-desc { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.6; }
+
+@media (max-width: 720px) {
+  .board-compare { grid-template-columns: minmax(0, 1fr); }
 }

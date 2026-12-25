@@ -11,6 +11,7 @@
 {
   "id": "example",                       // 唯一标识，会用在 Codex provider 名里
   "name": "Example",
+  "board": "public",                     // 所属榜单："relay"（中转站榜单）或 "public"（公益站榜单），各榜内保留数组顺序
   "subtitle": "一句话卖点",
   "recommended": false,                  // true 会被标成「首推」
   "panel": "newapi",                     // 面板类型，不填即 newapi，另有 vibecode / matrix / relay / sub2api，见下文

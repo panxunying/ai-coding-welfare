@@ -6,6 +6,7 @@
  * 简介与落地页同一份数据，CI 每 6 小时随 build 重写。
  */
 import { activeSites } from './archived.mjs';
+import { nonEmptyBoardGroups } from './boards.mjs';
 import { acceptsNew } from './signup.mjs';
 import { TRANSLATED_LANGUAGES } from './locales.mjs';
 import { fmt } from './layout.mjs';
@@ -22,17 +23,23 @@ export function renderLlmsTxt({ meta, sites: allSites, live }) {
     const flags = [snap && !snap.online ? '最近一次探测异常' : null, acceptsNew(snap) ? null : '站点自报暂停新用户注册'].filter(Boolean);
     return `- [${md(s.name)}](${base}sites/${s.id}/): ${md(s.subtitle)}${flags.length ? `（${flags.join('；')}）` : ''}`;
   };
+  const boardGroups = nonEmptyBoardGroups(sites);
+  const boardSections = boardGroups.flatMap((g) => [
+    `## ${g.meta.title}`,
+    '',
+    g.meta.summary,
+    '',
+    ...g.sites.map(entry),
+    '',
+  ]);
   return [
     `# ${md(meta.title)}`,
     '',
     `> ${md(meta.tagline)}。当前收录 ${sites.length} 个在架站点，数据更新于 ${fmt(live?.generatedAt)}。`,
     '',
-    '汇总能免费领取额度的 Claude Code / Codex API 中转站与公益站：注册赠送、邀请额度、每日签到、可用模型、在线状态与接入配置，由脚本每 6 小时抓取各站公开接口自动更新。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。',
+    '汇总 Claude Code / Codex API 中转站与公益站，按「中转站榜单」与「公益站榜单」分别整理：中转站通常需要收费但隐私保护相对较好、更稳定、响应更快；公益站可免费使用但普遍隐私较差（部分站点数据可能被用于训练或评估模型）、不稳定经常拉闸、速度一般较慢。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。',
     '',
-    '## 站点',
-    '',
-    ...sites.map(entry),
-    '',
+    ...boardSections,
     '## 横评与数据',
     '',
     `- [按次 vs 按量折算横评](${base}compare/): 把各站首日额度折算成能跑多少次 Claude Code 一问一答`,

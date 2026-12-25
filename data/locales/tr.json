@@ -231,7 +231,7 @@
       ],
       [
         "Ücretsiz topluluk relay’i ile ticari relay arasındaki fark nedir?",
-        "Topluluk relay’leri genelde kayıt kredisi ve günlük check-in sunar (çoğunlukla New API tabanlı); ticari relay’ler ise ücretli bakiye yüklemeye odaklanır ve deneme kredisi verir. İkisi de kuralları değiştirebilir veya kapanabilir."
+        "Temel fark maliyet, gizlilik ve kararlılık dengesidir: Ticari relay’ler ödeme veya yükleme gerektirir (sınırlı deneme kredisiyle), ancak daha iyi gizlilik, kararlılık ve hız sunarak günlük geliştirmeye uygundur. Ücretsiz topluluk relay’leri kayıt hediyesi, günlük giriş veya veri programlarıyla ücretsiz kullanılabilir; ancak gizlilik genelde zayıftır (veriler model eğitimi/değerlendirmesinde kullanılabilir), sık ani kesinti yaşanır ve daha yavaştır — yalnızca ücretsiz deneme ve hassas olmayan kişisel projeler için kullanın. İkisi de üçüncü taraftır; üretim sırları ve şirket kodu için resmî API’leri tercih edin."
       ],
       [
         "Kayıttan hemen sonra kredilerim neden görünmüyor?",
@@ -271,7 +271,59 @@
     "listedBadgeLabel": "Listelendi",
     "otherSitesTitle": "Diğer listelenen servisler",
     "otherSitesHint": "Bir serviste krediniz bittiğinde diğerini deneyin—bakiyeler birbirinden bağımsızdır.",
-    "starFooter": "Faydalı olduysa bir ⭐ Star bırakın — fırsatlar değiştikçe dizin otomatik güncellenir."
+    "starFooter": "Faydalı olduysa bir ⭐ Star bırakın — fırsatlar değiştikçe dizin otomatik güncellenir.",
+    "boardCompareTitle": "Ticari Relay’ler vs Ücretsiz Topluluk Relay’leri: Artılar ve Eksiler",
+    "boardCompareIntro": "Bu dizin, her liste içinde mevcut sıralamayı koruyarak iki ayrı listeye ayrılmıştır: Ticari Relay Listesi ve Ücretsiz Topluluk Relay Listesi. Bütçe, gizlilik ve kararlılık ihtiyacınıza göre seçin:",
+    "boardCompareColDim": "Kriter",
+    "boardCompareColRelay": "💼 Ticari Relay Listesi (Ücretli)",
+    "boardCompareColPublic": "🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz / Veri Paylaşımı)",
+    "boardCompareRows": [
+      [
+        "Maliyet",
+        "Ücretli / bakiye yükleme gerekir (bazıları küçük deneme veya günlük giriş kredisi verir)",
+        "Ücretsiz (kayıt hediyesi, günlük giriş, ücretsiz havuz veya veri lisanslama programları)"
+      ],
+      [
+        "Gizlilik ve veri güvenliği",
+        "Daha iyi gizlilik koruması; genelde model eğitimi için konuşma toplamaz (yine de üçüncü taraftır; üretim anahtarları ve gizli kod için resmî API kullanın)",
+        "Gizlilik genelde zayıftır; bazı servisler verileri model eğitimi veya değerlendirme için kullanır; hassas veri ve şirket kodu asla göndermeyin"
+      ],
+      [
+        "Kararlılık",
+        "Ticari işletim sayesinde daha kararlı, ani kapanma riski daha düşük",
+        "Kararsız; sık ani kesinti, hız sınırı, kural değişikliği veya kapanma yaşanabilir"
+      ],
+      [
+        "Hız",
+        "Daha hızlı yanıt ve daha yüksek eşzamanlılık",
+        "Genelde daha yavaş; yoğun saatlerde kuyruk, hız kısıtlaması veya zaman aşımı sıktır"
+      ],
+      [
+        "Uygun kullanım",
+        "Günlük ana geliştirme ve hız/kararlılık gerektiren projeler",
+        "Sıfır maliyetli deneme, hafif öğrenme ve hassas olmayan kişisel projeler"
+      ]
+    ],
+    "boardProsLabel": "Artılar",
+    "boardConsLabel": "Eksiler",
+    "boardFitLabel": "Uygun kullanım",
+    "boardBelongsTo": "Liste",
+    "boardCount": "{count} site",
+    "boardDetailsHeader": "{title} — ayrıntılar ({count} site)",
+    "boardRelayTitle": "Ticari Relay Listesi",
+    "boardRelayShort": "Ticari Relay",
+    "boardRelayTagline": "Ücretli · Daha iyi gizlilik, daha kararlı ve daha hızlı",
+    "boardRelaySummary": "Ödeme veya bakiye yükleme gerektirir (bazıları küçük deneme veya günlük giriş kredisi sunar). Daha güçlü gizlilik, daha yüksek kararlılık, hızlı yanıt ve iyi eşzamanlılık ile günlük ana geliştirme için uygundur.",
+    "boardRelayPros": "Daha iyi gizlilik koruması (genelde model eğitimi için veri toplamaz), daha kararlı çalışma, hızlı yanıt ve yüksek eşzamanlılık",
+    "boardRelayCons": "Ödeme / bakiye yükleme gerekir (ücretsiz deneme kredisi sınırlı); yine de üçüncü taraf proxy’dir — üretim anahtarları ve şirket kodu için resmî API kullanın",
+    "boardRelayFit": "Günlük ana geliştirme ve tutarlı hız ile kararlılık gerektiren projeler",
+    "boardPublicTitle": "Ücretsiz Topluluk Relay Listesi",
+    "boardPublicShort": "Ücretsiz Relay",
+    "boardPublicTagline": "Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş",
+    "boardPublicSummary": "Kayıt hediyeleri, günlük giriş, ücretsiz havuzlar veya veri lisanslama programlarıyla ücretsiz kullanılır. Ancak gizlilik genelde zayıftır (veriler model eğitimi/değerlendirmesi için kullanılabilir), ani kesintiler sıktır ve hız genelde daha yavaştır — yalnızca ücretsiz deneme ve hassas olmayan kişisel işler için önerilir.",
+    "boardPublicPros": "Ön ödeme olmadan ücretsiz kullanım (kayıt kredisi, günlük giriş, ücretsiz günlük havuz veya ücretsiz planlar)",
+    "boardPublicCons": "Genelde zayıf gizlilik (bazıları istek verilerini model eğitimi/değerlendirmesi için toplar), sık ani kesinti / kural değişikliği / kapanma ile kararsız, yoğun saatlerde yavaş ve limitli",
+    "boardPublicFit": "Sıfır maliyetli deneme, hafif pratik ve hassas olmayan kişisel projeler (asla özel veya şirket kodu göndermeyin)"
   },
   "sites": {
     "pirten": {

@@ -231,7 +231,7 @@
       ],
       [
         "Quelle différence entre un relais communautaire gratuit et un relais commercial ?",
-        "Les relais communautaires offrent généralement des crédits à l’inscription et un check-in quotidien (souvent sous New API), tandis que les relais commerciaux misent sur les recharges payantes avec un bonus d’essai. Les deux peuvent modifier leurs règles ou fermer à tout moment."
+        "La différence tient au compromis coût / confidentialité / stabilité : les relais commerciaux sont payants (avec quelques crédits d’essai), mais offrent une meilleure confidentialité, plus de stabilité et une meilleure vitesse pour un usage quotidien. Les relais publics gratuits permettent de démarrer sans payer via bonus, check-ins ou accords de données, mais ont généralement une faible confidentialité (les données peuvent servir à entraîner ou évaluer des modèles), subissent des pannes fréquentes et sont plus lents — à réserver aux essais gratuits et projets personnels non sensibles. Les deux restent des tiers : privilégiez les API officielles pour vos secrets et code professionnel."
       ],
       [
         "Pourquoi mes crédits n’apparaissent-ils pas juste après l’inscription ?",
@@ -271,7 +271,59 @@
     "listedBadgeLabel": "Référencé sur",
     "otherSitesTitle": "Autres services référencés",
     "otherSitesHint": "Quand un service n’a plus de crédits, passez au suivant—chaque solde est indépendant.",
-    "starFooter": "Utile ? Laissez une ⭐ Star — le répertoire se met à jour automatiquement dès que les offres évoluent."
+    "starFooter": "Utile ? Laissez une ⭐ Star — le répertoire se met à jour automatiquement dès que les offres évoluent.",
+    "boardCompareTitle": "Relais commerciaux vs Relais publics gratuits : avantages et inconvénients",
+    "boardCompareIntro": "Cet annuaire est divisé en deux classements — Relais commerciaux et Relais publics gratuits — en conservant l’ordre d’origine dans chaque liste. Choisissez selon votre budget, vos exigences de confidentialité et de stabilité :",
+    "boardCompareColDim": "Critère",
+    "boardCompareColRelay": "💼 Relais commerciaux (Payant)",
+    "boardCompareColPublic": "🎁 Relais publics gratuits (Gratuit / Communauté / Données)",
+    "boardCompareRows": [
+      [
+        "Coût",
+        "Payant / recharge requise (certains offrent un petit crédit d’essai ou check-in)",
+        "Gratuit (crédits d’inscription, check-in quotidien, quotas gratuits ou programmes de données)"
+      ],
+      [
+        "Confidentialité et sécurité",
+        "Meilleure protection de la vie privée ; en général non destiné à collecter vos échanges pour entraîner des modèles (reste un tiers : utilisez les API officielles pour les secrets et le code sensible)",
+        "Confidentialité généralement faible ; certains services journalisent ou utilisent vos requêtes pour entraîner/évaluer des modèles ; n’envoyez jamais de données sensibles ou de code d’entreprise"
+      ],
+      [
+        "Stabilité",
+        "Plus stable grâce à une exploitation commerciale et moins de coupures brutales",
+        "Instable, avec pannes fréquentes, coupures soudaines, changements de règles ou fermetures"
+      ],
+      [
+        "Vitesse",
+        "Réponses plus rapides et meilleure concurrence",
+        "Généralement plus lent, avec files d’attente, limitations ou timeouts aux heures de pointe"
+      ],
+      [
+        "Adapté pour",
+        "Développement principal quotidien et projets exigeant vitesse et stabilité",
+        "Découverte sans frais, apprentissage léger et projets personnels non sensibles"
+      ]
+    ],
+    "boardProsLabel": "Avantages",
+    "boardConsLabel": "Inconvénients",
+    "boardFitLabel": "Adapté pour",
+    "boardBelongsTo": "Classement",
+    "boardCount": "{count} sites",
+    "boardDetailsHeader": "{title} — détails ({count} sites)",
+    "boardRelayTitle": "Classement des Relais Commerciaux",
+    "boardRelayShort": "Relais commercial",
+    "boardRelayTagline": "Payant · Meilleure confidentialité, plus stable et plus rapide",
+    "boardRelaySummary": "Nécessite un paiement ou une recharge (certains offrent un petit crédit de bienvenue ou check-in). Offre une meilleure confidentialité, une plus grande stabilité, des réponses plus rapides et une meilleure concurrence pour le développement quotidien.",
+    "boardRelayPros": "Meilleure confidentialité (en général pas de collecte pour l’entraînement de modèles), service plus stable, réponses rapides et meilleure concurrence",
+    "boardRelayCons": "Payant / recharge nécessaire (crédits gratuits limités) ; reste un intermédiaire tiers — utilisez les API officielles pour les secrets de production",
+    "boardRelayFit": "Développement principal quotidien et projets exigeant rapidité et fiabilité",
+    "boardPublicTitle": "Classement des Relais Publics Gratuits",
+    "boardPublicShort": "Relais gratuit",
+    "boardPublicTagline": "Gratuit · Confidentialité faible (données parfois utilisées pour l’entraînement), instable et plus lent",
+    "boardPublicSummary": "Gratuit via crédits d’inscription, check-ins quotidiens, quotas gratuits ou programmes de licence de données. Toutefois, la confidentialité est généralement faible (vos requêtes peuvent être enregistrées ou utilisées pour entraîner des modèles), les coupures sont fréquentes et la vitesse plus lente — réservé aux essais gratuits et projets personnels non sensibles.",
+    "boardPublicPros": "Gratuit (crédits de bienvenue, check-ins quotidiens, quotas journaliers ou offres gratuites) sans coût initial",
+    "boardPublicCons": "Confidentialité généralement faible (certains exploitent les données pour entraîner ou évaluer des modèles), instable avec pannes soudaines / changements de règles / fermetures, et vitesse souvent plus lente",
+    "boardPublicFit": "Essais sans frais, apprentissage léger et projets personnels non sensibles (ne jamais envoyer de code privé ou d’entreprise)"
   },
   "sites": {
     "pirten": {
