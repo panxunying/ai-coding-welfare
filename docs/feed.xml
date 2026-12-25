@@ -5,8 +5,16 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-24T22:58:06.003Z</updated>
+  <updated>2026-12-25T01:33:08.093Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-25 · 1 项变动</title>
+    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-25"/>
+    <id>tag:panxunying.github.io,2026-12-25:changelog</id>
+    <updated>2026-12-25T01:33:08.093Z</updated>
+    <summary>新收录 Pirten 开发者计划：默认无限额度免费使用 gpt-6.3-astra（商业数据授权合作模式，须签署编程对话录制与第三方有偿许可协议后开通；无充值，不计入跨站美元合计）</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 Pirten 开发者计划：默认无限额度免费使用 gpt-6.3-astra（商业数据授权合作模式，须签署编程对话录制与第三方有偿许可协议后开通；无充值，不计入跨站美元合计）&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-23 · 2 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-23"/>
@@ -318,13 +326,5 @@
     <updated>2026-10-01T13:19:30.118Z</updated>
     <summary>FlushAPI 探测不到了：注册页与公开接口都没响应（另有 1 项变动）</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;🔴 FlushAPI 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🆕 新收录 OmniRush：每周免费 50M tokens（5000 万），通过本页邀请链接额外 +5M tokens（500 万）；按投稿信息登记，实际到账与适用条件以控制台为准。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-09-30 · 1 项变动</title>
-    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-09-30"/>
-    <id>tag:panxunying.github.io,2026-09-30:changelog</id>
-    <updated>2026-09-30T10:16:41.500Z</updated>
-    <summary>新收录 Conduit：注册送 $500</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🆕 新收录 Conduit：注册送 $500&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

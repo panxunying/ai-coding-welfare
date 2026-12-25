@@ -5,10 +5,10 @@
 <p align="center">Passerelles communautaires, crédits d'API gratuits et offres abordables pour Claude Code, Codex et d'autres outils de développement IA.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sites-20%20sites-blue" alt="Sites">
-  <img src="https://img.shields.io/badge/En%20ligne-20%2F20-brightgreen" alt="En ligne">
+  <img src="https://img.shields.io/badge/Sites-21%20sites-blue" alt="Sites">
+  <img src="https://img.shields.io/badge/En%20ligne-21%2F21-brightgreen" alt="En ligne">
   <img src="https://img.shields.io/badge/Max%20jour%201-Jusqu%E2%80%99%C3%A0%20%241000-success" alt="Max jour 1">
-  <img src="https://img.shields.io/badge/Instantan%C3%A9%20mis%20%C3%A0%20jour-2026--12--24%2022.58%20UTC-informational" alt="Instantané mis à jour">
+  <img src="https://img.shields.io/badge/Instantan%C3%A9%20mis%20%C3%A0%20jour-2026--12--25%2001.33%20UTC-informational" alt="Instantané mis à jour">
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router Inscription</b></a> ·
   <a href="https://docode.cc/register?aff=zMRe"><b>DoCode Inscription</b></a> ·
   <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi Inscription</b></a> ·
+  <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 Inscription</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Inscription</b></a> ·
   <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Inscription</b></a> ·
   <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Inscription</b></a> ·
@@ -70,6 +71,7 @@ Guide traduit des services répertoriés. Les montants, identifiants de modèles
 | **OpenDesign Router** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-opendesign-router) | **Non précisé publiquement** | — | Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 et 100+ modèles** | [Ouvrir le service / s'inscrire →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | Inclus dans le lien | Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard. |
 | **DoCode** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-docode) | **300 unités internes (non USD)** | Inscription 50 unités internes (non USD) + Bonus de parrainage 250 unités internes (non USD) | Tirage au sort gratuit + coupons de réduction sur recharge | Anthropic + OpenAI | Voir le tableau de bord | [Ouvrir le service / s'inscrire →](https://docode.cc/register?aff=zMRe) | `zMRe` | Rejoignez le groupe QQ pour débloquer bien d'autres avantages |
 | **Redapi** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-redapi) | **50 unités internes (non USD) + 0.5 unités internes (non USD) solde général** | À réclamer après avoir rejoint QQ et lié votre compte 50 unités internes (non USD) + 0.5 unités internes (non USD) solde général | Check-in avec /签到 dans le groupe QQ ; récompenses et conditions selon les règles du groupe | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / modèles chinois** | [Ouvrir le service / s'inscrire →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | Inclus dans le lien | Groupe QQ 894796942 : envoyez « /绑定 » suivi de votre e-mail d'inscription pour réclamer ; une fois par compte du site et par compte QQ |
+| **Pirten 开发者计划** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-pirten) | **Non précisé publiquement** | — | Quota illimité par défaut (concurrence dynamique de 2 à 32 selon le taux de réussite ; pas de check-in). | Anthropic + OpenAI | **gpt-6.3-astra** | [Ouvrir le service / s'inscrire →](https://free.pirten.com/?ref=4U3XBEMP) | Inclus dans le lien | Utilisez https://free.pirten.com/?ref=4U3XBEMP (gardez ref=4U3XBEMP) ; @qq.com uniquement, 18+ et consentement saisi manuellement pour la licence de données (OVH FR/US) ; texte seul, projets personnels non sensibles uniquement, concurrence 2–32 |
 | **12ZX** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-12zx) | **≈400 unités internes (non USD)** | Bonus de parrainage 300 unités internes (non USD) + 1er check-in ≈100 unités internes (non USD) | ≈100 unités internes (non USD)/jour · Check-in quotidien | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Ouvrir le service / s'inscrire →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Inclus dans le lien | Inscrivez-vous via https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange |
 | **ChatflowsAI** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-chatflowsai) | **50 unités internes (non USD)** | 1er check-in 50 unités internes (non USD) | 50 unités internes (non USD)/jour · Check-in quotidien | Voir le tableau de bord | **GPT-6.2 série** | [Ouvrir le service / s'inscrire →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Inclus dans le lien | Obtenez le code d'invitation en rejoignant le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0 et en contactant le bot en message privé ; l'aff de cette page lie uniquement le parrain. Contactez le bot en privé pour le crédit de bienvenue et les check-ins horaires (3 unités/heure, 24 fois/jour ; sans spam dans le groupe) ; la console offre aussi 50 unités internes par jour dès 12:00 heure de Pékin |
 | **OmniAI** | 🟢 Accessible | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 unités internes (non USD)** | Bonus de parrainage 800 unités internes (non USD) | Non précisé publiquement | Voir le tableau de bord | **GPT-6 série** | [Ouvrir le service / s'inscrire →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Inclus dans le lien | Code d'invitation via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) ; inscrivez-vous via le lien de cette page pour recevoir 800 unités internes après votre premier appel valide, plus 1000 après 500 de consommation valide |
@@ -87,7 +89,7 @@ Guide traduit des services répertoriés. Les montants, identifiants de modèles
 | **万家灯火** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 unités internes (non USD) + ¥2 crédit général d'essai** | À réclamer après avoir rejoint QQ et lié votre compte 50 unités internes (non USD) + ¥2 crédit général d'essai | Après recharge de 10 CNY : 0,1 à 1 CNY aléatoire en solde général par check-in quotidien | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / modèles chinois** | [Ouvrir le service / s'inscrire →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Inclus dans le lien | Rejoignez le groupe QQ 1064350952 et liez QQ pour réclamer ; 50 unités couvrent uniquement le groupe GPT désigné pendant un mois, tandis que les crédits d'essai/check-in vont au solde général |
 | **Claude Agent** | 🟢 Accessible | [Écrire un avis](https://ai.6659993.xyz/t/site-claudeagent) | **Non précisé publiquement** | — | Pas de check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Ouvrir le service / s'inscrire →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Inclus dans le lien | Un utilisateur signale une bonne qualité de réponse sur le relais Claude facturé à l'usage. |
 
-> **Instantané mis à jour:** `2026-12-24 22:58 UTC` · Crédit du premier jour = inscription + parrainage + premier check-in (ou un quota quotidien). Ce sont des soldes propres à chaque service, pas de l'argent réel. Les points, unités internes, forfaits payants, services archivés et inscriptions fermées sont exclus du total en USD. Les conditions et montants réels peuvent varier.
+> **Instantané mis à jour:** `2026-12-25 01:33 UTC` · Crédit du premier jour = inscription + parrainage + premier check-in (ou un quota quotidien). Ce sont des soldes propres à chaque service, pas de l'argent réel. Les points, unités internes, forfaits payants, services archivés et inscriptions fermées sont exclus du total en USD. Les conditions et montants réels peuvent varier.
 >
 > « Note utilisateurs » provient du [Forum Tokenhub FREE](https://ai.6659993.xyz/ratings), ne compte que les membres vérifiés et se met à jour avec cette page. Les opérateurs ne peuvent ni noter leur propre service ni payer pour modifier la note.
 >
@@ -135,8 +137,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Statut**: Accessible
 - **Version du panel**: 0.2.27
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 492 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 588 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Utilisez le lien de parrainage complet (conservez aff=DL3GJB6SVB) ; vérification par e-mail @qq.com uniquement, taux de recharge 1:1 en RMB et multiplicateur texte par défaut 0,12x avec facturation optimisée sur cache
 
 
@@ -219,8 +221,8 @@ Non précisé publiquement
 - **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Crédits quotidiens**: Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise.
 - **Statut**: Accessible
-- **Latence API**: 188 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 191 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard.
 
 
@@ -325,8 +327,8 @@ Non précisé publiquement
 - **Crédits quotidiens**: Tirage au sort gratuit + coupons de réduction sur recharge
 - **Statut**: Accessible
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 476 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 623 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Rejoignez le groupe QQ pour débloquer bien d'autres avantages
 
 
@@ -433,8 +435,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 2.32.1
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 720 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 643 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Groupe QQ 894796942 : envoyez « /绑定 » suivi de votre e-mail d'inscription pour réclamer ; une fois par compte du site et par compte QQ
 
 
@@ -522,6 +524,112 @@ Non précisé publiquement
 
 ---
 
+### 🟢 Pirten 开发者计划
+
+> Partenariat commercial de données de programmation (pas un relais associatif) offrant gpt-6.3-astra gratuit et illimité par défaut via Anthropic Messages et OpenAI Responses (HTTP et WebSocket) ; inscription @qq.com uniquement et accord de licence de données requis.
+
+<a href="https://free.pirten.com/?ref=4U3XBEMP"><img src="https://img.shields.io/badge/S%E2%80%99inscrire-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="S’inscrire Pirten 开发者计划"></a>
+
+[Ouvrir le service / s'inscrire →](https://free.pirten.com/?ref=4U3XBEMP) · [Détails](https://panxunying.github.io/ai-coding-welfare/fr/sites/pirten/) · [Écrire un avis →](https://ai.6659993.xyz/t/site-pirten)
+
+
+- **Crédits du premier jour / forfait**: Non précisé publiquement
+- **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-pirten)
+- **Crédits quotidiens**: Quota illimité par défaut (concurrence dynamique de 2 à 32 selon le taux de réussite ; pas de check-in).
+- **Statut**: Accessible
+- **Méthodes de connexion**: E-mail / Mot de passe
+- **Latence API**: 964 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
+- **Remarques**: Utilisez https://free.pirten.com/?ref=4U3XBEMP (gardez ref=4U3XBEMP) ; @qq.com uniquement, 18+ et consentement saisi manuellement pour la licence de données (OVH FR/US) ; texte seul, projets personnels non sensibles uniquement, concurrence 2–32
+
+
+#### Conditions d'inscription
+
+Ouvrez le lien de parrainage complet https://free.pirten.com/?ref=4U3XBEMP en conservant ref=4U3XBEMP (aucun code manuel requis). Seules les adresses @qq.com avec code de vérification et Cloudflare Turnstile sont acceptées ; aucun OAuth tiers n’est activé. Après connexion, complétez l’accord sur /contribute (vérification 18+, quatre cases à cocher et saisie manuelle de la déclaration sans coller) pour générer automatiquement votre clé API.
+
+#### Récompenses, limites et remarques importantes
+
+Présenté explicitement comme un partenariat commercial et non comme un service communautaire gratuit : en échange d’un accès gratuit et illimité à gpt-6.3-astra (sans recharge), vos sessions de code anonymisées servent à l’entraînement, à l’évaluation et à la licence payante auprès de tiers (aucune rémunération ni partage de revenus ; retrait du consentement possible). Les données sont hébergées chez OVH France et OVH-US Virginie. N’envoyez jamais de code professionnel, de données clients, de secrets ou d’informations privées — réservez-le à des projets personnels non sensibles dans un conteneur ou dossier isolé. Compatible avec OpenAI/Codex Responses sur https://free.pirten.com/v1 (HTTP et WebSocket ; /v1/chat/completions désactivé par défaut) et Anthropic Messages sur https://free.pirten.com avec Codex CLI, Claude Code, OpenCode ou Cline. Requêtes texte uniquement (images, audio et fichiers joints refusés). La concurrence s’ajuste automatiquement de 2 à 32 selon le taux d’approbation (5 sessions évaluées à ≥80 % passent à 4 ; max 100 appels par session). Le parrainage offre +¥2 de crédit carte cadeau JD par filleul qualifié (10 sessions multi-tours, validation manuelle, non retirable), exclu des totaux USD. Paramètres publics et endpoints /v1 vérifiés le 2026-12-25 ; quota illimité et règles d’évaluation issus de la page d’accueil officielle et de l’Issue #267.
+
+#### Configuration du client
+
+Créez une clé API dans le tableau de bord du service et utilisez uniquement un modèle autorisé sur votre compte. Les URL de base Anthropic n'incluent pas /v1 ; celles compatibles OpenAI l'incluent généralement. La présence d'un endpoint de protocole ne garantit pas l'accès à tous les modèles ou clients.
+
+<details open><summary><b>Claude Code (compatible Anthropic, Base URL sans /v1)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://free.pirten.com"
+export ANTHROPIC_AUTH_TOKEN="VOTRE_CLE_API"
+export ANTHROPIC_MODEL="<vérifier l’ID du modèle dans le tableau de bord>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://free.pirten.com"
+$env:ANTHROPIC_AUTH_TOKEN = "VOTRE_CLE_API"
+$env:ANTHROPIC_MODEL = "<vérifier l’ID du modèle dans le tableau de bord>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI Responses, à ajouter dans ~/.codex/config.toml)</b></summary>
+
+```toml
+model = "gpt-6.3-astra"
+model_provider = "pirten"
+
+[model_providers.pirten]
+name = "Pirten 开发者计划"
+base_url = "https://free.pirten.com/v1"
+env_key = "PIRTEN_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
+```
+
+</details>
+
+<details><summary><b>OpenAI Responses SDK / Codex et clients compatibles</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="VOTRE_CLE_API", base_url="https://free.pirten.com/v1")
+resp = client.responses.create(model="gpt-6.3-astra", input="ping", stream=True)
+for event in resp:
+    print(event)
+```
+
+L’API Responses exige le streaming activé ; définissez Base URL = `https://free.pirten.com/v1` et utilisez la clé API de votre tableau de bord.
+
+</details>
+
+<details><summary><b>Test de connectivité</b></summary>
+
+```bash
+curl -s "https://free.pirten.com/v1/responses" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://free.pirten.com`
+- OpenAI Base URL: `https://free.pirten.com/v1`
+- [Documentation du fournisseur (peut être en chinois)](https://free.pirten.com/contribute)
+
+#### Instantané public des modèles
+
+Seuls les modèles renvoyés par l'instantané public sont listés ; l'absence de données ne signifie pas l'absence de modèles. Vérifiez les prix actuels, les groupes de votre compte et la disponibilité dans le tableau de bord. Les tarifs par requête ne sont pas des tarifs par token.
+
+Non précisé publiquement
+
+[Notes complètes de la source (chinois)](https://panxunying.github.io/ai-coding-welfare/sites/pirten/)
+
+---
+
 ### 🟢 12ZX
 
 > Relais public réservé au codage prenant en charge OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1) : environ 300 unités internes à l'inscription par parrainage plus des points de check-in quotidien sur le site principal échangés à 1:10 en tokens IA (environ 100 à 1 000 unités internes/jour ; plancher prudent de 400 unités internes le premier jour).
@@ -536,8 +644,8 @@ Non précisé publiquement
 - **Bonus de parrainage**: 300 unités internes (non USD)
 - **Crédits quotidiens**: ≈100 unités internes (non USD)/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Latence API**: 791 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 840 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Inscrivez-vous via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange
 
 
@@ -622,8 +730,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.18
 - **Méthodes de connexion**: LinuxDO / E-mail / Mot de passe
-- **Latence API**: 776 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 750 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Obtenez le code d'invitation en rejoignant le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0 et en contactant le bot en message privé ; l'aff de cette page lie uniquement le parrain. Contactez le bot en privé pour le crédit de bienvenue et les check-ins horaires (3 unités/heure, 24 fois/jour ; sans spam dans le groupe) ; la console offre aussi 50 unités internes par jour dès 12:00 heure de Pékin
 
 
@@ -669,8 +777,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.18-upstreamhdr-keylimit
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 779 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 822 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Code d'invitation via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) ; inscrivez-vous via le lien de cette page pour recevoir 800 unités internes après votre premier appel valide, plus 1000 après 500 de consommation valide
 
 
@@ -714,8 +822,8 @@ Non précisé publiquement
 - **Inscrivez-vous via ce lien de parrainage**: $1000
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Latence API**: 1219 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 994 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Multiplicateur 0.25, GPT6a et crédits généreux ; utilisez ce lien de parrainage pour obtenir la récompense d'inscription
 
 
@@ -759,8 +867,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.29
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 929 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 745 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Inscrivez-vous via le lien de parrainage complet, conservez aff=EAP5TEKHSWUR, faites le check-in d'abord et utilisez l'endpoint OpenAI Responses sur https://jarvisai.to/v1
 
 
@@ -848,8 +956,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.30
 - **Méthodes de connexion**: LinuxDO / E-mail / Mot de passe
-- **Latence API**: 955 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 924 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Rejoignez le groupe Telegram « keyruo公益 » via le lien de cette page et contactez le bot en message privé pour un code de 100 points, puis inscrivez-vous sur https://www.keyruo.com (ou via LINUX DO) et activez-le sur la page « 兑换 »
 
 
@@ -954,8 +1062,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.29
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 921 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 837 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Réinitialisation à 00:00 heure de Pékin : « 每日领取 » complète le solde jusqu'au quota du jour (au moins 200 unités internes, sans report) ; codes bonus à 16:00 et 20:00 sur https://t.me/openminds_one
 
 
@@ -1002,7 +1110,7 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: init-20260918-cbda758f
 - **Méthodes de connexion**: GitHub / LinuxDO
-- **Latence API**: 230 ms
+- **Latence API**: 317 ms
 - **Instantané mis à jour**: 2026-09-23 14:55 UTC
 - **Remarques**: L'inscription exige un compte GitHub âgé d'au moins 1 an
 
@@ -1115,8 +1223,8 @@ Seuls les modèles renvoyés par l'instantané public sont listés ; l'absence d
 - **Bonus de parrainage**: $10
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Latence API**: 2336 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 2768 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Les paliers de parrainage cumulent jusqu'à 300 crédits, soit environ US$3 000 d'usage GPT au tarif temporaire 10× tokens de GPT-6.2
 
 
@@ -1160,8 +1268,8 @@ Non précisé publiquement
 - **Bonus de parrainage**: $50
 - **Crédits quotidiens**: $25/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Latence API**: 149 ms
-- **Instantané mis à jour**: 2026-12-24 22:58 UTC
+- **Latence API**: 178 ms
+- **Instantané mis à jour**: 2026-12-25 01:33 UTC
 - **Remarques**: L'inscription exige un compte LinuxDO de niveau 2
 
 
@@ -1267,8 +1375,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.0.160
 - **Méthodes de connexion**: OIDC (NodeLoc) / E-mail / Mot de passe
-- **Latence API**: 1654 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 2345 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Rejoignez le groupe QQ 367746547 et demandez au propriétaire du groupe le pack d'essai pour nouveaux utilisateurs
 
 
@@ -1310,8 +1418,8 @@ Non précisé publiquement
 - **Inscription**: $20
 - **Crédits quotidiens**: Check-in quotidien disponible
 - **Statut**: Accessible
-- **Latence API**: 1696 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 2247 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Obligation de rejoindre le groupe QQ 239561070
 
 
@@ -1392,8 +1500,8 @@ Non précisé publiquement
 - **Inscription**: $10
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Latence API**: 2266 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 2791 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 
 
 #### Conditions d'inscription
@@ -1434,8 +1542,8 @@ Non précisé publiquement
 - **Bonus de parrainage**: 600 points
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Latence API**: 210 ms
-- **Instantané mis à jour**: 2026-12-24 22:58 UTC
+- **Latence API**: 239 ms
+- **Instantané mis à jour**: 2026-12-25 01:33 UTC
 
 
 #### Conditions d'inscription
@@ -1479,8 +1587,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 2.32.1
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 2043 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 2920 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Rejoignez le groupe QQ 1064350952 et liez QQ pour réclamer ; 50 unités couvrent uniquement le groupe GPT désigné pendant un mois, tandis que les crédits d'essai/check-in vont au solde général
 
 
@@ -1583,8 +1691,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: v1.0.0-rc.21-rentals-v94-20261224
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 2258 ms
-- **Instantané mis à jour**: 2026-12-24 22:57 UTC
+- **Latence API**: 2817 ms
+- **Instantané mis à jour**: 2026-12-25 01:32 UTC
 - **Remarques**: Un utilisateur signale une bonne qualité de réponse sur le relais Claude facturé à l'usage.
 
 
@@ -1695,7 +1803,7 @@ Ne sont plus recommandés pour l'inscription, inclus dans les totaux ni sondés.
 
 ## 🔔 Être prévenu quand les crédits changent
 
-La CI interroge les endpoints publics toutes les 6 heures et compare chaque champ avec la capture précédente (471 échantillons sur ≈125.6 jours). Changements de crédits, pannes, retours en ligne et tarifs sont enregistrés automatiquement :
+La CI interroge les endpoints publics toutes les 6 heures et compare chaque champ avec la capture précédente (472 échantillons sur ≈125.7 jours). Changements de crédits, pannes, retours en ligne et tarifs sont enregistrés automatiquement :
 
 - Cliquez sur Watch → Custom → Releases en haut à droite sur GitHub pour recevoir un e-mail lors des changements majeurs
 - Abonnez-vous via [Flux Atom (chinois)](https://panxunying.github.io/ai-coding-welfare/feed.xml) dans un lecteur RSS, Feedly ou bot Telegram
