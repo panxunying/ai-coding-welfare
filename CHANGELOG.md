@@ -8,6 +8,10 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 ## 2026-12-26
 
+- 🟢 无限可能 API 恢复在线 <sub>13:09 UTC</sub>
+- 🟢 DoCode 恢复在线 <sub>13:09 UTC</sub>
+- 🟢 Mirasim 恢复在线 <sub>13:09 UTC</sub>
+- 🟢 Claude Agent 恢复在线 <sub>13:09 UTC</sub>
 - 🔴 无限可能 API 探测不到了：注册页与公开接口都没响应 <sub>05:57 UTC</sub>
 - 🔴 DoCode 探测不到了：注册页与公开接口都没响应 <sub>05:57 UTC</sub>
 - 🔴 Mirasim 探测不到了：注册页与公开接口都没响应 <sub>05:57 UTC</sub>
