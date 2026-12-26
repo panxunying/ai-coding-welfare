@@ -6,6 +6,13 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-26
+
+- 🔴 无限可能 API 探测不到了：注册页与公开接口都没响应 <sub>05:57 UTC</sub>
+- 🔴 DoCode 探测不到了：注册页与公开接口都没响应 <sub>05:57 UTC</sub>
+- 🔴 Mirasim 探测不到了：注册页与公开接口都没响应 <sub>05:57 UTC</sub>
+- 🔴 Claude Agent 探测不到了：注册页与公开接口都没响应 <sub>05:57 UTC</sub>
+
 ## 2026-12-25
 
 - 🟢 Claude Agent 恢复在线 <sub>21:25 UTC</sub>
@@ -311,15 +318,5 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 ## 2026-08-28
 
 - 🔴 RawChat 公益站 探测不到了：注册页与公开接口都没响应 <sub>22:22 UTC</sub>
-
-## 2026-08-26
-
-- 💰 AgentRouter 邀请他人的奖励 $150 → $50 <sub>11:42 UTC</sub>
-- ➕ AgentRouter 上线模型：deepseek-v4-flash、glm-5.3 <sub>11:42 UTC</sub>
-- 🏷️ AgentRouter claude-opus-4-8 价格 $3 入 / $15 出（每 1M） → $8 入 / $40 出（每 1M） <sub>11:42 UTC</sub>
-- 🏷️ AgentRouter claude-opus-5 价格 $2 入 / $10 出（每 1M） → $8 入 / $40 出（每 1M） <sub>11:42 UTC</sub>
-- 🏷️ AgentRouter gpt-5.6-sol 价格 $4 入 / $20 出（每 1M） → $3 入 / $15 出（每 1M） <sub>11:42 UTC</sub>
-- 🟢 RawChat 公益站 恢复在线 <sub>11:42 UTC</sub>
-- 🆕 新收录 Matrix：邀请再加 600 积分 <sub>11:42 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->

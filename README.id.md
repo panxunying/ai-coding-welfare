@@ -8,9 +8,9 @@
   <img src="https://img.shields.io/badge/Situs-21%20situs-blue" alt="Situs">
   <img src="https://img.shields.io/badge/Relay%20Komersial-11%20situs-7c5cff" alt="Relay Komersial">
   <img src="https://img.shields.io/badge/Relay%20Gratis-10%20situs-10b981" alt="Relay Gratis">
-  <img src="https://img.shields.io/badge/Online-21%2F21-brightgreen" alt="Online">
+  <img src="https://img.shields.io/badge/Online-17%2F21-orange" alt="Online">
   <img src="https://img.shields.io/badge/Maks.%20hari%201-Hingga%20%241000-success" alt="Maks. hari 1">
-  <img src="https://img.shields.io/badge/Snapshot%20diperbarui-2026--12--25%2022.58%20UTC-informational" alt="Snapshot diperbarui">
+  <img src="https://img.shields.io/badge/Snapshot%20diperbarui-2026--12--26%2005.57%20UTC-informational" alt="Snapshot diperbarui">
 </p>
 
 <p align="center">
@@ -66,17 +66,17 @@ Direktori ini dipisah menjadi dua papan — Relay Komersial dan Relay Publik Gra
 
 | Situs | Status | Penilaian | Kredit hari pertama / paket | Rincian kredit | Kredit harian | Protokol | Model | Daftar | Kode undangan | Catatan |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 Dapat diakses | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 unit situs (bukan USD)** | Pendaftaran 0.5 unit situs (bukan USD) + Check-in pertama 0.5 unit situs (bukan USD) | 0.5 unit situs (bukan USD)/hari · Check-in harian | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Gambar** | [Buka layanan / daftar →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Sudah di tautan | Gunakan tautan referral lengkap (pertahankan aff=DL3GJB6SVB); khusus verifikasi email @qq.com, rasio isi ulang RMB 1:1, dan pengali teks default 0,12x dengan penagihan cache-hit |
+| **无限可能 API** | 🔴 Pemeriksaan gagal | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 unit situs (bukan USD)** | Pendaftaran 0.5 unit situs (bukan USD) + Check-in pertama 0.5 unit situs (bukan USD) | 0.5 unit situs (bukan USD)/hari · Check-in harian | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Gambar** | [Buka layanan / daftar →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | Sudah di tautan | Gunakan tautan referral lengkap (pertahankan aff=DL3GJB6SVB); khusus verifikasi email @qq.com, rasio isi ulang RMB 1:1, dan pengali teks default 0,12x dengan penagihan cache-hit |
 | **OpenDesign Router** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-opendesign-router) | **Tidak diumumkan secara publik** | — | Kuota paket Go diperbarui dalam jendela bergulir 5h/7d; DeepSeek V4.1 Flash bayar sesuai pemakaian diskon 80%. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 dan 100+ model** | [Buka layanan / daftar →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | Sudah di tautan | Dibuat oleh tim OpenDesign dengan 100K+ bintang; bonus kartu reset pada pesanan berbayar pertama, penyiapan sekali klik lewat CC Switch, serta dukungan Alipay dan Visa/Mastercard. |
-| **DoCode** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-docode) | **300 unit situs (bukan USD)** | Pendaftaran 50 unit situs (bukan USD) + Bonus referral 250 unit situs (bukan USD) | Undian hadiah gratis + kupon diskon isi ulang | Anthropic + OpenAI | Cek di dasbor | [Buka layanan / daftar →](https://docode.cc/register?aff=zMRe) | `zMRe` | Gabung grup QQ untuk membuka berbagai keuntungan lainnya |
+| **DoCode** | 🔴 Pemeriksaan gagal | [Tulis ulasan](https://ai.6659993.xyz/t/site-docode) | **300 unit situs (bukan USD)** | Pendaftaran 50 unit situs (bukan USD) + Bonus referral 250 unit situs (bukan USD) | Undian hadiah gratis + kupon diskon isi ulang | Anthropic + OpenAI | Cek di dasbor | [Buka layanan / daftar →](https://docode.cc/register?aff=zMRe) | `zMRe` | Gabung grup QQ untuk membuka berbagai keuntungan lainnya |
 | **Redapi** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-redapi) | **50 unit situs (bukan USD) + 0.5 unit situs (bukan USD) saldo umum** | Klaim setelah gabung QQ dan menautkan akun 50 unit situs (bukan USD) + 0.5 unit situs (bukan USD) saldo umum | Check-in dengan /签到 di grup QQ; hadiah dan ketentuan mengikuti aturan grup | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / model Tiongkok** | [Buka layanan / daftar →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | Sudah di tautan | Grup QQ 894796942: kirim “/绑定” plus email pendaftaran untuk klaim; satu klaim per akun situs dan akun QQ |
-| **Mirasim** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Selesaikan Get started $5 + Bonus referral $10 | Tidak diumumkan secara publik | Klien Mirasim | **Claude / GPT / Gemini / Kimi / DeepSeek dll.** | [Buka layanan / daftar →](https://mirasim.ai/r/a-yajgc4p8) | Sudah di tautan | Tingkatan referral mencapai total 300 kredit, sekitar US$3.000 pemakaian GPT pada tarif promo terbatas 10× token GPT-6.2 |
+| **Mirasim** | 🔴 Pemeriksaan gagal | [Tulis ulasan](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Selesaikan Get started $5 + Bonus referral $10 | Tidak diumumkan secara publik | Klien Mirasim | **Claude / GPT / Gemini / Kimi / DeepSeek dll.** | [Buka layanan / daftar →](https://mirasim.ai/r/a-yajgc4p8) | Sudah di tautan | Tingkatan referral mencapai total 300 kredit, sekitar US$3.000 pemakaian GPT pada tarif promo terbatas 10× token GPT-6.2 |
 | **Happy Code** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-happycode) | **$100** | Pendaftaran $100 | Tidak diumumkan secara publik | Cek di dasbor | Cek di dasbor | [Buka layanan / daftar →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | Sudah di tautan | Gabung grup QQ 367746547 dan minta paket uji coba pengguna baru kepada pemilik grup |
 | **Prime Relay** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Pendaftaran $20 | Mendukung check-in harian | OpenAI | **Claude / GPT dll.** | [Buka layanan / daftar →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | Sudah di tautan | Wajib bergabung ke grup QQ 239561070 |
 | **Codex Relay** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Pendaftaran $10 | Tidak diumumkan secara publik | Cek di dasbor | Cek di dasbor | [Buka layanan / daftar →](https://codex-relay.codes/register?aff=6jAq) | Sudah di tautan | — |
 | **Matrix** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-matrix) | **600 poin** | Bonus referral 600 poin | Tidak diumumkan secara publik | Kompatibel OpenAI | Cek di dasbor | [Buka layanan / daftar →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | Sudah di tautan | — |
 | **万家灯火** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 unit situs (bukan USD) + ¥2 kredit uji coba umum** | Klaim setelah gabung QQ dan menautkan akun 50 unit situs (bukan USD) + ¥2 kredit uji coba umum | Setelah isi ulang CNY 10: acak CNY 0,1–1 ke saldo umum per check-in harian | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / model Tiongkok** | [Buka layanan / daftar →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | Sudah di tautan | Gabung grup QQ 1064350952 dan tautkan QQ untuk klaim; 50 unit hanya berlaku untuk grup GPT tertentu selama 1 bulan, sedangkan kredit uji coba/check-in berupa saldo umum |
-| **Claude Agent** | 🟢 Dapat diakses | [Tulis ulasan](https://ai.6659993.xyz/t/site-claudeagent) | **Tidak diumumkan secara publik** | — | Tanpa check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Buka layanan / daftar →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Sudah di tautan | Pengguna melaporkan kualitas respons yang baik pada relay Claude bayar-sesuai-pakai. |
+| **Claude Agent** | 🔴 Pemeriksaan gagal | [Tulis ulasan](https://ai.6659993.xyz/t/site-claudeagent) | **Tidak diumumkan secara publik** | — | Tanpa check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Buka layanan / daftar →](https://claudeagent.com.cn/sign-up?aff=MW5x) | Sudah di tautan | Pengguna melaporkan kualitas respons yang baik pada relay Claude bayar-sesuai-pakai. |
 
 ### 🎁 Papan Relay Publik Gratis
 
@@ -95,7 +95,7 @@ Direktori ini dipisah menjadi dua papan — Relay Komersial dan Relay Publik Gra
 | **AgentRouter** | 🟢 Dapat diakses | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Pendaftaran $100 + Bonus referral $50 + Check-in pertama $25 | $25/hari · Check-in harian | Anthropic + OpenAI | 4 publik | [Buka layanan / daftar →](https://agentrouter.org/register?aff=szt3) | Sudah di tautan | Pendaftaran memerlukan akun GitHub berusia minimal 1 tahun |
 | **AnyRouter** | 🟢 Dapat diakses | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Pendaftaran $75 + Bonus referral $50 + Check-in pertama $25 | $25/hari · Check-in harian | Anthropic + OpenAI | Cek di dasbor | [Buka layanan / daftar →](https://anyrouter.top/register?aff=Z24N) | Sudah di tautan | Pendaftaran memerlukan akun LinuxDO level 2 |
 
-> **Snapshot diperbarui:** `2026-12-25 22:58 UTC` · Kredit hari pertama = pendaftaran + referral + check-in pertama (atau satu kuota harian). Kredit adalah saldo terpisah di tiap layanan, bukan uang tunai. Poin, unit situs, paket berbayar, layanan arsip, dan pendaftaran tertutup tidak dihitung dalam total USD. Syarat dan nominal aktual dapat berbeda.
+> **Snapshot diperbarui:** `2026-12-26 05:57 UTC` · Kredit hari pertama = pendaftaran + referral + check-in pertama (atau satu kuota harian). Kredit adalah saldo terpisah di tiap layanan, bukan uang tunai. Poin, unit situs, paket berbayar, layanan arsip, dan pendaftaran tertutup tidak dihitung dalam total USD. Syarat dan nominal aktual dapat berbeda.
 >
 > “Rating pengguna” berasal dari [Forum Tokenhub FREE](https://ai.6659993.xyz/ratings), hanya menghitung anggota terverifikasi dan diperbarui bersama halaman ini. Operator tidak dapat menilai layanannya sendiri atau membayar untuk mengubah skor.
 >
@@ -129,7 +129,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 > **💼 Papan Relay Komersial — detail (11 situs)** — Berbayar · Privasi lebih baik, lebih stabil & lebih cepat
 
-### 🟢 无限可能 API
+### 🔴 无限可能 API
 
 > Platform Sub2API dengan 0,5 unit situs saat mendaftar dan 0,5 unit situs lewat check-in harian, pengali grup teks default 0,12x, OpenAI Responses API, serta model gambar.
 
@@ -139,15 +139,16 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 [Buka layanan / daftar →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) · [Detail](https://panxunying.github.io/ai-coding-welfare/id/sites/wuxiankeneng/) · [⭐ 5 (3) · Ulasan & diskusi →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
+> Data cache: pemeriksaan terakhir gagal mengambil snapshot baru. Snapshot sukses terakhir: 2026-12-25 22:57 UTC.
 
 - **Kredit hari pertama / paket**: 1 unit situs (bukan USD)
 - **Penilaian**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Pendaftaran**: 0.5 unit situs (bukan USD)
 - **Kredit harian**: 0.5 unit situs (bukan USD)/hari · Check-in harian
-- **Status**: Dapat diakses
+- **Status**: Pemeriksaan gagal
 - **Versi panel**: 0.2.27
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 533 ms
+- **Latensi API**: 10496 ms
 - **Snapshot diperbarui**: 2026-12-25 22:57 UTC
 - **Catatan**: Gunakan tautan referral lengkap (pertahankan aff=DL3GJB6SVB); khusus verifikasi email @qq.com, rasio isi ulang RMB 1:1, dan pengali teks default 0,12x dengan penagihan cache-hit
 
@@ -233,8 +234,8 @@ Tidak diumumkan secara publik
 - **Penilaian**: [Tulis ulasan](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Kredit harian**: Kuota paket Go diperbarui dalam jendela bergulir 5h/7d; DeepSeek V4.1 Flash bayar sesuai pemakaian diskon 80%.
 - **Status**: Dapat diakses
-- **Latensi API**: 184 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 250 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Dibuat oleh tim OpenDesign dengan 100K+ bintang; bonus kartu reset pada pesanan berbayar pertama, penyiapan sekali klik lewat CC Switch, serta dukungan Alipay dan Visa/Mastercard.
 
 
@@ -323,7 +324,7 @@ Tidak diumumkan secara publik
 
 ---
 
-### 🟢 DoCode
+### 🔴 DoCode
 
 > Gateway New API dengan layanan Claude dan GPT; bonus memakai unit situs internal, bukan dolar AS.
 
@@ -333,15 +334,16 @@ Tidak diumumkan secara publik
 
 [Buka layanan / daftar →](https://docode.cc/register?aff=zMRe) · [Detail](https://panxunying.github.io/ai-coding-welfare/id/sites/docode/) · [Tulis ulasan →](https://ai.6659993.xyz/t/site-docode)
 
+> Data cache: pemeriksaan terakhir gagal mengambil snapshot baru. Snapshot sukses terakhir: 2026-12-25 22:57 UTC.
 
 - **Kredit hari pertama / paket**: 300 unit situs (bukan USD)
 - **Penilaian**: [Tulis ulasan](https://ai.6659993.xyz/t/site-docode)
 - **Pendaftaran**: 50 unit situs (bukan USD)
 - **Bonus referral**: 250 unit situs (bukan USD)
 - **Kredit harian**: Undian hadiah gratis + kupon diskon isi ulang
-- **Status**: Dapat diakses
+- **Status**: Pemeriksaan gagal
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 454 ms
+- **Latensi API**: 10494 ms
 - **Snapshot diperbarui**: 2026-12-25 22:57 UTC
 - **Catatan**: Gabung grup QQ untuk membuka berbagai keuntungan lainnya
 
@@ -451,8 +453,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 2.32.1
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 413 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7832 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Grup QQ 894796942: kirim “/绑定” plus email pendaftaran untuk klaim; satu klaim per akun situs dan akun QQ
 
 
@@ -540,7 +542,7 @@ Tidak diumumkan secara publik
 
 ---
 
-### 🟢 Mirasim
+### 🔴 Mirasim
 
 > Ruang kerja pemrograman multi-agen. Tingkatan referral berjumlah hingga 300 kredit (1 kredit = US$1); dengan tarif promo terbatas GPT-6.2 sebesar 10× token, nilainya setara sekitar US$3.000 pemakaian GPT. Pengguna baru yang bergabung lewat tautan ini dapat menerima hingga 15 kredit.
 
@@ -556,9 +558,9 @@ Tidak diumumkan secara publik
 - **Selesaikan Get started**: $5
 - **Bonus referral**: $10
 - **Kredit harian**: Tidak diumumkan secara publik
-- **Status**: Dapat diakses
-- **Latensi API**: 3778 ms
-- **Snapshot diperbarui**: 2026-12-25 22:58 UTC
+- **Status**: Pemeriksaan gagal
+- **Latensi API**: 10495 ms
+- **Snapshot diperbarui**: 2026-12-26 05:57 UTC
 - **Catatan**: Tingkatan referral mencapai total 300 kredit, sekitar US$3.000 pemakaian GPT pada tarif promo terbatas 10× token GPT-6.2
 
 
@@ -605,8 +607,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 0.0.160
 - **Metode masuk**: OIDC (NodeLoc) / Email / Kata sandi
-- **Latensi API**: 1627 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 6806 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Gabung grup QQ 367746547 dan minta paket uji coba pengguna baru kepada pemilik grup
 
 
@@ -650,8 +652,8 @@ Tidak diumumkan secara publik
 - **Pendaftaran**: $20
 - **Kredit harian**: Mendukung check-in harian
 - **Status**: Dapat diakses
-- **Latensi API**: 1776 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 6839 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Wajib bergabung ke grup QQ 239561070
 
 
@@ -734,8 +736,8 @@ Tidak diumumkan secara publik
 - **Pendaftaran**: $10
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Latensi API**: 2345 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 6930 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 
 
 #### Persyaratan pendaftaran
@@ -778,8 +780,8 @@ Tidak diumumkan secara publik
 - **Bonus referral**: 600 poin
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Latensi API**: 779 ms
-- **Snapshot diperbarui**: 2026-12-25 22:58 UTC
+- **Latensi API**: 199 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 
 
 #### Persyaratan pendaftaran
@@ -825,8 +827,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 2.32.1
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 2359 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 6286 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Gabung grup QQ 1064350952 dan tautkan QQ untuk klaim; 50 unit hanya berlaku untuk grup GPT tertentu selama 1 bulan, sedangkan kredit uji coba/check-in berupa saldo umum
 
 
@@ -914,7 +916,7 @@ Tidak diumumkan secara publik
 
 ---
 
-### 🟢 Claude Agent
+### 🔴 Claude Agent
 
 > Grup promo terbatas menawarkan model Flash dari DeepSeek, GLM, dan MiniMax. Claude tersedia melalui relay bayar-sesuai-pakai terpisah (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
 
@@ -924,14 +926,15 @@ Tidak diumumkan secara publik
 
 [Buka layanan / daftar →](https://claudeagent.com.cn/sign-up?aff=MW5x) · [Detail](https://panxunying.github.io/ai-coding-welfare/id/sites/claudeagent/) · [Tulis ulasan →](https://ai.6659993.xyz/t/site-claudeagent)
 
+> Data cache: pemeriksaan terakhir gagal mengambil snapshot baru. Snapshot sukses terakhir: 2026-12-25 22:58 UTC.
 
 - **Kredit hari pertama / paket**: Tidak diumumkan secara publik
 - **Penilaian**: [Tulis ulasan](https://ai.6659993.xyz/t/site-claudeagent)
 - **Kredit harian**: Tanpa check-in
-- **Status**: Dapat diakses
+- **Status**: Pemeriksaan gagal
 - **Versi panel**: v1.0.0-rc.21-rentals-v94-20261224
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 3745 ms
+- **Latensi API**: 10492 ms
 - **Snapshot diperbarui**: 2026-12-25 22:58 UTC
 - **Catatan**: Pengguna melaporkan kualitas respons yang baik pada relay Claude bayar-sesuai-pakai.
 
@@ -1039,8 +1042,8 @@ Tidak diumumkan secara publik
 - **Kredit harian**: Kuota tak terbatas secara default (konkurensi dinamis 2–32 sesuai tingkat kelulusan sesi; tanpa check-in).
 - **Status**: Dapat diakses
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 598 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7866 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Gunakan https://free.pirten.com/?ref=4U3XBEMP (pertahankan ref=4U3XBEMP); khusus @qq.com, usia 18+ dan persetujuan lisensi data yang diketik manual (penyimpanan OVH FR/US); khusus teks, hanya proyek pribadi non-sensitif, konkurensi 2–32
 
 
@@ -1147,8 +1150,8 @@ Tidak diumumkan secara publik
 - **Bonus referral**: 300 unit situs (bukan USD)
 - **Kredit harian**: ≈100 unit situs (bukan USD)/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Latensi API**: 559 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7891 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Daftar lewat https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (pertahankan ref=2RC5XYZJ) lalu masuk di https://api.12zx.net via OIDC situs utama; hanya OpenAI /v1/responses (/v1/messages dan /v1/chat/completions nonaktif); khusus pemrograman dengan pengumpulan data default dan token kedaluwarsa 24 jam setelah penukaran
 
 
@@ -1235,8 +1238,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 0.2.18
 - **Metode masuk**: LinuxDO / Email / Kata sandi
-- **Latensi API**: 572 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7779 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Dapatkan kode undangan pendaftaran dengan bergabung ke grup Telegram https://t.me/+FSgo-MTBEN5hNGY0 lalu DM bot; aff di halaman ini hanya menautkan pengundang. DM bot untuk kredit pengguna baru dan check-in tiap jam (3 unit/jam, 24 kali/hari; jangan spam grup); konsol juga menyediakan check-in harian 50 unit situs mulai 12:00 waktu Beijing
 
 
@@ -1284,8 +1287,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 0.2.18-upstreamhdr-keylimit
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 623 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7760 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Kode undangan dari @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); daftar lewat tautan halaman ini untuk memperoleh 800 unit situs setelah panggilan valid pertama, plus 1000 lagi setelah pemakaian valid mencapai 500
 
 
@@ -1331,8 +1334,8 @@ Tidak diumumkan secara publik
 - **Daftar melalui tautan referral ini**: $1000
 - **Kredit harian**: Tidak diumumkan secara publik
 - **Status**: Dapat diakses
-- **Latensi API**: 972 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 8132 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Pengali 0,25, GPT6a, dan kredit melimpah; gunakan tautan referral ini untuk mengklaim hadiah pendaftaran
 
 
@@ -1378,8 +1381,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 0.2.29
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 711 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7795 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Daftar lewat tautan referral lengkap, pertahankan aff=EAP5TEKHSWUR, check-in terlebih dahulu, dan gunakan endpoint OpenAI Responses di https://jarvisai.to/v1
 
 
@@ -1469,8 +1472,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 0.2.30
 - **Metode masuk**: LinuxDO / Email / Kata sandi
-- **Latensi API**: 793 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7733 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Gabung grup Telegram “keyruo公益” lewat tautan halaman ini dan DM bot untuk kode penukaran 100 poin, lalu daftar di https://www.keyruo.com (atau masuk dengan LINUX DO) dan tukarkan di halaman “兑换”
 
 
@@ -1577,8 +1580,8 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: 0.2.29
 - **Metode masuk**: Email / Kata sandi
-- **Latensi API**: 730 ms
-- **Snapshot diperbarui**: 2026-12-25 22:57 UTC
+- **Latensi API**: 7765 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Diperbarui pukul 00:00 waktu Beijing: “每日领取” mengisi saldo hingga kuota harian (minimal 200 unit situs, tidak diakumulasi); kode bonus pukul 16:00 dan 20:00 di https://t.me/openminds_one
 
 
@@ -1627,7 +1630,7 @@ Tidak diumumkan secara publik
 - **Status**: Dapat diakses
 - **Versi panel**: init-20260918-cbda758f
 - **Metode masuk**: GitHub / LinuxDO
-- **Latensi API**: 252 ms
+- **Latensi API**: 254 ms
 - **Snapshot diperbarui**: 2026-09-23 14:55 UTC
 - **Catatan**: Pendaftaran memerlukan akun GitHub berusia minimal 1 tahun
 
@@ -1742,8 +1745,8 @@ Hanya model yang dikembalikan oleh snapshot publik yang tercantum; tidak adanya 
 - **Bonus referral**: $50
 - **Kredit harian**: $25/hari · Check-in harian
 - **Status**: Dapat diakses
-- **Latensi API**: 163 ms
-- **Snapshot diperbarui**: 2026-12-25 22:58 UTC
+- **Latensi API**: 142 ms
+- **Snapshot diperbarui**: 2026-12-26 05:56 UTC
 - **Catatan**: Pendaftaran memerlukan akun LinuxDO level 2
 
 
@@ -1855,7 +1858,7 @@ Tidak lagi direkomendasikan untuk pendaftaran, tidak dihitung dalam total, dan t
 
 ## 🔔 Dapatkan notifikasi saat kredit berubah
 
-CI memeriksa endpoint publik setiap 6 jam dan membandingkan tiap bidang dengan snapshot sebelumnya (sejauh ini 476 sampel selama ≈126.6 hari). Perubahan kredit, gangguan, pemulihan, dan pembaruan harga dicatat otomatis:
+CI memeriksa endpoint publik setiap 6 jam dan membandingkan tiap bidang dengan snapshot sebelumnya (sejauh ini 477 sampel selama ≈126.9 hari). Perubahan kredit, gangguan, pemulihan, dan pembaruan harga dicatat otomatis:
 
 - Klik Watch → Custom → Releases di pojok kanan atas GitHub untuk notifikasi email saat ada perubahan besar
 - Berlangganan melalui [Feed Atom (Mandarin)](https://panxunying.github.io/ai-coding-welfare/feed.xml) di pembaca RSS, Feedly, atau bot Telegram

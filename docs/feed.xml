@@ -5,8 +5,16 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-25T22:58:09.262Z</updated>
+  <updated>2026-12-26T05:57:36.907Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-26 · 4 项变动</title>
+    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-26"/>
+    <id>tag:panxunying.github.io,2026-12-26:changelog</id>
+    <updated>2026-12-26T05:57:36.907Z</updated>
+    <summary>无限可能 API 探测不到了：注册页与公开接口都没响应（另有 3 项变动）</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🔴 无限可能 API 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🔴 DoCode 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🔴 Mirasim 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🔴 Claude Agent 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-25 · 3 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-25"/>
@@ -318,13 +326,5 @@
     <updated>2026-10-02T12:38:37.384Z</updated>
     <summary>FlushAPI 恢复在线</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;🟢 FlushAPI 恢复在线&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-10-01 · 2 项变动</title>
-    <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-10-01"/>
-    <id>tag:panxunying.github.io,2026-10-01:changelog</id>
-    <updated>2026-10-01T13:19:30.118Z</updated>
-    <summary>FlushAPI 探测不到了：注册页与公开接口都没响应（另有 1 项变动）</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🔴 FlushAPI 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🆕 新收录 OmniRush：每周免费 50M tokens（5000 万），通过本页邀请链接额外 +5M tokens（500 万）；按投稿信息登记，实际到账与适用条件以控制台为准。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
