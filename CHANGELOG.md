@@ -8,6 +8,7 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 ## 2026-12-26
 
+- 🆕 新收录 LLMlux：注册送 ¥0.5，每日签到 ¥0.1 <sub>13:12 UTC</sub>
 - 🟢 无限可能 API 恢复在线 <sub>13:09 UTC</sub>
 - 🟢 DoCode 恢复在线 <sub>13:09 UTC</sub>
 - 🟢 Mirasim 恢复在线 <sub>13:09 UTC</sub>

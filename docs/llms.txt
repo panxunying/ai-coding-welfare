@@ -1,6 +1,6 @@
 # AI Coding 福利站导航
 
-> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 21 个在架站点，数据更新于 2026-12-26 13:09 UTC。
+> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 22 个在架站点，数据更新于 2026-12-26 13:12 UTC。
 
 汇总 Claude Code / Codex API 中转站与公益站，按「中转站榜单」与「公益站榜单」分别整理：中转站通常需要收费但隐私保护相对较好、更稳定、响应更快；公益站可免费使用但普遍隐私较差（部分站点数据可能被用于训练或评估模型）、不稳定经常拉闸、速度一般较慢。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。
 
@@ -12,6 +12,7 @@
 - [OpenDesign Router](https://panxunying.github.io/ai-coding-welfare/sites/opendesign-router/): GitHub 100K+ Star 开源团队出品 · 一把 Key 调用 100+ 文本/代码/多模态模型，Go 套餐首月 $8 起，按量 DeepSeek V4.1 Flash 低至 2 折
 - [DoCode](https://panxunying.github.io/ai-coding-welfare/sites/docode/): New API 中转站 · 注册送 50 站内刀，注册时填邀请码 zMRe 再加 250，首日 300 刀，Claude 与 GPT 都在架上
 - [Redapi](https://panxunying.github.io/ai-coding-welfare/sites/redapi/): 进 QQ 群发 /绑定 注册邮箱，领 50 站内刀订阅额度 + 0.5 站内刀通用余额 · 无需邀请码 · Anthropic + OpenAI 双协议
+- [LLMlux](https://panxunying.github.io/ai-coding-welfare/sites/llmlux/): 低价按量多模型中转站 · 在架 310 个模型（含绘图/视频/音乐），注册送 ¥0.5 + 每日签到 ¥0.1（累积不清零），原生 Anthropic + OpenAI 双协议
 - [Mirasim](https://panxunying.github.io/ai-coding-welfare/sites/mirasim/): 邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度
 - [Happy Code](https://panxunying.github.io/ai-coding-welfare/sites/happycode/): 注册可获得 $100 额度，加入 QQ 群领取新人体验包
 - [Prime Relay](https://panxunying.github.io/ai-coding-welfare/sites/primerelay/): 注册首日可获得 $20 额度，后续支持每日签到
