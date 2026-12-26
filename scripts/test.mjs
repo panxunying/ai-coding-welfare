@@ -2374,7 +2374,9 @@ test('LLMlux 在中转站榜单第五行，首页、详情和横评都写清 ¥0
   assert.ok(site.includes(`href="${LLMLUX.signupUrl}"`));
   assert.ok(site.includes('export ANTHROPIC_BASE_URL=&quot;https://llmlux.com&quot;'));
   assert.ok(site.includes('base_url = &quot;https://llmlux.com/v1&quot;'));
-  assert.ok(site.includes('c=c_g7niflo2') && site.includes('https://llmlux.com/pricing') && site.includes('Cloudflare'));
+  const pricingUrls = [...site.matchAll(/https:\/\/[A-Za-z0-9.-]+\/pricing\b/g)].map(([u]) => new URL(u));
+  assert.ok(site.includes('c=c_g7niflo2') && site.includes('Cloudflare'));
+  assert.ok(pricingUrls.some((u) => u.origin === LLMLUX.homeUrl && u.pathname === '/pricing'));
   const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
   assert.equal(faq.mainEntity.length, LLMLUX.faq.length);
 });
@@ -2390,7 +2392,8 @@ for (const locale of TRANSLATED_LANGUAGES) {
     }
     assert.ok(copy.registration.includes('c=c_g7niflo2'));
     assert.ok(copy.remarks.includes('c=c_g7niflo2'));
-    assert.ok(copy.remarks.includes('https://llmlux.com/pricing'));
+    const remarkPricingUrls = [...copy.remarks.matchAll(/https:\/\/[A-Za-z0-9.-]+\/pricing\b/g)].map(([u]) => new URL(u));
+    assert.ok(remarkPricingUrls.some((u) => u.origin === LLMLUX.homeUrl && u.pathname === '/pricing'));
     assert.ok(!copy.notes.includes('$') && !copy.summary.includes('$') && !copy.registration.includes('$') && !copy.remarks.includes('$'), '人民币额度不能写成美元');
     if (locale.id !== 'zh-TW') {
       assert.ok(!renderLocalizedReadme(args).includes('等 310 模型'), `${locale.id}：模型摘要不应泄漏简体中文`);
