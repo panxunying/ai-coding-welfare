@@ -326,6 +326,12 @@
     "boardPublicFit": "ゼロコストのお試し、軽い学習、機密を含まない個人プロジェクト（個人情報・社内コード厳禁）"
   },
   "sites": {
+    "llmlux": {
+      "summary": "低価格従量課金のマルチモデル中継サイト（310 モデル搭載：Claude / GPT / Gemini / DeepSeek / GLM に加え Kling・Seedance・PixVerse・Suno・Seedream などの画像・動画・音楽モデル）。登録特典 ¥0.5＋毎日チェックイン ¥0.1（累積・失効なし、人民元建て）、Anthropic・OpenAI 両プロトコル対応、Web ワークスペース併設。",
+      "registration": "紹介リンク https://llmlux.com/login?c=c_g7niflo2（c=c_g7niflo2 を保持）から登録してください（招待コードの手入力は不要）。メール＋認証コードまたは Google クイックログインに対応し、Cloudflare の人間確認と利用規約への同意が必要です。",
+      "notes": "残高は米ドルではなく人民元（CNY、1:1）建てです。登録特典 ¥0.5 は約 0.07 USD 相当（画像約 2 枚または軽量モデルでの百回以上の対話に相当）で、毎日のチェックインで ¥0.1 が失効せず累積します。高額な無料枠を配る公益サイトではなく低価格従量課金のリレーという位置付けのため、人民元で表記し米ドル合計から除外しています。全 310 モデルと単価はログイン不要で https://llmlux.com/pricing に公開されており、API ドキュメントは https://llmlux.com/docs で閲覧できます。Claude Code 向け Anthropic 互換（https://llmlux.com、/v1/messages）および Codex / SDK 向け OpenAI 互換（https://llmlux.com/v1、/v1/chat/completions・/v1/responses）にネイティブ対応します。Web 側のチャット・画像・動画・音楽ワークスペースは API と同じ残高を共有します。独自パネルのため /api/status・/api/pricing はなく robots.txt も /api/ を禁止しているため、死活監視は許可されている /v1/models を確認します（キーなしの HTTP 401 を稼働証拠とします）。2026-12-26 の実測で /・/login?c=c_g7niflo2・/pricing・/docs の HTTP 200 と、/v1/models・/v1/messages・/v1/chat/completions・/v1/responses の HTTP 401 を確認済み；¥0.5・¥0.1 の付与額は掲載申請情報に基づきログイン実測はしていません。",
+      "remarks": "紹介リンク全体（c=c_g7niflo2 を保持）を使用；人民元建ての低価格従量課金リレー（米ドル不可）；メール認証コードまたは Google ログイン（Cloudflare 確認必須）；310 モデルの料金はログイン不要で https://llmlux.com/pricing に公開"
+    },
     "pirten": {
       "summary": "商用コーディング対話データ提供パートナーシップ（公益リレーではありません）として gpt-6.3-astra を無料でデフォルト無制限提供。Anthropic Messages・OpenAI Responses（HTTP / WebSocket）対応、@qq.com 登録専用・データライセンス同意必須。",
       "registration": "紹介リンク https://free.pirten.com/?ref=4U3XBEMP（ref=4U3XBEMP を保持）から登録してください（招待コードの手入力は不要）。@qq.com メールアドレス・メール認証コード・Cloudflare Turnstile のみ対応で、外部 OAuth は無効です。ログイン後に表示される /contribute 同意画面で 18 歳以上確認・4 項目のチェック・同意文の手入力（貼り付け不可）を完了すると、API キーが自動生成されます。",

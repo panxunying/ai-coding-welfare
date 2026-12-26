@@ -326,6 +326,12 @@
     "boardPublicFit": "零成本嘗鮮體驗、輕量學習、個人非敏感專案（嚴禁輸入敏感隱私或公司程式碼）"
   },
   "sites": {
+    "llmlux": {
+      "summary": "低價按量付費多模型中轉站 · 在架 310 個模型（涵蓋 Claude / GPT / Gemini / DeepSeek / GLM 與可靈、Seedance、PixVerse、Suno、Seedream 等繪圖/影片/音樂模型），註冊送 ¥0.5 + 每日簽到 ¥0.1（累積不清零，人民幣計價非美元），支援原生 Anthropic + OpenAI 雙協議與網頁創作工作台。",
+      "registration": "請開啟本頁完整邀請連結 https://llmlux.com/login?c=c_g7niflo2（保留 c=c_g7niflo2，無需手填邀請碼）。支援信箱 + 驗證碼註冊或 Google 快捷登入，須通過 Cloudflare 真人驗證並勾選用戶協議。",
+      "notes": "站內餘額以人民幣（¥）1:1 計價而非美元：註冊送 ¥0.5（約合 0.07 美元，足夠生成約 2 張圖片或上百輪輕量模型對話），每日簽到再領 ¥0.1 且累積不清零（首日合計 ¥0.6）。本站定位為低價按量付費多模型中轉站而非大額免費公益站，因此按人民幣登記並排除於跨站美元合計之外。全部 310 個在架模型與單價均公開於 https://llmlux.com/pricing（免登入即可檢視），API 接入文件位於 https://llmlux.com/docs。支援原生雙協議直連：Claude Code 填寫 https://llmlux.com（/v1/messages），Codex / OpenAI SDK 填寫 https://llmlux.com/v1（同時開放 /v1/chat/completions 與 /v1/responses）。網頁端內建對話、繪圖、影片與音樂工作台，與 API 共用同一份餘額。因自研面板不提供 /api/status 與 /api/pricing 且 robots.txt 禁止抓取 /api/，自動存活探測僅請求放行的 /v1/models（未帶金鑰回傳 HTTP 401 即視為上線）。2026-12-26 實測確認首頁、/login?c=c_g7niflo2、/pricing 與 /docs 回傳 HTTP 200，/v1/models、/v1/messages、/v1/chat/completions 與 /v1/responses 未帶金鑰皆回傳 HTTP 401；¥0.5 註冊與 ¥0.1 簽到額度來自收錄投稿，未經登入實測。",
+      "remarks": "使用本頁完整邀請連結（保留 c=c_g7niflo2）；站內人民幣計價（非美元，低價按量定位），支援信箱驗證碼或 Google 登入（需 Cloudflare 驗證），免登入查看 310 模型價格 https://llmlux.com/pricing"
+    },
     "pirten": {
       "summary": "免費無限額度 gpt-6.3-astra · 商業編程對話資料授權合作模式（非公益站），支援 Anthropic Messages 與 OpenAI Responses（HTTP / WS），僅支援 QQ 信箱註冊。",
       "registration": "請開啟本頁完整邀請連結 https://free.pirten.com/?ref=4U3XBEMP（保留 ref=4U3XBEMP，無需手填註冊邀請碼）。僅接受 @qq.com 信箱並須完成信箱驗證碼與 Cloudflare Turnstile 人機驗證，未開放第三方 OAuth 登入。登入後會自動跳出 /contribute 授權協議頁，完成年滿 18 週歲核驗、勾選四項並親手逐字輸入同意聲明（不可貼上）後，系統將自動產生可用 API 金鑰。",

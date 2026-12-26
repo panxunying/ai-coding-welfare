@@ -326,6 +326,12 @@
     "boardPublicFit": "무비용 체험, 가벼운 학습, 비민감 개인 프로젝트 (민감 정보·회사 코드 입력 엄금)"
   },
   "sites": {
+    "llmlux": {
+      "summary": "저가 종량제 멀티모델 중계소(310개 모델 제공: Claude / GPT / Gemini / DeepSeek / GLM 외 Kling·Seedance·PixVerse·Suno·Seedream 등 이미지·영상·음악 모델). 가입 시 ¥0.5 지급 + 매일 출석 체크 ¥0.1 누적(소멸 없음, 위안화 기준), Anthropic + OpenAI 듀얼 프로토콜과 웹 워크스페이스 지원.",
+      "registration": "전체 추천 링크 https://llmlux.com/login?c=c_g7niflo2(c=c_g7niflo2 유지)를 열어 가입하세요(초대 코드 수동 입력 불필요). 이메일+인증 코드 또는 Google 간편 로그인을 지원하며 Cloudflare 사람 인증과 이용약관 동의가 필요합니다.",
+      "notes": "잔액은 달러가 아닌 위안화(CNY, 1:1) 기준입니다. 가입 지급 ¥0.5는 약 0.07 USD 수준(이미지 약 2장 또는 경량 모델 100회 이상 대화 분량)이며 매일 출석으로 ¥0.1이 소멸 없이 누적됩니다. 대규모 무료 크레딧 공익 사이트가 아닌 저가 종량제 중계소이므로 위안화로 표기하고 달러 합계에서 제외합니다. 전체 310개 모델과 단가는 로그인 없이 https://llmlux.com/pricing 에서 확인할 수 있고 API 문서는 https://llmlux.com/docs 에 공개되어 있습니다. Claude Code용 Anthropic 호환(https://llmlux.com, /v1/messages)과 Codex / SDK용 OpenAI 호환(https://llmlux.com/v1, /v1/chat/completions 및 /v1/responses)을 기본 지원합니다. 웹의 대화·이미지·영상·음악 워크스페이스는 API와 동일한 잔액을 공유합니다. 자체 패널로 /api/status와 /api/pricing이 없고 robots.txt가 /api/를 차단하므로 자동 상태 점검은 허용된 /v1/models를 탐지합니다(키 없이 HTTP 401 응답 시 정상 가동). 2026-12-26 실측으로 홈·/login?c=c_g7niflo2·/pricing·/docs의 HTTP 200과 /v1/models·/v1/messages·/v1/chat/completions·/v1/responses의 HTTP 401을 확인했으며, ¥0.5 가입 및 ¥0.1 출석 보너스는 제보 기준이며 로그인 실측은 진행하지 않았습니다.",
+      "remarks": "전체 추천 링크 사용(c=c_g7niflo2 유지); 위안화 기준 저가 종량제 중계소(달러 아님); 이메일 인증 코드 또는 Google 로그인(Cloudflare 인증 필요); 310개 모델 가격표 https://llmlux.com/pricing (비로그인 열람 가능)"
+    },
     "pirten": {
       "summary": "상업적 코딩 대화 데이터 제휴 프로그램(공익 릴레이 아님)으로 gpt-6.3-astra를 기본 무제한 무료 제공. Anthropic Messages 및 OpenAI Responses(HTTP / WebSocket) 지원, @qq.com 가입 전용 및 데이터 라이선스 동의 필수.",
       "registration": "전체 추천 링크 https://free.pirten.com/?ref=4U3XBEMP(ref=4U3XBEMP 유지)로 접속해 가입하세요(별도 초대 코드 입력 불필요). @qq.com 이메일 인증과 Cloudflare Turnstile만 지원하며 외부 OAuth는 비활성화되어 있습니다. 로그인 후 표시되는 /contribute 동의 페이지에서 만 18세 이상 확인, 4개 항목 체크, 동의 문구 직접 입력(붙여넣기 불가)을 완료하면 API 키가 자동 생성됩니다.",

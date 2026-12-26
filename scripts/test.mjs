@@ -1462,10 +1462,10 @@ test('贾维斯排在在架站点第 6 位，使用指定邀请链接并按 Resp
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[16].split('|')[1].trim(), '**贾维斯**');
-  assert.ok(rows[16].includes('**≈$300**') && rows[16].includes('≈$300/天'));
-  assert.ok(rows[16].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
-  assert.ok(rows[16].includes('OpenAI') && !rows[16].includes('Anthropic'));
+  assert.equal(rows[17].split('|')[1].trim(), '**贾维斯**');
+  assert.ok(rows[17].includes('**≈$300**') && rows[17].includes('≈$300/天'));
+  assert.ok(rows[17].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
+  assert.ok(rows[17].includes('OpenAI') && !rows[17].includes('Anthropic'));
   const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
   const jarvisMd = renderReadme(args);
   const site = renderSitePage({ ...args, site: JARVIS });
@@ -1630,8 +1630,8 @@ const GO_SAMPLE = {
     ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
   ],
 };
-test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Router 第二、Pirten 开发者计划 第五、12ZX 第六、ChatflowsAI 第七、OmniAI 第八、贾维斯第十、KEY RUO 第十一、OpenMinds 第十二、Mirasim 第十四，Claude Agent 排末位，Penguin Go 与 Muse 等归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', 'pirten', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Router 第二、LLMlux 中转第五、Pirten 开发者计划 公益第一、12ZX 公益第二，Claude Agent 排末位，Penguin Go 与 Muse 等归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', 'llmlux', 'pirten', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx', 'penguin', 'muse']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1663,8 +1663,8 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[14].split('|')[1].trim(), '**OmniAI**');
-  const row = rows[14];
+  assert.equal(rows[15].split('|')[1].trim(), '**OmniAI**');
+  const row = rows[15];
   assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
   assert.ok(row.includes('本页邀请 800 站内刀'));
@@ -1731,8 +1731,8 @@ test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[13].split('|')[1].trim(), '**ChatflowsAI**');
-  const row = rows[13];
+  assert.equal(rows[14].split('|')[1].trim(), '**ChatflowsAI**');
+  const row = rows[14];
   assert.ok(row.includes('**50 站内刀**') && row.includes('50 站内刀/天'));
   assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
@@ -1798,8 +1798,8 @@ test('OpenMinds 在总表第十一行，首页、详情和横评都写清每日�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[18].split('|')[1].trim(), '**OpenMinds**');
-  const row = rows[18];
+  assert.equal(rows[19].split('|')[1].trim(), '**OpenMinds**');
+  const row = rows[19];
   assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
   assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
@@ -1865,8 +1865,8 @@ test('KEY RUO 在总表第十行，首页、详情和横评都写清进群领兑
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[17].split('|')[1].trim(), '**KEY RUO**');
-  const row = rows[17];
+  assert.equal(rows[18].split('|')[1].trim(), '**KEY RUO**');
+  const row = rows[18];
   assert.ok(row.includes('**200 积分**') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -2182,8 +2182,8 @@ test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[12].split('|')[1].trim(), '**12ZX**');
-  const row = rows[12];
+  assert.equal(rows[13].split('|')[1].trim(), '**12ZX**');
+  const row = rows[13];
   assert.ok(row.includes('**≈400 站内刀**') && row.includes('≈100 站内刀/天'));
   assert.ok(row.includes('本页邀请 300 站内刀 + 首签 ≈100 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
@@ -2281,8 +2281,8 @@ test('Pirten 开发者计划在总表第五行，首页、详情和横评都写�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[11].split('|')[1].trim(), '**Pirten 开发者计划**');
-  const row = rows[11];
+  assert.equal(rows[12].split('|')[1].trim(), '**Pirten 开发者计划**');
+  const row = rows[12];
   assert.ok(row.includes('默认无限额度'));
   assert.ok(row.includes('Anthropic + OpenAI'));
   assert.ok(row.includes('**gpt-6.3-astra**'));
@@ -2312,6 +2312,89 @@ for (const locale of TRANSLATED_LANGUAGES) {
     assert.ok(copy.registration.includes('ref=4U3XBEMP'));
     assert.ok(copy.remarks.includes('ref=4U3XBEMP'));
     assert.ok(!copy.notes.includes('$') && !copy.summary.includes('$') && !copy.registration.includes('$') && !copy.remarks.includes('$'));
+  });
+}
+const LLMLUX = CATALOG.find((s) => s.id === 'llmlux');
+// LLMlux（https://llmlux.com）：中转站榜单第 5，自研面板无 /api/status 与 /api/pricing，robots.txt 禁抓 /api/、放行 /v1/，
+// 存活探测按 relay 面板走 https://llmlux.com/v1/models（不带 key 返回 401）；
+// 站内余额按人民币 1:1 计价（非美元），注册即送 ¥0.5 + 每日签到 ¥0.1（累积不清零，首日合计 ¥0.6），排除在美元合计之外；
+// 在架 310 个模型（含绘图/视频/音乐）公开于 https://llmlux.com/pricing，原生支持 Anthropic 与 OpenAI 双协议。
+test('LLMlux 排中转站第五：注册 ¥0.5 + 每日签到 ¥0.1 按人民币登记不计入美元合计，尊重 robots 走 /v1/models（401）与双协议', async () => {
+  assert.equal(LLMLUX.board, 'relay');
+  assert.equal(LLMLUX.signupUrl, 'https://llmlux.com/login?c=c_g7niflo2');
+  assert.equal(signupProbeUrl(LLMLUX), LLMLUX.signupUrl);
+  assert.equal(LLMLUX.homeUrl, 'https://llmlux.com');
+  assert.equal(LLMLUX.docsUrl, 'https://llmlux.com/docs');
+  assert.equal(LLMLUX.panel, 'relay');
+  assert.equal(LLMLUX.statusApi, 'https://llmlux.com/v1/models');
+  assert.equal(LLMLUX.pricingApi, null, '自研面板无 /api/pricing 且 robots.txt 禁止抓取 /api/');
+  assert.equal(LLMLUX.inviteCode, undefined, 'c=c_g7niflo2 参数在注册链接中自带');
+  assert.deepEqual(LLMLUX.endpoints, { anthropic: 'https://llmlux.com', openai: 'https://llmlux.com/v1' });
+  const probed = await probeSite(LLMLUX, async (url) =>
+    url === 'https://llmlux.com/v1/models' ? { status: 401, ok: false, ms: 95 } : { status: 0, ok: false, error: 'unexpected' },
+  );
+  assert.equal(probed.apiOk, true);
+  assert.equal(probed.pricingOk, false);
+  const plan = creditPlan(LLMLUX);
+  assert.equal(plan.unit, 'cny');
+  assert.equal(plan.signup, 0.5);
+  assert.equal(plan.invite, null);
+  assert.equal(plan.daily, 0.1);
+  assert.equal(plan.resets, false, '每日签到累积不清零');
+  assert.equal(firstDayLabel(plan), '¥0.6');
+  assert.equal(breakdown(plan), '注册 ¥0.5 + 首签 ¥0.1');
+  assert.equal(perDay(plan), '¥0.1/天');
+  const all = activeSites(CATALOG);
+  const usdOnly = ({ count, best, total }) => ({ count, best, total });
+  const withSite = usdTotals(all.map((s) => creditPlan(s)));
+  const withoutSite = usdTotals(all.filter((s) => s.id !== 'llmlux').map((s) => creditPlan(s)));
+  assert.deepEqual(usdOnly(withSite), usdOnly(withoutSite), '美元合计、站数和首日最高都不因 LLMlux 变化');
+  assert.ok(othersNote(withSite.others).includes('LLMlux 另发 ¥0.6'), 'LLMlux 进「非美元站」单独说明');
+  assert.deepEqual(auditCredits([LLMLUX], LIVE), []);
+  const [event] = diffSnapshots({ sites: [] }, { generatedAt: iso(0), sites: [{ id: LLMLUX.id }] }, [LLMLUX]);
+  assert.equal(event.text, '新收录 LLMlux：注册送 ¥0.5，每日签到 ¥0.1');
+  assert.ok(!event.text.includes('$'), '人民币额度不能写成美元');
+});
+test('LLMlux 在中转站榜单第五行，首页、详情和横评都写清 ¥0.6 人民币额度、310 模型与双协议配置', () => {
+  const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
+  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
+  assert.equal(rows[4].split('|')[1].trim(), '**LLMlux**');
+  const row = rows[4];
+  assert.ok(row.includes('**¥0.6**') && row.includes('¥0.1/天'));
+  assert.ok(row.includes('注册 ¥0.5 + 首签 ¥0.1'));
+  assert.ok(row.includes('Anthropic + OpenAI'));
+  assert.ok(row.includes('310 模型'));
+  assert.ok(row.includes('[点此注册 →](https://llmlux.com/login?c=c_g7niflo2)'));
+  assert.ok(row.includes('注册链接中已自带'), 'c=c_g7niflo2 参数由链接自带');
+  assert.ok(!row.includes('$'), '人民币额度不能写成美元');
+  const args = { meta: META, sites: [LLMLUX], live: LIVE, css: '', groups: [], history: HIST };
+  const site = renderSitePage({ ...args, site: LLMLUX });
+  for (const html of [renderHtml(args), site, renderComparePage(args)]) assert.ok(html.includes('¥0.6'));
+  assert.ok(site.includes(`href="${LLMLUX.signupUrl}"`));
+  assert.ok(site.includes('export ANTHROPIC_BASE_URL=&quot;https://llmlux.com&quot;'));
+  assert.ok(site.includes('base_url = &quot;https://llmlux.com/v1&quot;'));
+  assert.ok(site.includes('c=c_g7niflo2') && site.includes('https://llmlux.com/pricing') && site.includes('Cloudflare'));
+  const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
+  assert.equal(faq.mainEntity.length, LLMLUX.faq.length);
+});
+for (const locale of TRANSLATED_LANGUAGES) {
+  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
+  test(`${locale.id}：LLMlux 按人民币 ¥0.6 显示，保留邀请链接、公开价格页与无美元符号混淆`, () => {
+    const args = { meta: META, sites: [LLMLUX], site: LLMLUX, live: { sites: [] }, css: '', catalog };
+    const copy = catalog.sites.llmlux;
+    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
+      assert.ok(output.includes('¥0.6'));
+      assert.ok(output.includes('¥0.1'));
+      assert.ok(output.includes(LLMLUX.signupUrl));
+    }
+    assert.ok(copy.registration.includes('c=c_g7niflo2'));
+    assert.ok(copy.remarks.includes('c=c_g7niflo2'));
+    assert.ok(copy.remarks.includes('https://llmlux.com/pricing'));
+    assert.ok(!copy.notes.includes('$') && !copy.summary.includes('$') && !copy.registration.includes('$') && !copy.remarks.includes('$'), '人民币额度不能写成美元');
+    if (locale.id !== 'zh-TW') {
+      assert.ok(!renderLocalizedReadme(args).includes('等 310 模型'), `${locale.id}：模型摘要不应泄漏简体中文`);
+    }
   });
 }
 const DOCODE = CATALOG.find((s) => s.id === 'docode');
@@ -2371,8 +2454,8 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 5).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**Mirasim**']);
-  const row = rows[4];
+  assert.deepEqual(rows.slice(0, 6).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**LLMlux**', '**Mirasim**']);
+  const row = rows[5];
   assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
   assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');
@@ -3611,6 +3694,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     'opendesign-router',
     'docode',
     'redapi',
+    'llmlux',
     'mirasim',
     'happycode',
     'primerelay',
@@ -3632,7 +3716,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     'anyrouter',
   ];
 
-  test('所有在架站点均显式登记合法 board，并按既定名单和原相对顺序拆入中转站榜单（11）与公益站榜单（10）', () => {
+  test('所有在架站点均显式登记合法 board，并按既定名单和原相对顺序拆入中转站榜单（12）与公益站榜单（10）', () => {
     const active = activeSites(CATALOG);
     assert.deepEqual(auditBoards(active), []);
     const grouped = splitBoards(active);
@@ -3667,7 +3751,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     const publicRows = publicSection.split('\n').filter((l) => l.startsWith('| **'));
     assert.deepEqual(
       relayRows.map((l) => l.split('|')[1].trim().replace(/\*\*/g, '').replace(/\s*🔥$/, '')),
-      ['无限可能 API', 'OpenDesign Router', 'DoCode', 'Redapi', 'Mirasim', 'Happy Code', 'Prime Relay', 'Codex Relay', 'Matrix', '万家灯火', 'Claude Agent'],
+      ['无限可能 API', 'OpenDesign Router', 'DoCode', 'Redapi', 'LLMlux', 'Mirasim', 'Happy Code', 'Prime Relay', 'Codex Relay', 'Matrix', '万家灯火', 'Claude Agent'],
     );
     assert.deepEqual(
       publicRows.map((l) => l.split('|')[1].trim().replace(/\*\*/g, '').replace(/\s*🔥$/, '')),
@@ -3698,8 +3782,8 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     assert.ok(relayHtml.includes('无限可能 API') && relayHtml.includes('Claude Agent') && !relayHtml.includes('Pirten 开发者计划'));
     assert.ok(publicHtml.includes('Pirten 开发者计划') && publicHtml.includes('AnyRouter') && !publicHtml.includes('无限可能 API'));
 
-    const relaySitePage = renderSitePage({ meta: REAL.meta, site: CATALOG.find((s) => s.id === 'wuxiankeneng'), snap: live.sites[0], live, css: '', history: HIST, siblings: [] });
-    const publicSitePage = renderSitePage({ meta: REAL.meta, site: CATALOG.find((s) => s.id === 'pirten'), snap: live.sites[4], live, css: '', history: HIST, siblings: [] });
+    const relaySitePage = renderSitePage({ meta: REAL.meta, site: CATALOG.find((s) => s.id === 'wuxiankeneng'), snap: live.sites.find((s) => s.id === 'wuxiankeneng'), live, css: '', history: HIST, siblings: [] });
+    const publicSitePage = renderSitePage({ meta: REAL.meta, site: CATALOG.find((s) => s.id === 'pirten'), snap: live.sites.find((s) => s.id === 'pirten'), live, css: '', history: HIST, siblings: [] });
     assert.ok(relaySitePage.includes('href="../../#relay-board"') && relaySitePage.includes('中转站榜单'));
     assert.ok(publicSitePage.includes('href="../../#public-board"') && publicSitePage.includes('公益站榜单'));
 
@@ -3724,7 +3808,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
 
       const relayTableLines = md.slice(relayPos, publicPos).split('\n').filter((l) => l.startsWith('| '));
       const publicTableLines = md.slice(publicPos, detailsPos).split('\n').filter((l) => l.startsWith('| '));
-      assert.equal(relayTableLines.length, EXPECTED_RELAY_IDS.length + 2, `${catalog.locale}: 中转站表应有 11 个站点`);
+      assert.equal(relayTableLines.length, EXPECTED_RELAY_IDS.length + 2, `${catalog.locale}: 中转站表应有 12 个站点`);
       assert.equal(publicTableLines.length, EXPECTED_PUBLIC_IDS.length + 2, `${catalog.locale}: 公益站表应有 10 个站点`);
       assert.equal(new Set(relayTableLines.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, `${catalog.locale}: 中转站表每行列数一致`);
       assert.equal(new Set(publicTableLines.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, `${catalog.locale}: 公益站表每行列数一致`);
@@ -3732,8 +3816,8 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
       assert.ok(home.includes('class="board-compare"') && home.includes('id="relay-board"') && home.includes('id="public-board"'), `${catalog.locale}: 首页应渲染双榜与利弊对比卡片`);
       assert.ok(home.indexOf('id="relay-board"') < home.indexOf('id="public-board"'), `${catalog.locale}: 首页中转站应排在公益站前面`);
 
-      const relaySiteHtml = renderLocalizedSite({ meta: REAL.meta, site: wuxian, snap: live.sites[0], live, css: '', catalog, history: HIST });
-      const publicSiteHtml = renderLocalizedSite({ meta: REAL.meta, site: pirten, snap: live.sites[4], live, css: '', catalog, history: HIST });
+      const relaySiteHtml = renderLocalizedSite({ meta: REAL.meta, site: wuxian, snap: live.sites.find((s) => s.id === 'wuxiankeneng'), live, css: '', catalog, history: HIST });
+      const publicSiteHtml = renderLocalizedSite({ meta: REAL.meta, site: pirten, snap: live.sites.find((s) => s.id === 'pirten'), live, css: '', catalog, history: HIST });
       assert.ok(relaySiteHtml.includes('href="../../#relay-board"') && relaySiteHtml.includes(ui.boardRelayTitle), `${catalog.locale}: 中转站详情页应显示所属榜单`);
       assert.ok(publicSiteHtml.includes('href="../../#public-board"') && publicSiteHtml.includes(ui.boardPublicTitle), `${catalog.locale}: 公益站详情页应显示所属榜单`);
       if (catalog.locale !== 'en') {

@@ -403,6 +403,94 @@
       ]
     },
     {
+      "id": "llmlux",
+      "name": "LLMlux",
+      "board": "relay",
+      "subtitle": "低价按量多模型中转站 · 在架 310 个模型（含绘图/视频/音乐），注册送 ¥0.5 + 每日签到 ¥0.1（累积不清零），原生 Anthropic + OpenAI 双协议",
+      "remarks": "使用本页完整邀请链接（保留 c=c_g7niflo2）；站内人民币计价（非美元，低价按量定位），邮箱验证码或 Google 登录（需 Cloudflare 验证），免登录看 310 模型价格 https://llmlux.com/pricing",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 0.5,
+        "invite": null,
+        "dailyCheckin": 0.1,
+        "approx": false,
+        "unit": "cny",
+        "note": "注册即送 ¥0.5，每日签到再领 ¥0.1（累积不清零），首日合计 ¥0.6。站内余额以人民币（¥）1:1 计价、不是美元（¥0.5 约合 0.07 美元，够生成约 2 张图或上百轮轻量模型对话）；本站定位为低价按量付费多模型中转站，按人民币（¥）登记、不计入跨站美元合计。"
+      },
+      "signupUrl": "https://llmlux.com/login?c=c_g7niflo2",
+      "homeUrl": "https://llmlux.com",
+      "docsUrl": "https://llmlux.com/docs",
+      "statusApi": "https://llmlux.com/v1/models",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "310 模型",
+        "低价按量",
+        "人民币计价",
+        "每日签到",
+        "Anthropic 兼容",
+        "OpenAI 兼容",
+        "Claude Code",
+        "Codex",
+        "多模态工作台"
+      ],
+      "highlights": [
+        "在架 310 个模型且价格完全公开（https://llmlux.com/pricing 免登录可查）：除 Claude / GPT / Gemini / DeepSeek / GLM 外，还覆盖可灵（Kling）、Seedance、PixVerse、Suno、Seedream 等绘图、视频与音乐模型",
+        "注册即送 ¥0.5，每日签到再领 ¥0.1 且累积不清零（首日合计 ¥0.6；站内人民币 1:1 计价、不是美元，¥0.5 约合 0.07 美元，够生成约 2 张图或上百轮轻量模型对话）",
+        "双协议原生直连：Claude Code 填 https://llmlux.com（/v1/messages），Codex / OpenAI SDK 填 https://llmlux.com/v1（同时开放 /v1/responses 与 /v1/chat/completions）",
+        "网页端自带对话 / 绘图 / 视频 / 音乐创作工作台，浏览器打开即用，与 API 共用同一份账户余额",
+        "公开 API 接入文档（https://llmlux.com/docs）无需登录即可阅读，支持 Claude Code、Codex、CC Switch 等主流开发工具"
+      ],
+      "endpoints": {
+        "anthropic": "https://llmlux.com",
+        "openai": "https://llmlux.com/v1"
+      },
+      "modelsSummary": "Claude / GPT / Gemini / DeepSeek / GLM / Kling / Seedance / Suno 等 310 模型",
+      "modelsNote": "robots.txt 限制抓取 /api/ 路径且自研面板不提供 /api/status 与 /api/pricing，本页不自动拉取模型表。全部 310 个在架模型与人民币单价公开在 https://llmlux.com/pricing（无需登录即可查看），覆盖 Claude / GPT / Gemini / DeepSeek / GLM 等对话与编程模型，以及可灵（Kling）、Seedance、PixVerse、Suno、Seedream 等绘图、视频与音乐模型；具体实时渠道与规格单价请以官网价格页为准。",
+      "faq": [
+        [
+          "LLMlux 的注册和签到额度是人民币还是美元？",
+          "是人民币（¥），不是美元，站内余额与人民币 1:1。注册即送 ¥0.5（约合 0.07 美元，够生成约 2 张图或上百轮轻量模型对话），每日签到再领 ¥0.1 且累积不清零，首日合计 ¥0.6。该站定位为低价按量付费多模型中转站，而非大额免费额度公益站，本页按人民币登记并已排除在跨站美元合计之外。"
+        ],
+        [
+          "怎么注册 LLMlux？需要邀请码吗？",
+          "不需要手填邀请码。打开本页完整链接 https://llmlux.com/login?c=c_g7niflo2（保留 c=c_g7niflo2），支持邮箱 + 验证码注册或 Google 快捷登录；完成 Cloudflare 真人验证并勾选用户协议即可。"
+        ],
+        [
+          "Claude Code、Codex 和多模态模型怎么接入？哪里看价格？",
+          "Anthropic 兼容（Claude Code）Base URL 填 https://llmlux.com（不要加 /v1）；OpenAI 兼容（Codex / SDK / 通用客户端）Base URL 填 https://llmlux.com/v1（/v1/chat/completions 与 /v1/responses 均已开放）。全部 310 个在架模型与实时人民币单价公开在 https://llmlux.com/pricing，API 接入示例见 https://llmlux.com/docs，两者均无需登录即可查看；网页端对话/绘图/视频/音乐工作台与 API 共用同一份余额。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "邮箱 + 验证码",
+          "Google 快捷登录"
+        ],
+        "requirements": [
+          "打开本页完整邀请链接 https://llmlux.com/login?c=c_g7niflo2（保留 c=c_g7niflo2，无需单独手填邀请码）",
+          "支持邮箱 + 验证码注册，或直接使用 Google 账号快捷登录",
+          "注册时需通过 Cloudflare 真人验证并勾选用户协议",
+          "登录后即可在网页端直接使用对话 / 绘图 / 视频 / 音乐工作台，或在控制台创建 API Key 接入 Claude Code、Codex 与 OpenAI / Anthropic 兼容客户端（网页端与 API 共用同一份余额）"
+        ]
+      },
+      "earnMore": [
+        "每日签到：每天可领取 ¥0.1，余额累积不清零",
+        "按量付费：定位为低价按量付费多模型平台，余额与人民币 1:1 计价，公开价格见 https://llmlux.com/pricing"
+      ],
+      "caveats": [
+        "额度口径为人民币（¥）而非美元：注册送 ¥0.5（约合 0.07 美元，够生成约 2 张图或上百轮轻量模型对话），每日签到 ¥0.1（累积不清零），首日合计 ¥0.6；本站定位是低价按量付费中转站而非大额免费公益站，已按人民币登记并排除在跨站美元合计之外",
+        "网页端自带对话 / 绘图 / 视频 / 音乐工作台，与 API 共用同一份账户余额；生成图片、视频或音频消耗相对较快，调用前请在 https://llmlux.com/pricing 核对对应模型与渠道单价",
+        "自研面板没有 /api/status 与 /api/pricing，且 robots.txt 禁止抓取 /api/ 路径；本页自动巡检只探测 robots 放行的 /v1/models（不带 Key 返回 401 即视为网关存活），不会抓取面板内部接口",
+        "注册与登录需通过 Cloudflare 真人验证并勾选用户协议，请使用真实可用邮箱或 Google 账号",
+        "实测 2026-12-26：首页、登录邀请页（/login?c=c_g7niflo2）、公开价格页（/pricing）与接入文档（/docs）均返回 HTTP 200；/v1/models、/v1/messages、/v1/chat/completions 与 /v1/responses 未带 Key 均返回 HTTP 401（invalid_api_key）；¥0.5 注册与 ¥0.1 签到额度来自收录投稿，未经登录实测"
+      ],
+      "community": [
+        "公开价格与 310 模型目录（免登录）：https://llmlux.com/pricing",
+        "API 接入文档（免登录）：https://llmlux.com/docs"
+      ]
+    },
+    {
       "id": "pirten",
       "name": "Pirten 开发者计划",
       "board": "public",
