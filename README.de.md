@@ -10,12 +10,12 @@
   <img src="https://img.shields.io/badge/Kostenlos-10%20Dienste-10b981" alt="Kostenlos">
   <img src="https://img.shields.io/badge/Online-22%2F22-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Max.%20Tag%201-Bis%20zu%20%241000-success" alt="Max. Tag 1">
-  <img src="https://img.shields.io/badge/Datenstand-2026--12--26%2021.52%20UTC-informational" alt="Datenstand">
+  <img src="https://img.shields.io/badge/Datenstand-2026--12--27%2001.44%20UTC-informational" alt="Datenstand">
 </p>
 
 <p align="center">
   <b>💼 Kommerzielle Relays:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API Registrieren</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router Registrieren</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode Registrieren</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi Registrieren</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux Registrieren</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim Registrieren</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code Registrieren</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay Registrieren</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay Registrieren</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix Registrieren</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 Registrieren</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent Registrieren</b></a><br>
-  <b>🎁 Kostenlose Community-Relays:</b> <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 Registrieren</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Registrieren</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Registrieren</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Registrieren</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Registrieren</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Registrieren</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Registrieren</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Registrieren</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Registrieren</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Registrieren</b></a>
+  <b>🎁 Kostenlose Community-Relays:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 Registrieren</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Registrieren</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Registrieren</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Registrieren</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Registrieren</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Registrieren</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Registrieren</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Registrieren</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Registrieren</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Registrieren</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/de/">🌐 Website</a> · <a href="https://ai.6659993.xyz/">💬 Tokenhub FREE Forum</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 Auto-Check-in-Erweiterung</a> · <a href="https://space.bilibili.com/430355212">📺 Bilibili-Kanal</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 Preisvergleich (Chinesisch)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 Verfügbarkeit (Chinesisch)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 Änderungsprotokoll (Chinesisch)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom-Feed (Chinesisch)</a></p>
@@ -85,7 +85,7 @@ Dieses Verzeichnis ist in zwei Ranglisten unterteilt — Kommerzielle Relays und
 
 | Anbieter | Status | Bewertung | Guthaben am ersten Tag / Tarif | Guthaben-Aufschlüsselung | Tägliches Guthaben | Protokoll | Modelle | Registrieren | Einladungscode | Hinweise |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-pirten) | **Nicht öffentlich angegeben** | — | Standardmäßig unbegrenztes Kontingent (Parallelität automatisch 2–32 nach Bestehensquote; kein Check-in). | Anthropic + OpenAI | **gpt-6.3-astra** | [Dienst öffnen / registrieren →](https://free.pirten.com/?ref=4U3XBEMP) | Im Link enthalten | Nutze https://free.pirten.com/?ref=4U3XBEMP (ref=4U3XBEMP beibehalten); nur @qq.com, ab 18 Jahren mit eingetippter Datenlizenz-Zustimmung (OVH FR/US); nur Text, nur unkritische Privatprojekte, 2–32 Parallelität |
+| **Pirten 开发者计划** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-pirten) | **Nicht öffentlich angegeben** | — | Standardmäßig unbegrenztes Kontingent (Parallelität automatisch 2–32 nach Bestehensquote; kein Check-in). | Anthropic + OpenAI | **gpt-6.3-astra** | [Dienst öffnen / registrieren →](https://free.pirten.com/?ref=77BE2CCY) | Im Link enthalten | Nutze https://free.pirten.com/?ref=77BE2CCY (ref=77BE2CCY beibehalten); nur @qq.com, ab 18 Jahren mit eingetippter Datenlizenz-Zustimmung (OVH FR/US); nur Text, nur unkritische Privatprojekte, 2–32 Parallelität |
 | **12ZX** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-12zx) | **≈400 interne Einheiten (keine USD)** | Empfehlungsbonus 300 interne Einheiten (keine USD) + Erster Check-in ≈100 interne Einheiten (keine USD) | ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Dienst öffnen / registrieren →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Im Link enthalten | Über https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (mit ref=2RC5XYZJ) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch |
 | **ChatflowsAI** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-chatflowsai) | **50 interne Einheiten (keine USD)** | Erster Check-in 50 interne Einheiten (keine USD) | 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in | Im Dashboard prüfen | **GPT-6.2 Serie** | [Dienst öffnen / registrieren →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Im Link enthalten | Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten |
 | **OmniAI** | 🟢 Erreichbar | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 interne Einheiten (keine USD)** | Empfehlungsbonus 800 interne Einheiten (keine USD) | Nicht öffentlich angegeben | Im Dashboard prüfen | **GPT-6 Serie** | [Dienst öffnen / registrieren →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Im Link enthalten | Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben |
@@ -96,7 +96,7 @@ Dieses Verzeichnis ist in zwei Ranglisten unterteilt — Kommerzielle Relays und
 | **AgentRouter** | 🟢 Erreichbar | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Registrierung $100 + Empfehlungsbonus $50 + Erster Check-in $25 | $25/Tag · Täglicher Check-in | Anthropic + OpenAI | 4 öffentlich | [Dienst öffnen / registrieren →](https://agentrouter.org/register?aff=szt3) | Im Link enthalten | Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich |
 | **AnyRouter** | 🟢 Erreichbar | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Registrierung $75 + Empfehlungsbonus $50 + Erster Check-in $25 | $25/Tag · Täglicher Check-in | Anthropic + OpenAI | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://anyrouter.top/register?aff=Z24N) | Im Link enthalten | Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich |
 
-> **Datenstand:** `2026-12-26 21:52 UTC` · Guthaben am ersten Tag = Registrierung + Empfehlung + erster Check-in (oder ein Tageskontingent). Es handelt sich um getrennte Dienstguthaben, nicht um Bargeld. Punkte, interne Einheiten, kostenpflichtige Tarife, archivierte Dienste und geschlossene Registrierungen zählen nicht zur USD-Summe. Bedingungen und tatsächliche Gutschriften können abweichen.
+> **Datenstand:** `2026-12-27 01:44 UTC` · Guthaben am ersten Tag = Registrierung + Empfehlung + erster Check-in (oder ein Tageskontingent). Es handelt sich um getrennte Dienstguthaben, nicht um Bargeld. Punkte, interne Einheiten, kostenpflichtige Tarife, archivierte Dienste und geschlossene Registrierungen zählen nicht zur USD-Summe. Bedingungen und tatsächliche Gutschriften können abweichen.
 >
 > „Nutzerbewertung“ stammt aus dem [Tokenhub FREE Forum](https://ai.6659993.xyz/ratings), zählt nur verifizierte Mitglieder und wird mit dieser Seite aktualisiert. Betreiber können ihren eigenen Dienst weder bewerten noch gegen Bezahlung ändern.
 >
@@ -148,8 +148,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.27
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 487 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 608 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Vollständigen Link mit aff=DL3GJB6SVB nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt
 
 
@@ -234,8 +234,8 @@ Nicht öffentlich angegeben
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Tägliches Guthaben**: Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.
 - **Status**: Erreichbar
-- **API-Latenz**: 173 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 343 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard.
 
 
@@ -342,8 +342,8 @@ Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
 - **Status**: Erreichbar
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 447 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 640 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -452,8 +452,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 2.32.1
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 390 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 625 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
 
 
@@ -557,8 +557,8 @@ Nicht öffentlich angegeben
 - **Registrierung**: ¥0.5
 - **Tägliches Guthaben**: ¥0.1/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **API-Latenz**: 787 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 1067 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Vollständigen Empfehlungslink nutzen (c=c_g7niflo2 behalten); CNY-Abrechnung nach Verbrauch (kein USD); E-Mail-Code oder Google-Login mit Cloudflare-Check; 310 Modellpreise ohne Login unter https://llmlux.com/pricing
 
 
@@ -664,8 +664,8 @@ Nicht öffentlich angegeben
 - **Empfehlungsbonus**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 1892 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 3799 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
 
 
@@ -712,8 +712,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.0.160
 - **Anmeldemethoden**: OIDC (NodeLoc) / E-Mail / Passwort
-- **API-Latenz**: 1512 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 2920 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -757,8 +757,8 @@ Nicht öffentlich angegeben
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **API-Latenz**: 1499 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 2782 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -841,8 +841,8 @@ Nicht öffentlich angegeben
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 1605 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 3226 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 
 
 #### Voraussetzungen für die Registrierung
@@ -885,8 +885,8 @@ Nicht öffentlich angegeben
 - **Empfehlungsbonus**: 600 Punkte
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 207 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 177 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 
 
 #### Voraussetzungen für die Registrierung
@@ -932,8 +932,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 2.32.1
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 1686 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 3479 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -1038,8 +1038,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: v1.0.0-rc.21-rentals-v94-20261224
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 1894 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 3811 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
@@ -1134,11 +1134,11 @@ Nicht öffentlich angegeben
 
 > Kommerzielle Datenpartnerschaft für Programmierdialoge (kein gemeinnütziges Relay) mit standardmäßig unbegrenztem kostenlosem gpt-6.3-astra über Anthropic Messages und OpenAI Responses (HTTP & WebSocket); Registrierung nur per @qq.com und mit Datenlizenz-Zustimmung.
 
-<a href="https://free.pirten.com/?ref=4U3XBEMP"><img src="https://img.shields.io/badge/Registrieren-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Registrieren Pirten 开发者计划"></a>
+<a href="https://free.pirten.com/?ref=77BE2CCY"><img src="https://img.shields.io/badge/Registrieren-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Registrieren Pirten 开发者计划"></a>
 
 **Rangliste**: 🎁 Kostenlose Community-Relays (Gratis · Schwacher Datenschutz (Daten ggf. für Training), instabil & langsamer)
 
-[Dienst öffnen / registrieren →](https://free.pirten.com/?ref=4U3XBEMP) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/pirten/) · [Bewertung schreiben →](https://ai.6659993.xyz/t/site-pirten)
+[Dienst öffnen / registrieren →](https://free.pirten.com/?ref=77BE2CCY) · [Details](https://panxunying.github.io/ai-coding-welfare/de/sites/pirten/) · [Bewertung schreiben →](https://ai.6659993.xyz/t/site-pirten)
 
 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
@@ -1146,14 +1146,14 @@ Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Standardmäßig unbegrenztes Kontingent (Parallelität automatisch 2–32 nach Bestehensquote; kein Check-in).
 - **Status**: Erreichbar
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 544 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
-- **Hinweise**: Nutze https://free.pirten.com/?ref=4U3XBEMP (ref=4U3XBEMP beibehalten); nur @qq.com, ab 18 Jahren mit eingetippter Datenlizenz-Zustimmung (OVH FR/US); nur Text, nur unkritische Privatprojekte, 2–32 Parallelität
+- **API-Latenz**: 1127 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
+- **Hinweise**: Nutze https://free.pirten.com/?ref=77BE2CCY (ref=77BE2CCY beibehalten); nur @qq.com, ab 18 Jahren mit eingetippter Datenlizenz-Zustimmung (OVH FR/US); nur Text, nur unkritische Privatprojekte, 2–32 Parallelität
 
 
 #### Voraussetzungen für die Registrierung
 
-Öffne den vollständigen Empfehlungslink https://free.pirten.com/?ref=4U3XBEMP und behalte ref=4U3XBEMP bei (kein manueller Einladungscode nötig). Es werden ausschließlich @qq.com-Adressen mit E-Mail-Verifizierung und Cloudflare Turnstile akzeptiert; Drittanbieter-OAuth ist deaktiviert. Nach dem Login muss unter /contribute die Vereinbarung abgeschlossen werden (18+-Prüfung, vier Häkchen und manuelles Eintippen der Einwilligung ohne Einfügen), um den API-Key automatisch zu erzeugen.
+Öffne den vollständigen Empfehlungslink https://free.pirten.com/?ref=77BE2CCY und behalte ref=77BE2CCY bei (kein manueller Einladungscode nötig). Es werden ausschließlich @qq.com-Adressen mit E-Mail-Verifizierung und Cloudflare Turnstile akzeptiert; Drittanbieter-OAuth ist deaktiviert. Nach dem Login muss unter /contribute die Vereinbarung abgeschlossen werden (18+-Prüfung, vier Häkchen und manuelles Eintippen der Einwilligung ohne Einfügen), um den API-Key automatisch zu erzeugen.
 
 #### Prämien, Einschränkungen und wichtige Hinweise
 
@@ -1254,8 +1254,8 @@ Nicht öffentlich angegeben
 - **Empfehlungsbonus**: 300 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **API-Latenz**: 449 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 893 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Über https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (mit ref=2RC5XYZJ) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch
 
 
@@ -1342,8 +1342,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.18
 - **Anmeldemethoden**: LinuxDO / E-Mail / Passwort
-- **API-Latenz**: 470 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 884 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten
 
 
@@ -1391,8 +1391,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.18-openai-models
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 534 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 832 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
 
 
@@ -1438,8 +1438,8 @@ Nicht öffentlich angegeben
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 940 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 1166 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -1485,8 +1485,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.29
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 611 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 946 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Über den vollständigen Empfehlungslink registrieren, aff=EAP5TEKHSWUR beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden
 
 
@@ -1576,8 +1576,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.30
 - **Anmeldemethoden**: LinuxDO / E-Mail / Passwort
-- **API-Latenz**: 681 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 2825 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen
 
 
@@ -1684,8 +1684,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.29
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 620 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 988 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one
 
 
@@ -1734,7 +1734,7 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: init-20260918-cbda758f
 - **Anmeldemethoden**: GitHub / LinuxDO
-- **API-Latenz**: 231 ms
+- **API-Latenz**: 310 ms
 - **Datenstand**: 2026-09-23 14:55 UTC
 - **Hinweise**: Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich
 
@@ -1849,8 +1849,8 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **API-Latenz**: 149 ms
-- **Datenstand**: 2026-12-26 21:52 UTC
+- **API-Latenz**: 181 ms
+- **Datenstand**: 2026-12-27 01:44 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -1962,7 +1962,7 @@ Keine Registrierungsempfehlung, keine Einbeziehung in Summen und keine weiteren 
 
 ## 🔔 Benachrichtigungen bei Guthabenänderungen
 
-CI prüft alle 6 Stunden öffentliche Endpunkte und vergleicht jedes Feld mit dem vorherigen Snapshot (bisher 480 Messpunkte über ≈127.5 Tage). Guthabenänderungen, Ausfälle, Wiederherstellungen und Preisänderungen werden automatisch protokolliert:
+CI prüft alle 6 Stunden öffentliche Endpunkte und vergleicht jedes Feld mit dem vorherigen Snapshot (bisher 481 Messpunkte über ≈127.7 Tage). Guthabenänderungen, Ausfälle, Wiederherstellungen und Preisänderungen werden automatisch protokolliert:
 
 - Klicke oben rechts auf GitHub auf Watch → Custom → Releases für E-Mail-Benachrichtigungen bei wichtigen Änderungen
 - Abonniere [Atom-Feed (Chinesisch)](https://panxunying.github.io/ai-coding-welfare/feed.xml) in einem RSS-Reader, Feedly oder Telegram-Bot

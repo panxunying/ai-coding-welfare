@@ -10,12 +10,12 @@
   <img src="https://img.shields.io/badge/%E7%84%A1%E6%96%99%E5%85%AC%E7%9B%8A-10%20%E3%82%B5%E3%82%A4%E3%83%88-10b981" alt="無料公益">
   <img src="https://img.shields.io/badge/%E7%A8%BC%E5%83%8D%E4%B8%AD-22%2F22-brightgreen" alt="稼働中">
   <img src="https://img.shields.io/badge/%E5%88%9D%E6%97%A5%E6%9C%80%E5%A4%A7-%E6%9C%80%E5%A4%A7%20%241000-success" alt="初日最大">
-  <img src="https://img.shields.io/badge/%E3%83%87%E3%83%BC%E3%82%BF%E6%9B%B4%E6%96%B0%E6%97%A5%E6%99%82-2026--12--26%2021.52%20UTC-informational" alt="データ更新日時">
+  <img src="https://img.shields.io/badge/%E3%83%87%E3%83%BC%E3%82%BF%E6%9B%B4%E6%96%B0%E6%97%A5%E6%99%82-2026--12--27%2001.44%20UTC-informational" alt="データ更新日時">
 </p>
 
 <p align="center">
   <b>💼 商用中継ランキング:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API 登録</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router 登録</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode 登録</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi 登録</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux 登録</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim 登録</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code 登録</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay 登録</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay 登録</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix 登録</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 登録</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent 登録</b></a><br>
-  <b>🎁 無料公益ランキング:</b> <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 登録</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX 登録</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI 登録</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI 登録</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 登録</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 登録</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO 登録</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds 登録</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter 登録</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter 登録</b></a>
+  <b>🎁 無料公益ランキング:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 登録</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX 登録</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI 登録</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI 登録</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 登録</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 登録</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO 登録</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds 登録</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter 登録</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter 登録</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/ja/">🌐 ウェブサイト</a> · <a href="https://ai.6659993.xyz/">💬 Tokenhub FREE フォーラム</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自動チェックイン拡張機能</a> · <a href="https://space.bilibili.com/430355212">📺 Bilibili チャンネル</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 料金比較（中国語）</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 稼働履歴（中国語）</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 変更履歴（中国語）</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom フィード（中国語）</a></p>
@@ -85,7 +85,7 @@
 
 | サービス | 状態 | ユーザー評価 | 初日のクレジット / プラン | クレジット内訳 | 毎日のクレジット | プロトコル | モデル | 登録 | 招待コード | 備考 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-pirten) | **公表されていません** | — | デフォルト無制限（審査通過率により同時実行数 2〜32 が自動変動；サインイン特典なし） | Anthropic + OpenAI | **gpt-6.3-astra** | [サービスを開く / 登録 →](https://free.pirten.com/?ref=4U3XBEMP) | リンクに含まれます | 紹介リンク https://free.pirten.com/?ref=4U3XBEMP（ref=4U3XBEMP を保持）を使用；@qq.com 専用・18 歳以上・データライセンス同意文の手入力必須（OVH 仏/米保存）；純テキスト限定・非機密の個人案件専用、同時実行 2〜32 |
+| **Pirten 开发者计划** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-pirten) | **公表されていません** | — | デフォルト無制限（審査通過率により同時実行数 2〜32 が自動変動；サインイン特典なし） | Anthropic + OpenAI | **gpt-6.3-astra** | [サービスを開く / 登録 →](https://free.pirten.com/?ref=77BE2CCY) | リンクに含まれます | 紹介リンク https://free.pirten.com/?ref=77BE2CCY（ref=77BE2CCY を保持）を使用；@qq.com 専用・18 歳以上・データライセンス同意文の手入力必須（OVH 仏/米保存）；純テキスト限定・非機密の個人案件専用、同時実行 2〜32 |
 | **12ZX** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-12zx) | **≈400 サイト内単位（米ドルではありません）** | 紹介特典 300 サイト内単位（米ドルではありません） + 初回チェックイン ≈100 サイト内単位（米ドルではありません） | ≈100 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [サービスを開く / 登録 →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | リンクに含まれます | https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main（ref=2RC5XYZJ 保持）で登録後、https://api.12zx.net で本体 OIDC ログイン；OpenAI /v1/responses のみ対応（/v1/messages・/v1/chat/completions 停止）；開発限定・呼び出しデータ収集あり・交換後 24 時間失効 |
 | **ChatflowsAI** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-chatflowsai) | **50 サイト内単位（米ドルではありません）** | 初回チェックイン 50 サイト内単位（米ドルではありません） | 50 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | 管理画面で確認 | **GPT-6.2 シリーズ** | [サービスを開く / 登録 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | リンクに含まれます | 登録招待コードは Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加してボットへ DM で取得。このページの aff は紹介者の紐付けのみ。ボットへの DM で新規枠と毎時チェックイン（3 単位/時間、1 日 24 回、グループ連投禁止）も利用可。コンソールでも毎日北京時間 12:00 から 50 サイト内単位 |
 | **OmniAI** | 🟢 到達可能 | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 サイト内単位（米ドルではありません）** | 紹介特典 800 サイト内単位（米ドルではありません） | 公表されていません | 管理画面で確認 | **GPT-6 シリーズ** | [サービスを開く / 登録 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | リンクに含まれます | @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）で招待コードを受け取り、このページのリンクから登録：初回の有効な呼び出し後に 800 サイト内単位、有効利用額 500 到達でさらに 1000 |
@@ -96,7 +96,7 @@
 | **AgentRouter** | 🟢 到達可能 | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | 登録特典 $100 + 紹介特典 $50 + 初回チェックイン $25 | $25/日 · 毎日のチェックイン | Anthropic + OpenAI | 4 件公開 | [サービスを開く / 登録 →](https://agentrouter.org/register?aff=szt3) | リンクに含まれます | 登録には作成から 1 年以上の GitHub アカウントが必要 |
 | **AnyRouter** | 🟢 到達可能 | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | 登録特典 $75 + 紹介特典 $50 + 初回チェックイン $25 | $25/日 · 毎日のチェックイン | Anthropic + OpenAI | 管理画面で確認 | [サービスを開く / 登録 →](https://anyrouter.top/register?aff=Z24N) | リンクに含まれます | 登録にはレベル 2 の LinuxDO アカウントが必要 |
 
-> **データ更新日時:** `2026-12-26 21:52 UTC` · 初日のクレジット = 登録 + 紹介 + 初回チェックイン（または 1 日分の日次枠）。各サービスで独立した残高であり、現金ではありません。ポイント、サイト内単位、有料プラン、アーカイブ済みサービス、登録停止中のサービスは米ドル合計から除外します。条件と実際の付与額は異なる場合があります。
+> **データ更新日時:** `2026-12-27 01:44 UTC` · 初日のクレジット = 登録 + 紹介 + 初回チェックイン（または 1 日分の日次枠）。各サービスで独立した残高であり、現金ではありません。ポイント、サイト内単位、有料プラン、アーカイブ済みサービス、登録停止中のサービスは米ドル合計から除外します。条件と実際の付与額は異なる場合があります。
 >
 > 「ユーザー評価」は [Tokenhub FREE フォーラム](https://ai.6659993.xyz/ratings) の認証済みメンバーによるスコアのみ集計し、このページと同期更新します。運営者自身による評価や有料改変はできません。
 >
@@ -148,8 +148,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.27
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 487 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 608 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 完全な紹介リンク（aff=DL3GJB6SVB 保持）を使用；@qq.com 認証のみ、人民元 1:1・テキスト既定 0.12 倍率およびキャッシュヒット課金対応
 
 
@@ -234,8 +234,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-opendesign-router)
 - **毎日のクレジット**: Go プランは 5 時間/7 日サイクルで自動更新、従量課金 DeepSeek V4.1 Flash は 80% オフ。
 - **状態**: 到達可能
-- **API レイテンシ**: 173 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 343 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 100K+ Star の OpenDesign チーム製。初回決済でリセットカード 1 枚付与、CC Switch 対応、Alipay・Visa/Mastercard 対応。
 
 
@@ -342,8 +342,8 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 - **毎日のクレジット**: 無料抽選＋チャージ割引クーポン
 - **状態**: 到達可能
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 447 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 640 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: QQグループに参加すると、さらに多くの特典を利用できます
 
 
@@ -452,8 +452,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **状態**: 到達可能
 - **パネルバージョン**: 2.32.1
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 390 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 625 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: QQ グループ 894796942 で「/绑定」と登録メールを送信して受け取り。サイトアカウント・QQ ごとに 1 回のみ
 
 
@@ -557,8 +557,8 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **登録特典**: ¥0.5
 - **毎日のクレジット**: ¥0.1/日 · 毎日のチェックイン
 - **状態**: 到達可能
-- **API レイテンシ**: 787 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 1067 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 紹介リンク全体（c=c_g7niflo2 を保持）を使用；人民元建ての低価格従量課金リレー（米ドル不可）；メール認証コードまたは Google ログイン（Cloudflare 確認必須）；310 モデルの料金はログイン不要で https://llmlux.com/pricing に公開
 
 
@@ -664,8 +664,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **紹介特典**: $10
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 1892 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 3799 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 招待の段階報酬は最大 300 クレジット。GPT-6.2 の期間限定 10 倍トークンで換算すると約 3,000 米ドル分の GPT 利用量
 
 
@@ -712,8 +712,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.0.160
 - **ログイン方法**: OIDC (NodeLoc) / メール / パスワード
-- **API レイテンシ**: 1512 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 2920 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください
 
 
@@ -757,8 +757,8 @@ aff=5KUZBJEE7FYT を含む紹介リンクを開き、対応するメールアド
 - **登録特典**: $20
 - **毎日のクレジット**: 毎日のチェックインに対応
 - **状態**: 到達可能
-- **API レイテンシ**: 1499 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 2782 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: QQグループ 239561070 への参加が必要
 
 
@@ -841,8 +841,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **登録特典**: $10
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 1605 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 3226 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 
 
 #### 登録条件
@@ -885,8 +885,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **紹介特典**: 600 ポイント
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 207 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 177 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 
 
 #### 登録条件
@@ -932,8 +932,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **状態**: 到達可能
 - **パネルバージョン**: 2.32.1
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 1686 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 3479 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: QQ グループ 1064350952 への参加・QQ 連携で受け取り。50 単位は指定 GPT グループ専用で 1 か月有効、体験・チェックイン枠は通常残高
 
 
@@ -1038,8 +1038,8 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 - **状態**: 到達可能
 - **パネルバージョン**: v1.0.0-rc.21-rentals-v94-20261224
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 1894 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 3811 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 従量課金の Claude 中継について、回答の質が良いという利用者の声があります。
 
 
@@ -1134,11 +1134,11 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 
 > 商用コーディング対話データ提供パートナーシップ（公益リレーではありません）として gpt-6.3-astra を無料でデフォルト無制限提供。Anthropic Messages・OpenAI Responses（HTTP / WebSocket）対応、@qq.com 登録専用・データライセンス同意必須。
 
-<a href="https://free.pirten.com/?ref=4U3XBEMP"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="今すぐ登録 Pirten 开发者计划"></a>
+<a href="https://free.pirten.com/?ref=77BE2CCY"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="今すぐ登録 Pirten 开发者计划"></a>
 
 **所属ランキング**: 🎁 無料公益ランキング (無料 · プライバシー低め（学習利用の可能性）・不安定で停止しやすい・低速)
 
-[サービスを開く / 登録 →](https://free.pirten.com/?ref=4U3XBEMP) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/pirten/) · [レビューを書く →](https://ai.6659993.xyz/t/site-pirten)
+[サービスを開く / 登録 →](https://free.pirten.com/?ref=77BE2CCY) · [詳細](https://panxunying.github.io/ai-coding-welfare/ja/sites/pirten/) · [レビューを書く →](https://ai.6659993.xyz/t/site-pirten)
 
 
 - **初日のクレジット / プラン**: 公表されていません
@@ -1146,14 +1146,14 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **毎日のクレジット**: デフォルト無制限（審査通過率により同時実行数 2〜32 が自動変動；サインイン特典なし）
 - **状態**: 到達可能
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 544 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
-- **備考**: 紹介リンク https://free.pirten.com/?ref=4U3XBEMP（ref=4U3XBEMP を保持）を使用；@qq.com 専用・18 歳以上・データライセンス同意文の手入力必須（OVH 仏/米保存）；純テキスト限定・非機密の個人案件専用、同時実行 2〜32
+- **API レイテンシ**: 1127 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
+- **備考**: 紹介リンク https://free.pirten.com/?ref=77BE2CCY（ref=77BE2CCY を保持）を使用；@qq.com 専用・18 歳以上・データライセンス同意文の手入力必須（OVH 仏/米保存）；純テキスト限定・非機密の個人案件専用、同時実行 2〜32
 
 
 #### 登録条件
 
-紹介リンク https://free.pirten.com/?ref=4U3XBEMP（ref=4U3XBEMP を保持）から登録してください（招待コードの手入力は不要）。@qq.com メールアドレス・メール認証コード・Cloudflare Turnstile のみ対応で、外部 OAuth は無効です。ログイン後に表示される /contribute 同意画面で 18 歳以上確認・4 項目のチェック・同意文の手入力（貼り付け不可）を完了すると、API キーが自動生成されます。
+紹介リンク https://free.pirten.com/?ref=77BE2CCY（ref=77BE2CCY を保持）から登録してください（招待コードの手入力は不要）。@qq.com メールアドレス・メール認証コード・Cloudflare Turnstile のみ対応で、外部 OAuth は無効です。ログイン後に表示される /contribute 同意画面で 18 歳以上確認・4 項目のチェック・同意文の手入力（貼り付け不可）を完了すると、API キーが自動生成されます。
 
 #### 特典・制限・注意事項
 
@@ -1254,8 +1254,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **紹介特典**: 300 サイト内単位（米ドルではありません）
 - **毎日のクレジット**: ≈100 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン
 - **状態**: 到達可能
-- **API レイテンシ**: 449 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 893 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main（ref=2RC5XYZJ 保持）で登録後、https://api.12zx.net で本体 OIDC ログイン；OpenAI /v1/responses のみ対応（/v1/messages・/v1/chat/completions 停止）；開発限定・呼び出しデータ収集あり・交換後 24 時間失効
 
 
@@ -1342,8 +1342,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.18
 - **ログイン方法**: LinuxDO / メール / パスワード
-- **API レイテンシ**: 470 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 884 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 登録招待コードは Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加してボットへ DM で取得。このページの aff は紹介者の紐付けのみ。ボットへの DM で新規枠と毎時チェックイン（3 単位/時間、1 日 24 回、グループ連投禁止）も利用可。コンソールでも毎日北京時間 12:00 から 50 サイト内単位
 
 
@@ -1391,8 +1391,8 @@ Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加後、ボットへ
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.18-openai-models
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 534 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 832 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）で招待コードを受け取り、このページのリンクから登録：初回の有効な呼び出し後に 800 サイト内単位、有効利用額 500 到達でさらに 1000
 
 
@@ -1438,8 +1438,8 @@ OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コス�
 - **この招待リンクから登録**: $1000
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 940 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 1166 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 倍率 0.25、GPT6a、豊富なクレジット。登録特典を受け取るには、この招待リンクを使用してください
 
 
@@ -1485,8 +1485,8 @@ Telegram で招待リンク全体を開き、start=inv_8111640723 を保持し�
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.29
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 611 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 946 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 完全な招待リンクで登録し、aff=EAP5TEKHSWUR を保持して先にチェックイン。OpenAI Responses のエンドポイント https://jarvisai.to/v1 を使用
 
 
@@ -1576,8 +1576,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.30
 - **ログイン方法**: LinuxDO / メール / パスワード
-- **API レイテンシ**: 681 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 2825 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: このページのリンクから Telegram グループ「keyruo公益」に参加し、ボットに DM して 100 ポイントの引き換えコードを受け取ったら、https://www.keyruo.com で登録（または LINUX DO でログイン）して「兑换」ページで引き換え
 
 
@@ -1684,8 +1684,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.29
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 620 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 988 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 北京時間 0 時にリセット：「每日领取」で残高がその日の枠まで補充（最低 200 サイト内単位、繰り越しなし）。ボーナスコードは 16:00 と 20:00 に https://t.me/openminds_one で配布
 
 
@@ -1734,7 +1734,7 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **状態**: 到達可能
 - **パネルバージョン**: init-20260918-cbda758f
 - **ログイン方法**: GitHub / LinuxDO
-- **API レイテンシ**: 231 ms
+- **API レイテンシ**: 310 ms
 - **データ更新日時**: 2026-09-23 14:55 UTC
 - **備考**: 登録には作成から 1 年以上の GitHub アカウントが必要
 
@@ -1849,8 +1849,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **紹介特典**: $50
 - **毎日のクレジット**: $25/日 · 毎日のチェックイン
 - **状態**: 到達可能
-- **API レイテンシ**: 149 ms
-- **データ更新日時**: 2026-12-26 21:52 UTC
+- **API レイテンシ**: 181 ms
+- **データ更新日時**: 2026-12-27 01:44 UTC
 - **備考**: 登録にはレベル 2 の LinuxDO アカウントが必要
 
 
@@ -1962,7 +1962,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 クレジット変動の通知を受け取る
 
-CI が 6 時間ごとに各サイトの公開エンドポイントを取得し、前回スナップショットと全項目を比較します（現在 480 サンプル・約 127.5 日分を蓄積）。クレジット増減、障害・復旧、モデルや価格の変更を自動記録します：
+CI が 6 時間ごとに各サイトの公開エンドポイントを取得し、前回スナップショットと全項目を比較します（現在 481 サンプル・約 127.7 日分を蓄積）。クレジット増減、障害・復旧、モデルや価格の変更を自動記録します：
 
 - GitHub 右上の Watch → Custom → Releases を選ぶと重要変更がメール通知されます
 - [Atom フィード（中国語）](https://panxunying.github.io/ai-coding-welfare/feed.xml) を RSS リーダー・Feedly・Telegram Bot で購読できます

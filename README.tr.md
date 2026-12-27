@@ -10,12 +10,12 @@
   <img src="https://img.shields.io/badge/%C3%9Ccretsiz%20Relay-10%20site-10b981" alt="Ücretsiz Relay">
   <img src="https://img.shields.io/badge/%C3%87evrimi%C3%A7i-22%2F22-brightgreen" alt="Çevrimiçi">
   <img src="https://img.shields.io/badge/1.%20g%C3%BCn%20maks.-%241000%E2%80%99a%20kadar-success" alt="1. gün maks.">
-  <img src="https://img.shields.io/badge/Anl%C4%B1k%20g%C3%B6r%C3%BCnt%C3%BC%20g%C3%BCncellemesi-2026--12--26%2021.52%20UTC-informational" alt="Anlık görüntü güncellemesi">
+  <img src="https://img.shields.io/badge/Anl%C4%B1k%20g%C3%B6r%C3%BCnt%C3%BC%20g%C3%BCncellemesi-2026--12--27%2001.44%20UTC-informational" alt="Anlık görüntü güncellemesi">
 </p>
 
 <p align="center">
   <b>💼 Ticari Relay Listesi:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API Kayıt</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router Kayıt</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode Kayıt</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi Kayıt</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux Kayıt</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim Kayıt</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code Kayıt</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay Kayıt</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay Kayıt</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix Kayıt</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 Kayıt</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent Kayıt</b></a><br>
-  <b>🎁 Ücretsiz Topluluk Relay Listesi:</b> <a href="https://free.pirten.com/?ref=4U3XBEMP"><b>Pirten 开发者计划 Kayıt</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Kayıt</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Kayıt</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Kayıt</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Kayıt</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Kayıt</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Kayıt</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Kayıt</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Kayıt</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Kayıt</b></a>
+  <b>🎁 Ücretsiz Topluluk Relay Listesi:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 Kayıt</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Kayıt</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Kayıt</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Kayıt</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Kayıt</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Kayıt</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Kayıt</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Kayıt</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Kayıt</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Kayıt</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/tr/">🌐 Web sitesi</a> · <a href="https://ai.6659993.xyz/">💬 Tokenhub FREE Forumu</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 Otomatik check-in eklentisi</a> · <a href="https://space.bilibili.com/430355212">📺 Bilibili Kanalı</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 Fiyat karşılaştırması (Çince)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 Erişilebilirlik geçmişi (Çince)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 Değişiklik günlüğü (Çince)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom akışı (Çince)</a></p>
@@ -85,7 +85,7 @@ Bu dizin, her liste içinde mevcut sıralamayı koruyarak iki ayrı listeye ayr�
 
 | Site | Durum | Puan | İlk gün kredisi / plan | Kredi dağılımı | Günlük kredi | Protokol | Modeller | Kayıt | Davet kodu | Notlar |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-pirten) | **Herkese açık belirtilmemiş** | — | Varsayılan sınırsız kota (oturum geçme oranına göre 2–32 dinamik eşzamanlılık; günlük check-in yok). | Anthropic + OpenAI | **gpt-6.3-astra** | [Servisi aç / kayıt ol →](https://free.pirten.com/?ref=4U3XBEMP) | Bağlantıda dâhil | https://free.pirten.com/?ref=4U3XBEMP kullanın (ref=4U3XBEMP korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık |
+| **Pirten 开发者计划** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-pirten) | **Herkese açık belirtilmemiş** | — | Varsayılan sınırsız kota (oturum geçme oranına göre 2–32 dinamik eşzamanlılık; günlük check-in yok). | Anthropic + OpenAI | **gpt-6.3-astra** | [Servisi aç / kayıt ol →](https://free.pirten.com/?ref=77BE2CCY) | Bağlantıda dâhil | https://free.pirten.com/?ref=77BE2CCY kullanın (ref=77BE2CCY korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık |
 | **12ZX** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-12zx) | **≈400 site birimi (USD değil)** | Referans bonusu 300 site birimi (USD değil) + İlk check-in ≈100 site birimi (USD değil) | ≈100 site birimi (USD değil)/gün · Günlük check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Servisi aç / kayıt ol →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | Bağlantıda dâhil | https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main üzerinden kayıt olun (ref=2RC5XYZJ parametresini koruyun) ve https://api.12zx.net üzerinde ana site OIDC ile oturum açın; yalnızca OpenAI /v1/responses (/v1/messages ve /v1/chat/completions kapalı); yalnızca kodlama amaçlı, varsayılan veri toplamalı ve dönüşüm sonrası 24h token süreli |
 | **ChatflowsAI** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-chatflowsai) | **50 site birimi (USD değil)** | İlk check-in 50 site birimi (USD değil) | 50 site birimi (USD değil)/gün · Günlük check-in | Panelden bakın | **GPT-6.2 serisi** | [Servisi aç / kayıt ol →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | Bağlantıda dâhil | Kayıt davet kodu için https://t.me/+FSgo-MTBEN5hNGY0 Telegram grubuna katılıp bota özel mesaj atın; bu sayfadaki aff yalnızca referansı bağlar. Yeni kullanıcı kredisi ve saatlik check-in (3 birim/saat, günde 24 kez; grupta spam yok) için bota yazın; konsol ayrıca Pekin saatiyle 12:00'den itibaren günlük 50 site birimi check-in sunar |
 | **OmniAI** | 🟢 Erişilebilir | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 site birimi (USD değil)** | Referans bonusu 800 site birimi (USD değil) | Herkese açık belirtilmemiş | Panelden bakın | **GPT-6 serisi** | [Servisi aç / kayıt ol →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | Bağlantıda dâhil | Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın |
@@ -96,7 +96,7 @@ Bu dizin, her liste içinde mevcut sıralamayı koruyarak iki ayrı listeye ayr�
 | **AgentRouter** | 🟢 Erişilebilir | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Kayıt $100 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | 4 açık | [Servisi aç / kayıt ol →](https://agentrouter.org/register?aff=szt3) | Bağlantıda dâhil | Kayıt için en az 1 yıllık GitHub hesabı gerekir |
 | **AnyRouter** | 🟢 Erişilebilir | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Kayıt $75 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://anyrouter.top/register?aff=Z24N) | Bağlantıda dâhil | Kayıt için seviye 2 LinuxDO hesabı gerekir |
 
-> **Anlık görüntü güncellemesi:** `2026-12-26 21:52 UTC` · İlk gün kredisi = kayıt + referans + ilk check-in (veya bir günlük havuz). Krediler ayrı servis bakiyeleridir, nakit değildir. Puanlar, site birimleri, ücretli planlar, arşivlenen servisler ve kayıtları kapalı siteler USD toplamına dahil edilmez. Koşullar ve fiilî ödüller değişebilir.
+> **Anlık görüntü güncellemesi:** `2026-12-27 01:44 UTC` · İlk gün kredisi = kayıt + referans + ilk check-in (veya bir günlük havuz). Krediler ayrı servis bakiyeleridir, nakit değildir. Puanlar, site birimleri, ücretli planlar, arşivlenen servisler ve kayıtları kapalı siteler USD toplamına dahil edilmez. Koşullar ve fiilî ödüller değişebilir.
 >
 > “Kullanıcı puanı” [Tokenhub FREE Forumu](https://ai.6659993.xyz/ratings) üzerinden yalnızca doğrulanmış üyelerin oylarından hesaplanır ve bu sayfayla birlikte yenilenir. İşletmeciler kendi servislerini oylayamaz veya ücretle puan değiştiremez.
 >
@@ -148,8 +148,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.27
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 487 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 608 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Tam referans bağlantısını kullanın (aff=DL3GJB6SVB parametresini koruyun); yalnızca @qq.com e-posta doğrulaması, 1:1 RMB yükleme oranı ve önbellek isabetli faturalandırma ile varsayılan 0.12x metin çarpanı
 
 
@@ -234,8 +234,8 @@ Herkese açık belirtilmemiş
 - **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Günlük kredi**: Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir.
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 173 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 343 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: 100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği.
 
 
@@ -342,8 +342,8 @@ Herkese açık belirtilmemiş
 - **Günlük kredi**: Ücretsiz çekiliş + bakiye yükleme indirim kuponları
 - **Durum**: Erişilebilir
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 447 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 640 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Çok daha fazla avantaj açmak için QQ grubuna katılın
 
 
@@ -452,8 +452,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 2.32.1
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 390 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 625 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: QQ grubu 894796942: almak için “/绑定” ve kayıt e-postanızı gönderin; site hesabı ve QQ hesabı başına bir hak
 
 
@@ -557,8 +557,8 @@ Herkese açık belirtilmemiş
 - **Kayıt**: ¥0.5
 - **Günlük kredi**: ¥0.1/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 787 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 1067 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Tam davet bağlantısını kullanın (c=c_g7niflo2 kalsın); CNY cinsinden düşük maliyetli kullandıkça öde röle (USD değil); e-posta kodu veya Google ile giriş ve Cloudflare doğrulaması; 310 model fiyatı girişsiz https://llmlux.com/pricing
 
 
@@ -664,8 +664,8 @@ Herkese açık belirtilmemiş
 - **Referans bonusu**: $10
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 1892 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 3799 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı
 
 
@@ -712,8 +712,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.0.160
 - **Giriş yöntemleri**: OIDC (NodeLoc) / E-posta / Şifre
-- **API gecikmesi**: 1512 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 2920 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin
 
 
@@ -757,8 +757,8 @@ Herkese açık belirtilmemiş
 - **Kayıt**: $20
 - **Günlük kredi**: Günlük check-in desteklenir
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 1499 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 2782 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: 239561070 numaralı QQ grubuna katılmak zorunludur
 
 
@@ -841,8 +841,8 @@ Herkese açık belirtilmemiş
 - **Kayıt**: $10
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 1605 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 3226 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 
 
 #### Kayıt gereksinimleri
@@ -885,8 +885,8 @@ Herkese açık belirtilmemiş
 - **Referans bonusu**: 600 puan
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 207 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 177 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 
 
 #### Kayıt gereksinimleri
@@ -932,8 +932,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 2.32.1
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 1686 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 3479 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir
 
 
@@ -1038,8 +1038,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: v1.0.0-rc.21-rentals-v94-20261224
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 1894 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 3811 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir.
 
 
@@ -1134,11 +1134,11 @@ Herkese açık belirtilmemiş
 
 > Anthropic Messages ve OpenAI Responses (HTTP ve WebSocket) üzerinden ücretsiz ve varsayılan olarak sınırsız gpt-6.3-astra sunan ticari kodlama diyaloğu veri ortaklığı (hayır amaçlı relay değildir); yalnızca @qq.com kaydı ve veri lisanslama onayı gerekir.
 
-<a href="https://free.pirten.com/?ref=4U3XBEMP"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Kayıt ol Pirten 开发者计划"></a>
+<a href="https://free.pirten.com/?ref=77BE2CCY"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Kayıt ol Pirten 开发者计划"></a>
 
 **Liste**: 🎁 Ücretsiz Topluluk Relay Listesi (Ücretsiz · Zayıf gizlilik (veriler model eğitiminde kullanılabilir), kararsız ve daha yavaş)
 
-[Servisi aç / kayıt ol →](https://free.pirten.com/?ref=4U3XBEMP) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/pirten/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-pirten)
+[Servisi aç / kayıt ol →](https://free.pirten.com/?ref=77BE2CCY) · [Ayrıntılar](https://panxunying.github.io/ai-coding-welfare/tr/sites/pirten/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-pirten)
 
 
 - **İlk gün kredisi / plan**: Herkese açık belirtilmemiş
@@ -1146,14 +1146,14 @@ Herkese açık belirtilmemiş
 - **Günlük kredi**: Varsayılan sınırsız kota (oturum geçme oranına göre 2–32 dinamik eşzamanlılık; günlük check-in yok).
 - **Durum**: Erişilebilir
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 544 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
-- **Notlar**: https://free.pirten.com/?ref=4U3XBEMP kullanın (ref=4U3XBEMP korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık
+- **API gecikmesi**: 1127 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
+- **Notlar**: https://free.pirten.com/?ref=77BE2CCY kullanın (ref=77BE2CCY korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık
 
 
 #### Kayıt gereksinimleri
 
-Tam davet bağlantısı https://free.pirten.com/?ref=4U3XBEMP adresini açın ve ref=4U3XBEMP parametresini koruyun (elle davet kodu gerekmez). Kayıt yalnızca @qq.com e-posta adresi, e-posta doğrulama kodu ve Cloudflare Turnstile ile yapılır; üçüncü taraf OAuth kapalıdır. Giriş yaptıktan sonra /contribute sözleşmesini (18+ yaş doğrulaması, dört onay kutusu ve onay metnini yapıştırmadan elle yazma) tamamlayarak API anahtarınızı otomatik oluşturun.
+Tam davet bağlantısı https://free.pirten.com/?ref=77BE2CCY adresini açın ve ref=77BE2CCY parametresini koruyun (elle davet kodu gerekmez). Kayıt yalnızca @qq.com e-posta adresi, e-posta doğrulama kodu ve Cloudflare Turnstile ile yapılır; üçüncü taraf OAuth kapalıdır. Giriş yaptıktan sonra /contribute sözleşmesini (18+ yaş doğrulaması, dört onay kutusu ve onay metnini yapıştırmadan elle yazma) tamamlayarak API anahtarınızı otomatik oluşturun.
 
 #### Ödüller, sınırlar ve önemli uyarılar
 
@@ -1254,8 +1254,8 @@ Herkese açık belirtilmemiş
 - **Referans bonusu**: 300 site birimi (USD değil)
 - **Günlük kredi**: ≈100 site birimi (USD değil)/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 449 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 893 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main üzerinden kayıt olun (ref=2RC5XYZJ parametresini koruyun) ve https://api.12zx.net üzerinde ana site OIDC ile oturum açın; yalnızca OpenAI /v1/responses (/v1/messages ve /v1/chat/completions kapalı); yalnızca kodlama amaçlı, varsayılan veri toplamalı ve dönüşüm sonrası 24h token süreli
 
 
@@ -1342,8 +1342,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.18
 - **Giriş yöntemleri**: LinuxDO / E-posta / Şifre
-- **API gecikmesi**: 470 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 884 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Kayıt davet kodu için https://t.me/+FSgo-MTBEN5hNGY0 Telegram grubuna katılıp bota özel mesaj atın; bu sayfadaki aff yalnızca referansı bağlar. Yeni kullanıcı kredisi ve saatlik check-in (3 birim/saat, günde 24 kez; grupta spam yok) için bota yazın; konsol ayrıca Pekin saatiyle 12:00'den itibaren günlük 50 site birimi check-in sunar
 
 
@@ -1391,8 +1391,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.18-openai-models
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 534 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 832 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın
 
 
@@ -1438,8 +1438,8 @@ Herkese açık belirtilmemiş
 - **Bu referans bağlantısıyla kayıt olun**: $1000
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 940 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 1166 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: 0.25 çarpanı, GPT6a ve cömert krediler; kayıt ödülünü almak için bu referans bağlantısını kullanın
 
 
@@ -1485,8 +1485,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.29
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 611 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 946 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Tam referans bağlantısıyla kayıt olun, aff=EAP5TEKHSWUR parametresini koruyun, önce check-in yapın ve https://jarvisai.to/v1 OpenAI Responses uç noktasını kullanın
 
 
@@ -1576,8 +1576,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.30
 - **Giriş yöntemleri**: LinuxDO / E-posta / Şifre
-- **API gecikmesi**: 681 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 2825 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Bu sayfanın bağlantısıyla “keyruo公益” Telegram grubuna katılıp bottan 100 puanlık kod alın, ardından https://www.keyruo.com adresinde kayıt olun (veya LINUX DO ile giriş yapın) ve “兑换” sayfasında kullanın
 
 
@@ -1684,8 +1684,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.29
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 620 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 988 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Pekin saatiyle 00:00'da yenilenir: “每日领取” bakiyenizi günün kotasına tamamlar (en az 200 site birimi, devretmez); 16:00 ve 20:00'de https://t.me/openminds_one kanalında bonus kodları
 
 
@@ -1734,7 +1734,7 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: init-20260918-cbda758f
 - **Giriş yöntemleri**: GitHub / LinuxDO
-- **API gecikmesi**: 231 ms
+- **API gecikmesi**: 310 ms
 - **Anlık görüntü güncellemesi**: 2026-09-23 14:55 UTC
 - **Notlar**: Kayıt için en az 1 yıllık GitHub hesabı gerekir
 
@@ -1849,8 +1849,8 @@ Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelen
 - **Referans bonusu**: $50
 - **Günlük kredi**: $25/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 149 ms
-- **Anlık görüntü güncellemesi**: 2026-12-26 21:52 UTC
+- **API gecikmesi**: 181 ms
+- **Anlık görüntü güncellemesi**: 2026-12-27 01:44 UTC
 - **Notlar**: Kayıt için seviye 2 LinuxDO hesabı gerekir
 
 
@@ -1962,7 +1962,7 @@ Artık kayıt için önerilmez, toplamlara katılmaz ve yoklanmaz. Orijinal gere
 
 ## 🔔 Krediler değiştiğinde bildirim alın
 
-CI her 6 saatte bir genel uç noktaları kontrol eder ve her alanı önceki görüntüyle karşılaştırır (şimdiye dek ≈127.5 günde 480 örnek). Kredi değişiklikleri, kesintiler, geri dönüşler ve fiyat güncellemeleri otomatik kaydedilir:
+CI her 6 saatte bir genel uç noktaları kontrol eder ve her alanı önceki görüntüyle karşılaştırır (şimdiye dek ≈127.7 günde 481 örnek). Kredi değişiklikleri, kesintiler, geri dönüşler ve fiyat güncellemeleri otomatik kaydedilir:
 
 - Önemli değişikliklerde e-posta almak için GitHub sağ üstten Watch → Custom → Releases seçin
 - Herhangi bir RSS okuyucu, Feedly veya Telegram botunda [Atom akışı (Çince)](https://panxunying.github.io/ai-coding-welfare/feed.xml) ile abone olun
