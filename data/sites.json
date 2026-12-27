@@ -495,7 +495,7 @@
       "name": "Pirten 开发者计划",
       "board": "public",
       "subtitle": "免费无限额度 gpt-6.3-astra · 商业编程对话数据授权合作模式（非公益站），支持 Anthropic Messages + OpenAI Responses（HTTP / WS），仅 QQ 邮箱注册",
-      "remarks": "使用本页完整邀请链接（保留 ref=4U3XBEMP）；仅支持 @qq.com 邮箱注册，须年满 18 周岁并手打签署编程对话录制与第三方有偿许可协议（数据存于法/美 OVH 机房）；仅收纯文本，仅限个人非敏感项目，按通过率自动升降并发（初始 2 并发，最高 32 并发）",
+      "remarks": "使用本页完整邀请链接（保留 ref=77BE2CCY）；仅支持 @qq.com 邮箱注册，须年满 18 周岁并手打签署编程对话录制与第三方有偿许可协议（数据存于法/美 OVH 机房）；仅收纯文本，仅限个人非敏感项目，按通过率自动升降并发（初始 2 并发，最高 32 并发）",
       "recommended": false,
       "panel": "sub2api",
       "credits": {
@@ -507,7 +507,7 @@
         "unit": "usd",
         "note": "默认无限额度免费使用 gpt-6.3-astra（商业数据授权合作模式，须签署编程对话录制与第三方有偿许可协议后开通；无充值，不计入跨站美元合计）"
       },
-      "signupUrl": "https://free.pirten.com/?ref=4U3XBEMP",
+      "signupUrl": "https://free.pirten.com/?ref=77BE2CCY",
       "homeUrl": "https://free.pirten.com",
       "docsUrl": "https://free.pirten.com/contribute",
       "statusApi": "https://free.pirten.com/api/v1/settings/public",
@@ -546,7 +546,7 @@
         ],
         [
           "怎么注册并开通 API Key？需要邀请码吗？",
-          "无需单独填写注册邀请码。打开本页完整邀请链接 https://free.pirten.com/?ref=4U3XBEMP（保留 ref=4U3XBEMP），仅支持 @qq.com 邮箱注册，需完成邮箱验证码与 Cloudflare Turnstile 人机校验。登录成功后会自动弹出 /contribute 授权协议页，勾选四项、填写出生年月核验年满 18 周岁并亲手逐字输入同意声明（不可粘贴）后，系统自动生成可用 API 密钥。"
+          "无需单独填写注册邀请码。打开本页完整邀请链接 https://free.pirten.com/?ref=77BE2CCY（保留 ref=77BE2CCY），仅支持 @qq.com 邮箱注册，需完成邮箱验证码与 Cloudflare Turnstile 人机校验。登录成功后会自动弹出 /contribute 授权协议页，勾选四项、填写出生年月核验年满 18 周岁并亲手逐字输入同意声明（不可粘贴）后，系统自动生成可用 API 密钥。"
         ],
         [
           "支持哪些客户端？为什么发图片或用 Chat Completions 会报错？",
@@ -558,7 +558,7 @@
           "QQ 邮箱（@qq.com）+ 邮箱验证码 + Cloudflare Turnstile 人机校验"
         ],
         "requirements": [
-          "打开本页完整邀请链接 https://free.pirten.com/?ref=4U3XBEMP（保留 ref=4U3XBEMP）；公开配置 invitation_code_enabled=false，无需额外手填注册邀请码",
+          "打开本页完整邀请链接 https://free.pirten.com/?ref=77BE2CCY（保留 ref=77BE2CCY）；公开配置 invitation_code_enabled=false，无需额外手填注册邀请码",
           "仅支持 @qq.com 邮箱注册并需完成邮箱验证码与 Cloudflare Turnstile 人机验证（2026-12-25 实测 registration_email_suffix_whitelist 为 [\"@qq.com\"]，无第三方 OAuth 登录）",
           "登录后须在 /contribute 授权协议页完成年满 18 周岁核验（填写出生年月 YYYY-MM，系统称不保存原始年月）、勾选四项并亲手逐字输入同意声明（不可粘贴）后，才会自动生成可用 API 密钥",
           "请仅在物理隔离目录或容器中运行非敏感个人小项目，并用 Codex CLI、Claude Code、OpenCode、Cline 等正规编程客户端调用（唯一模型 gpt-6.3-astra）"

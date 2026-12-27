@@ -2225,7 +2225,7 @@ const PIRTEN = CATALOG.find((s) => s.id === 'pirten');
 // 仅支持 @qq.com 邮箱注册并须在 /contribute 完成年满 18 周岁核验与手动签署授权协议，接口仅收纯文本；
 // 开放 Anthropic Messages（https://free.pirten.com）与 OpenAI Responses（https://free.pirten.com/v1，/v1/chat/completions 默认关闭）。
 test('Pirten 开发者计划排第五：无限额度说明不计入美元合计，使用 sub2api 探测与 Anthropic + OpenAI Responses 双协议', async () => {
-  assert.equal(PIRTEN.signupUrl, 'https://free.pirten.com/?ref=4U3XBEMP');
+  assert.equal(PIRTEN.signupUrl, 'https://free.pirten.com/?ref=77BE2CCY');
   assert.equal(signupProbeUrl(PIRTEN), PIRTEN.signupUrl);
   assert.equal(PIRTEN.homeUrl, 'https://free.pirten.com');
   assert.equal(PIRTEN.docsUrl, 'https://free.pirten.com/contribute');
@@ -2286,7 +2286,7 @@ test('Pirten 开发者计划在总表第五行，首页、详情和横评都写�
   assert.ok(row.includes('默认无限额度'));
   assert.ok(row.includes('Anthropic + OpenAI'));
   assert.ok(row.includes('**gpt-6.3-astra**'));
-  assert.ok(row.includes('[点此注册 →](https://free.pirten.com/?ref=4U3XBEMP)'));
+  assert.ok(row.includes('[点此注册 →](https://free.pirten.com/?ref=77BE2CCY)'));
   assert.ok(row.includes('注册链接中已自带'), 'ref 参数由链接自带');
   assert.ok(!row.includes('$'), '不能写成美元金额');
   const args = { meta: META, sites: [PIRTEN], live: LIVE, css: '', groups: [], history: HIST };
@@ -2295,7 +2295,7 @@ test('Pirten 开发者计划在总表第五行，首页、详情和横评都写�
   assert.ok(site.includes(`href="${PIRTEN.signupUrl}"`));
   assert.ok(site.includes('export ANTHROPIC_BASE_URL=&quot;https://free.pirten.com&quot;'));
   assert.ok(site.includes('wire_api = &quot;responses&quot;') && site.includes('base_url = &quot;https://free.pirten.com/v1&quot;'));
-  assert.ok(site.includes('ref=4U3XBEMP') && site.includes('OVH') && site.includes('只收文本'));
+  assert.ok(site.includes('ref=77BE2CCY') && site.includes('OVH') && site.includes('只收文本'));
   const faq = jsonLd(site).flat().find((x) => x['@type'] === 'FAQPage');
   assert.equal(faq.mainEntity.length, PIRTEN.faq.length);
 });
@@ -2309,8 +2309,8 @@ for (const locale of TRANSLATED_LANGUAGES) {
       assert.ok(output.includes(copy.dailyNote));
       assert.ok(output.includes('gpt-6.3-astra'));
     }
-    assert.ok(copy.registration.includes('ref=4U3XBEMP'));
-    assert.ok(copy.remarks.includes('ref=4U3XBEMP'));
+    assert.ok(copy.registration.includes('ref=77BE2CCY'));
+    assert.ok(copy.remarks.includes('ref=77BE2CCY'));
     assert.ok(!copy.notes.includes('$') && !copy.summary.includes('$') && !copy.registration.includes('$') && !copy.remarks.includes('$'));
   });
 }
