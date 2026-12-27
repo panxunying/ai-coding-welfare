@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/%E5%85%AC%E7%9B%8A%E7%AB%99-10%20%E4%B8%AA-10b981" alt="公益站">
   <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-22%2F22-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--27%2002.55%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--27%2005.49%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
@@ -220,7 +220,7 @@
 </tbody>
 <tbody>
 <tr valign="top">
-<td><b>星驰管家</b><br>🟢 在线<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 3.9（7 人）</a></sub></td>
+<td><b>星驰管家</b><br>🟢 在线<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4（8 人）</a></sub></td>
 <td><b>$1000</b><br><sub>额度构成：通过本页邀请链接注册 $1000</sub></td>
 <td><code>机器人内查看</code><br><b>GPT6a</b></td>
 <td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>点此注册 →</b></a><br><sub>注册链接中已自带</sub></td>
@@ -274,7 +274,7 @@
 </tbody>
 </table>
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-27 02:55 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-27 05:49 UTC`。
 >
 > 「用户评分」来自 [Tokenhub FREE 论坛](https://ai.6659993.xyz/ratings)，只算已验证会员的打分，随本页一起更新。站长不能给自己的站打分，也不能付费改分。
 >
@@ -337,7 +337,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - 面板版本：`0.2.27`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：610 ms
+- 接口延迟：674 ms
 
 > 2026-12-19 实测公开模型广场 /api/v1/model-plaza 开放 3 个分组：文本组（0.12 倍率）含 gpt-6.3-astra、gpt-6.2-astra、gpt-6.2-sol、gpt-6.1-sol、gpt-6.1-terra、gpt-6-astra、gpt-6-luna、gpt-5.6-sol 等；gpt图片分组（0.997 倍率）含 gpt-image-1/1.5/2/2.5/2.6 系列；大香蕉生图（1 倍率）含 gemini-3-pro-image、gemini-3.1-flash-image、gemini-nano-banana-2.1/3 等。具体可用模型与实时扣费请以站内模型广场和使用记录为准。
 
@@ -434,7 +434,7 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：211 ms
+- 接口延迟：319 ms
 
 > 2026-12-22 实测 GET https://amr-link.open-design.ai/v1/models 共在架 82+ 个对话/代码模型，包含 claude-opus-5.5、claude-sonnet-5.5、claude-haiku-5.5、deepseek-v4.1-flash、deepseek-v4.1-flash-eco、gemini-3.8-flash、glm-5.4 等，另有独立多模态（图像/视频/音频/3D）API；具体实时折扣价请以官网模型目录为准。
 
@@ -547,7 +547,7 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：614 ms
+- 接口延迟：617 ms
 
 **镜像 / 备用入口**
 
@@ -679,7 +679,7 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - 面板版本：`2.32.1`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：634 ms
+- 接口延迟：588 ms
 
 > 2026-12-04 核对公开模型广场 https://redapi.vip/model-plaza：共 32 个分组，覆盖 GPT、Claude、Gemini、Grok，以及 DeepSeek、GLM、Kimi、Qwen、MiniMax 等国产模型；分组倍率 0.01～3.2 不等，同一模型在不同分组价格不同。新人订阅适用的分组以「我的订阅」显示为准，模型 ID、倍率和单价以模型广场最新公示为准。
 
@@ -798,7 +798,7 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1032 ms
+- 接口延迟：1176 ms
 
 > robots.txt 限制抓取 /api/ 路径且自研面板不提供 /api/status 与 /api/pricing，本页不自动拉取模型表。全部 310 个在架模型与人民币单价公开在 https://llmlux.com/pricing（无需登录即可查看），覆盖 Claude / GPT / Gemini / DeepSeek / GLM 等对话与编程模型，以及可灵（Kling）、Seedance、PixVerse、Suno、Seedream 等绘图、视频与音乐模型；具体实时渠道与规格单价请以官网价格页为准。
 
@@ -915,7 +915,7 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2864 ms
+- 接口延迟：3076 ms
 
 > 额度通用所有模型（1 额度 = $1），按各模型倍率扣费。官网定价页按同样 $10 可得的 token 量对比 Cursor / OpenCode：GPT-6.2 Astra / Sol 限时 10 倍，Claude Opus / Sonnet / Haiku 5.5 为 2 倍，Claude Fable 5.2 为 1.4 倍。限时价会调整，完整清单与每 1M tokens 扣费见 https://mirasim.ai/models。
 
@@ -986,7 +986,7 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - 面板版本：`0.0.161`
 - 开放注册：✅
 - 登录方式：OIDC（NodeLoc） / 账号密码
-- 接口延迟：2028 ms
+- 接口延迟：1988 ms
 
 > 可用模型、价格与接入地址请在登录后的控制台查看。
 
@@ -1035,7 +1035,7 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1926 ms
+- 接口延迟：2112 ms
 
 > 官网模型广场公开展示模型与价格；实际调用名称、分组与可用范围请在站内确认。公开配置给出的 API Base URL 为 https://primerelay.online/v1。
 
@@ -1124,7 +1124,7 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2261 ms
+- 接口延迟：2865 ms
 
 > 可用模型、价格和实际调用名称请在控制台查看。
 
@@ -1169,7 +1169,7 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：195 ms
+- 接口延迟：211 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1242,7 +1242,7 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - 面板版本：`2.32.1`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2704 ms
+- 接口延迟：2867 ms
 
 > 运营方在 Issue #46 中列出 GPT、Claude、Gemini、Grok，以及 GLM、DeepSeek、Kimi、MiniMax 等国产模型，并声明支持 Anthropic 与 OpenAI 兼容协议。具体模型 ID、可用分组、倍率和缓存价格请在站内模型广场或控制台核对；公开设置接口不提供模型清单或价格。
 
@@ -1360,7 +1360,7 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2917 ms
+- 接口延迟：3120 ms
 
 > Claude 官转分组可用 claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5 等型号（2026-12-05 按站方公开定价接口核对），按量计费；福利组提供 DeepSeek、GLM 和 MiniMax 的 Flash 模型。具体型号和对应分组可查阅站方模型表。
 
@@ -1468,7 +1468,7 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - 站点名称：**Pirten 开发者计划**
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1036 ms
+- 接口延迟：930 ms
 
 > 2026-12-25 实测公开配置 /api/v1/settings/public（model_plaza_enabled=false）与首页公示唯一在架模型为 gpt-6.3-astra；支持 OpenAI / Codex Responses（HTTP 与 WebSocket）及 Anthropic Messages（/v1/chat/completions 默认关闭），且仅接受纯文本消息（不支持直接发送图片、音频、文件等非文本内容）。
 
@@ -1588,7 +1588,7 @@ curl -s "https://free.pirten.com/v1/responses" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：962 ms
+- 接口延迟：817 ms
 
 > robots.txt 限制抓取 /api/ 路径，本页不自动拉取模型表。2026-12-21 人工核对公开模型广场共列出 46 个模型（含 gpt-6.3-astra 倍率 4 / 补全倍率 5、gpt-6.2-astra 倍率 5、gpt-6.2-sol 与 gpt-6.1-sol 倍率 1、gpt-6.1-terra 与 gpt-6-luna 倍率 0.5 等）；但因 /v1/messages 与 /v1/chat/completions 已关闭，实际仅 OpenAI Responses（/v1/responses）路线可用，且部分模型或线路组可能受账号等级与策略限制，请以登录后控制台实测为准。
 
@@ -1691,7 +1691,7 @@ curl -s "https://api.12zx.net/v1/responses" \
 - 面板版本：`0.2.18`
 - 开放注册：✅
 - 登录方式：LinuxDO / 账号密码
-- 接口延迟：861 ms
+- 接口延迟：865 ms
 
 > 站点没有开放公开模型广场。运营方 2026-11-26 在 LINUX DO 帖子里列出 gpt-6.2-astra、gpt-6.2-sol 两个模型，2026-12-04 有回帖说 gpt-6.2-astra 已经没有了；可用模型、分组和倍率以登录后控制台显示为准。
 
@@ -1765,7 +1765,7 @@ curl -s "https://api.12zx.net/v1/responses" \
 - 面板版本：`0.2.18-openai-models`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：886 ms
+- 接口延迟：914 ms
 
 > 支持 GPT-6 系列模型，登录控制台查看可用模型与接入说明。
 
@@ -1812,7 +1812,7 @@ curl -s "https://api.12zx.net/v1/responses" \
 
 **所属榜单**：🎁 公益站榜单（免费使用 · 隐私较差（数据可能用于训练模型）、不稳定常拉闸、速度较慢）
 
-[⭐ 3.9（7 位用户评分）· 查看评价和讨论 →](https://ai.6659993.xyz/t/site-xingchi)
+[⭐ 4（8 位用户评分）· 查看评价和讨论 →](https://ai.6659993.xyz/t/site-xingchi)
 
 **为什么值得注册**
 
@@ -1827,7 +1827,7 @@ curl -s "https://api.12zx.net/v1/responses" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1109 ms
+- 接口延迟：1265 ms
 
 > 按维护者提供的信息，支持 GPT6a，倍率 0.25。完整模型清单、实际调用名称与当前价格请在机器人内查看。
 
@@ -1877,7 +1877,7 @@ curl -s "https://api.12zx.net/v1/responses" \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：953 ms
+- 接口延迟：1004 ms
 
 > 公开教程列出 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra；公开 settings 接口不含模型与价格快照，当前可用模型、额度与价格以登录控制台和签到页为准。
 
@@ -1985,7 +1985,7 @@ curl -s "https://jarvisai.to/v1/responses" \
 - 面板版本：`0.2.30`
 - 开放注册：✅
 - 登录方式：LinuxDO / 账号密码
-- 接口延迟：1168 ms
+- 接口延迟：1330 ms
 
 > 站点没有开放模型广场，公开配置也不含模型清单和价格。收录申请勾选了 Anthropic 兼容（Claude Code 可直连）和 OpenAI 兼容（Codex / Cursor / SDK 可直连）；2026-12-09 实测 https://api.keyruo.com 的 /v1/messages、/v1/chat/completions、/v1/responses 都在（不带 Key 返回 401），具体可用模型以登录后控制台为准。
 
@@ -2106,7 +2106,7 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：984 ms
+- 接口延迟：1003 ms
 
 > 站点没有开放公开模型广场。TG 频道简介写「GPT 全系列」，2026-12-07～12-08 的模型状态播报只列出 gpt-6.1-sol 和 gpt-6-astra 两个模型；可用模型以登录后控制台和左侧「渠道状态」为准。
 
@@ -2176,12 +2176,12 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2268 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
+- ⚠ 接口已连续 2271 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：310 ms
+- 接口延迟：245 ms
 
 **镜像 / 备用入口**
 
@@ -2321,7 +2321,7 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：177 ms
+- 接口延迟：164 ms
 
 > 整站（含 `/api/status`、`/api/pricing`、robots.txt 与注册页）都挂在 JS 人机挑战后面，返回的是 `var arg1=...` 的挑战页而不是 JSON，公开接口读不到模型清单，本页不列模型表。站内公示的计价口径是输入 $5 / 百万 tokens、输出 $25 / 百万 tokens，并公示支持 GPT-5.6 Sol，注册后在控制台「模型价格」页确认实际清单与倍率。
 
@@ -2431,7 +2431,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 482 个样本、覆盖约 127.8 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 483 个样本、覆盖约 127.9 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 - 订阅 [Atom feed](https://panxunying.github.io/ai-coding-welfare/feed.xml)：RSS 阅读器 / Feedly / Telegram 机器人都能读
