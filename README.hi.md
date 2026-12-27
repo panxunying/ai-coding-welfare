@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%AA%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%95%20%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A5%87-10%20%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-10b981" alt="मुफ़्त पब्लिक रिले">
   <img src="https://img.shields.io/badge/%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-22%2F22-brightgreen" alt="ऑनलाइन">
   <img src="https://img.shields.io/badge/%E0%A4%A6%E0%A4%BF%E0%A4%A8%201%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%AE-%241000%20%E0%A4%A4%E0%A4%95-success" alt="दिन 1 अधिकतम">
-  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--27%2001.44%20UTC-informational" alt="डेटा अपडेट">
+  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--27%2002.55%20UTC-informational" alt="डेटा अपडेट">
 </p>
 
 <p align="center">
@@ -64,39 +64,219 @@
 
 > **12 साइटें** · भुगतान या टॉप-अप आवश्यक है (कुछ साइटें सीमित ट्रायल या चेक-इन क्रेडिट देती हैं)। बेहतर प्राइवेसी सुरक्षा, अधिक स्थिरता और तेज़ गति के कारण दैनिक मुख्य डेवलपमेंट के लिए उपयुक्त।
 
-| सेवा | स्थिति | रेटिंग | पहले दिन के क्रेडिट / प्लान | क्रेडिट विवरण | दैनिक क्रेडिट | प्रोटोकॉल | मॉडल | रजिस्टर | इनवाइट कोड | टिप्पणी |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 पहुँच योग्य | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 साइट की इकाइयाँ (USD नहीं)** | पंजीकरण 0.5 साइट की इकाइयाँ (USD नहीं) + पहला चेक-इन 0.5 साइट की इकाइयाँ (USD नहीं) | 0.5 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini इमेज** | [सेवा खोलें / पंजीकरण करें →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB) | लिंक में शामिल | पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग |
-| **OpenDesign Router** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-opendesign-router) | **सार्वजनिक रूप से नहीं बताया गया** | — | Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर। | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 और 100+ मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138&ref=5324d07a261242cc8e0143d653c980c7) | लिंक में शामिल | 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध। |
-| **DoCode** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-docode) | **300 साइट की इकाइयाँ (USD नहीं)** | पंजीकरण 50 साइट की इकाइयाँ (USD नहीं) + रेफ़रल बोनस 250 साइट की इकाइयाँ (USD नहीं) | मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन | Anthropic + OpenAI | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://docode.cc/register?aff=zMRe) | `zMRe` | QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ |
-| **Redapi** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-redapi) | **50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस** | QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस | QQ समूह में /签到 से चेक-इन; इनाम और शर्तें समूह के अनुसार | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / चीनी मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://redapi.vip/register?aff=KCKPKZ2GTFAU) | लिंक में शामिल | QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार |
-| **LLMlux** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-llmlux) | **¥0.6** | पंजीकरण ¥0.5 + पहला चेक-इन ¥0.1 | ¥0.1/दिन · दैनिक चेक-इन | Anthropic + OpenAI | **Claude / GPT / Gemini / DeepSeek / GLM / Kling / Seedance / Suno और 310 मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://llmlux.com/login?c=c_g7niflo2) | लिंक में शामिल | पूरा रेफरल लिंक उपयोग करें (c=c_g7niflo2 बनाए रखें); CNY आधारित किफ़ायती पे-एज़-यू-गो रिले (USD नहीं); ईमेल कोड या Google लॉगिन व Cloudflare सत्यापन आवश्यक; 310 मॉडलों की कीमतें बिना लॉगिन https://llmlux.com/pricing पर देखें |
-| **Mirasim** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-mirasim) | **$15** | Get started पूरा करें $5 + रेफ़रल बोनस $10 | सार्वजनिक रूप से नहीं बताया गया | Mirasim क्लाइंट | **Claude / GPT / Gemini / Kimi / DeepSeek आदि** | [सेवा खोलें / पंजीकरण करें →](https://mirasim.ai/r/a-yajgc4p8) | लिंक में शामिल | रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग |
-| **Happy Code** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-happycode) | **$100** | पंजीकरण $100 | सार्वजनिक रूप से नहीं बताया गया | डैशबोर्ड में देखें | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://happycodeai.com/register?aff=5KUZBJEE7FYT) | लिंक में शामिल | QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें |
-| **Prime Relay** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-primerelay) | **$20** | पंजीकरण $20 | दैनिक चेक-इन उपलब्ध | OpenAI | **Claude / GPT आदि** | [सेवा खोलें / पंजीकरण करें →](https://www.primerelay.online/register?aff=2FXZ7SBATLN2) | लिंक में शामिल | QQ समूह 239561070 में शामिल होना आवश्यक है |
-| **Codex Relay** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | पंजीकरण $10 | सार्वजनिक रूप से नहीं बताया गया | डैशबोर्ड में देखें | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://codex-relay.codes/register?aff=6jAq) | लिंक में शामिल | — |
-| **Matrix** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-matrix) | **600 अंक** | रेफ़रल बोनस 600 अंक | सार्वजनिक रूप से नहीं बताया गया | OpenAI-संगत | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_) | लिंक में शामिल | — |
-| **万家灯火** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट** | QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट | CNY 10 रिचार्ज के बाद: प्रत्येक दैनिक चेक-इन पर सामान्य शेष राशि में यादृच्छिक CNY 0.1–1 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / चीनी मॉडल** | [सेवा खोलें / पंजीकरण करें →](https://wjapi.vip/register?aff=H6QJLZT5GQHW) | लिंक में शामिल | लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं |
-| **Claude Agent** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-claudeagent) | **सार्वजनिक रूप से नहीं बताया गया** | — | चेक-इन नहीं | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [सेवा खोलें / पंजीकरण करें →](https://claudeagent.com.cn/sign-up?aff=MW5x) | लिंक में शामिल | एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं। |
+<table width="100%">
+<thead>
+<tr><th width="20%">सेवा · रेटिंग</th><th width="34%">पहले दिन के क्रेडिट / प्लान · दैनिक क्रेडिट</th><th width="27%">प्रोटोकॉल · मॉडल</th><th width="19%" align="center">रजिस्टर · इनवाइट कोड</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>无限可能 API</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-wuxiankeneng">⭐ 5 (3)</a></sub></td>
+<td><b>1 साइट की इकाइयाँ (USD नहीं)</b><br><sub>क्रेडिट विवरण: पंजीकरण 0.5 साइट की इकाइयाँ (USD नहीं) + पहला चेक-इन 0.5 साइट की इकाइयाँ (USD नहीं)</sub><br><sub>दैनिक क्रेडिट: 0.5 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini इमेज</b></td>
+<td align="center"><a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenDesign Router</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-opendesign-router">रिव्यू लिखें</a></sub></td>
+<td><b>सार्वजनिक रूप से नहीं बताया गया</b><br><sub>दैनिक क्रेडिट: Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर।</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 और 100+ मॉडल</b></td>
+<td align="center"><a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध।</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>DoCode</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-docode">रिव्यू लिखें</a></sub></td>
+<td><b>300 साइट की इकाइयाँ (USD नहीं)</b><br><sub>क्रेडिट विवरण: पंजीकरण 50 साइट की इकाइयाँ (USD नहीं) + रेफ़रल बोनस 250 साइट की इकाइयाँ (USD नहीं)</sub><br><sub>दैनिक क्रेडिट: मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>डैशबोर्ड में देखें</sub></td>
+<td align="center"><a href="https://docode.cc/register?aff=zMRe"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>इनवाइट कोड: <code>zMRe</code></sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Redapi</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-redapi">रिव्यू लिखें</a></sub></td>
+<td><b>50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस</b><br><sub>क्रेडिट विवरण: QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + 0.5 साइट की इकाइयाँ (USD नहीं) सामान्य बैलेंस</sub><br><sub>दैनिक क्रेडिट: QQ समूह में /签到 से चेक-इन; इनाम और शर्तें समूह के अनुसार</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / चीनी मॉडल</b></td>
+<td align="center"><a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>LLMlux</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-llmlux">रिव्यू लिखें</a></sub></td>
+<td><b>¥0.6</b><br><sub>क्रेडिट विवरण: पंजीकरण ¥0.5 + पहला चेक-इन ¥0.1</sub><br><sub>दैनिक क्रेडिट: ¥0.1/दिन · दैनिक चेक-इन</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude / GPT / Gemini / DeepSeek / GLM / Kling / Seedance / Suno और 310 मॉडल</b></td>
+<td align="center"><a href="https://llmlux.com/login?c=c_g7niflo2"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> पूरा रेफरल लिंक उपयोग करें (c=c_g7niflo2 बनाए रखें); CNY आधारित किफ़ायती पे-एज़-यू-गो रिले (USD नहीं); ईमेल कोड या Google लॉगिन व Cloudflare सत्यापन आवश्यक; 310 मॉडलों की कीमतें बिना लॉगिन <a href="https://llmlux.com/pricing">https://llmlux.com/pricing</a> पर देखें</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Mirasim</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-mirasim">रिव्यू लिखें</a></sub></td>
+<td><b>$15</b><br><sub>क्रेडिट विवरण: Get started पूरा करें $5 + रेफ़रल बोनस $10</sub><br><sub>दैनिक क्रेडिट: सार्वजनिक रूप से नहीं बताया गया</sub></td>
+<td><code>Mirasim क्लाइंट</code><br><b>Claude / GPT / Gemini / Kimi / DeepSeek आदि</b></td>
+<td align="center"><a href="https://mirasim.ai/r/a-yajgc4p8"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Happy Code</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-happycode">रिव्यू लिखें</a></sub></td>
+<td><b>$100</b><br><sub>क्रेडिट विवरण: पंजीकरण $100</sub><br><sub>दैनिक क्रेडिट: सार्वजनिक रूप से नहीं बताया गया</sub></td>
+<td><code>डैशबोर्ड में देखें</code><br><sub>डैशबोर्ड में देखें</sub></td>
+<td align="center"><a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Prime Relay</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-primerelay">रिव्यू लिखें</a></sub></td>
+<td><b>$20</b><br><sub>क्रेडिट विवरण: पंजीकरण $20</sub><br><sub>दैनिक क्रेडिट: दैनिक चेक-इन उपलब्ध</sub></td>
+<td><code>OpenAI</code><br><b>Claude / GPT आदि</b></td>
+<td align="center"><a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> QQ समूह 239561070 में शामिल होना आवश्यक है</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Codex Relay</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-codex-relay">रिव्यू लिखें</a></sub></td>
+<td><b>$10</b><br><sub>क्रेडिट विवरण: पंजीकरण $10</sub><br><sub>दैनिक क्रेडिट: सार्वजनिक रूप से नहीं बताया गया</sub></td>
+<td><code>डैशबोर्ड में देखें</code><br><sub>डैशबोर्ड में देखें</sub></td>
+<td align="center"><a href="https://codex-relay.codes/register?aff=6jAq"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Matrix</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-matrix">रिव्यू लिखें</a></sub></td>
+<td><b>600 अंक</b><br><sub>क्रेडिट विवरण: रेफ़रल बोनस 600 अंक</sub><br><sub>दैनिक क्रेडिट: सार्वजनिक रूप से नहीं बताया गया</sub></td>
+<td><code>OpenAI-संगत</code><br><sub>डैशबोर्ड में देखें</sub></td>
+<td align="center"><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>万家灯火</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">रिव्यू लिखें</a></sub></td>
+<td><b>50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट</b><br><sub>क्रेडिट विवरण: QQ समूह में शामिल होकर खाता लिंक करने के बाद प्राप्त करें 50 साइट की इकाइयाँ (USD नहीं) + ¥2 सामान्य परीक्षण क्रेडिट</sub><br><sub>दैनिक क्रेडिट: CNY 10 रिचार्ज के बाद: प्रत्येक दैनिक चेक-इन पर सामान्य शेष राशि में यादृच्छिक CNY 0.1–1</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / चीनी मॉडल</b></td>
+<td align="center"><a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Claude Agent</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-claudeagent">रिव्यू लिखें</a></sub></td>
+<td><b>सार्वजनिक रूप से नहीं बताया गया</b><br><sub>दैनिक क्रेडिट: चेक-इन नहीं</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax</b></td>
+<td align="center"><a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं।</sub></td></tr>
+</tbody>
+</table>
 
 ### 🎁 मुफ़्त पब्लिक रिले बोर्ड
 
 > **10 साइटें** · साइनअप क्रेडिट, डेली चेक-इन, मुफ़्त पूल या डेटा-लाइसेंस प्लान के ज़रिए मुफ़्त उपयोग। लेकिन प्राइवेसी आमतौर पर कमज़ोर होती है (डेटा मॉडल ट्रेनिंग/मूल्यांकन में उपयोग हो सकता है), बार-बार अचानक बंद होते हैं और गति धीमी होती है—केवल मुफ़्त परीक्षण और गैर-संवेदनशील निजी काम के लिए उपयोग करें।
 
-| सेवा | स्थिति | रेटिंग | पहले दिन के क्रेडिट / प्लान | क्रेडिट विवरण | दैनिक क्रेडिट | प्रोटोकॉल | मॉडल | रजिस्टर | इनवाइट कोड | टिप्पणी |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-pirten) | **सार्वजनिक रूप से नहीं बताया गया** | — | डिफ़ॉल्ट असीमित कोटा (सत्र पास दर के अनुसार समवर्ती सीमा 2 से 32 तक स्वतः बदलती है; कोई चेक-इन नहीं) | Anthropic + OpenAI | **gpt-6.3-astra** | [सेवा खोलें / पंजीकरण करें →](https://free.pirten.com/?ref=77BE2CCY) | लिंक में शामिल | https://free.pirten.com/?ref=77BE2CCY (ref=77BE2CCY सहित) उपयोग करें; केवल @qq.com, 18+ व टाइप की गई डेटा-लाइसेंसिंग सहमति आवश्यक (OVH फ़्रांस/अमेरिका संग्रहण); केवल टेक्स्ट, केवल गैर-संवेदनशील निजी प्रोजेक्ट, 2–32 समवर्ती सीमा |
-| **12ZX** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-12zx) | **≈400 साइट की इकाइयाँ (USD नहीं)** | रेफ़रल बोनस 300 साइट की इकाइयाँ (USD नहीं) + पहला चेक-इन ≈100 साइट की इकाइयाँ (USD नहीं) | ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [सेवा खोलें / पंजीकरण करें →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main) | लिंक में शामिल | https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main (ref=2RC5XYZJ सहित) पर पंजीकरण कर https://api.12zx.net में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता |
-| **ChatflowsAI** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-chatflowsai) | **50 साइट की इकाइयाँ (USD नहीं)** | पहला चेक-इन 50 साइट की इकाइयाँ (USD नहीं) | 50 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन | डैशबोर्ड में देखें | **GPT-6.2 सीरीज़** | [सेवा खोलें / पंजीकरण करें →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93) | लिंक में शामिल | पंजीकरण आमंत्रण कोड Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 में जुड़कर बॉट को निजी संदेश भेजकर लें; इस पेज का aff केवल रेफ़रर जोड़ता है। बॉट को DM करने पर नए सदस्य का क्रेडिट व हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार; समूह में स्पैम न करें) भी है; कंसोल में रोज़ बीजिंग समय 12:00 से 50 साइट इकाइयों का चेक-इन है |
-| **OmniAI** | 🟢 पहुँच योग्य | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **800 साइट की इकाइयाँ (USD नहीं)** | रेफ़रल बोनस 800 साइट की इकाइयाँ (USD नहीं) | सार्वजनिक रूप से नहीं बताया गया | डैशबोर्ड में देखें | **GPT-6 सीरीज़** | [सेवा खोलें / पंजीकरण करें →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8) | लिंक में शामिल | @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) से आमंत्रण कोड लें; इस पेज के लिंक से पंजीकरण करें: पहली मान्य कॉल के बाद 800 साइट इकाइयाँ, 500 मान्य खर्च पर 1000 और |
-| **星驰管家** | 🟢 पहुँच योग्य | [⭐ 3.9 (7)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | इस रेफ़रल लिंक से पंजीकरण करें $1000 | सार्वजनिक रूप से नहीं बताया गया | Telegram बॉट में देखें | **GPT6a** | [सेवा खोलें / पंजीकरण करें →](https://t.me/xingchi66bot?start=inv_8111640723) | लिंक में शामिल | 0.25 गुणक, GPT6a और भरपूर क्रेडिट; पंजीकरण बोनस पाने के लिए इसी रेफ़रल लिंक का उपयोग करें |
-| **贾维斯** | 🟢 पहुँच योग्य | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | पहला चेक-इन ≈$300 | ≈$300/दिन · दैनिक चेक-इन | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [सेवा खोलें / पंजीकरण करें →](https://jarvisai.to/register?aff=EAP5TEKHSWUR) | लिंक में शामिल | पूरा रेफ़रल लिंक खोलें, aff=EAP5TEKHSWUR बनाए रखें, पहले check-in करें और https://jarvisai.to/v1 का OpenAI Responses endpoint इस्तेमाल करें |
-| **KEY RUO** | 🟢 पहुँच योग्य | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 अंक** | Telegram समूह का रिडेम्पशन कोड 100 अंक + पहला चेक-इन 100 अंक | 100 अंक/दिन · दैनिक चेक-इन | Anthropic + OpenAI | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://t.me/+D78ZY7g6x4MzNDBh) | — | इस पेज के लिंक से Telegram समूह “keyruo公益” से जुड़ें और बॉट को DM करके 100 अंक का रिडेम्पशन कोड लें, फिर https://www.keyruo.com पर पंजीकरण करें (या LINUX DO से लॉगिन करें) और “兑换” पेज पर रिडीम करें |
-| **OpenMinds** | 🟢 पहुँच योग्य | [रिव्यू लिखें](https://ai.6659993.xyz/t/site-openminds) | **200 साइट की इकाइयाँ (USD नहीं)** | दैनिक कोटा (रीसेट होता है; आगे नहीं जुड़ता) 200 साइट की इकाइयाँ (USD नहीं) | 200 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक कोटा (रीसेट होता है; आगे नहीं जुड़ता) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [सेवा खोलें / पंजीकरण करें →](https://openminds.one/register?aff=DH5NKGA3YEFR) | लिंक में शामिल | बीजिंग समय 00:00 पर रीसेट: “每日领取” बैलेंस को दैनिक कोटे तक भरता है (कम से कम 200 साइट इकाइयाँ, आगे नहीं जुड़ता); बोनस कोड 16:00 और 20:00 बजे https://t.me/openminds_one पर |
-| **AgentRouter** | 🟢 पहुँच योग्य | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | पंजीकरण $100 + रेफ़रल बोनस $50 + पहला चेक-इन $25 | $25/दिन · दैनिक चेक-इन | Anthropic + OpenAI | 4 सार्वजनिक | [सेवा खोलें / पंजीकरण करें →](https://agentrouter.org/register?aff=szt3) | लिंक में शामिल | पंजीकरण के लिए कम से कम 1 वर्ष पुराना GitHub खाता चाहिए |
-| **AnyRouter** | 🟢 पहुँच योग्य | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | पंजीकरण $75 + रेफ़रल बोनस $50 + पहला चेक-इन $25 | $25/दिन · दैनिक चेक-इन | Anthropic + OpenAI | डैशबोर्ड में देखें | [सेवा खोलें / पंजीकरण करें →](https://anyrouter.top/register?aff=Z24N) | लिंक में शामिल | पंजीकरण के लिए स्तर 2 का LinuxDO खाता चाहिए |
+<table width="100%">
+<thead>
+<tr><th width="20%">सेवा · रेटिंग</th><th width="34%">पहले दिन के क्रेडिट / प्लान · दैनिक क्रेडिट</th><th width="27%">प्रोटोकॉल · मॉडल</th><th width="19%" align="center">रजिस्टर · इनवाइट कोड</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>Pirten 开发者计划</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-pirten">रिव्यू लिखें</a></sub></td>
+<td><b>सार्वजनिक रूप से नहीं बताया गया</b><br><sub>दैनिक क्रेडिट: डिफ़ॉल्ट असीमित कोटा (सत्र पास दर के अनुसार समवर्ती सीमा 2 से 32 तक स्वतः बदलती है; कोई चेक-इन नहीं)</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>gpt-6.3-astra</b></td>
+<td align="center"><a href="https://free.pirten.com/?ref=77BE2CCY"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> <a href="https://free.pirten.com/?ref=77BE2CCY">https://free.pirten.com/?ref=77BE2CCY</a> (ref=77BE2CCY सहित) उपयोग करें; केवल @qq.com, 18+ व टाइप की गई डेटा-लाइसेंसिंग सहमति आवश्यक (OVH फ़्रांस/अमेरिका संग्रहण); केवल टेक्स्ट, केवल गैर-संवेदनशील निजी प्रोजेक्ट, 2–32 समवर्ती सीमा</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>12ZX</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-12zx">रिव्यू लिखें</a></sub></td>
+<td><b>≈400 साइट की इकाइयाँ (USD नहीं)</b><br><sub>क्रेडिट विवरण: रेफ़रल बोनस 300 साइट की इकाइयाँ (USD नहीं) + पहला चेक-इन ≈100 साइट की इकाइयाँ (USD नहीं)</sub><br><sub>दैनिक क्रेडिट: ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex</b></td>
+<td align="center"><a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main">https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main</a> (ref=2RC5XYZJ सहित) पर पंजीकरण कर <a href="https://api.12zx.net/">https://api.12zx.net</a> में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>ChatflowsAI</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-chatflowsai">रिव्यू लिखें</a></sub></td>
+<td><b>50 साइट की इकाइयाँ (USD नहीं)</b><br><sub>क्रेडिट विवरण: पहला चेक-इन 50 साइट की इकाइयाँ (USD नहीं)</sub><br><sub>दैनिक क्रेडिट: 50 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन</sub></td>
+<td><code>डैशबोर्ड में देखें</code><br><b>GPT-6.2 सीरीज़</b></td>
+<td align="center"><a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> पंजीकरण आमंत्रण कोड Telegram समूह <a href="https://t.me/+FSgo-MTBEN5hNGY0">https://t.me/+FSgo-MTBEN5hNGY0</a> में जुड़कर बॉट को निजी संदेश भेजकर लें; इस पेज का aff केवल रेफ़रर जोड़ता है। बॉट को DM करने पर नए सदस्य का क्रेडिट व हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार; समूह में स्पैम न करें) भी है; कंसोल में रोज़ बीजिंग समय 12:00 से 50 साइट इकाइयों का चेक-इन है</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OmniAI</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></sub></td>
+<td><b>800 साइट की इकाइयाँ (USD नहीं)</b><br><sub>क्रेडिट विवरण: रेफ़रल बोनस 800 साइट की इकाइयाँ (USD नहीं)</sub><br><sub>दैनिक क्रेडिट: सार्वजनिक रूप से नहीं बताया गया</sub></td>
+<td><code>डैशबोर्ड में देखें</code><br><b>GPT-6 सीरीज़</b></td>
+<td align="center"><a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> @OmniAI_cc_Assistant_Bot (<a href="https://t.me/OmniAI_cc_Assistant_Bot">https://t.me/OmniAI_cc_Assistant_Bot</a>) से आमंत्रण कोड लें; इस पेज के लिंक से पंजीकरण करें: पहली मान्य कॉल के बाद 800 साइट इकाइयाँ, 500 मान्य खर्च पर 1000 और</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>星驰管家</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 3.9 (7)</a></sub></td>
+<td><b>$1000</b><br><sub>क्रेडिट विवरण: इस रेफ़रल लिंक से पंजीकरण करें $1000</sub><br><sub>दैनिक क्रेडिट: सार्वजनिक रूप से नहीं बताया गया</sub></td>
+<td><code>Telegram बॉट में देखें</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> 0.25 गुणक, GPT6a और भरपूर क्रेडिट; पंजीकरण बोनस पाने के लिए इसी रेफ़रल लिंक का उपयोग करें</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>贾维斯</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-jarvis">⭐ 2 (1)</a></sub></td>
+<td><b>≈$300</b><br><sub>क्रेडिट विवरण: पहला चेक-इन ≈$300</sub><br><sub>दैनिक क्रेडिट: ≈$300/दिन · दैनिक चेक-इन</sub></td>
+<td><code>OpenAI</code><br><b>gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra</b></td>
+<td align="center"><a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> पूरा रेफ़रल लिंक खोलें, aff=EAP5TEKHSWUR बनाए रखें, पहले check-in करें और <a href="https://jarvisai.to/v1">https://jarvisai.to/v1</a> का OpenAI Responses endpoint इस्तेमाल करें</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>KEY RUO</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1)</a></sub></td>
+<td><b>200 अंक</b><br><sub>क्रेडिट विवरण: Telegram समूह का रिडेम्पशन कोड 100 अंक + पहला चेक-इन 100 अंक</sub><br><sub>दैनिक क्रेडिट: 100 अंक/दिन · दैनिक चेक-इन</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>डैशबोर्ड में देखें</sub></td>
+<td align="center"><a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>इनवाइट कोड: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> इस पेज के लिंक से Telegram समूह “keyruo公益” से जुड़ें और बॉट को DM करके 100 अंक का रिडेम्पशन कोड लें, फिर <a href="https://www.keyruo.com/">https://www.keyruo.com</a> पर पंजीकरण करें (या LINUX DO से लॉगिन करें) और “兑换” पेज पर रिडीम करें</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenMinds</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-openminds">रिव्यू लिखें</a></sub></td>
+<td><b>200 साइट की इकाइयाँ (USD नहीं)</b><br><sub>क्रेडिट विवरण: दैनिक कोटा (रीसेट होता है; आगे नहीं जुड़ता) 200 साइट की इकाइयाँ (USD नहीं)</sub><br><sub>दैनिक क्रेडिट: 200 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक कोटा (रीसेट होता है; आगे नहीं जुड़ता)</sub></td>
+<td><code>Codex CLI</code><br><b>gpt-6.1-sol / gpt-6-astra</b></td>
+<td align="center"><a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> बीजिंग समय 00:00 पर रीसेट: “每日领取” बैलेंस को दैनिक कोटे तक भरता है (कम से कम 200 साइट इकाइयाँ, आगे नहीं जुड़ता); बोनस कोड 16:00 और 20:00 बजे <a href="https://t.me/openminds_one">https://t.me/openminds_one</a> पर</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AgentRouter</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2)</a></sub></td>
+<td><b>$175</b><br><sub>क्रेडिट विवरण: पंजीकरण $100 + रेफ़रल बोनस $50 + पहला चेक-इन $25</sub><br><sub>दैनिक क्रेडिट: $25/दिन · दैनिक चेक-इन</sub></td>
+<td><code>Anthropic + OpenAI</code><br>4 सार्वजनिक</td>
+<td align="center"><a href="https://agentrouter.org/register?aff=szt3"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> पंजीकरण के लिए कम से कम 1 वर्ष पुराना GitHub खाता चाहिए</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AnyRouter</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-anyrouter">⭐ 5 (2)</a></sub></td>
+<td><b>$150</b><br><sub>क्रेडिट विवरण: पंजीकरण $75 + रेफ़रल बोनस $50 + पहला चेक-इन $25</sub><br><sub>दैनिक क्रेडिट: $25/दिन · दैनिक चेक-इन</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>डैशबोर्ड में देखें</sub></td>
+<td align="center"><a href="https://anyrouter.top/register?aff=Z24N"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> पंजीकरण के लिए स्तर 2 का LinuxDO खाता चाहिए</sub></td></tr>
+</tbody>
+</table>
 
-> **डेटा अपडेट:** `2026-12-27 01:44 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
+> **डेटा अपडेट:** `2026-12-27 02:55 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
 >
 > “उपयोगकर्ता रेटिंग” [Tokenhub FREE फ़ोरम](https://ai.6659993.xyz/ratings) से ली जाती है, इसमें केवल सत्यापित सदस्यों की रेटिंग गिनी जाती है और यह इस पेज के साथ अपडेट होती है। संचालक अपनी सेवा को रेट या भुगतान करके स्कोर नहीं बदल सकते।
 >
@@ -148,8 +328,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.27
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 608 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 610 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग
 
 
@@ -234,8 +414,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-opendesign-router)
 - **दैनिक क्रेडिट**: Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर।
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 343 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 211 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध।
 
 
@@ -342,8 +522,8 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 - **दैनिक क्रेडिट**: मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन
 - **स्थिति**: पहुँच योग्य
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 640 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 614 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ
 
 
@@ -452,8 +632,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 2.32.1
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 625 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 634 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार
 
 
@@ -557,8 +737,8 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **पंजीकरण**: ¥0.5
 - **दैनिक क्रेडिट**: ¥0.1/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1067 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 1032 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: पूरा रेफरल लिंक उपयोग करें (c=c_g7niflo2 बनाए रखें); CNY आधारित किफ़ायती पे-एज़-यू-गो रिले (USD नहीं); ईमेल कोड या Google लॉगिन व Cloudflare सत्यापन आवश्यक; 310 मॉडलों की कीमतें बिना लॉगिन https://llmlux.com/pricing पर देखें
 
 
@@ -664,8 +844,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **रेफ़रल बोनस**: $10
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 3799 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 2864 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग
 
 
@@ -710,10 +890,10 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **पंजीकरण**: $100
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **पैनल संस्करण**: 0.0.160
+- **पैनल संस्करण**: 0.0.161
 - **लॉगिन तरीके**: OIDC (NodeLoc) / ईमेल / पासवर्ड
-- **API लेटेंसी**: 2920 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 2028 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें
 
 
@@ -757,8 +937,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **पंजीकरण**: $20
 - **दैनिक क्रेडिट**: दैनिक चेक-इन उपलब्ध
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 2782 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 1926 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: QQ समूह 239561070 में शामिल होना आवश्यक है
 
 
@@ -841,8 +1021,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **पंजीकरण**: $10
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 3226 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 2261 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 
 
 #### पंजीकरण की शर्तें
@@ -885,8 +1065,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **रेफ़रल बोनस**: 600 अंक
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 177 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 195 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 
 
 #### पंजीकरण की शर्तें
@@ -932,8 +1112,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 2.32.1
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 3479 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 2704 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं
 
 
@@ -1038,8 +1218,8 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: v1.0.0-rc.21-rentals-v94-20261224
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 3811 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 2917 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं।
 
 
@@ -1146,8 +1326,8 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **दैनिक क्रेडिट**: डिफ़ॉल्ट असीमित कोटा (सत्र पास दर के अनुसार समवर्ती सीमा 2 से 32 तक स्वतः बदलती है; कोई चेक-इन नहीं)
 - **स्थिति**: पहुँच योग्य
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 1127 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 1036 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: https://free.pirten.com/?ref=77BE2CCY (ref=77BE2CCY सहित) उपयोग करें; केवल @qq.com, 18+ व टाइप की गई डेटा-लाइसेंसिंग सहमति आवश्यक (OVH फ़्रांस/अमेरिका संग्रहण); केवल टेक्स्ट, केवल गैर-संवेदनशील निजी प्रोजेक्ट, 2–32 समवर्ती सीमा
 
 
@@ -1254,8 +1434,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **रेफ़रल बोनस**: 300 साइट की इकाइयाँ (USD नहीं)
 - **दैनिक क्रेडिट**: ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 893 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 962 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (ref=2RC5XYZJ सहित) पर पंजीकरण कर https://api.12zx.net में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता
 
 
@@ -1342,8 +1522,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 884 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 861 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: पंजीकरण आमंत्रण कोड Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 में जुड़कर बॉट को निजी संदेश भेजकर लें; इस पेज का aff केवल रेफ़रर जोड़ता है। बॉट को DM करने पर नए सदस्य का क्रेडिट व हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार; समूह में स्पैम न करें) भी है; कंसोल में रोज़ बीजिंग समय 12:00 से 50 साइट इकाइयों का चेक-इन है
 
 
@@ -1391,8 +1571,8 @@ Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 से जुड़ने �
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18-openai-models
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 832 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 886 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) से आमंत्रण कोड लें; इस पेज के लिंक से पंजीकरण करें: पहली मान्य कॉल के बाद 800 साइट इकाइयाँ, 500 मान्य खर्च पर 1000 और
 
 
@@ -1438,8 +1618,8 @@ OmniAI GPT-6 सीरीज़ API मुफ़्त और असीमित
 - **इस रेफ़रल लिंक से पंजीकरण करें**: $1000
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1166 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 1109 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: 0.25 गुणक, GPT6a और भरपूर क्रेडिट; पंजीकरण बोनस पाने के लिए इसी रेफ़रल लिंक का उपयोग करें
 
 
@@ -1485,8 +1665,8 @@ Telegram में पूरा रेफ़रल लिंक खोलें,
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 946 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 953 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक खोलें, aff=EAP5TEKHSWUR बनाए रखें, पहले check-in करें और https://jarvisai.to/v1 का OpenAI Responses endpoint इस्तेमाल करें
 
 
@@ -1576,8 +1756,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.30
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 2825 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 1168 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: इस पेज के लिंक से Telegram समूह “keyruo公益” से जुड़ें और बॉट को DM करके 100 अंक का रिडेम्पशन कोड लें, फिर https://www.keyruo.com पर पंजीकरण करें (या LINUX DO से लॉगिन करें) और “兑换” पेज पर रिडीम करें
 
 
@@ -1684,8 +1864,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 988 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 984 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: बीजिंग समय 00:00 पर रीसेट: “每日领取” बैलेंस को दैनिक कोटे तक भरता है (कम से कम 200 साइट इकाइयाँ, आगे नहीं जुड़ता); बोनस कोड 16:00 और 20:00 बजे https://t.me/openminds_one पर
 
 
@@ -1849,8 +2029,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **रेफ़रल बोनस**: $50
 - **दैनिक क्रेडिट**: $25/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 181 ms
-- **डेटा अपडेट**: 2026-12-27 01:44 UTC
+- **API लेटेंसी**: 177 ms
+- **डेटा अपडेट**: 2026-12-27 02:55 UTC
 - **टिप्पणी**: पंजीकरण के लिए स्तर 2 का LinuxDO खाता चाहिए
 
 
@@ -1962,7 +2142,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 क्रेडिट बदलने पर सूचना पाएँ
 
-CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈127.7 दिनों में 481 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
+CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈127.8 दिनों में 482 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
 
 - बड़े बदलावों के ईमेल अलर्ट के लिए GitHub के ऊपरी दाएँ कोने में Watch → Custom → Releases चुनें
 - किसी भी RSS रीडर, Feedly या Telegram बॉट में [Atom फ़ीड (चीनी)](https://panxunying.github.io/ai-coding-welfare/feed.xml) सब्सक्राइब करें
