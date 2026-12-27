@@ -19,7 +19,28 @@ import { groupByDay, renderAtom, summarize, icon } from './lib/changelog.mjs';
 import { renderSitePage } from './lib/render-site-page.mjs';
 import { renderComparePage, renderStatusPage, renderChangelogPage, estimateTurns } from './lib/render-aux-pages.mjs';
 import { renderHtml } from './lib/render-html.mjs';
+import { esc, htmlCellText, htmlLinkify } from './lib/layout.mjs';
 import { renderReadme, listedBadge } from './lib/render-readme.mjs';
+
+const overviewTables = (md) => [...md.matchAll(/<table width="100%">[\s\S]*?<\/table>/g)].map((m) => m[0]);
+const overviewBlocks = (md) => [...md.matchAll(/<tbody>[\s\S]*?<\/tbody>/g)].map((m) => m[0]);
+const blockSiteName = (block) => block.match(/<td><b>([^<]+)<\/b>/)?.[1] ?? '';
+const findSiteBlock = (md, name) => overviewBlocks(md).find((b) => blockSiteName(b) === name);
+
+function assertValidOverviewTable(tableHtml, label = 'overview table') {
+  const thCount = (tableHtml.match(/<th\b/g) ?? []).length;
+  assert.equal(thCount, 4, `${label}: 表头应为 4 列`);
+  const bodies = [...tableHtml.matchAll(/<tbody>([\s\S]*?)<\/tbody>/g)].map((m) => m[1]);
+  assert.ok(bodies.length > 0, `${label}: 至少应有 1 个站点`);
+  for (const body of bodies) {
+    const trs = [...body.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map((m) => m[1]);
+    assert.ok(trs.length === 1 || trs.length === 2, `${label}: 每站应为 1 行主行 + 可选 1 行通栏说明`);
+    const mainTds = (trs[0].match(/<td\b/g) ?? []).length;
+    assert.equal(mainTds, thCount, `${label}: 主行列数应与表头一致`);
+    if (trs[1]) assert.match(trs[1], /<td colspan="4">/, `${label}: 通栏说明行应为 colspan="4"`);
+  }
+  return bodies;
+}
 import { SEARCH_FAQ, plainFaq, faqHtml, faqMarkdown } from './lib/faq.mjs';
 import { renderLlmsTxt } from './lib/render-llms.mjs';
 import { validKey, keyFile, sitemapUrls, indexNowPayload } from './lib/indexnow.mjs';
@@ -1255,37 +1276,34 @@ test('停注的站不参与「最耐用」排序，README 里额度划掉、状�
   assert.match(cmp, /<tr class="shut">/);
   const md = renderReadme({ meta: META, sites: [SITE], live: shutLive, groups: [], history: HIST });
   assert.match(md, /🟡 停注/);
-  assert.match(md, /~~\$120~~/);
+  assert.match(md, /<del>\$120<\/del>/);
   assert.match(md, /已停注 · 仍可打开/);
   assert.doesNotMatch(md, /全注册一遍/, '没有还收人的站时不该给合计');
 });
-test('有需要手填邀请码的站才出「邀请码」列，并保留手填提示', () => {
+test('有需要手填邀请码的站才在总表显示「邀请码」，并保留手填提示', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const plain = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
-  assert.doesNotMatch(plain, /\| 邀请码 \|/, '没有站需要手填时不该多出一个空列');
+  assert.doesNotMatch(overviewTables(plain)[0], /邀请码/, '没有站需要手填时不该多出邀请码提示');
 
   const coded = { ...SITE, inviteCode: 'zMRe' };
   const md = renderReadme({ meta: META, sites: [coded], live, groups: [], history: HIST });
-  assert.match(md, /\| 模型 \| 注册 \| 邀请码 \|/, '邀请码列排在最后');
-  assert.match(md, /`zMRe` \|$/m);
+  const codedTable = overviewTables(md)[0];
+  assertValidOverviewTable(codedTable, '手填邀请码表');
+  assert.match(codedTable, /注册 · 邀请码/, '最后一列标题应合并注册与邀请码');
+  assert.match(codedTable, /邀请码：<code>zMRe<\/code>/);
   assert.match(md, /注册表单里有一栏要\*\*自己填\*\*/);
-  // 表头、分隔行、数据行的列数必须一致，否则 GitHub 上整张表会散架
-  const [head, sep, row] = md.split('\n').filter((l) => l.startsWith('| ')).slice(0, 3);
-  const cols = (l) => l.split('|').length;
-  assert.equal(cols(head), cols(sep));
-  assert.equal(cols(head), cols(row));
 
   // 注册链接没带邀请参数的站（邀请码要进群领）不能写「注册链接中已自带」
   const bare = { ...SITE, id: 'bare', name: 'Bare', signupUrl: 'https://bare.test' };
   const mixed = renderReadme({ meta: META, sites: [coded, bare], live, groups: [], history: HIST });
-  const bareRow = mixed.split('\n').find((l) => l.startsWith('| **Bare**'));
-  assert.ok(bareRow.endsWith(' — |') && !bareRow.includes('注册链接中已自带'));
+  const bareBlock = findSiteBlock(mixed, 'Bare');
+  assert.ok(bareBlock.includes('邀请码：—') && !bareBlock.includes('注册链接中已自带'));
 
   // 邀请码写在路径里（Mirasim 的 /r/<码>）也是链接自带，不能因为没有查询串就写成「—」
   const pathRef = { ...SITE, id: 'pathref', name: 'PathRef', signupUrl: 'https://pathref.test/r/a-abc123' };
   const pathMd = renderReadme({ meta: META, sites: [coded, bare, pathRef], live, groups: [], history: HIST });
-  assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **PathRef**')).endsWith(' 注册链接中已自带 |'));
-  assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **Bare**')).endsWith(' — |'));
+  assert.ok(findSiteBlock(pathMd, 'PathRef').includes('注册链接中已自带'));
+  assert.ok(findSiteBlock(pathMd, 'Bare').includes('邀请码：—'));
 });
 test('投稿公告在首屏：排在总表和大标题之前，给模板选择页、论坛收录说明和 Issue 区入口，不设论坛硬门槛', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
@@ -1338,16 +1356,12 @@ test('用户评分出现在主表、卡片和详情页，没人打分时请人�
   const live = (ratings) => ({ generatedAt: iso(0), sites: [{ id: SITE.id, online: true, registerOpen: true }], ...(ratings ? { ratings } : {}) });
   const rated = live({ at: iso(0), sites: { [SITE.id]: { stars: 4.5, count: 12 } } });
   const url = `https://forum.test/t/site-${SITE.id}`;
-  const table = (md) => md.split('\n').filter((l) => l.startsWith('| '));
   const readme = (l, meta = FORUM) => renderReadme({ meta, sites: [SITE], live: l, groups: [], history: HIST });
-  assert.ok(readme(rated).includes(`| [⭐ 4.5（12 人）](${url}) |`));
-  assert.ok(readme(live()).includes(`| [来写第一条](${url}) |`));
-  assert.ok(!readme(rated, META).includes('用户评分'), '没有论坛就没有这一列');
+  assert.ok(readme(rated).includes(`<a href="${url}">⭐ 4.5（12 人）</a>`));
+  assert.ok(readme(live()).includes(`<a href="${url}">来写第一条</a>`));
+  assert.ok(!readme(rated, META).includes('用户评分'), '没有论坛就没有用户评分');
   for (const md of [readme(rated), readme(live()), readme(live(), META)]) {
-    const cells = (l) => l.replace(/\\\|/g, '').split('|').length;
-    const head = table(md).findIndex((l) => l.startsWith('| 站点 | 状态 |'));
-    const rows = table(md).slice(head, head + 3);
-    assert.equal(new Set(rows.map(cells)).size, 1, '表头、对齐行和数据行的列数要一致');
+    assertValidOverviewTable(overviewTables(md)[0], '用户评分总表');
   }
   const page = (l) => renderHtml({ meta: FORUM, sites: [SITE], live: l, css: '', groups: [], history: HIST });
   assert.ok(page(rated).includes(`<a href="${url}">⭐ <b>4.5</b>（12 人）</a>`));
@@ -1461,10 +1475,10 @@ test('贾维斯排在在架站点第 6 位，使用指定邀请链接并按 Resp
   assert.deepEqual(usdTotals([plan]), { count: 1, best: 300, total: 300, resetting: false, others: [] });
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[17].split('|')[1].trim(), '**贾维斯**');
-  assert.ok(rows[17].includes('**≈$300**') && rows[17].includes('≈$300/天'));
-  assert.ok(rows[17].includes('[点此注册 →](https://jarvisai.to/register?aff=EAP5TEKHSWUR)'));
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[17]), '贾维斯');
+  assert.ok(rows[17].includes('<b>≈$300</b>') && rows[17].includes('≈$300/天'));
+  assert.ok(rows[17].includes('<a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>点此注册 →</b></a>'));
   assert.ok(rows[17].includes('OpenAI') && !rows[17].includes('Anthropic'));
   const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
   const jarvisMd = renderReadme(args);
@@ -1514,7 +1528,7 @@ test('万家灯火的站内订阅与人民币体验额度分开展示，付费�
 test('万家灯火总表、首页、详情和横评均显示进群绑定福利及充值签到门槛', () => {
   const args = { meta: META, sites: [WANJIA], live: { sites: [] }, css: '', groups: [] };
   const readme = renderReadme(args);
-  const row = readme.split('\n').find((line) => line.startsWith('| **万家灯火**'));
+  const row = findSiteBlock(readme, '万家灯火');
   assert.match(row, /进群绑定 QQ 后领取 50 站内刀 \+ ¥2 通用体验额度/);
   assert.match(row, /充值 ¥10 后可签到/);
   assert.match(row, /1064350952.*GPT「不降智」/);
@@ -1572,11 +1586,11 @@ test('Redapi 进群绑定 QQ 领 50 站内刀订阅 + 0.5 站内刀通用余额�
 test('Redapi 在总表第二行，首页、详情和横评都显示进群绑定领取、链接自带邀请码与站内刀口径', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[3].split('|')[1].trim(), '**Redapi**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[3]), 'Redapi');
   const row = rows[3];
   assert.ok(row.includes('进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额'));
-  assert.ok(row.includes('[点此注册 →](https://redapi.vip/register?aff=KCKPKZ2GTFAU)'));
+  assert.ok(row.includes('<a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，不用手填邀请码');
   assert.ok(row.includes('894796942'));
   assert.ok(!row.includes('$50') && !row.includes('注册即送'));
@@ -1662,10 +1676,10 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   assert.ok(withOmni.others.some((o) => o.name === 'OmniAI'), 'OmniAI 进「非美元站」单独说明');
   const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[15].split('|')[1].trim(), '**OmniAI**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[15]), 'OmniAI');
   const row = rows[15];
-  assert.ok(row.includes('[点此注册 →](https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8)'));
+  assert.ok(row.includes('<a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
   assert.ok(row.includes('本页邀请 800 站内刀'));
   assert.ok(row.includes('https://t.me/OmniAI_cc_Assistant_Bot'), '备注列要说明注册邀请码去哪领');
@@ -1730,11 +1744,11 @@ test('ChatflowsAI 恢复在架排第三：每日签到 50 站内刀不计入美�
 test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀显示签到额度，并写明加 TG 群私聊机器人领注册邀请码与签到', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[14].split('|')[1].trim(), '**ChatflowsAI**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[14]), 'ChatflowsAI');
   const row = rows[14];
-  assert.ok(row.includes('**50 站内刀**') && row.includes('50 站内刀/天'));
-  assert.ok(row.includes('[点此注册 →](https://ai.chatflowsai.com/register?aff=6M92RZJQCP93)'));
+  assert.ok(row.includes('<b>50 站内刀</b>') && row.includes('50 站内刀/天'));
+  assert.ok(row.includes('<a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
   assert.ok(row.includes('https://t.me/+FSgo-MTBEN5hNGY0'), '备注列给出 Telegram 群链接');
   assert.ok(row.includes('私聊群机器人') && row.includes('3 额度/小时'), '备注列说明进群私聊机器人领邀请码与每小时签到');
@@ -1797,12 +1811,12 @@ test('OpenMinds 每日领取补满到 200 站内刀，按每日额度池登记�
 test('OpenMinds 在总表第十一行，首页、详情和横评都写清每日补满、不累积和 TG 福利码', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[19].split('|')[1].trim(), '**OpenMinds**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[19]), 'OpenMinds');
   const row = rows[19];
-  assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
+  assert.ok(row.includes('<b>200 站内刀</b>') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
-  assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
+  assert.ok(row.includes('<a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
   assert.ok(row.includes('https://t.me/openminds_one'), '备注列给出发福利码的 TG 频道');
   assert.ok(!row.includes('$200'), '站内刀不能写成美元');
@@ -1864,13 +1878,13 @@ test('KEY RUO 进群领 100 积分兑换码 + 每日签到 100 积分，按积�
 test('KEY RUO 在总表第十行，首页、详情和横评都写清进群领兑换码、积分口径、接入地址和 LINUX DO 登录', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[18].split('|')[1].trim(), '**KEY RUO**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[18]), 'KEY RUO');
   const row = rows[18];
-  assert.ok(row.includes('**200 积分**') && row.includes('100 积分/天'));
+  assert.ok(row.includes('<b>200 积分</b>') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
-  assert.ok(row.includes('[点此注册 →](https://t.me/+D78ZY7g6x4MzNDBh)'));
+  assert.ok(row.includes('<a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>点此注册 →</b></a>'));
   assert.ok(!row.includes('注册链接中已自带'), 'TG 群邀请链接不带邀请码参数，不能写成链接自带');
   assert.ok(row.includes('https://www.keyruo.com'), '备注列给出站点注册地址');
   assert.ok(!row.includes('$'), '积分不能写成美元');
@@ -1950,12 +1964,12 @@ test('Muse 未归档样例：总表、首页、详情和横评都写清 1B token
   const sitesWithSample = CATALOG.map((s) => (s.id === 'muse' ? MUSE : s));
   const live = { generatedAt: iso(0), sites: activeSites(sitesWithSample).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: sitesWithSample, live, groups: [], history: HIST });
-  const row = md.split('\n').find((l) => l.startsWith('| **Muse**'));
+  const row = findSiteBlock(md, 'Muse');
   assert.ok(row, '未归档样例应出现在总表中');
-  assert.ok(row.includes('**1B tokens**'));
+  assert.ok(row.includes('<b>1B tokens</b>'));
   assert.ok(row.includes('48 小时内在设置兑换邀请码 1B tokens'));
-  assert.ok(row.includes('[点此注册 →](https://muse.ai/join)'));
-  assert.ok(row.includes('`DFG0E3`'));
+  assert.ok(row.includes('<a href="https://muse.ai/join"><b>点此注册 →</b></a>'));
+  assert.ok(row.includes('<code>DFG0E3</code>'));
   assert.ok(!row.includes('注册链接中已自带'), 'muse.ai/join 不带邀请参数，必须在邀请码列给出 DFG0E3');
   assert.ok(!row.includes('$'), 'tokens 不能写成美元');
   const args = { meta: META, sites: [MUSE], live: LIVE, css: '', groups: [], history: HIST };
@@ -2032,12 +2046,12 @@ test('Penguin Go 未归档样例：总表、首页、详情和横评都写清人
   const sitesWithSample = CATALOG.map((s) => (s.id === 'penguin' ? PENGUIN : s));
   const live = { generatedAt: iso(0), sites: activeSites(sitesWithSample).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: sitesWithSample, live, groups: [], history: HIST });
-  const row = md.split('\n').find((l) => l.startsWith('| **Penguin Go**'));
+  const row = findSiteBlock(md, 'Penguin Go');
   assert.ok(row, '未归档样例应出现在总表中');
-  assert.ok(row.includes('**¥150**') && row.includes('¥100/天'));
+  assert.ok(row.includes('<b>¥150</b>') && row.includes('¥100/天'));
   assert.ok(row.includes('注册 ¥50 + 首签 ¥100'));
   assert.ok(row.includes('Anthropic + OpenAI'));
-  assert.ok(row.includes('[点此注册 →](https://go.penguin.ooo/?invite=eZkaA95nqQNU)'));
+  assert.ok(row.includes('<a href="https://go.penguin.ooo/?invite=eZkaA95nqQNU"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'invite 参数在链接里自带');
   assert.ok(!row.includes('$'), '人民币额度不能写成美元');
   const args = { meta: META, sites: [PENGUIN], live: LIVE, css: '', groups: [], history: HIST };
@@ -2102,13 +2116,13 @@ test('无限可能 API 排第一：注册 0.5 + 每日签到 0.5 站内刀，按
 test('无限可能 API 在总表第一行，首页、详情和横评都写清 1 站内刀、邀请链接与 Responses 配置', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[0].split('|')[1].trim(), '**无限可能 API**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[0]), '无限可能 API');
   const row = rows[0];
-  assert.ok(row.includes('**1 站内刀**') && row.includes('0.5 站内刀/天'));
+  assert.ok(row.includes('<b>1 站内刀</b>') && row.includes('0.5 站内刀/天'));
   assert.ok(row.includes('注册 0.5 站内刀 + 首签 0.5 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
-  assert.ok(row.includes('[点此注册 →](https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB)'));
+  assert.ok(row.includes('<a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数由链接自带');
   assert.ok(!row.includes('$'), '站内刀不能写成美元');
   const args = { meta: META, sites: [WUXIANKENENG], live: LIVE, css: '', groups: [], history: HIST };
@@ -2181,13 +2195,13 @@ test('12ZX 排第四：使用指定主站邀请链接、按站内刀登记（≈
 test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内刀、邀请链接、Responses 配置与 24h 过期提醒', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[13].split('|')[1].trim(), '**12ZX**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[13]), '12ZX');
   const row = rows[13];
-  assert.ok(row.includes('**≈400 站内刀**') && row.includes('≈100 站内刀/天'));
+  assert.ok(row.includes('<b>≈400 站内刀</b>') && row.includes('≈100 站内刀/天'));
   assert.ok(row.includes('本页邀请 300 站内刀 + 首签 ≈100 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
-  assert.ok(row.includes('[点此注册 →](https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main)'));
+  assert.ok(row.includes('<a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'ref 参数由链接自带');
   assert.ok(!row.includes('$'), '站内刀不能写成美元');
   const args = { meta: META, sites: [SITE_12ZX], live: LIVE, css: '', groups: [], history: HIST };
@@ -2280,13 +2294,13 @@ test('Pirten 开发者计划排第五：无限额度说明不计入美元合计�
 test('Pirten 开发者计划在总表第五行，首页、详情和横评都写清数据授权合作、纯文本限制与双协议配置', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[12].split('|')[1].trim(), '**Pirten 开发者计划**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[12]), 'Pirten 开发者计划');
   const row = rows[12];
   assert.ok(row.includes('默认无限额度'));
   assert.ok(row.includes('Anthropic + OpenAI'));
-  assert.ok(row.includes('**gpt-6.3-astra**'));
-  assert.ok(row.includes('[点此注册 →](https://free.pirten.com/?ref=77BE2CCY)'));
+  assert.ok(row.includes('<b>gpt-6.3-astra</b>'));
+  assert.ok(row.includes('<a href="https://free.pirten.com/?ref=77BE2CCY"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'ref 参数由链接自带');
   assert.ok(!row.includes('$'), '不能写成美元金额');
   const args = { meta: META, sites: [PIRTEN], live: LIVE, css: '', groups: [], history: HIST };
@@ -2358,14 +2372,14 @@ test('LLMlux 排中转站第五：注册 ¥0.5 + 每日签到 ¥0.1 按人民币
 test('LLMlux 在中转站榜单第五行，首页、详情和横评都写清 ¥0.6 人民币额度、310 模型与双协议配置', () => {
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.equal(rows[4].split('|')[1].trim(), '**LLMlux**');
+  const rows = overviewBlocks(md);
+  assert.equal(blockSiteName(rows[4]), 'LLMlux');
   const row = rows[4];
-  assert.ok(row.includes('**¥0.6**') && row.includes('¥0.1/天'));
+  assert.ok(row.includes('<b>¥0.6</b>') && row.includes('¥0.1/天'));
   assert.ok(row.includes('注册 ¥0.5 + 首签 ¥0.1'));
   assert.ok(row.includes('Anthropic + OpenAI'));
   assert.ok(row.includes('310 模型'));
-  assert.ok(row.includes('[点此注册 →](https://llmlux.com/login?c=c_g7niflo2)'));
+  assert.ok(row.includes('<a href="https://llmlux.com/login?c=c_g7niflo2"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'c=c_g7niflo2 参数由链接自带');
   assert.ok(!row.includes('$'), '人民币额度不能写成美元');
   const args = { meta: META, sites: [LLMLUX], live: LIVE, css: '', groups: [], history: HIST };
@@ -2456,14 +2470,14 @@ test('Mirasim 恢复在架：首日 $15 = 完成新手引导 $5 + 本页邀请 $
 
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const rows = md.split('\n').filter((l) => l.startsWith('| **'));
-  assert.deepEqual(rows.slice(0, 6).map((l) => l.split('|')[1].trim()), ['**无限可能 API**', '**OpenDesign Router**', '**DoCode**', '**Redapi**', '**LLMlux**', '**Mirasim**']);
+  const rows = overviewBlocks(md);
+  assert.deepEqual(rows.slice(0, 6).map(blockSiteName), ['无限可能 API', 'OpenDesign Router', 'DoCode', 'Redapi', 'LLMlux', 'Mirasim']);
   const row = rows[5];
-  assert.ok(row.includes('**$15**') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
-  assert.ok(row.includes('[点此注册 →](https://mirasim.ai/r/a-yajgc4p8)'));
+  assert.ok(row.includes('<b>$15</b>') && row.includes('完成新手引导 $5 + 本页邀请 $10'));
+  assert.ok(row.includes('<a href="https://mirasim.ai/r/a-yajgc4p8"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), '邀请码在 /r/ 路径里，链接自带');
   assert.ok(row.includes('邀请好友最高累计 300 额度') && row.includes('约合 $3000 GPT 用量'));
-  assert.ok(!row.includes('**$300**') && !row.includes('**$315**'));
+  assert.ok(!row.includes('<b>$300</b>') && !row.includes('<b>$315</b>'));
   for (const text of [MIRASIM.subtitle, ...MIRASIM.caveats]) assert.ok(!/注册(?:即)?送 ?\$?300/.test(text));
 });
 test('Mirasim 详情页：邀请阶梯、限时 10 倍折算口径与站点专属 FAQ 都可见', () => {
@@ -2521,17 +2535,16 @@ test('订阅独立记录价格、5 小时窗口和三档估算，不拼成美元
 test('README 总表的未归档订阅样例直接呈现 $1 月费与三档用量', () => {
   const sites = CATALOG.map((site) => site.id === 'mirasim' ? GO_SAMPLE : site);
   const md = renderReadme({ meta: META, sites, live: LIVE, groups: [], history: HIST });
-  const table = md.split('\n').filter((l) => l.startsWith('| '));
-  const header = table.find((l) => l.startsWith('| 站点 |'));
-  const row = table.find((l) => l.startsWith('| **Mirasim**'));
-  assert.match(header, /首日可得 \/ 套餐/);
-  assert.equal(row.split('|')[3].trim(), '**Go套餐 $1/月**');
+  const table = overviewTables(md)[0];
+  assertValidOverviewTable(table, '订阅样例总表');
+  const row = findSiteBlock(md, 'Mirasim');
+  assert.match(table, /首日可得 \/ 套餐/);
+  assert.ok(row.includes('<b>Go套餐 $1/月</b>'));
   assert.ok(!md.includes('标价 $18'));
   for (const label of ['Kimi K3', '≈130 次', 'GLM 5.3 Flash', '≈1,900 次', 'DS 4.1 Flash', '≈7,800 次', '每 5 小时', '共享额度']) assert.ok(row.includes(label), label);
   assert.ok(!row.includes('需登录查看'));
   assert.ok(!row.includes('自带 Key 免费'));
-  assert.ok(row.includes('[查看 Go →](https://mirasim.ai/r/go-kx9cd5)'));
-  assert.equal(row.split('|').length, header.split('|').length);
+  assert.ok(row.includes('<a href="https://mirasim.ai/r/go-kx9cd5"><b>查看 Go →</b></a>'));
   const intro = md.slice(0, md.indexOf('## 📚 站点详情'));
   assert.match(intro, /各模型次数不可相加/);
   assert.match(intro, /付费套餐不计入下方免费额度合计/);
@@ -2724,14 +2737,13 @@ for (const catalog of TRANSLATIONS) {
     const md = renderLocalizedReadme({ ...args, meta, live });
     const home = renderLocalizedHome({ ...args, meta, live });
     const url = (s) => `https://forum.test/t/site-${s.id}`;
-    assert.ok(md.includes(`| [⭐ 4.5 (12)](${url(first)}) |`) && md.includes(`| [${catalog.ui.rate}](${url(second)}) |`));
+    assert.ok(md.includes(`<a href="${url(first)}">⭐ 4.5 (12)</a>`) && md.includes(`<a href="${url(second)}">${esc(catalog.ui.rate)}</a>`));
     assert.ok(home.includes(`<dt>${catalog.ui.rating}</dt><dd><a href="${url(first)}">⭐ 4.5 (12)</a></dd>`));
     assert.ok(home.includes(`<a href="${url(second)}">${catalog.ui.rate}</a>`));
     assert.match(renderLocalizedSite({ meta, site: first, live, css: '', catalog }), /data-tokenhub="discussion"[^>]*>⭐ 4\.5 \(12\) · /);
     assert.ok(md.includes('](https://forum.test/t/listing)') && home.includes('href="https://forum.test/t/listing"'));
-    const rows = md.slice(md.indexOf(`| ${catalog.ui.site} |`)).split('\n\n')[0].split('\n');
-    assert.equal(new Set(rows.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, '主表每行列数一致');
-    assert.ok(!readme.includes(`| ${catalog.ui.rating} |`), '没有配置论坛就没有这一列');
+    for (const tbl of overviewTables(md)) assertValidOverviewTable(tbl, `${locale.id} 评分总表`);
+    assert.ok(!overviewTables(readme).some((tbl) => tbl.includes(catalog.ui.rating)), '没有配置论坛就没有评分标题');
   });
   test(`${locale.id}：顺序、邀请链接、FAQ 结构化数据和免费额度总计共用源数据`, () => {
     const rawLd = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
@@ -3750,23 +3762,22 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
 
     const relaySection = md.slice(relayPos, publicPos);
     const publicSection = md.slice(publicPos, detailsPos);
-    const relayRows = relaySection.split('\n').filter((l) => l.startsWith('| **'));
-    const publicRows = publicSection.split('\n').filter((l) => l.startsWith('| **'));
+    const [relayTable] = overviewTables(relaySection);
+    const [publicTable] = overviewTables(publicSection);
+    assert.ok(relayTable && publicTable, '双榜都应渲染紧凑 HTML 总表');
+    const relayRows = assertValidOverviewTable(relayTable, '中文中转站榜单');
+    const publicRows = assertValidOverviewTable(publicTable, '中文公益站榜单');
     assert.deepEqual(
-      relayRows.map((l) => l.split('|')[1].trim().replace(/\*\*/g, '').replace(/\s*🔥$/, '')),
+      relayRows.map(blockSiteName),
       ['无限可能 API', 'OpenDesign Router', 'DoCode', 'Redapi', 'LLMlux', 'Mirasim', 'Happy Code', 'Prime Relay', 'Codex Relay', 'Matrix', '万家灯火', 'Claude Agent'],
     );
     assert.deepEqual(
-      publicRows.map((l) => l.split('|')[1].trim().replace(/\*\*/g, '').replace(/\s*🔥$/, '')),
+      publicRows.map(blockSiteName),
       ['Pirten 开发者计划', '12ZX', 'ChatflowsAI', 'OmniAI', '星驰管家', '贾维斯', 'KEY RUO', 'OpenMinds', 'AgentRouter', 'AnyRouter'],
     );
-    const relayHeader = relaySection.split('\n').find((l) => l.startsWith('| 站点 |'));
-    const publicHeader = publicSection.split('\n').find((l) => l.startsWith('| 站点 |'));
+    const relayHeader = relayTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0];
+    const publicHeader = publicTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0];
     assert.equal(relayHeader, publicHeader, '两张榜单表头列结构应一致');
-    const expectedCols = relayHeader.split('|').length;
-    for (const row of [...relayRows, ...publicRows]) {
-      assert.equal(row.replace(/\\\|/g, '').split('|').length, expectedCols, `表行列数应一致：${row}`);
-    }
     assert.ok(md.includes(`> **💼 中转站榜单详情（${EXPECTED_RELAY_IDS.length} 站）**`));
     assert.ok(md.includes(`> **🎁 公益站榜单详情（${EXPECTED_PUBLIC_IDS.length} 站）**`));
   });
@@ -3809,12 +3820,19 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
       assert.ok(md.includes(`### ⚖️ ${ui.boardCompareTitle}`), `${catalog.locale}: README 应含利弊对比标题`);
       assert.ok(relayPos > 0 && publicPos > relayPos && detailsPos > publicPos, `${catalog.locale}: 双榜顺序应为中转站在前、公益站在后`);
 
-      const relayTableLines = md.slice(relayPos, publicPos).split('\n').filter((l) => l.startsWith('| '));
-      const publicTableLines = md.slice(publicPos, detailsPos).split('\n').filter((l) => l.startsWith('| '));
-      assert.equal(relayTableLines.length, EXPECTED_RELAY_IDS.length + 2, `${catalog.locale}: 中转站表应有 12 个站点`);
-      assert.equal(publicTableLines.length, EXPECTED_PUBLIC_IDS.length + 2, `${catalog.locale}: 公益站表应有 10 个站点`);
-      assert.equal(new Set(relayTableLines.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, `${catalog.locale}: 中转站表每行列数一致`);
-      assert.equal(new Set(publicTableLines.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, `${catalog.locale}: 公益站表每行列数一致`);
+      const [relayTable] = overviewTables(md.slice(relayPos, publicPos));
+      const [publicTable] = overviewTables(md.slice(publicPos, detailsPos));
+      assert.ok(relayTable && publicTable, `${catalog.locale}: 双榜都应渲染紧凑 HTML 总表`);
+      const relayBodies = assertValidOverviewTable(relayTable, `${catalog.locale} 中转站表`);
+      const publicBodies = assertValidOverviewTable(publicTable, `${catalog.locale} 公益站表`);
+      assert.equal(relayBodies.length, EXPECTED_RELAY_IDS.length, `${catalog.locale}: 中转站表应有 12 个站点`);
+      assert.equal(publicBodies.length, EXPECTED_PUBLIC_IDS.length, `${catalog.locale}: 公益站表应有 10 个站点`);
+      assert.equal(
+        relayTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0],
+        publicTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0],
+        `${catalog.locale}: 两张榜单表头列结构应一致`,
+      );
+      assert.ok(!relayTable.includes('align="left"') && !publicTable.includes('align="left"'), `${catalog.locale}: 不硬编码 align="left"，保证 RTL 语种正常右对齐`);
 
       assert.ok(home.includes('class="board-compare"') && home.includes('id="relay-board"') && home.includes('id="public-board"'), `${catalog.locale}: 首页应渲染双榜与利弊对比卡片`);
       assert.ok(home.indexOf('id="relay-board"') < home.indexOf('id="public-board"'), `${catalog.locale}: 首页中转站应排在公益站前面`);
@@ -3823,9 +3841,56 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
       const publicSiteHtml = renderLocalizedSite({ meta: REAL.meta, site: pirten, snap: live.sites.find((s) => s.id === 'pirten'), live, css: '', catalog, history: HIST });
       assert.ok(relaySiteHtml.includes('href="../../#relay-board"') && relaySiteHtml.includes(ui.boardRelayTitle), `${catalog.locale}: 中转站详情页应显示所属榜单`);
       assert.ok(publicSiteHtml.includes('href="../../#public-board"') && publicSiteHtml.includes(ui.boardPublicTitle), `${catalog.locale}: 公益站详情页应显示所属榜单`);
-      if (catalog.locale !== 'en') {
+    if (catalog.locale !== 'en') {
         assert.ok(!md.includes('Commercial Relays Board') && !home.includes('Public Free Relays Board'), `${catalog.locale}: 不应泄漏英文榜单标题`);
       }
+    }
+  });
+
+  console.log('README 紧凑总表：零删改保真、通栏备注与安全自动链接');
+  test('htmlLinkify 将 https:// 链接转为安全可点击 <a>，保留末尾标点并拦截非 https 与 HTML 注入', () => {
+    assert.equal(
+      htmlLinkify('见 https://llmlux.com/pricing. 以及 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main（保留 ref）'),
+      '见 <a href="https://llmlux.com/pricing">https://llmlux.com/pricing</a>. 以及 <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main">https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main</a>（保留 ref）',
+    );
+    const evil = htmlLinkify('<script>alert(1)</script> javascript:alert(1) http://insecure.test');
+    assert.ok(!evil.includes('<script>') && !evil.includes('<a href='));
+    assert.ok(evil.includes('&lt;script&gt;'));
+  });
+
+  test('中文总表保留全部原文字段零删改，非数值长首日说明与备注自动进 colspan="4" 通栏', () => {
+    const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+    const md = renderReadme({ meta: REAL.meta, sites: CATALOG, live, groups: [], history: HIST });
+    const odBlock = findSiteBlock(md, 'OpenDesign Router');
+    assert.ok(odBlock.includes('首日可得见下方说明'));
+    assert.ok(odBlock.includes('<td colspan="4">'));
+    assert.ok(odBlock.includes(CATALOG.find((s) => s.id === 'opendesign-router').credits.note));
+    assert.ok(odBlock.includes(CATALOG.find((s) => s.id === 'opendesign-router').remarks));
+
+    const pirtenBlock = findSiteBlock(md, 'Pirten 开发者计划');
+    assert.ok(pirtenBlock.includes(CATALOG.find((s) => s.id === 'pirten').credits.note));
+    assert.ok(pirtenBlock.includes(CATALOG.find((s) => s.id === 'pirten').remarks));
+
+    const zxBlock = findSiteBlock(md, '12ZX');
+    const zxLinks = [...zxBlock.matchAll(/<a href="([^"]+)">/g)].map(([, u]) => new URL(u.replace(/&amp;/g, '&')));
+    assert.ok(zxLinks.some((u) => u.origin === 'https://www.12zx.net' && u.searchParams.get('ref') === '2RC5XYZJ'));
+    assert.ok(zxLinks.some((u) => u.origin === 'https://api.12zx.net' && u.pathname === '/'));
+
+    // 无备注站点不渲染空通栏行，且独立 <tbody> 保证后续站点斑马纹不漂移
+    const codexBlock = findSiteBlock(md, 'Codex Relay');
+    assert.equal((codexBlock.match(/<tr\b/g) ?? []).length, 1);
+  });
+
+  test('全部 15 个非简体中文语种总表保留完整 remarks 原文并自动链接 https:// 地址', () => {
+    const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
+    for (const catalog of TRANSLATIONS) {
+      const md = renderLocalizedReadme({ meta: REAL.meta, sites: CATALOG, live, catalog, history: HIST });
+      const llmluxBlock = findSiteBlock(md, 'LLMlux');
+      assert.ok(llmluxBlock && llmluxBlock.includes('<td colspan="4">'), `${catalog.locale}: LLMlux 应有通栏备注行`);
+      const llmluxLinks = [...llmluxBlock.matchAll(/<a href="([^"]+)">/g)].map(([, u]) => new URL(u.replace(/&amp;/g, '&')));
+      assert.ok(llmluxLinks.some((u) => u.origin === LLMLUX.homeUrl && u.pathname === '/pricing'), `${catalog.locale}: 备注中 https URL 应可点击`);
+      const docodeBlock = findSiteBlock(md, 'DoCode');
+      assert.ok(docodeBlock.includes('<code>zMRe</code>'), `${catalog.locale}: DoCode 邀请码应高亮为 code`);
     }
   });
 }

@@ -15,6 +15,34 @@ export const esc = (s) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
+const INLINE_HTTPS_RE = /https:\/\/[^\s<>'"`()[\]（）「」【】，。；、！？]+/g;
+
+/** 单行 HTML 单元格文本转义：压平换行并做 HTML 实体转义 */
+export const htmlCellText = (value) => esc(String(value ?? '').replace(/[\r\n]+/g, ' '));
+
+/** 将纯文本中的裸 https:// 链接转为安全可点击的 <a>，其余文本严格 HTML 转义 */
+export function htmlLinkify(value) {
+  const text = String(value ?? '').replace(/[\r\n]+/g, ' ');
+  let out = '';
+  let last = 0;
+  for (const m of text.matchAll(INLINE_HTTPS_RE)) {
+    let end = m[0].length;
+    while (end > 0 && '.,;:!?'.includes(m[0][end - 1])) end -= 1;
+    const raw = m[0].slice(0, end);
+    const start = m.index;
+    out += esc(text.slice(last, start));
+    try {
+      const parsed = new URL(raw);
+      out += parsed.protocol === 'https:' ? `<a href="${esc(parsed.href)}">${esc(raw)}</a>` : esc(raw);
+    } catch {
+      out += esc(raw);
+    }
+    last = start + raw.length;
+  }
+  out += esc(text.slice(last));
+  return out;
+}
+
 export function fmt(iso) {
   if (!iso) return '未知';
   const d = new Date(iso);
