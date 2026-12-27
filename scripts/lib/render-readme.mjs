@@ -8,7 +8,7 @@ import { activeSites, archivedSites, archivedAt, archivedReason } from './archiv
 import { BOARD_META, BOARD_COMPARE_ROWS, siteBoard, splitBoards, nonEmptyBoardGroups } from './boards.mjs';
 import { subscriptionPlan } from './subscription.mjs';
 import { readmeLanguagesCentered } from './locales.mjs';
-import { esc } from './layout.mjs';
+import { esc, htmlCellText, htmlLinkify } from './layout.mjs';
 import { communityReadme } from './community.mjs';
 import { ecosystemReadmeLinks, ecosystemReadmeCallout, siteCheckinReadmeNote } from './ecosystem.mjs';
 import { SEARCH_FAQ, faqMarkdown } from './faq.mjs';
@@ -51,12 +51,16 @@ function openaiModel(snap, site) {
 
 function overviewTable(sites, liveById, meta, live, opts = {}) {
   // 多数站的邀请额度是邀请链接自己带的，用户不用手打；只有个别站（DoCode）注册表单里
-  // 有一栏「邀请码」要自己填，漏填就只拿注册额度。没有任何站需要手填时不出这一列。
+  // 有一栏「邀请码」要自己填，漏填就只拿注册额度。没有任何站需要手填时不出邀请码提示。
   const hasCode = opts.hasCode ?? sites.some((s) => s.inviteCode);
   const hasRemarks = opts.hasRemarks ?? sites.some((s) => s.remarks);
   const hasSubscription = opts.hasSubscription ?? sites.some((s) => s.subscription);
   const hasReviews = Boolean(meta?.forumUrl);
-  const rows = sites.map((s) => {
+
+  // 原先 11 列挤在 GitHub ~894px 宽度内导致文字逐字竖排、备注列右侧溢出。
+  // 改为每站独立 <tbody>：上行 4 列呈现站点/评分、首日与每日额度、协议与模型、注册与邀请码，
+  // 下行通栏（colspan="4"）完整呈现备注及较长的非数值「首日可得」说明，零删改原文字段。
+  const bodies = sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
     const plan = creditPlan(s, l);
     const sub = subscriptionPlan(s);
@@ -64,57 +68,106 @@ function overviewTable(sites, liveById, meta, live, opts = {}) {
     // 「在线」和「收不收新用户」是两件事：站点活得好好的但停注了，对新用户就是死路，
     // 状态栏必须说出来，否则下面那个「首日可得 $120」是在骗人点链接
     const state = l.online ? (route.state === 'closed' ? '🟡 停注' : '🟢 在线') : '🔴 异常';
-    const first =
-      sub
-        ? `${route.state === 'closed' ? `~~${sub.label}~~` : `**${sub.label}**`}${sub.listPrice ? `<br>标价 ${sub.listPrice}` : ''}`
-        : plan.firstDay != null
-        ? route.state === 'closed'
-          ? `~~${tableText(firstDayLabel(plan))}~~`
-          : `**${tableText(firstDayLabel(plan))}**`
-        : plan.note ?? '站内公示';
-    const detail = sub ? sub.estimates.map((e) => `${e.model} **${e.amount}**`).join('<br>') : [
-      breakdown(plan) ? tableText(breakdown(plan)) : '—',
-      s.credits?.signupNote ? tableText(s.credits.signupNote) : null,
-    ].filter(Boolean).join('<br>');
+    const review = reviewOf(meta, live, s.id);
+    const siteLines = [
+      `<b>${htmlCellText(s.name)}</b>${s.recommended ? ' 🔥' : ''}`,
+      state,
+      review ? `<sub><a href="${esc(review.url)}">${review.count ? `⭐ ${review.stars}（${review.count} 人）` : '来写第一条'}</a></sub>` : null,
+    ].filter(Boolean);
+
     const daily = perDay(plan);
     const checkin =
-      sub ? `**${sub.window}**<br>共享额度` : daily != null ? tableText(daily) :
+      sub ? `<b>${htmlCellText(sub.window)}</b> 共享额度` : daily != null ? htmlCellText(daily) :
       (l.checkinEnabled
         ? '支持签到'
         : l.checkinEnabled === false
           ? '无签到'
           : '—');
-    const models = sub ? `${sub.estimates.length} 种<br>官网公示`
-      : l.models?.length ? `${l.models.length} 个可查`
-      : s.modelsSummary ? `**${esc(s.modelsSummary).replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ')}**`
-      : l.services?.length ? l.services.join(' / ') : '需登录查看';
+
+    const longFirstNote = !sub && plan.firstDay == null && Boolean(plan.note) && plan.note.length > 24;
+    const creditLines = [];
+    if (sub) {
+      creditLines.push(
+        `${route.state === 'closed' ? `<del>${htmlCellText(sub.label)}</del>` : `<b>${htmlCellText(sub.label)}</b>`}${sub.listPrice ? ` <sub>标价 ${htmlCellText(sub.listPrice)}</sub>` : ''}`,
+      );
+      creditLines.push(`<sub>${sub.estimates.map((e) => `${htmlCellText(e.model)} <b>${htmlCellText(e.amount)}</b>`).join(' · ')}</sub>`);
+      creditLines.push(`<sub>${checkin}</sub>`);
+    } else if (plan.firstDay != null) {
+      const label = htmlCellText(firstDayLabel(plan));
+      creditLines.push(route.state === 'closed' ? `<del>${label}</del>` : `<b>${label}</b>`);
+      const detailParts = [
+        breakdown(plan) ? htmlCellText(breakdown(plan)) : null,
+        s.credits?.signupNote ? htmlCellText(s.credits.signupNote) : null,
+      ].filter(Boolean);
+      if (detailParts.length) creditLines.push(`<sub>额度构成：${detailParts.join('<br>')}</sub>`);
+      if (checkin !== '—') creditLines.push(`<sub>之后每天：${checkin}</sub>`);
+    } else if (longFirstNote) {
+      creditLines.push('<sub>首日可得见下方说明</sub>');
+      if (checkin !== '—') creditLines.push(`<sub>之后每天：${checkin}</sub>`);
+    } else {
+      creditLines.push(htmlLinkify(plan.note ?? '站内公示'));
+      if (checkin !== '—') creditLines.push(`<sub>之后每天：${checkin}</sub>`);
+    }
+
     const proto =
       [s.endpoints?.anthropic && 'Anthropic', s.endpoints?.openai && 'OpenAI'].filter(Boolean).join(' + ') ||
       s.setup?.client ||
       '登录后台配置';
-    const cta =
+    const modelsHtml = sub ? `${sub.estimates.length} 种（官网公示）`
+      : l.models?.length ? `${l.models.length} 个可查`
+      : s.modelsSummary ? `<b>${htmlCellText(s.modelsSummary)}</b>`
+      : l.services?.length ? htmlCellText(l.services.join(' / ')) : '<sub>需登录查看</sub>';
+    const modelLines = [`<code>${htmlCellText(proto)}</code>`, modelsHtml];
+
+    const ctaLabel =
       route.state === 'closed'
-        ? `[已停注 · 仍可打开 →](${s.signupUrl})`
-        : sub ? `[查看 ${sub.name} →](${s.signupUrl})` : route.state === 'oauth'
-          ? `[${route.oauth[0]} 注册 →](${s.signupUrl})`
-          : `[点此注册 →](${s.signupUrl})`;
-    // 注册链接不带任何参数（邀请码要另外领的站），就没有「自带」可言，写「—」交给备注列说明；
+        ? '已停注 · 仍可打开 →'
+        : sub ? `查看 ${htmlCellText(sub.name)} →` : route.state === 'oauth'
+          ? `${htmlCellText(route.oauth[0])} 注册 →`
+          : '点此注册 →';
+    // 注册链接不带任何参数（邀请码要另外领的站），就没有「自带」可言，写「—」交给备注说明；
     // 邀请码也可能写在路径里（Mirasim 的 /r/<码>），这种同样是链接自带
     const ref = new URL(s.signupUrl);
     const refInLink = ref.search !== '' || /^\/(?:r|ref|invite)\/[^/]+\/?$/.test(ref.pathname);
-    const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : refInLink ? ' 注册链接中已自带 |' : ' — |';
-    const review = reviewOf(meta, live, s.id);
-    const rating = !review ? '' : ` [${review.count ? `⭐ ${review.stars}（${review.count} 人）` : '来写第一条'}](${review.url}) |`;
-    return (
-      `| **${s.name}**${s.recommended ? ' 🔥' : ''} | ${state} |${rating} ${first} | ${detail} | ${checkin} | ${proto} | ${models} | ${cta} |` +
-      (hasCode ? code : '') +
-      (hasRemarks ? ` ${s.remarks ? tableText(s.remarks) : '—'} |` : '')
-    );
+    const codeHtml = s.inviteCode
+      ? `<sub>邀请码：<code>${htmlCellText(s.inviteCode)}</code></sub>`
+      : refInLink ? '<sub>注册链接中已自带</sub>' : '<sub>邀请码：—</sub>';
+    const actionLines = [
+      `<a href="${esc(s.signupUrl)}"><b>${ctaLabel}</b></a>`,
+      ...(hasCode ? [codeHtml] : []),
+    ];
+
+    const noteLines = [
+      longFirstNote ? `<b>首日可得：</b>${htmlLinkify(plan.note)}` : null,
+      hasRemarks && s.remarks ? `<b>备注：</b>${htmlLinkify(s.remarks)}` : null,
+    ].filter(Boolean);
+
+    return [
+      '<tbody>',
+      '<tr valign="top">',
+      `<td>${siteLines.join('<br>')}</td>`,
+      `<td>${creditLines.join('<br>')}</td>`,
+      `<td>${modelLines.join('<br>')}</td>`,
+      `<td align="center">${actionLines.join('<br>')}</td>`,
+      '</tr>',
+      ...(noteLines.length ? [`<tr><td colspan="4"><sub>${noteLines.join('<br>')}</sub></td></tr>`] : []),
+      '</tbody>',
+    ].join('\n');
   });
+
+  const headers = [
+    `<th width="20%">${hasReviews ? '站点 · 用户评分' : '站点'}</th>`,
+    `<th width="34%">${hasSubscription ? '首日可得 / 套餐 · 每日' : '首日可得 · 每日'}</th>`,
+    '<th width="27%">兼容协议 · 模型</th>',
+    `<th width="19%" align="center">${hasCode ? '注册 · 邀请码' : '注册'}</th>`,
+  ];
   return [
-    `| 站点 | 状态 |${hasReviews ? ' 用户评分 |' : ''} ${hasSubscription ? '首日可得 / 套餐' : '首日可得'} | ${hasSubscription ? '额度构成 / 用量' : '额度构成'} | ${hasSubscription ? '每日 / 周期' : '之后每天'} | 兼容协议 | 模型 | 注册 |${hasCode ? ' 邀请码 |' : ''}${hasRemarks ? ' 备注 |' : ''}`,
-    `| :-- | :--: |${hasReviews ? ' :--: |' : ''} :--: | :-- | :--: | :--: | :--: | :--: |${hasCode ? ' :--: |' : ''}${hasRemarks ? ' :-- |' : ''}`,
-    ...rows,
+    '<table width="100%">',
+    '<thead>',
+    `<tr>${headers.join('')}</tr>`,
+    '</thead>',
+    ...bodies,
+    '</table>',
   ].join('\n');
 }
 

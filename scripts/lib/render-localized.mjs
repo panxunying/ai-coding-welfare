@@ -4,7 +4,7 @@ import { creditPlan, usdTotals, formatTokenCount } from './credits.mjs';
 import { activeSites, archivedSites, isArchived, archivedAt } from './archived.mjs';
 import { BOARDS, BOARD_META, siteBoard } from './boards.mjs';
 import { signupRoute, acceptsNew } from './signup.mjs';
-import { esc, fmt, pageShell, breadcrumb, faqLd, copyScript } from './layout.mjs';
+import { esc, htmlCellText, htmlLinkify, fmt, pageShell, breadcrumb, faqLd, copyScript } from './layout.mjs';
 import { language, readmeLanguagesCentered, forwardArrow } from './locales.mjs';
 import { communityReadme, communityBanner } from './community.mjs';
 import {
@@ -126,12 +126,12 @@ function breakdownText(site, plan, sub, copy, ui) {
   return items.join(' + ');
 }
 
-function modelsColText(site, snap, sub, ui) {
-  if (sub) return `${sub.estimates.length} (${ui.officialPricing})`;
-  if (snap?.models?.length) return interpolate(ui.modelsCount, { count: snap.models.length });
-  if (site.modelsSummary) return `**${md(localizeModelsSummary(site.modelsSummary, ui))}**`;
-  if (snap?.services?.length) return md(snap.services.join(' / '));
-  return md(ui.checkInDashboard);
+function modelsColHtml(site, snap, sub, ui) {
+  if (sub) return htmlCellText(`${sub.estimates.length} (${ui.officialPricing})`);
+  if (snap?.models?.length) return htmlCellText(interpolate(ui.modelsCount, { count: snap.models.length }));
+  if (site.modelsSummary) return `<b>${htmlCellText(localizeModelsSummary(site.modelsSummary, ui))}</b>`;
+  if (snap?.services?.length) return htmlCellText(snap.services.join(' / '));
+  return `<sub>${htmlCellText(ui.checkInDashboard)}</sub>`;
 }
 
 function refInSignupLink(signupUrl) {
@@ -190,7 +190,7 @@ function siteView(site, snap, catalog, review = null) {
     site, snap, copy, plan, sub, route, shut, first, daily, state, stateEmoji, facts, warnings, review,
     breakdown: breakdownText(site, plan, sub, copy, ui),
     protocol: protocolLabel(site, ui),
-    modelsCol: modelsColText(site, snap, sub, ui),
+    modelsCol: modelsColHtml(site, snap, sub, ui),
   };
 }
 
@@ -443,24 +443,61 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
   const hasReviews = Boolean(meta.forumUrl);
   const boardGroups = boardGroupsOf(items, ui);
 
-  const toRows = (list) => list.map((v) => [
-    `**${md(v.site.name)}**${v.site.recommended ? ' 🔥' : ''}`,
-    `${v.stateEmoji} ${md(v.state)}`,
-    ...(v.review ? [`[${md(v.review.count ? `⭐ ${v.review.stars} (${v.review.count})` : ui.rate)}](${v.review.url})`] : []),
-    v.shut ? `~~${md(v.first)}~~` : `**${md(v.first)}**`,
-    md(v.breakdown),
-    md(v.daily),
-    md(v.protocol),
-    v.modelsCol,
-    `[${md(v.shut ? ui.visitClosed : ui.visit)} ${arrow}](${v.site.signupUrl})`,
-    ...(hasCode ? [v.site.inviteCode ? `\`${v.site.inviteCode}\`` : refInSignupLink(v.site.signupUrl) ? md(ui.includedInLink) : '—'] : []),
-    ...(hasRemarks ? [md(v.site.remarks ? v.copy.remarks : '—')] : []),
-  ]);
-
-  const headers = [
-    ui.site, ui.state, ...(hasReviews ? [ui.rating] : []), ui.firstDay, ui.breakdown, ui.daily,
-    ui.protocol, ui.modelsCol, ui.registerShort, ...(hasCode ? [ui.inviteCodeCol] : []), ...(hasRemarks ? [ui.remarks] : []),
-  ];
+  const renderBoardTable = (list) => {
+    const headers = [
+      `<th width="20%">${hasReviews ? `${htmlCellText(ui.site)} · ${htmlCellText(ui.rating)}` : htmlCellText(ui.site)}</th>`,
+      `<th width="34%">${htmlCellText(ui.firstDay)} · ${htmlCellText(ui.daily)}</th>`,
+      `<th width="27%">${htmlCellText(ui.protocol)} · ${htmlCellText(ui.modelsCol)}</th>`,
+      `<th width="19%" align="center">${hasCode ? `${htmlCellText(ui.registerShort)} · ${htmlCellText(ui.inviteCodeCol)}` : htmlCellText(ui.registerShort)}</th>`,
+    ];
+    const bodies = list.map((v) => {
+      const siteLines = [
+        `<b>${htmlCellText(v.site.name)}</b>${v.site.recommended ? ' 🔥' : ''}`,
+        `${v.stateEmoji} ${htmlCellText(v.state)}`,
+        v.review ? `<sub><a href="${esc(v.review.url)}">${htmlCellText(v.review.count ? `⭐ ${v.review.stars} (${v.review.count})` : ui.rate)}</a></sub>` : null,
+      ].filter(Boolean);
+      const creditLines = [
+        v.shut ? `<del>${htmlCellText(v.first)}</del>` : `<b>${htmlCellText(v.first)}</b>`,
+        v.breakdown && v.breakdown !== '—' ? `<sub>${htmlCellText(ui.breakdown)}: ${htmlCellText(v.breakdown)}</sub>` : null,
+        `<sub>${htmlCellText(ui.daily)}: ${htmlCellText(v.daily)}</sub>`,
+      ].filter(Boolean);
+      const modelLines = [
+        `<code>${htmlCellText(v.protocol)}</code>`,
+        v.modelsCol,
+      ];
+      const codeHtml = v.site.inviteCode
+        ? `<sub>${htmlCellText(ui.inviteCodeCol)}: <code>${htmlCellText(v.site.inviteCode)}</code></sub>`
+        : refInSignupLink(v.site.signupUrl)
+          ? `<sub>${htmlCellText(ui.includedInLink)}</sub>`
+          : `<sub>${htmlCellText(ui.inviteCodeCol)}: —</sub>`;
+      const actionLines = [
+        `<a href="${esc(v.site.signupUrl)}"><b>${htmlCellText(v.shut ? ui.visitClosed : ui.visit)} ${arrow}</b></a>`,
+        ...(hasCode ? [codeHtml] : []),
+      ];
+      const remarkRow = hasRemarks && v.site.remarks
+        ? [`<tr><td colspan="4"><sub><b>${htmlCellText(ui.remarks)}:</b> ${htmlLinkify(v.copy.remarks)}</sub></td></tr>`]
+        : [];
+      return [
+        '<tbody>',
+        '<tr valign="top">',
+        `<td>${siteLines.join('<br>')}</td>`,
+        `<td>${creditLines.join('<br>')}</td>`,
+        `<td>${modelLines.join('<br>')}</td>`,
+        `<td align="center">${actionLines.join('<br>')}</td>`,
+        '</tr>',
+        ...remarkRow,
+        '</tbody>',
+      ].join('\n');
+    });
+    return [
+      '<table width="100%">',
+      '<thead>',
+      `<tr>${headers.join('')}</tr>`,
+      '</thead>',
+      ...bodies,
+      '</table>',
+    ].join('\n');
+  };
 
   const quickLinks = boardGroups.length > 1
     ? boardGroups.map((g) => `  <b>${g.copy.icon} ${esc(g.copy.title)}:</b> ` + g.items.map((v) => `<a href="${esc(v.site.signupUrl)}"><b>${esc(v.site.name)} ${esc(ui.registerShort)}</b></a>`).join(' · ')).join('<br>\n')
@@ -469,7 +506,7 @@ export function renderLocalizedReadme({ meta, sites, live, catalog, groups = [],
   const boardTables = boardGroups.flatMap((g) => [
     `### ${g.copy.icon} ${g.copy.title}`, '',
     `> **${interpolate(ui.boardCount, { count: g.items.length })}** · ${g.copy.summary}`, '',
-    markdownTable(headers, toRows(g.items)), '',
+    renderBoardTable(g.items), '',
   ]);
 
   const boardDetailSections = boardGroups.map((g) => {
