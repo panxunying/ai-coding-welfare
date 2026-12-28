@@ -355,11 +355,11 @@
       "signupExtraLabel": "saldo umum"
     },
     "xingchi": {
-      "summary": "Pendaftaran referral Telegram dengan kredit melimpah, pengali 0,25, dan akses GPT6a.",
-      "registration": "Buka tautan referral lengkap di Telegram, pertahankan start=inv_8111640723, lalu jalankan @xingchi66bot dengan Start. Ikuti instruksi pendaftaran dari bot dan periksa saldo kredit Anda.",
-      "notes": "Hadiah pendaftaran, pengali, dan informasi model diberikan oleh pengelola. Periksa bot untuk saldo aktual, harga terbaru, API key, endpoint, dan ID model yang tepat.",
+      "summary": "Pendaftaran referral web di xingchiapi.com dengan kredit melimpah, pengali 0,25, dan akses GPT6a.",
+      "registration": "Buka tautan referral lengkap https://xingchiapi.com/register?aff=CXARLY8QZFFR dan pertahankan aff=CXARLY8QZFFR (kode referral CXARLY8QZFFR terisi otomatis; tidak perlu kode undangan pendaftaran terpisah). Daftar dengan email @gmail.com atau @qq.com (perlu kode verifikasi email dan Cloudflare Turnstile) atau masuk lewat LINUX DO. Reset kata sandi dinonaktifkan di pengaturan publik, jadi simpan kata sandi Anda dengan aman.",
+      "notes": "Hadiah pendaftaran, pengali, dan informasi model diberikan oleh pengelola. Periksa konsol di https://xingchiapi.com untuk saldo aktual, harga terbaru, API key, endpoint (pengaturan publik menampilkan https://api.xingchiapi.com), dan ID model yang tepat.",
       "signupLabel": "Daftar melalui tautan referral ini",
-      "remarks": "Pengali 0,25, GPT6a, dan kredit melimpah; gunakan tautan referral ini untuk mengklaim hadiah pendaftaran"
+      "remarks": "Daftar melalui tautan referral lengkap ini (pertahankan aff=CXARLY8QZFFR); pengali 0,25, GPT6a, dan kredit melimpah"
     },
     "jarvis": {
       "summary": "Relay publik yang berfokus pada Codex. Daftar melalui tautan referral, lalu klaim sekitar $300 per hari dari halaman check-in. Panduan mencantumkan GPT-6.1 Sol, GPT-6.3 Astra, dan GPT-6 Astra.",

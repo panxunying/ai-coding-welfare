@@ -355,11 +355,11 @@
       "signupExtraLabel": "通用餘額"
     },
     "xingchi": {
-      "summary": "透過 Telegram 推薦連結註冊可享充裕額度、0.25 倍率與 GPT6a 存取權。",
-      "registration": "在 Telegram 中開啟完整推薦連結，保留 start=inv_8111640723 並點選 Start 啟動 @xingchi66bot。依照機器人指示完成註冊並確認入帳餘額。",
-      "notes": "註冊獎勵、倍率與模型資訊由維護者提供。實際餘額、最新費率、API 金鑰、端點與確切模型 ID 請以機器人內顯示為準。",
+      "summary": "透過 xingchiapi.com 推薦連結註冊可享充裕額度、0.25 倍率與 GPT6a 存取權。",
+      "registration": "開啟完整推薦連結 https://xingchiapi.com/register?aff=CXARLY8QZFFR 並保留 aff=CXARLY8QZFFR（頁面會自動填入推廣碼 CXARLY8QZFFR，公開設定不需額外註冊邀請碼）。支援 @gmail.com 或 @qq.com 信箱註冊（須完成信箱驗證碼與 Cloudflare Turnstile 驗證），也支援 LINUX DO 登入。公開設定未開啟找回密碼，請妥善保存密碼。",
+      "notes": "註冊獎勵、倍率與模型資訊由維護者提供。實際餘額、最新費率、API 金鑰、端點（公開設定顯示為 https://api.xingchiapi.com）與確切模型 ID 請以 https://xingchiapi.com 主控台內顯示為準。",
       "signupLabel": "透過此推薦連結註冊",
-      "remarks": "0.25 倍率、支援 GPT6a 且額度充裕；請務必透過此推薦連結註冊以領取獎勵"
+      "remarks": "請透過此完整推薦連結註冊（保留 aff=CXARLY8QZFFR）；0.25 倍率、支援 GPT6a 且額度充裕"
     },
     "jarvis": {
       "summary": "主打 Codex 的公益中轉站。透過推薦連結註冊後，可於簽到頁面每日領取約 $300。指南列出 GPT-6.1 Sol、GPT-6.3 Astra 與 GPT-6 Astra。",

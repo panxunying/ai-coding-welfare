@@ -355,11 +355,11 @@
       "signupExtraLabel": "general balance"
     },
     "xingchi": {
-      "summary": "Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a access.",
-      "registration": "Open the full referral link in Telegram, keep start=inv_8111640723 and launch @xingchi66bot with Start. Follow the bot's registration instructions and check your credited balance.",
-      "notes": "The signup reward, multiplier and model information were supplied by the maintainer. Check the bot for your actual balance, current pricing, API key, endpoint and exact model ID.",
+      "summary": "Web referral signup on xingchiapi.com with generous credits, a 0.25 multiplier and GPT6a access.",
+      "registration": "Open the full referral link https://xingchiapi.com/register?aff=CXARLY8QZFFR and keep aff=CXARLY8QZFFR (the form auto-fills referral code CXARLY8QZFFR; no separate registration invitation code is required). Sign up with an @gmail.com or @qq.com email (email verification code and Cloudflare Turnstile required), or log in with LINUX DO. Password reset is disabled in the public settings, so keep your password safe.",
+      "notes": "The signup reward, multiplier and model information were supplied by the maintainer. Check the console at https://xingchiapi.com for your actual balance, current pricing, API key, endpoint (public settings list https://api.xingchiapi.com) and exact model ID.",
       "signupLabel": "Register through this referral link",
-      "remarks": "0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward"
+      "remarks": "Register via this full referral link (keep aff=CXARLY8QZFFR); 0.25 multiplier, GPT6a and generous credits"
     },
     "jarvis": {
       "summary": "Codex-focused public relay. Register through the referral link, then claim about $300 per day from the check-in page. The guide lists GPT-6.1 Sol, GPT-6.3 Astra and GPT-6 Astra.",

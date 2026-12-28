@@ -355,11 +355,11 @@
       "signupExtraLabel": "genel bakiye"
     },
     "xingchi": {
-      "summary": "Cömert krediler, 0.25 çarpanı ve GPT6a erişimi sunan Telegram referanslı kayıt.",
-      "registration": "Tam referans bağlantısını Telegram'da açın, start=inv_8111640723 parametresini koruyun ve @xingchi66bot botunu Start ile başlatın. Botun kayıt talimatlarını izleyin ve tanımlanan bakiyenizi kontrol edin.",
-      "notes": "Kayıt ödülü, çarpan ve model bilgileri bakımcı tarafından sağlanmıştır. Gerçek bakiyenizi, güncel fiyatları, API anahtarını, uç noktayı ve tam model kimliğini bottan kontrol edin.",
+      "summary": "Cömert krediler, 0.25 çarpanı ve GPT6a erişimi sunan xingchiapi.com web referanslı kayıt.",
+      "registration": "Tam referans bağlantısı https://xingchiapi.com/register?aff=CXARLY8QZFFR adresini açın ve aff=CXARLY8QZFFR parametresini koruyun (CXARLY8QZFFR referans kodu otomatik olarak doldurulur; ayrıca kayıt davet kodu gerekmez). @gmail.com veya @qq.com e-posta adresiyle (e-posta doğrulama kodu ve Cloudflare Turnstile gerekir) kayıt olabilir ya da LINUX DO ile giriş yapabilirsiniz. Genel ayarlarda şifre sıfırlama kapalı olduğundan şifrenizi güvenle saklayın.",
+      "notes": "Kayıt ödülü, çarpan ve model bilgileri bakımcı tarafından sağlanmıştır. Gerçek bakiyenizi, güncel fiyatları, API anahtarını, uç noktayı (genel ayarlarda https://api.xingchiapi.com olarak görünür) ve tam model kimliğini https://xingchiapi.com konsolundan kontrol edin.",
       "signupLabel": "Bu referans bağlantısıyla kayıt olun",
-      "remarks": "0.25 çarpanı, GPT6a ve cömert krediler; kayıt ödülünü almak için bu referans bağlantısını kullanın"
+      "remarks": "Bu tam referans bağlantısıyla kayıt olun (aff=CXARLY8QZFFR parametresini koruyun); 0.25 çarpanı, GPT6a ve cömert krediler"
     },
     "jarvis": {
       "summary": "Codex odaklı topluluk aktarımı. Referans bağlantısıyla kayıt olun, ardından check-in sayfasından günde yaklaşık $300 talep edin. Rehberde GPT-6.1 Sol, GPT-6.3 Astra ve GPT-6 Astra listelenir.",
