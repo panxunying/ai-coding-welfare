@@ -355,11 +355,11 @@
       "signupExtraLabel": "saldo geral"
     },
     "xingchi": {
-      "summary": "Cadastro web por indicação em xingchiapi.com com créditos generosos, multiplicador de 0.25 e acesso ao GPT6a.",
-      "registration": "Abra o link completo de indicação https://xingchiapi.com/register?aff=CXARLY8QZFFR e mantenha aff=CXARLY8QZFFR (o código de indicação CXARLY8QZFFR é preenchido automaticamente; não é necessário código de convite adicional). Cadastre-se com um e-mail @gmail.com ou @qq.com (exige código de verificação por e-mail e Cloudflare Turnstile) ou entre com LINUX DO. A redefinição de senha está desativada nas configurações públicas, portanto guarde bem sua senha.",
-      "notes": "As informações sobre o bônus de cadastro, o multiplicador e o modelo foram fornecidas pelo mantenedor. Confira no console em https://xingchiapi.com o saldo efetivo, os preços atuais, a chave de API, o endpoint (as configurações públicas indicam https://api.xingchiapi.com) e o identificador exato do modelo.",
+      "summary": "Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0.25 e acesso ao GPT6a.",
+      "registration": "Abra o link completo de indicação no Telegram, mantenha start=inv_8111640723 e inicie @xingchi66bot tocando em Start. Siga as instruções do bot para concluir o cadastro e conferir o saldo recebido.",
+      "notes": "As informações sobre o bônus de cadastro, o multiplicador e o modelo foram fornecidas pelo mantenedor. Confira no bot o saldo efetivo, os preços atuais, a chave de API, o endpoint e o identificador exato do modelo.",
       "signupLabel": "Cadastre-se por este link de indicação",
-      "remarks": "Cadastre-se por este link completo de indicação (mantenha aff=CXARLY8QZFFR); multiplicador de 0.25, GPT6a e créditos generosos"
+      "remarks": "Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro"
     },
     "jarvis": {
       "summary": "Gateway público focado em Codex. Cadastre-se pelo link de indicação e depois resgate cerca de US$ 300 por dia na página de check-in. O guia lista GPT-6.1 Sol, GPT-6.3 Astra e GPT-6 Astra.",

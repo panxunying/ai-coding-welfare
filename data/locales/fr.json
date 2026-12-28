@@ -355,11 +355,11 @@
       "signupExtraLabel": "solde général"
     },
     "xingchi": {
-      "summary": "Inscription web par parrainage sur xingchiapi.com avec crédits généreux, multiplicateur 0.25 et accès à GPT6a.",
-      "registration": "Ouvrez le lien de parrainage complet https://xingchiapi.com/register?aff=CXARLY8QZFFR et conservez aff=CXARLY8QZFFR (le code de parrainage CXARLY8QZFFR est prérempli automatiquement ; aucun code d'invitation distinct n'est requis). Inscrivez-vous avec une adresse @gmail.com ou @qq.com (code de vérification par e-mail et Cloudflare Turnstile requis) ou connectez-vous via LINUX DO. La réinitialisation de mot de passe étant désactivée dans les paramètres publics, conservez soigneusement votre mot de passe.",
-      "notes": "Les informations sur la récompense d'inscription, le multiplicateur et le modèle ont été fournies par le mainteneur. Vérifiez dans la console sur https://xingchiapi.com votre solde réel, les tarifs actuels, la clé API, l'endpoint (les paramètres publics indiquent https://api.xingchiapi.com) et l'identifiant exact du modèle.",
+      "summary": "Inscription par parrainage sur Telegram avec crédits généreux, multiplicateur 0.25 et accès à GPT6a.",
+      "registration": "Ouvrez le lien de parrainage complet dans Telegram, conservez start=inv_8111640723 et lancez @xingchi66bot avec Start. Suivez les instructions du bot pour vous inscrire et vérifiez votre solde crédité.",
+      "notes": "Les informations sur la récompense d'inscription, le multiplicateur et le modèle ont été fournies par le mainteneur. Vérifiez dans le bot votre solde réel, les tarifs actuels, la clé API, l'endpoint et l'identifiant exact du modèle.",
       "signupLabel": "Inscrivez-vous via ce lien de parrainage",
-      "remarks": "Inscrivez-vous via ce lien de parrainage complet (conservez aff=CXARLY8QZFFR) ; multiplicateur 0.25, GPT6a et crédits généreux"
+      "remarks": "Multiplicateur 0.25, GPT6a et crédits généreux ; utilisez ce lien de parrainage pour obtenir la récompense d'inscription"
     },
     "jarvis": {
       "summary": "Relais public axé sur Codex. Inscrivez-vous via le lien de parrainage, puis réclamez environ $300 par jour sur la page de check-in. Le guide mentionne GPT-6.1 Sol, GPT-6.3 Astra et GPT-6 Astra.",

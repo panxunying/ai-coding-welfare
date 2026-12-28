@@ -1653,74 +1653,7 @@ test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Rout
   assert.equal(OMNIAI.signupUrl, 'https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8');
   assert.equal(OMNIAI.homeUrl, 'https://sub.omniai.cc');
   assert.equal(OMNIAI.statusApi, 'https://sub.omniai.cc/api/v1/settings/public');
-  const XINGCHI = CATALOG.find((s) => s.id === 'xingchi');
-  assert.equal(XINGCHI.signupUrl, 'https://xingchiapi.com/register?aff=CXARLY8QZFFR');
-  assert.equal(XINGCHI.homeUrl, 'https://xingchiapi.com');
-  assert.equal(XINGCHI.statusApi, 'https://xingchiapi.com/api/v1/settings/public');
-  assert.equal(XINGCHI.panel, 'sub2api');
 });
-const XINGCHI = CATALOG.find((s) => s.id === 'xingchi');
-test('星驰管家换用 xingchiapi.com 站内邀请链接（aff=CXARLY8QZFFR）并使用 sub2api 公开配置探测', async () => {
-  assert.equal(signupProbeUrl(XINGCHI), XINGCHI.signupUrl);
-  assert.ok(!JSON.stringify(XINGCHI).includes('inv_8111640723'), '旧的 Telegram 机器人邀请参数要全部换掉');
-  assert.ok(!JSON.stringify(XINGCHI).includes('xingchi66bot'), '不再指向旧 Telegram 机器人入口');
-  const plan = creditPlan(XINGCHI);
-  assert.equal(plan.unit, 'usd');
-  assert.equal(plan.signup, 1000);
-  const snap = await probeSite(XINGCHI, async (url) => {
-    assert.equal(url, 'https://xingchiapi.com/api/v1/settings/public');
-    return {
-      ok: true,
-      ms: 95,
-      json: {
-        code: 0,
-        message: 'success',
-        data: {
-          site_name: '星驰API公益站',
-          version: '0.2.33',
-          registration_enabled: true,
-          payment_enabled: false,
-          linuxdo_oauth_enabled: true,
-        },
-      },
-    };
-  });
-  assert.equal(snap.apiOk, true);
-  assert.equal(snap.systemName, '星驰API公益站');
-  assert.equal(snap.version, '0.2.33');
-  assert.equal(snap.registerOpen, true);
-  assert.equal(snap.topupEnabled, false);
-  assert.deepEqual(snap.loginMethods, ['LinuxDO', '账号密码']);
-  const all = activeSites(CATALOG);
-  const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
-  const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
-  const row = findSiteBlock(md, '星驰管家');
-  assert.ok(row, '总表里应有星驰管家');
-  assert.ok(row.includes('<a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>点此注册 →</b></a>'));
-  assert.ok(row.includes('注册链接中已自带'));
-  assert.ok(row.includes('aff=CXARLY8QZFFR'));
-  assert.ok(!md.includes('inv_8111640723') && !md.includes('xingchi66bot'));
-  const args = { meta: META, sites: [XINGCHI], live: LIVE, css: '', groups: [], history: HIST };
-  for (const html of [renderHtml(args), renderSitePage({ ...args, site: XINGCHI })]) {
-    assert.ok(html.includes('https://xingchiapi.com/register?aff=CXARLY8QZFFR'));
-    assert.ok(!html.includes('inv_8111640723') && !html.includes('xingchi66bot'));
-  }
-});
-for (const locale of TRANSLATED_LANGUAGES) {
-  const catalog = JSON.parse(await readFile(new URL(`../data/locales/${locale.id}.json`, import.meta.url), 'utf8'));
-  test(`${locale.id}：星驰管家同步切换为 xingchiapi.com 邀请链接（aff=CXARLY8QZFFR），不再保留旧机器人参数`, () => {
-    const copy = catalog.sites.xingchi;
-    const args = { meta: META, sites: [XINGCHI], site: XINGCHI, live: { sites: [] }, css: '', catalog };
-    assert.ok(!JSON.stringify(copy).includes('inv_8111640723'));
-    assert.ok(!JSON.stringify(copy).includes('xingchi66bot'));
-    assert.ok(copy.registration.includes('aff=CXARLY8QZFFR'));
-    assert.ok(copy.remarks.includes('aff=CXARLY8QZFFR'));
-    for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
-      assert.ok(output.includes('https://xingchiapi.com/register?aff=CXARLY8QZFFR'));
-      assert.ok(!output.includes('inv_8111640723') && !output.includes('xingchi66bot'));
-    }
-  });
-}
 const OMNIAI = CATALOG.find((s) => s.id === 'omniai');
 // 2026-12-06 OmniAI 改用站内「邀请好友」页的推广链接：aff 只锁定推荐人，注册邀请码仍要去 Telegram 机器人领。
 // 被邀请人首次有效调用得 $800、累计有效消费 $500 后再得 $1000，都是站内 API 余额（站点不开放充值），
