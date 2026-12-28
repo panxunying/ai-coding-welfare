@@ -10,12 +10,12 @@
   <img src="https://img.shields.io/badge/%E5%85%AC%E7%9B%8A%E7%AB%99-10%20%E5%80%8B-10b981" alt="公益站">
   <img src="https://img.shields.io/badge/%E7%B7%9A%E4%B8%8A-22%2F22-brightgreen" alt="線上">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E5%BF%AB%E7%85%A7%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-2026--12--28%2013.46%20UTC-informational" alt="快照更新時間">
+  <img src="https://img.shields.io/badge/%E5%BF%AB%E7%85%A7%E6%9B%B4%E6%96%B0%E6%99%82%E9%96%93-2026--12--28%2016.48%20UTC-informational" alt="快照更新時間">
 </p>
 
 <p align="center">
   <b>💼 中轉站榜單:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API 註冊</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router 註冊</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode 註冊</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi 註冊</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux 註冊</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim 註冊</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code 註冊</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay 註冊</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay 註冊</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix 註冊</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 註冊</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent 註冊</b></a><br>
-  <b>🎁 公益站榜單:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 註冊</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX 註冊</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI 註冊</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI 註冊</b></a> · <a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>星驰管家 註冊</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 註冊</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO 註冊</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds 註冊</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter 註冊</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter 註冊</b></a>
+  <b>🎁 公益站榜單:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 註冊</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX 註冊</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI 註冊</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI 註冊</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 註冊</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 註冊</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO 註冊</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds 註冊</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter 註冊</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter 註冊</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/zh-TW/">🌐 網站</a> · <a href="https://ai.6659993.xyz/">💬 Tokenhub FREE 社群</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自動簽到擴充功能</a> · <a href="https://space.bilibili.com/430355212">📺 B 站頻道</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 價格橫評（簡體中文）</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 可用性歷史（簡體中文）</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 異動日誌（簡體中文）</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 訂閱源（簡體中文）</a></p>
@@ -224,10 +224,10 @@
 <tr valign="top">
 <td><b>星驰管家</b><br>🟢 可連線<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4.4 (9)</a></sub></td>
 <td><b>$1000</b><br><sub>額度構成: 透過此推薦連結註冊 $1000</sub><br><sub>每日額度: 未公開說明</sub></td>
-<td><code>需登入查看</code><br><b>GPT6a</b></td>
-<td align="center"><a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>前往服務 / 註冊 →</b></a><br><sub>註冊連結中已自帶</sub></td>
+<td><code>機器人內查看</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>前往服務 / 註冊 →</b></a><br><sub>註冊連結中已自帶</sub></td>
 </tr>
-<tr><td colspan="4"><sub><b>備註:</b> 請透過此完整推薦連結註冊（保留 aff=CXARLY8QZFFR）；0.25 倍率、支援 GPT6a 且額度充裕</sub></td></tr>
+<tr><td colspan="4"><sub><b>備註:</b> 0.25 倍率、支援 GPT6a 且額度充裕；請務必透過此推薦連結註冊以領取獎勵</sub></td></tr>
 </tbody>
 <tbody>
 <tr valign="top">
@@ -276,7 +276,7 @@
 </tbody>
 </table>
 
-> **快照更新時間:** `2026-12-28 13:46 UTC` · 首日額度 = 註冊 + 推薦 + 首次簽到（或單日配額池）。額度為各服務獨立餘額，並非現金。積分、站內單位、付費方案、已封存服務及暫停註冊站點均不計入美元總計；領取條件與實際入帳金額可能有所變動。
+> **快照更新時間:** `2026-12-28 16:48 UTC` · 首日額度 = 註冊 + 推薦 + 首次簽到（或單日配額池）。額度為各服務獨立餘額，並非現金。積分、站內單位、付費方案、已封存服務及暫停註冊站點均不計入美元總計；領取條件與實際入帳金額可能有所變動。
 >
 > 「使用者評分」來自 [Tokenhub FREE 社群](https://ai.6659993.xyz/ratings)，只計入已驗證會員的評分，隨本頁同步更新。站長無法為自己的站評分，也不能付費改分。
 >
@@ -328,8 +328,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **狀態**: 可連線
 - **面板版本**: 0.2.27
 - **登入方式**: 帳號密碼
-- **介面延遲**: 588 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 487 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 請使用完整推薦連結（保留 aff=DL3GJB6SVB）；僅支援 @qq.com 信箱驗證、人民幣 1:1 儲值比例、文字分組預設 0.12 倍率並支援快取命中計費
 
 
@@ -414,8 +414,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **使用者評分**: [撰寫評價](https://ai.6659993.xyz/t/site-opendesign-router)
 - **每日額度**: Go 方案額度依 5 小時／7 天滾動週期更新；按量計費的 DeepSeek V4.1 Flash 省 80%。
 - **狀態**: 可連線
-- **介面延遲**: 220 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 223 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 由 100K+ Star 的 OpenDesign 團隊打造；首筆付費訂單加贈額度重置卡，支援 CC Switch 一鍵設定、支付寶與 Visa/Mastercard。
 
 
@@ -522,8 +522,8 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 - **每日額度**: 免費抽獎 + 儲值優惠券
 - **狀態**: 可連線
 - **登入方式**: 帳號密碼
-- **介面延遲**: 602 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2297 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 加入 QQ 群可解鎖更多專屬福利
 
 
@@ -632,8 +632,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **狀態**: 可連線
 - **面板版本**: 2.32.6
 - **登入方式**: 帳號密碼
-- **介面延遲**: 783 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2305 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 加入 QQ 群 894796942 並發送「/绑定」加上註冊信箱領取；每個站內帳號與 QQ 限領一次
 
 
@@ -737,8 +737,8 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **註冊贈送**: ¥0.5
 - **每日額度**: ¥0.1/天 · 每日簽到
 - **狀態**: 可連線
-- **介面延遲**: 1146 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2753 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 使用本頁完整邀請連結（保留 c=c_g7niflo2）；站內人民幣計價（非美元，低價按量定位），支援信箱驗證碼或 Google 登入（需 Cloudflare 驗證），免登入查看 310 模型價格 https://llmlux.com/pricing
 
 
@@ -844,8 +844,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **推薦獎勵**: $10
 - **每日額度**: 未公開說明
 - **狀態**: 可連線
-- **介面延遲**: 3218 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 4305 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 階梯推薦獎勵最高累計 300 credits，按限時 GPT-6.2 10 倍 token 比率折合相當於約 US$3,000 GPT 用量
 
 
@@ -892,8 +892,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **狀態**: 可連線
 - **面板版本**: 0.0.161
 - **登入方式**: OIDC (NodeLoc) / 帳號密碼
-- **介面延遲**: 2293 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 3462 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 加入 QQ 群 367746547 並向群主申請新人體驗禮包
 
 
@@ -937,8 +937,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **註冊贈送**: $20
 - **每日額度**: 支援每日簽到
 - **狀態**: 可連線
-- **介面延遲**: 2161 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 3534 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 須加入 QQ 群 239561070
 
 
@@ -1021,8 +1021,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **註冊贈送**: $10
 - **每日額度**: 未公開說明
 - **狀態**: 可連線
-- **介面延遲**: 2666 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 4250 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 
 
 #### 註冊條件
@@ -1065,8 +1065,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **推薦獎勵**: 600 積分
 - **每日額度**: 未公開說明
 - **狀態**: 可連線
-- **介面延遲**: 3402 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 4518 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 
 
 #### 註冊條件
@@ -1112,8 +1112,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **狀態**: 可連線
 - **面板版本**: 2.32.6
 - **登入方式**: 帳號密碼
-- **介面延遲**: 2985 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 4101 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 加入 QQ 群 1064350952 並綁定 QQ 領取；50 單位僅限指定 GPT 分組使用一個月，體驗與簽到額度為通用餘額
 
 
@@ -1218,8 +1218,8 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 - **狀態**: 可連線
 - **面板版本**: v1.0.0-rc.21-rentals-v94-20261224
 - **登入方式**: 帳號密碼
-- **介面延遲**: 3185 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 4179 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 有用戶回報按量計費的 Claude 中轉回應品質良好。
 
 
@@ -1326,8 +1326,8 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **每日額度**: 預設無限額度（初始 2 並發，依通過率最高自動升至 32 並發；無簽到）
 - **狀態**: 可連線
 - **登入方式**: 帳號密碼
-- **介面延遲**: 1194 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2455 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 使用完整邀請連結（保留 ref=77BE2CCY）；僅支援 @qq.com 信箱，須年滿 18 週歲並手打簽署編程對話錄製與第三方有償授權協議（資料存於法/美 OVH 機房）；僅收純文字、僅限個人非敏感專案，動態 2–32 並發
 
 
@@ -1434,8 +1434,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **推薦獎勵**: 300 站內單位（非美元）
 - **每日額度**: ≈100 站內單位（非美元）/天 · 每日簽到
 - **狀態**: 可連線
-- **介面延遲**: 1055 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2518 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 先透過 https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main 註冊（保留 ref=2RC5XYZJ），再於 https://api.12zx.net 以主站 OIDC 登入；僅開放 OpenAI /v1/responses（/v1/messages 與 /v1/chat/completions 已關閉）；僅限程式開發、預設收集資料且兌換後 24 小時過期
 
 
@@ -1522,8 +1522,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **狀態**: 可連線
 - **面板版本**: 0.2.18
 - **登入方式**: LinuxDO / 帳號密碼
-- **介面延遲**: 935 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2441 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 加入 Telegram 群組 https://t.me/+FSgo-MTBEN5hNGY0 並私訊機器人取得註冊邀請碼；本頁 aff 僅綁定推薦人。私訊機器人可領新人額度與每小時簽到（3 單位/小時，每日 24 次，群內勿洗版）；主控台每日北京時間 12:00 起另可簽到領 50 站內單位
 
 
@@ -1571,8 +1571,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **狀態**: 可連線
 - **面板版本**: 0.2.18-openai-models
 - **登入方式**: 帳號密碼
-- **介面延遲**: 983 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2492 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 先至 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）領取邀請碼；透過本頁連結註冊，首次有效呼叫可得 800 站內單位，累積有效消費滿 500 再得 1000
 
 
@@ -1604,14 +1604,15 @@ OmniAI 提供免費、不限額度的 GPT-6 系列 API 存取，讓開發者專�
 
 ### 🟢 星驰管家
 
-> 透過 xingchiapi.com 推薦連結註冊可享充裕額度、0.25 倍率與 GPT6a 存取權。
+> 透過 Telegram 推薦連結註冊可享充裕額度、0.25 倍率與 GPT6a 存取權。
 
-<a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E8%A8%BB%E5%86%8A-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="立即註冊 星驰管家"></a>
+<a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E8%A8%BB%E5%86%8A-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="立即註冊 星驰管家"></a>
 
 **所屬榜單**: 🎁 公益站榜單 (免費使用 · 隱私較差（資料可能用於訓練模型）、不穩定常拉閘、速度較慢)
 
-[前往服務 / 註冊 →](https://xingchiapi.com/register?aff=CXARLY8QZFFR) · [詳細資訊](https://panxunying.github.io/ai-coding-welfare/zh-TW/sites/xingchi/) · [⭐ 4.4 (9) · 評價與討論 →](https://ai.6659993.xyz/t/site-xingchi)
+[前往服務 / 註冊 →](https://t.me/xingchi66bot?start=inv_8111640723) · [詳細資訊](https://panxunying.github.io/ai-coding-welfare/zh-TW/sites/xingchi/) · [⭐ 4.4 (9) · 評價與討論 →](https://ai.6659993.xyz/t/site-xingchi)
 
+> 快取資料：最近一次探測未能取得最新快照。上次成功快照時間：2026-12-28 13:46 UTC。
 
 - **首日額度 / 方案**: $1000
 - **使用者評分**: [⭐ 4.4 (9)](https://ai.6659993.xyz/t/site-xingchi)
@@ -1620,24 +1621,23 @@ OmniAI 提供免費、不限額度的 GPT-6 系列 API 存取，讓開發者專�
 - **狀態**: 可連線
 - **面板版本**: 0.2.33
 - **登入方式**: LinuxDO / 帳號密碼
-- **介面延遲**: 1102 ms
+- **介面延遲**: 2964 ms
 - **快照更新時間**: 2026-12-28 13:46 UTC
-- **備註**: 請透過此完整推薦連結註冊（保留 aff=CXARLY8QZFFR）；0.25 倍率、支援 GPT6a 且額度充裕
+- **備註**: 0.25 倍率、支援 GPT6a 且額度充裕；請務必透過此推薦連結註冊以領取獎勵
 
 
 #### 註冊條件
 
-開啟完整推薦連結 https://xingchiapi.com/register?aff=CXARLY8QZFFR 並保留 aff=CXARLY8QZFFR（頁面會自動填入推廣碼 CXARLY8QZFFR，公開設定不需額外註冊邀請碼）。支援 @gmail.com 或 @qq.com 信箱註冊（須完成信箱驗證碼與 Cloudflare Turnstile 驗證），也支援 LINUX DO 登入。公開設定未開啟找回密碼，請妥善保存密碼。
+在 Telegram 中開啟完整推薦連結，保留 start=inv_8111640723 並點選 Start 啟動 @xingchi66bot。依照機器人指示完成註冊並確認入帳餘額。
 
 #### 獎勵、限制與重要提醒
 
-註冊獎勵、倍率與模型資訊由維護者提供。實際餘額、最新費率、API 金鑰、端點（公開設定顯示為 https://api.xingchiapi.com）與確切模型 ID 請以 https://xingchiapi.com 主控台內顯示為準。
+註冊獎勵、倍率與模型資訊由維護者提供。實際餘額、最新費率、API 金鑰、端點與確切模型 ID 請以機器人內顯示為準。
 
 #### 用戶端設定
 
 請在服務主控台建立 API 金鑰，並僅選用帳號清單內提供的模型。Anthropic Base URL 通常不含 /v1，OpenAI 相容 URL 通常需要加上 /v1。提供協議端點並不保證所有模型或用戶端都能使用。
 
-- [主控台](https://xingchiapi.com)
 
 > 🤖 **支援自動簽到**: 可使用配套開源瀏覽器擴充功能 [AnyRouter & 多站自動簽到](https://github.com/panxunying/anyrouter-auto-checkin) · [免翻牆直連下載 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自動完成簽到與到帳核對。
 
@@ -1668,8 +1668,8 @@ OmniAI 提供免費、不限額度的 GPT-6 系列 API 存取，讓開發者專�
 - **狀態**: 可連線
 - **面板版本**: 0.2.29
 - **登入方式**: 帳號密碼
-- **介面延遲**: 1077 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2687 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 透過完整推薦連結註冊並保留 aff=EAP5TEKHSWUR，先完成簽到，再使用 OpenAI Responses 端點 https://jarvisai.to/v1
 
 
@@ -1759,8 +1759,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **狀態**: 可連線
 - **面板版本**: 0.2.33
 - **登入方式**: LinuxDO / 帳號密碼
-- **介面延遲**: 1437 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2960 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 透過本頁連結加入 Telegram 群組「keyruo公益」並私訊機器人領取 100 積分兌換碼，再前往 https://www.keyruo.com 註冊（或以 LINUX DO 登入）並於「兑换」頁面兌換
 
 
@@ -1867,8 +1867,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **狀態**: 可連線
 - **面板版本**: 0.2.29
 - **登入方式**: 帳號密碼
-- **介面延遲**: 1110 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 2667 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 每日北京時間 00:00 重置：「每日领取」會將餘額補足至當日額度（至少 200 站內單位，不累計）；每日 16:00 與 20:00 於 https://t.me/openminds_one 投放福利兌換碼
 
 
@@ -1917,7 +1917,7 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **狀態**: 可連線
 - **面板版本**: init-20260918-cbda758f
 - **登入方式**: GitHub / LinuxDO
-- **介面延遲**: 332 ms
+- **介面延遲**: 237 ms
 - **快照更新時間**: 2026-09-23 14:55 UTC
 - **備註**: 註冊須具備建立滿 1 年以上的 GitHub 帳號
 
@@ -2032,8 +2032,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **推薦獎勵**: $50
 - **每日額度**: $25/天 · 每日簽到
 - **狀態**: 可連線
-- **介面延遲**: 177 ms
-- **快照更新時間**: 2026-12-28 13:46 UTC
+- **介面延遲**: 143 ms
+- **快照更新時間**: 2026-12-28 16:48 UTC
 - **備註**: 註冊需具備 2 級 LinuxDO 帳號
 
 
@@ -2145,7 +2145,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 額度變了，這裡會通知你
 
-CI 每 6 小時抓取一次各站公開介面並逐欄位比對上次快照（目前已累積 487 筆樣本、涵蓋約 129.2 天）。額度調整、離線恢復、模型上下線與價格變動都會自動記錄：
+CI 每 6 小時抓取一次各站公開介面並逐欄位比對上次快照（目前已累積 488 筆樣本、涵蓋約 129.3 天）。額度調整、離線恢復、模型上下線與價格變動都會自動記錄：
 
 - 點擊倉庫右上角 Watch → Custom → Releases：有重要變動時 GitHub 會直接寄信通知
 - 訂閱 [Atom 訂閱源（簡體中文）](https://panxunying.github.io/ai-coding-welfare/feed.xml)：RSS 閱讀器 / Feedly / Telegram 機器人皆可讀取
