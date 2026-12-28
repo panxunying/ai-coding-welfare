@@ -12,12 +12,12 @@
   <img src="https://img.shields.io/badge/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-10%20%D9%85%D9%88%D9%82%D8%B9%D8%A7%D9%8B-10b981" alt="بوابة مجانية">
   <img src="https://img.shields.io/badge/%D9%85%D8%AA%D8%A7%D8%AD-22%2F22-brightgreen" alt="متاح">
   <img src="https://img.shields.io/badge/%D8%A3%D8%B9%D9%84%D9%89%20%D8%B1%D8%B5%D9%8A%D8%AF%20%D9%8A%D9%88%D9%85%201-%D8%AD%D8%AA%D9%89%20%241000-success" alt="أعلى رصيد يوم 1">
-  <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-2026--12--28%2006.41%20UTC-informational" alt="تحديث اللقطة">
+  <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-2026--12--28%2013.46%20UTC-informational" alt="تحديث اللقطة">
 </p>
 
 <p align="center">
   <b>💼 قائمة البوابات التجارية:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API تسجيل</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router تسجيل</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode تسجيل</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi تسجيل</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux تسجيل</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim تسجيل</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code تسجيل</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay تسجيل</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay تسجيل</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix تسجيل</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 تسجيل</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent تسجيل</b></a><br>
-  <b>🎁 قائمة البوابات المجانية العامة:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 تسجيل</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX تسجيل</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI تسجيل</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI تسجيل</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 تسجيل</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 تسجيل</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO تسجيل</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds تسجيل</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter تسجيل</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter تسجيل</b></a>
+  <b>🎁 قائمة البوابات المجانية العامة:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 تسجيل</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX تسجيل</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI تسجيل</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI تسجيل</b></a> · <a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>星驰管家 تسجيل</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 تسجيل</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO تسجيل</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds تسجيل</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter تسجيل</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter تسجيل</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/ar/">🌐 الموقع الإلكتروني</a> · <a href="https://ai.6659993.xyz/">💬 منتدى Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 إضافة تسجيل الحضور التلقائي</a> · <a href="https://space.bilibili.com/430355212">📺 قناة Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 مقارنة الأسعار (بالصينية)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 سجل التوافر (بالصينية)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 سجل التغييرات (بالصينية)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 خلاصة Atom (بالصينية)</a></p>
@@ -230,10 +230,10 @@
 <tr valign="top">
 <td><b>星驰管家</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4.4 (9)</a></sub></td>
 <td><b>$1000</b><br><sub>تفصيل الرصيد: سجّل عبر رابط الإحالة هذا $1000</sub><br><sub>الأرصدة اليومية: غير محدد علناً</sub></td>
-<td><code>تحقق من بوت Telegram</code><br><b>GPT6a</b></td>
-<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+<td><code>تحقق من لوحة التحكم</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
 </tr>
-<tr><td colspan="4"><sub><b>ملاحظات:</b> مضاعِف 0.25 وGPT6a وأرصدة سخية؛ استخدم رابط الإحالة هذا للحصول على مكافأة التسجيل</sub></td></tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> سجّل عبر رابط الإحالة الكامل هذا (مع الإبقاء على aff=CXARLY8QZFFR)؛ مضاعِف 0.25 وGPT6a وأرصدة سخية</sub></td></tr>
 </tbody>
 <tbody>
 <tr valign="top">
@@ -282,7 +282,7 @@
 </tbody>
 </table>
 
-> **تحديث اللقطة:** `2026-12-28 06:41 UTC` · رصيد اليوم الأول = التسجيل + الإحالة + أول تسجيل حضور (أو حصة يومية واحدة). الأرصدة أرصدة خدمات منفصلة وليست نقداً. تُستثنى النقاط ووحدات الموقع والباقات المدفوعة والخدمات المؤرشفة وذات التسجيل المغلق من إجمالي الدولار. قد تختلف الشروط والمكافآت الفعلية.
+> **تحديث اللقطة:** `2026-12-28 13:46 UTC` · رصيد اليوم الأول = التسجيل + الإحالة + أول تسجيل حضور (أو حصة يومية واحدة). الأرصدة أرصدة خدمات منفصلة وليست نقداً. تُستثنى النقاط ووحدات الموقع والباقات المدفوعة والخدمات المؤرشفة وذات التسجيل المغلق من إجمالي الدولار. قد تختلف الشروط والمكافآت الفعلية.
 >
 > يأتي «تقييم المستخدمين» من [منتدى Tokenhub FREE](https://ai.6659993.xyz/ratings) ويحتسب الأعضاء الموثقين فقط ويتحدث مع هذه الصفحة. لا يمكن للمشغلين تقييم خدماتهم أو الدفع لتغيير التقييم.
 >
@@ -334,8 +334,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.27
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 721 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 588 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: استخدم رابط الإحالة الكامل (احتفظ بـ aff=DL3GJB6SVB)؛ التحقق ببريد @qq.com فقط، نسبة شحن 1:1 باليوان RMB ومضاعِف نص افتراضي 0.12x مع فوترة مطابقة الذاكرة المخبأة
 
 
@@ -420,8 +420,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-opendesign-router)
 - **الأرصدة اليومية**: تتجدد باقات Go ضمن نوافذ متحركة مدتها 5h/7d؛ وخصم 80% على DeepSeek V4.1 Flash بنظام الدفع حسب الاستخدام.
 - **الحالة**: متاح
-- **زمن استجابة API**: 224 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 220 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: من فريق OpenDesign صاحب أكثر من 100K نجمة؛ بطاقة إعادة ضبط إضافية عند أول طلب مدفوع، وإعداد بنقرة واحدة عبر CC Switch، ودعم Alipay وVisa/Mastercard.
 
 
@@ -528,8 +528,8 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 - **الأرصدة اليومية**: سحب جوائز مجاني + قسائم خصم للشحن
 - **الحالة**: متاح
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 735 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 602 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ لفتح المزيد من المزايا
 
 
@@ -638,8 +638,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 2.32.6
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 688 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 783 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: مجموعة QQ 894796942: أرسل “/绑定” مع بريد التسجيل للمطالبة؛ مطالبة واحدة لكل حساب موقع وحساب QQ
 
 
@@ -743,8 +743,8 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **التسجيل**: ¥0.5
 - **الأرصدة اليومية**: ¥0.1/يوم · تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 1125 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 1146 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: استخدم رابط الإحالة الكامل (احتفظ بـ c=c_g7niflo2)؛ التسعير باليوان الصيني بنظام الدفع حسب الاستخدام (وليس بالدولار)؛ التسجيل عبر البريد ورمز التحقق أو Google مع تحقق Cloudflare؛ أسعار 310 نموذجاً دون تسجيل دخول في https://llmlux.com/pricing
 
 
@@ -850,8 +850,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **مكافأة الإحالة**: $10
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 2736 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 3218 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: تصل شرائح الإحالة إلى 300 رصيد، أي نحو US$3,000 من استخدام GPT بمعدل 10× المؤقت لرموز GPT-6.2
 
 
@@ -898,8 +898,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.0.161
 - **طرق تسجيل الدخول**: OIDC (NodeLoc) / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 2340 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 2293 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ 367746547 واطلب من مالك المجموعة حزمة التجربة للوافدين الجدد
 
 
@@ -943,8 +943,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **التسجيل**: $20
 - **الأرصدة اليومية**: يدعم تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 2218 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 2161 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: يجب الانضمام إلى مجموعة QQ 239561070
 
 
@@ -1027,8 +1027,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **التسجيل**: $10
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 2422 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 2666 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 
 
 #### متطلبات التسجيل
@@ -1071,8 +1071,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **مكافأة الإحالة**: 600 نقاط
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 3215 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 3402 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 
 
 #### متطلبات التسجيل
@@ -1118,8 +1118,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 2.32.6
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 2642 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 2985 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام
 
 
@@ -1224,8 +1224,8 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: v1.0.0-rc.21-rentals-v94-20261224
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 2826 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 3185 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: أفاد أحد المستخدمين بجودة استجابة جيدة في مرحّل Claude المدفوع حسب الاستخدام.
 
 
@@ -1332,8 +1332,8 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **الأرصدة اليومية**: حصة غير محدودة افتراضيًا (يتغير التزامن تلقائيًا من 2 إلى 32 حسب نسبة اجتياز الجلسات؛ دون تسجيل حضور يومي).
 - **الحالة**: متاح
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 943 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 1194 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: استخدم https://free.pirten.com/?ref=77BE2CCY (أبقِ ref=77BE2CCY)؛ بريد @qq.com فقط، للعمر 18+ مع كتابة موافقة ترخيص البيانات يدويًا (تخزين OVH فرنسا/أمريكا)؛ نص فقط ولمشاريع شخصية غير حساسة، تزامن 2–32
 
 
@@ -1440,8 +1440,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **مكافأة الإحالة**: 300 وحدات موقع (ليست USD)
 - **الأرصدة اليومية**: ≈100 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 924 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 1055 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: سجّل عبر https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (احتفظ بـ ref=2RC5XYZJ) ثم سجّل الدخول إلى https://api.12zx.net عبر OIDC للموقع الرئيسي؛ OpenAI /v1/responses فقط (/v1/messages و/v1/chat/completions معطّلة)؛ للبرمجة فقط مع جمع افتراضي للبيانات وصلاحية 24h للرموز بعد الاستبدال
 
 
@@ -1528,8 +1528,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.18
 - **طرق تسجيل الدخول**: LinuxDO / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 773 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 935 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: احصل على رمز دعوة التسجيل بالانضمام إلى مجموعة Telegram https://t.me/+FSgo-MTBEN5hNGY0 ومراسلة البوت؛ aff هنا لربط المُحيل فقط. راسل البوت لرصيد الوافد الجديد والحضور الساعي (3 وحدات/ساعة، 24 مرة/يوم؛ دون إزعاج بالمجموعة)؛ وتمنح لوحة التحكم أيضاً حضوراً يومياً بقيمة 50 وحدة موقع من 12:00 بتوقيت بكين
 
 
@@ -1577,8 +1577,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.18-openai-models
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 887 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 983 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: رمز الدعوة من @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot)؛ سجّل عبر رابط هذه الصفحة لتحصل على 800 وحدة موقع بعد أول استدعاء صالح، و1000 أخرى بعد إنفاق صالح بقيمة 500
 
 
@@ -1610,13 +1610,13 @@ curl -s "https://api.12zx.net/v1/responses" \
 
 ### 🟢 星驰管家
 
-> تسجيل بالإحالة عبر Telegram بأرصدة سخية ومضاعِف 0.25 وإمكانية الوصول إلى GPT6a.
+> تسجيل بالإحالة عبر موقع xingchiapi.com بأرصدة سخية ومضاعِف 0.25 وإمكانية الوصول إلى GPT6a.
 
-<a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%D8%B3%D8%AC%D9%91%D9%84%20%D8%A7%D9%84%D8%A2%D9%86-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="سجّل الآن 星驰管家"></a>
+<a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><img src="https://img.shields.io/badge/%D8%B3%D8%AC%D9%91%D9%84%20%D8%A7%D9%84%D8%A2%D9%86-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="سجّل الآن 星驰管家"></a>
 
 **القائمة**: 🎁 قائمة البوابات المجانية العامة (مجانية · خصوصية ضعيفة (قد تُستخدم البيانات لتدريب النماذج)، غير مستقرة وأبطأ)
 
-[فتح الخدمة / التسجيل ←](https://t.me/xingchi66bot?start=inv_8111640723) · [التفاصيل](https://panxunying.github.io/ai-coding-welfare/ar/sites/xingchi/) · [⭐ 4.4 (9) · التقييمات والنقاش ←](https://ai.6659993.xyz/t/site-xingchi)
+[فتح الخدمة / التسجيل ←](https://xingchiapi.com/register?aff=CXARLY8QZFFR) · [التفاصيل](https://panxunying.github.io/ai-coding-welfare/ar/sites/xingchi/) · [⭐ 4.4 (9) · التقييمات والنقاش ←](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **أرصدة اليوم الأول / الباقة**: $1000
@@ -1624,23 +1624,26 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **سجّل عبر رابط الإحالة هذا**: $1000
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 1057 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
-- **ملاحظات**: مضاعِف 0.25 وGPT6a وأرصدة سخية؛ استخدم رابط الإحالة هذا للحصول على مكافأة التسجيل
+- **إصدار اللوحة**: 0.2.33
+- **طرق تسجيل الدخول**: LinuxDO / البريد الإلكتروني / كلمة المرور
+- **زمن استجابة API**: 1102 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
+- **ملاحظات**: سجّل عبر رابط الإحالة الكامل هذا (مع الإبقاء على aff=CXARLY8QZFFR)؛ مضاعِف 0.25 وGPT6a وأرصدة سخية
 
 
 #### متطلبات التسجيل
 
-افتح رابط الإحالة الكامل في Telegram واحتفظ بـ start=inv_8111640723 وشغّل @xingchi66bot بالضغط على Start. اتبع تعليمات البوت للتسجيل وتحقق من رصيدك المودَع.
+افتح رابط الإحالة الكامل https://xingchiapi.com/register?aff=CXARLY8QZFFR واحتفظ بـ aff=CXARLY8QZFFR (يتم ملء رمز الإحالة CXARLY8QZFFR تلقائيًا ولا يلزم رمز دعوة منفصل). يمكنك التسجيل ببريد @gmail.com أو @qq.com (مع رمز تحقق عبر البريد وCloudflare Turnstile) أو عبر LINUX DO. إعادة تعيين كلمة المرور معطّلة في الإعدادات العامة، فاحفظ كلمة مرورك جيدًا.
 
 #### المكافآت والقيود والتنبيهات المهمة
 
-مكافأة التسجيل والمضاعِف ومعلومات النماذج قدّمها المشرف. تحقّق في البوت من رصيدك الفعلي والأسعار الحالية ومفتاح API ونقطة النهاية ومعرّف النموذج الدقيق.
+مكافأة التسجيل والمضاعِف ومعلومات النماذج قدّمها المشرف. تحقّق في لوحة التحكم على https://xingchiapi.com من رصيدك الفعلي والأسعار الحالية ومفتاح API ونقطة النهاية (تُظهر الإعدادات العامة https://api.xingchiapi.com) ومعرّف النموذج الدقيق.
 
 #### إعداد العميل
 
 أنشئ مفتاح API في لوحة تحكم الخدمة واستخدم فقط نموذجاً مدرجاً لحسابك. عناوين الأساس لـ Anthropic لا تتضمن /v1؛ بينما تتضمنها عادةً عناوين OpenAI المتوافقة. وجود نقطة نهاية لبروتوكول لا يضمن دعم كل نموذج أو عميل.
 
+- [لوحة التحكم](https://xingchiapi.com)
 
 > 🤖 **يدعم تسجيل الحضور التلقائي**: يعمل مع الإضافة مفتوحة المصدر [AnyRouter وتسجيل الحضور التلقائي لعدة مواقع](https://github.com/panxunying/anyrouter-auto-checkin) · [تنزيل مباشر ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) لتسجيل الحضور اليومي التلقائي والتحقق من الرصيد.
 
@@ -1671,8 +1674,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.29
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 840 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 1077 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: سجّل عبر رابط الإحالة الكامل، احتفظ بـ aff=EAP5TEKHSWUR، سجّل الحضور أولاً، واستخدم نقطة نهاية OpenAI Responses على https://jarvisai.to/v1
 
 
@@ -1762,8 +1765,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.33
 - **طرق تسجيل الدخول**: LinuxDO / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 2373 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 1437 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: انضم إلى مجموعة Telegram “keyruo公益” عبر رابط هذه الصفحة وراسل البوت للحصول على رمز استرداد 100 نقطة، ثم سجّل على https://www.keyruo.com (أو ادخل بـ LINUX DO) واسترده في صفحة “兑换”
 
 
@@ -1870,8 +1873,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.29
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 876 ms
-- **تحديث اللقطة**: 2026-12-28 06:40 UTC
+- **زمن استجابة API**: 1110 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: يتجدّد 00:00 بتوقيت بكين: “每日领取” تكمل رصيدك إلى حصة اليوم (200 وحدة موقع على الأقل دون ترحيل)؛ رموز مكافآت الساعة 16:00 و20:00 في https://t.me/openminds_one
 
 
@@ -1920,7 +1923,7 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: init-20260918-cbda758f
 - **طرق تسجيل الدخول**: GitHub / LinuxDO
-- **زمن استجابة API**: 296 ms
+- **زمن استجابة API**: 332 ms
 - **تحديث اللقطة**: 2026-09-23 14:55 UTC
 - **ملاحظات**: يتطلب التسجيل حساب GitHub عمره سنة واحدة على الأقل
 
@@ -2035,8 +2038,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **مكافأة الإحالة**: $50
 - **الأرصدة اليومية**: $25/يوم · تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 200 ms
-- **تحديث اللقطة**: 2026-12-28 06:41 UTC
+- **زمن استجابة API**: 177 ms
+- **تحديث اللقطة**: 2026-12-28 13:46 UTC
 - **ملاحظات**: يتطلب التسجيل حساب LinuxDO من المستوى 2
 
 
@@ -2148,7 +2151,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 احصل على إشعار عند تغير الأرصدة
 
-تفحص CI نقاط النهاية العامة كل 6 ساعات وتقارن كل حقل باللقطة السابقة (486 عينة عبر ≈128.9 يوماً حتى الآن). يتم تسجيل تغيرات الأرصدة والانقطاعات والتعافي وتحديثات الأسعار تلقائياً:
+تفحص CI نقاط النهاية العامة كل 6 ساعات وتقارن كل حقل باللقطة السابقة (487 عينة عبر ≈129.2 يوماً حتى الآن). يتم تسجيل تغيرات الأرصدة والانقطاعات والتعافي وتحديثات الأسعار تلقائياً:
 
 - انقر على Watch → Custom → Releases أعلى يمين GitHub لتلقي رسائل بريدية بالتغييرات المهمة
 - اشترك عبر [خلاصة Atom (بالصينية)](https://panxunying.github.io/ai-coding-welfare/feed.xml) في أي قارئ RSS أو Feedly أو بوت Telegram

@@ -10,12 +10,12 @@
   <img src="https://img.shields.io/badge/%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%AA%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%95%20%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A5%87-10%20%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%82-10b981" alt="मुफ़्त पब्लिक रिले">
   <img src="https://img.shields.io/badge/%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-22%2F22-brightgreen" alt="ऑनलाइन">
   <img src="https://img.shields.io/badge/%E0%A4%A6%E0%A4%BF%E0%A4%A8%201%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%AE-%241000%20%E0%A4%A4%E0%A4%95-success" alt="दिन 1 अधिकतम">
-  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--28%2006.41%20UTC-informational" alt="डेटा अपडेट">
+  <img src="https://img.shields.io/badge/%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-2026--12--28%2013.46%20UTC-informational" alt="डेटा अपडेट">
 </p>
 
 <p align="center">
   <b>💼 कमर्शियल रिले बोर्ड:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API रजिस्टर</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router रजिस्टर</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode रजिस्टर</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi रजिस्टर</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux रजिस्टर</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim रजिस्टर</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code रजिस्टर</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay रजिस्टर</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay रजिस्टर</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix रजिस्टर</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 रजिस्टर</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent रजिस्टर</b></a><br>
-  <b>🎁 मुफ़्त पब्लिक रिले बोर्ड:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 रजिस्टर</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX रजिस्टर</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI रजिस्टर</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI रजिस्टर</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 रजिस्टर</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 रजिस्टर</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO रजिस्टर</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds रजिस्टर</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter रजिस्टर</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter रजिस्टर</b></a>
+  <b>🎁 मुफ़्त पब्लिक रिले बोर्ड:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 रजिस्टर</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX रजिस्टर</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI रजिस्टर</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI रजिस्टर</b></a> · <a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>星驰管家 रजिस्टर</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 रजिस्टर</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO रजिस्टर</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds रजिस्टर</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter रजिस्टर</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter रजिस्टर</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/hi/">🌐 वेबसाइट</a> · <a href="https://ai.6659993.xyz/">💬 Tokenhub FREE फ़ोरम</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 ऑटो चेक-इन एक्सटेंशन</a> · <a href="https://space.bilibili.com/430355212">📺 Bilibili चैनल</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 कीमतों की तुलना (चीनी)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 उपलब्धता का इतिहास (चीनी)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 बदलावों का रिकॉर्ड (चीनी)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Atom फ़ीड (चीनी)</a></p>
@@ -224,10 +224,10 @@
 <tr valign="top">
 <td><b>星驰管家</b><br>🟢 पहुँच योग्य<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4.4 (9)</a></sub></td>
 <td><b>$1000</b><br><sub>क्रेडिट विवरण: इस रेफ़रल लिंक से पंजीकरण करें $1000</sub><br><sub>दैनिक क्रेडिट: सार्वजनिक रूप से नहीं बताया गया</sub></td>
-<td><code>Telegram बॉट में देखें</code><br><b>GPT6a</b></td>
-<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
+<td><code>डैशबोर्ड में देखें</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>सेवा खोलें / पंजीकरण करें →</b></a><br><sub>लिंक में शामिल</sub></td>
 </tr>
-<tr><td colspan="4"><sub><b>टिप्पणी:</b> 0.25 गुणक, GPT6a और भरपूर क्रेडिट; पंजीकरण बोनस पाने के लिए इसी रेफ़रल लिंक का उपयोग करें</sub></td></tr>
+<tr><td colspan="4"><sub><b>टिप्पणी:</b> इस पूरे रेफ़रल लिंक से पंजीकरण करें (aff=CXARLY8QZFFR बनाए रखें); 0.25 गुणक, GPT6a और भरपूर क्रेडिट</sub></td></tr>
 </tbody>
 <tbody>
 <tr valign="top">
@@ -276,7 +276,7 @@
 </tbody>
 </table>
 
-> **डेटा अपडेट:** `2026-12-28 06:41 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
+> **डेटा अपडेट:** `2026-12-28 13:46 UTC` · पहले दिन के क्रेडिट = पंजीकरण + रेफ़रल + पहला चेक-इन (या एक दिन का कोटा)। ये अलग-अलग सेवाओं के बैलेंस हैं, नकद नहीं। अंक, साइट इकाइयाँ, सशुल्क प्लान, संग्रहित सेवाएँ और बंद पंजीकरण USD कुल में शामिल नहीं हैं। शर्तें और वास्तविक क्रेडिट अलग हो सकते हैं।
 >
 > “उपयोगकर्ता रेटिंग” [Tokenhub FREE फ़ोरम](https://ai.6659993.xyz/ratings) से ली जाती है, इसमें केवल सत्यापित सदस्यों की रेटिंग गिनी जाती है और यह इस पेज के साथ अपडेट होती है। संचालक अपनी सेवा को रेट या भुगतान करके स्कोर नहीं बदल सकते।
 >
@@ -328,8 +328,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.27
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 721 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 588 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक (aff=DL3GJB6SVB सहित) उपयोग करें; केवल @qq.com सत्यापन, 1:1 RMB अनुपात और 0.12x टेक्स्ट गुणक व कैश-हिट बिलिंग
 
 
@@ -414,8 +414,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **रेटिंग**: [रिव्यू लिखें](https://ai.6659993.xyz/t/site-opendesign-router)
 - **दैनिक क्रेडिट**: Go प्लान 5h/7d विंडो में रिफ्रेश होता है; पे-ऐज़-यू-गो DeepSeek V4.1 Flash 80% छूट पर।
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 224 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 220 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: 100K+ Star OpenDesign टीम द्वारा निर्मित; पहले भुगतान पर बोनस रीसेट कार्ड, CC Switch सपोर्ट, Alipay और Visa/Mastercard उपलब्ध।
 
 
@@ -522,8 +522,8 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 - **दैनिक क्रेडिट**: मुफ़्त लकी ड्रॉ + रिचार्ज छूट कूपन
 - **स्थिति**: पहुँच योग्य
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 735 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 602 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: QQ समूह में शामिल होकर ढेरों अतिरिक्त लाभ पाएँ
 
 
@@ -632,8 +632,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 2.32.6
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 688 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 783 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: QQ समूह 894796942: “/绑定” के साथ पंजीकृत ईमेल भेजकर प्राप्त करें; हर साइट खाते और QQ खाते के लिए एक बार
 
 
@@ -737,8 +737,8 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **पंजीकरण**: ¥0.5
 - **दैनिक क्रेडिट**: ¥0.1/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1125 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 1146 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: पूरा रेफरल लिंक उपयोग करें (c=c_g7niflo2 बनाए रखें); CNY आधारित किफ़ायती पे-एज़-यू-गो रिले (USD नहीं); ईमेल कोड या Google लॉगिन व Cloudflare सत्यापन आवश्यक; 310 मॉडलों की कीमतें बिना लॉगिन https://llmlux.com/pricing पर देखें
 
 
@@ -844,8 +844,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **रेफ़रल बोनस**: $10
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 2736 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 3218 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: रेफ़रल चरणों से कुल 300 क्रेडिट तक — GPT-6.2 के सीमित समय वाले 10 गुना टोकन पर लगभग 3,000 अमेरिकी डॉलर का GPT उपयोग
 
 
@@ -892,8 +892,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.0.161
 - **लॉगिन तरीके**: OIDC (NodeLoc) / ईमेल / पासवर्ड
-- **API लेटेंसी**: 2340 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 2293 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: QQ ग्रुप 367746547 जॉइन करें और ग्रुप के मालिक से नए उपयोगकर्ताओं का ट्रायल पैक माँगें
 
 
@@ -937,8 +937,8 @@ curl -s "https://llmlux.com/v1/chat/completions" \
 - **पंजीकरण**: $20
 - **दैनिक क्रेडिट**: दैनिक चेक-इन उपलब्ध
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 2218 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 2161 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: QQ समूह 239561070 में शामिल होना आवश्यक है
 
 
@@ -1021,8 +1021,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **पंजीकरण**: $10
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 2422 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 2666 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 
 
 #### पंजीकरण की शर्तें
@@ -1065,8 +1065,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **रेफ़रल बोनस**: 600 अंक
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 3215 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 3402 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 
 
 #### पंजीकरण की शर्तें
@@ -1112,8 +1112,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 2.32.6
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 2642 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 2985 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: लाभ पाने के लिए QQ समूह 1064350952 में शामिल होकर QQ लिंक करें; 50 इकाइयाँ केवल निर्धारित GPT समूह में एक महीने के लिए हैं, परीक्षण/चेक-इन क्रेडिट सामान्य शेष राशि हैं
 
 
@@ -1218,8 +1218,8 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: v1.0.0-rc.21-rentals-v94-20261224
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 2826 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 3185 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: एक उपयोगकर्ता के मुताबिक, इस्तेमाल के हिसाब से शुल्क लेने वाले Claude रिले के जवाब अच्छे हैं।
 
 
@@ -1326,8 +1326,8 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **दैनिक क्रेडिट**: डिफ़ॉल्ट असीमित कोटा (सत्र पास दर के अनुसार समवर्ती सीमा 2 से 32 तक स्वतः बदलती है; कोई चेक-इन नहीं)
 - **स्थिति**: पहुँच योग्य
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 943 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 1194 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: https://free.pirten.com/?ref=77BE2CCY (ref=77BE2CCY सहित) उपयोग करें; केवल @qq.com, 18+ व टाइप की गई डेटा-लाइसेंसिंग सहमति आवश्यक (OVH फ़्रांस/अमेरिका संग्रहण); केवल टेक्स्ट, केवल गैर-संवेदनशील निजी प्रोजेक्ट, 2–32 समवर्ती सीमा
 
 
@@ -1434,8 +1434,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **रेफ़रल बोनस**: 300 साइट की इकाइयाँ (USD नहीं)
 - **दैनिक क्रेडिट**: ≈100 साइट की इकाइयाँ (USD नहीं)/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 924 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 1055 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (ref=2RC5XYZJ सहित) पर पंजीकरण कर https://api.12zx.net में मुख्य साइट OIDC से लॉगिन करें; केवल OpenAI /v1/responses (/v1/messages व /v1/chat/completions बंद); केवल कोडिंग, डेटा संग्रह सक्रिय और एक्सचेंज के बाद 24 घंटे की वैधता
 
 
@@ -1522,8 +1522,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 773 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 935 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: पंजीकरण आमंत्रण कोड Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 में जुड़कर बॉट को निजी संदेश भेजकर लें; इस पेज का aff केवल रेफ़रर जोड़ता है। बॉट को DM करने पर नए सदस्य का क्रेडिट व हर घंटे चेक-इन (3 इकाइयाँ/घंटा, दिन में 24 बार; समूह में स्पैम न करें) भी है; कंसोल में रोज़ बीजिंग समय 12:00 से 50 साइट इकाइयों का चेक-इन है
 
 
@@ -1571,8 +1571,8 @@ Telegram समूह https://t.me/+FSgo-MTBEN5hNGY0 से जुड़ने �
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.18-openai-models
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 887 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 983 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) से आमंत्रण कोड लें; इस पेज के लिंक से पंजीकरण करें: पहली मान्य कॉल के बाद 800 साइट इकाइयाँ, 500 मान्य खर्च पर 1000 और
 
 
@@ -1604,13 +1604,13 @@ OmniAI GPT-6 सीरीज़ API मुफ़्त और असीमित
 
 ### 🟢 星驰管家
 
-> Telegram रेफ़रल लिंक से पंजीकरण पर भरपूर क्रेडिट, 0.25 गुणक और GPT6a का उपयोग।
+> xingchiapi.com पर वेब रेफ़रल लिंक से पंजीकरण पर भरपूर क्रेडिट, 0.25 गुणक और GPT6a का उपयोग।
 
-<a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="साइन अप करें 星驰管家"></a>
+<a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><img src="https://img.shields.io/badge/%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%85%E0%A4%AA%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="साइन अप करें 星驰管家"></a>
 
 **बोर्ड**: 🎁 मुफ़्त पब्लिक रिले बोर्ड (मुफ़्त · कमज़ोर प्राइवेसी (डेटा मॉडल ट्रेनिंग में जा सकता है), अस्थिर व धीमा)
 
-[सेवा खोलें / पंजीकरण करें →](https://t.me/xingchi66bot?start=inv_8111640723) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/xingchi/) · [⭐ 4.4 (9) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-xingchi)
+[सेवा खोलें / पंजीकरण करें →](https://xingchiapi.com/register?aff=CXARLY8QZFFR) · [विवरण](https://panxunying.github.io/ai-coding-welfare/hi/sites/xingchi/) · [⭐ 4.4 (9) · समीक्षाएँ और चर्चा →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **पहले दिन के क्रेडिट / प्लान**: $1000
@@ -1618,23 +1618,26 @@ OmniAI GPT-6 सीरीज़ API मुफ़्त और असीमित
 - **इस रेफ़रल लिंक से पंजीकरण करें**: $1000
 - **दैनिक क्रेडिट**: सार्वजनिक रूप से नहीं बताया गया
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 1057 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
-- **टिप्पणी**: 0.25 गुणक, GPT6a और भरपूर क्रेडिट; पंजीकरण बोनस पाने के लिए इसी रेफ़रल लिंक का उपयोग करें
+- **पैनल संस्करण**: 0.2.33
+- **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
+- **API लेटेंसी**: 1102 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
+- **टिप्पणी**: इस पूरे रेफ़रल लिंक से पंजीकरण करें (aff=CXARLY8QZFFR बनाए रखें); 0.25 गुणक, GPT6a और भरपूर क्रेडिट
 
 
 #### पंजीकरण की शर्तें
 
-Telegram में पूरा रेफ़रल लिंक खोलें, start=inv_8111640723 बनाए रखें और Start दबाकर @xingchi66bot शुरू करें। बॉट के निर्देशों के अनुसार पंजीकरण करें और खाते में मिले क्रेडिट देखें।
+पूरा रेफ़रल लिंक https://xingchiapi.com/register?aff=CXARLY8QZFFR खोलें और aff=CXARLY8QZFFR बनाए रखें (रेफ़रल कोड CXARLY8QZFFR अपने-आप भर जाता है; अलग से पंजीकरण निमंत्रण कोड की आवश्यकता नहीं है)। @gmail.com या @qq.com ईमेल (ईमेल सत्यापन कोड और Cloudflare Turnstile आवश्यक) से पंजीकरण करें, या LINUX DO से लॉग इन करें। सार्वजनिक सेटिंग्स में पासवर्ड रीसेट बंद है, इसलिए अपना पासवर्ड सुरक्षित रखें।
 
 #### पुरस्कार, सीमाएँ और ज़रूरी सावधानियाँ
 
-पंजीकरण बोनस, गुणक और मॉडल की जानकारी परियोजना के रखरखावकर्ता ने दी है। वास्तविक शेष राशि, वर्तमान कीमतें, API कुंजी, एंडपॉइंट और सटीक मॉडल ID बॉट में देखें।
+पंजीकरण बोनस, गुणक और मॉडल की जानकारी परियोजना के रखरखावकर्ता ने दी है। वास्तविक शेष राशि, वर्तमान कीमतें, API कुंजी, एंडपॉइंट (सार्वजनिक सेटिंग्स में https://api.xingchiapi.com दर्शाया गया है) और सटीक मॉडल ID https://xingchiapi.com के कंसोल में देखें।
 
 #### क्लाइंट सेटअप
 
 सेवा के डैशबोर्ड में API कुंजी बनाएँ और केवल अपने खाते के लिए उपलब्ध मॉडल इस्तेमाल करें। Anthropic Base URL में /v1 नहीं होता; OpenAI-संगत URL में आम तौर पर होता है। प्रोटोकॉल का endpoint उपलब्ध होना हर मॉडल या क्लाइंट के समर्थन की गारंटी नहीं है।
 
+- [डैशबोर्ड](https://xingchiapi.com)
 
 > 🤖 **ऑटो चेक-इन समर्थित**: दैनिक ऑटो चेक-इन और बैलेंस जाँच के लिए ओपन-सोर्स एक्सटेंशन [AnyRouter और मल्टी-साइट ऑटो चेक-इन](https://github.com/panxunying/anyrouter-auto-checkin) · [डायरेक्ट ZIP डाउनलोड](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) के साथ काम करता है।
 
@@ -1665,8 +1668,8 @@ Telegram में पूरा रेफ़रल लिंक खोलें,
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 840 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 1077 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: पूरा रेफ़रल लिंक खोलें, aff=EAP5TEKHSWUR बनाए रखें, पहले check-in करें और https://jarvisai.to/v1 का OpenAI Responses endpoint इस्तेमाल करें
 
 
@@ -1756,8 +1759,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.33
 - **लॉगिन तरीके**: LinuxDO / ईमेल / पासवर्ड
-- **API लेटेंसी**: 2373 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 1437 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: इस पेज के लिंक से Telegram समूह “keyruo公益” से जुड़ें और बॉट को DM करके 100 अंक का रिडेम्पशन कोड लें, फिर https://www.keyruo.com पर पंजीकरण करें (या LINUX DO से लॉगिन करें) और “兑换” पेज पर रिडीम करें
 
 
@@ -1864,8 +1867,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: 0.2.29
 - **लॉगिन तरीके**: ईमेल / पासवर्ड
-- **API लेटेंसी**: 876 ms
-- **डेटा अपडेट**: 2026-12-28 06:40 UTC
+- **API लेटेंसी**: 1110 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: बीजिंग समय 00:00 पर रीसेट: “每日领取” बैलेंस को दैनिक कोटे तक भरता है (कम से कम 200 साइट इकाइयाँ, आगे नहीं जुड़ता); बोनस कोड 16:00 और 20:00 बजे https://t.me/openminds_one पर
 
 
@@ -1914,7 +1917,7 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **स्थिति**: पहुँच योग्य
 - **पैनल संस्करण**: init-20260918-cbda758f
 - **लॉगिन तरीके**: GitHub / LinuxDO
-- **API लेटेंसी**: 296 ms
+- **API लेटेंसी**: 332 ms
 - **डेटा अपडेट**: 2026-09-23 14:55 UTC
 - **टिप्पणी**: पंजीकरण के लिए कम से कम 1 वर्ष पुराना GitHub खाता चाहिए
 
@@ -2029,8 +2032,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **रेफ़रल बोनस**: $50
 - **दैनिक क्रेडिट**: $25/दिन · दैनिक चेक-इन
 - **स्थिति**: पहुँच योग्य
-- **API लेटेंसी**: 200 ms
-- **डेटा अपडेट**: 2026-12-28 06:41 UTC
+- **API लेटेंसी**: 177 ms
+- **डेटा अपडेट**: 2026-12-28 13:46 UTC
 - **टिप्पणी**: पंजीकरण के लिए स्तर 2 का LinuxDO खाता चाहिए
 
 
@@ -2142,7 +2145,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 क्रेडिट बदलने पर सूचना पाएँ
 
-CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈128.9 दिनों में 486 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
+CI हर 6 घंटे में सार्वजनिक एंडपॉइंट जाँचता है और पिछले स्नैपशॉट से हर फ़ील्ड की तुलना करता है (अब तक ≈129.2 दिनों में 487 सैंपल)। क्रेडिट बदलाव, आउटेज, रिकवरी और मॉडल/मूल्य अपडेट स्वतः दर्ज होते हैं:
 
 - बड़े बदलावों के ईमेल अलर्ट के लिए GitHub के ऊपरी दाएँ कोने में Watch → Custom → Releases चुनें
 - किसी भी RSS रीडर, Feedly या Telegram बॉट में [Atom फ़ीड (चीनी)](https://panxunying.github.io/ai-coding-welfare/feed.xml) सब्सक्राइब करें

@@ -10,12 +10,12 @@
   <img src="https://img.shields.io/badge/Relay%20gratuito-10%20sitios-10b981" alt="Relay gratuito">
   <img src="https://img.shields.io/badge/En%20l%C3%ADnea-22%2F22-brightgreen" alt="En línea">
   <img src="https://img.shields.io/badge/M%C3%A1x.%20d%C3%ADa%201-Hasta%20%241000-success" alt="Máx. día 1">
-  <img src="https://img.shields.io/badge/Instant%C3%A1nea%20actualizada-2026--12--28%2006.41%20UTC-informational" alt="Instantánea actualizada">
+  <img src="https://img.shields.io/badge/Instant%C3%A1nea%20actualizada-2026--12--28%2013.46%20UTC-informational" alt="Instantánea actualizada">
 </p>
 
 <p align="center">
   <b>💼 Lista de Relays Comerciales:</b> <a href="https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB"><b>无限可能 API Registro</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138&amp;ref=5324d07a261242cc8e0143d653c980c7"><b>OpenDesign Router Registro</b></a> · <a href="https://docode.cc/register?aff=zMRe"><b>DoCode Registro</b></a> · <a href="https://redapi.vip/register?aff=KCKPKZ2GTFAU"><b>Redapi Registro</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux Registro</b></a> · <a href="https://mirasim.ai/r/a-yajgc4p8"><b>Mirasim Registro</b></a> · <a href="https://happycodeai.com/register?aff=5KUZBJEE7FYT"><b>Happy Code Registro</b></a> · <a href="https://www.primerelay.online/register?aff=2FXZ7SBATLN2"><b>Prime Relay Registro</b></a> · <a href="https://codex-relay.codes/register?aff=6jAq"><b>Codex Relay Registro</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"><b>Matrix Registro</b></a> · <a href="https://wjapi.vip/register?aff=H6QJLZT5GQHW"><b>万家灯火 Registro</b></a> · <a href="https://claudeagent.com.cn/sign-up?aff=MW5x"><b>Claude Agent Registro</b></a><br>
-  <b>🎁 Lista de Relays Públicos Gratuitos:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 Registro</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Registro</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Registro</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Registro</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Registro</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Registro</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Registro</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Registro</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Registro</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Registro</b></a>
+  <b>🎁 Lista de Relays Públicos Gratuitos:</b> <a href="https://free.pirten.com/?ref=77BE2CCY"><b>Pirten 开发者计划 Registro</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;ref=2RC5XYZJ&amp;via=main"><b>12ZX Registro</b></a> · <a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>ChatflowsAI Registro</b></a> · <a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>OmniAI Registro</b></a> · <a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>星驰管家 Registro</b></a> · <a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>贾维斯 Registro</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Registro</b></a> · <a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>OpenMinds Registro</b></a> · <a href="https://agentrouter.org/register?aff=szt3"><b>AgentRouter Registro</b></a> · <a href="https://anyrouter.top/register?aff=Z24N"><b>AnyRouter Registro</b></a>
 </p>
 
 <p align="center"><a href="https://panxunying.github.io/ai-coding-welfare/es/">🌐 Sitio web</a> · <a href="https://ai.6659993.xyz/">💬 Foro Tokenhub FREE</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 Extensión de check-in automático</a> · <a href="https://space.bilibili.com/430355212">📺 Canal de Bilibili</a> · <a href="https://panxunying.github.io/ai-coding-welfare/compare/">📊 Comparativa de precios (chino)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/status/">🩺 Historial de disponibilidad (chino)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/changelog/">🗓 Registro de cambios (chino)</a> · <a href="https://panxunying.github.io/ai-coding-welfare/feed.xml">🔔 Canal Atom (chino)</a></p>
@@ -224,10 +224,10 @@ Este directorio se divide en dos listas —Relays comerciales y Relays públicos
 <tr valign="top">
 <td><b>星驰管家</b><br>🟢 Accesible<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4.4 (9)</a></sub></td>
 <td><b>$1000</b><br><sub>Desglose de créditos: Regístrate mediante este enlace de referido $1000</sub><br><sub>Créditos diarios: No especificado públicamente</sub></td>
-<td><code>Ver en el bot de Telegram</code><br><b>GPT6a</b></td>
-<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>Abrir servicio / registrarse →</b></a><br><sub>Incluido en el enlace</sub></td>
+<td><code>Ver en el panel</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><b>Abrir servicio / registrarse →</b></a><br><sub>Incluido en el enlace</sub></td>
 </tr>
-<tr><td colspan="4"><sub><b>Observaciones:</b> Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro</sub></td></tr>
+<tr><td colspan="4"><sub><b>Observaciones:</b> Regístrate con este enlace de referido completo (conserva aff=CXARLY8QZFFR); multiplicador 0.25, GPT6a y créditos generosos</sub></td></tr>
 </tbody>
 <tbody>
 <tr valign="top">
@@ -276,7 +276,7 @@ Este directorio se divide en dos listas —Relays comerciales y Relays públicos
 </tbody>
 </table>
 
-> **Instantánea actualizada:** `2026-12-28 06:41 UTC` · Crédito del primer día = registro + referido + primer check-in (o un cupo diario). Son saldos independientes en cada servicio, no dinero en efectivo. Los puntos, las unidades internas, los planes de pago, los servicios archivados y los registros cerrados quedan excluidos del total en USD. Las condiciones y los importes reales pueden variar.
+> **Instantánea actualizada:** `2026-12-28 13:46 UTC` · Crédito del primer día = registro + referido + primer check-in (o un cupo diario). Son saldos independientes en cada servicio, no dinero en efectivo. Los puntos, las unidades internas, los planes de pago, los servicios archivados y los registros cerrados quedan excluidos del total en USD. Las condiciones y los importes reales pueden variar.
 >
 > “Valoración de usuarios” proviene de [Foro Tokenhub FREE](https://ai.6659993.xyz/ratings), cuenta solo miembros verificados y se actualiza con esta página. Los operadores no pueden valorar su propio servicio ni pagar para cambiar la nota.
 >
@@ -328,8 +328,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.27
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 721 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 588 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Usa el enlace de referido completo (conserva aff=DL3GJB6SVB); solo verificación con correo @qq.com, relación de recarga 1:1 en RMB y multiplicador de texto predeterminado de 0,12x con facturación por acierto de caché
 
 
@@ -414,8 +414,8 @@ No especificado públicamente
 - **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Créditos diarios**: Los planes Go se renuevan en ventanas móviles de 5h/7d; DeepSeek V4.1 Flash de pago por uso tiene un 80 % de descuento.
 - **Estado**: Accesible
-- **Latencia API**: 224 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 220 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Creado por el equipo de OpenDesign (más de 100K estrellas); tarjeta de reinicio de regalo en el primer pedido de pago, configuración en un clic con CC Switch y pago con Alipay o Visa/Mastercard.
 
 
@@ -522,8 +522,8 @@ No especificado públicamente
 - **Créditos diarios**: Sorteo gratuito + cupones de descuento para recarga
 - **Estado**: Accesible
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 735 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 602 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Únete al grupo de QQ para desbloquear muchas más ventajas
 
 
@@ -632,8 +632,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 2.32.6
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 688 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 783 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Grupo de QQ 894796942: envía “/绑定” más tu correo de registro para reclamar; un reclamo por cuenta del sitio y por cuenta de QQ
 
 
@@ -737,8 +737,8 @@ No especificado públicamente
 - **Registro**: ¥0.5
 - **Créditos diarios**: ¥0.1/día · Check-in diario
 - **Estado**: Accesible
-- **Latencia API**: 1125 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 1146 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Usa el enlace completo de referido (conserva c=c_g7niflo2); precios en CNY de pago por uso (no USD); registro con correo + código o Google y verificación de Cloudflare; precios de 310 modelos sin inicio de sesión en https://llmlux.com/pricing
 
 
@@ -844,8 +844,8 @@ No especificado públicamente
 - **Bono por referido**: $10
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 2736 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 3218 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Los niveles de referidos suman hasta 300 créditos, unos US$3.000 de uso de GPT con la tarifa temporal de 10× tokens en GPT-6.2
 
 
@@ -892,8 +892,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.0.161
 - **Métodos de acceso**: OIDC (NodeLoc) / Correo / Contraseña
-- **Latencia API**: 2340 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 2293 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Únete al grupo de QQ 367746547 y pide al administrador del grupo el paquete de prueba para nuevos usuarios
 
 
@@ -937,8 +937,8 @@ No especificado públicamente
 - **Registro**: $20
 - **Créditos diarios**: Check-in diario disponible
 - **Estado**: Accesible
-- **Latencia API**: 2218 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 2161 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Es obligatorio unirse al grupo de QQ 239561070
 
 
@@ -1021,8 +1021,8 @@ No especificado públicamente
 - **Registro**: $10
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 2422 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 2666 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 
 
 #### Requisitos de registro
@@ -1065,8 +1065,8 @@ No especificado públicamente
 - **Bono por referido**: 600 puntos
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 3215 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 3402 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 
 
 #### Requisitos de registro
@@ -1112,8 +1112,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 2.32.6
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 2642 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 2985 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Únete al grupo de QQ 1064350952 y vincula QQ para reclamar; 50 unidades cubren solo el grupo GPT designado durante un mes, mientras que los créditos de prueba/check-in son saldo general
 
 
@@ -1218,8 +1218,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: v1.0.0-rc.21-rentals-v94-20261224
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 2826 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 3185 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Un usuario informa buena calidad de respuesta en el relay de pago por uso de Claude.
 
 
@@ -1326,8 +1326,8 @@ No especificado públicamente
 - **Créditos diarios**: Cuota ilimitada por defecto (concurrencia dinámica de 2 a 32 según tasa de aprobación; sin check-in).
 - **Estado**: Accesible
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 943 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 1194 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Usa https://free.pirten.com/?ref=77BE2CCY (conserva ref=77BE2CCY); solo @qq.com, mayores de 18 y consentimiento escrito de licencia de datos (OVH FR/US); solo texto, solo proyectos personales no sensibles, 2–32 de concurrencia
 
 
@@ -1434,8 +1434,8 @@ No especificado públicamente
 - **Bono por referido**: 300 unidades internas (no USD)
 - **Créditos diarios**: ≈100 unidades internas (no USD)/día · Check-in diario
 - **Estado**: Accesible
-- **Latencia API**: 924 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 1055 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Regístrate en https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (conserva ref=2RC5XYZJ) e inicia sesión en https://api.12zx.net vía OIDC del sitio principal; solo OpenAI /v1/responses (/v1/messages y /v1/chat/completions desactivados); uso exclusivo para programación, recopilación de datos por defecto y caducidad de 24 h tras el canje
 
 
@@ -1522,8 +1522,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.18
 - **Métodos de acceso**: LinuxDO / Correo / Contraseña
-- **Latencia API**: 773 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 935 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Consigue el código de invitación uniéndote al grupo de Telegram https://t.me/+FSgo-MTBEN5hNGY0 y escribiendo por mensaje directo al bot; el aff de esta página solo vincula al referente. Pide al bot por mensaje directo el crédito de bienvenida y los check-ins por hora (3 unidades/hora, 24 veces/día; sin spam en el grupo); la consola también da 50 unidades internas diarias desde las 12:00 hora de Pekín
 
 
@@ -1571,8 +1571,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.18-openai-models
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 887 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 983 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Código de invitación en @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); regístrate desde el enlace de esta página para recibir 800 unidades internas tras la primera llamada válida y 1000 más al llegar a 500 de consumo válido
 
 
@@ -1604,13 +1604,13 @@ No especificado públicamente
 
 ### 🟢 星驰管家
 
-> Registro por referido en Telegram con créditos generosos, multiplicador 0.25 y acceso a GPT6a.
+> Registro web por referido en xingchiapi.com con créditos generosos, multiplicador 0.25 y acceso a GPT6a.
 
-<a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/Registrarse-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Registrarse 星驰管家"></a>
+<a href="https://xingchiapi.com/register?aff=CXARLY8QZFFR"><img src="https://img.shields.io/badge/Registrarse-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Registrarse 星驰管家"></a>
 
 **Lista**: 🎁 Lista de Relays Públicos Gratuitos (Gratis · Baja privacidad (datos pueden entrenar modelos), inestable y más lento)
 
-[Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/xingchi/) · [⭐ 4.4 (9) · Reseñas y debate →](https://ai.6659993.xyz/t/site-xingchi)
+[Abrir servicio / registrarse →](https://xingchiapi.com/register?aff=CXARLY8QZFFR) · [Detalles](https://panxunying.github.io/ai-coding-welfare/es/sites/xingchi/) · [⭐ 4.4 (9) · Reseñas y debate →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Créditos del primer día / plan**: $1000
@@ -1618,23 +1618,26 @@ No especificado públicamente
 - **Regístrate mediante este enlace de referido**: $1000
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 1057 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
-- **Observaciones**: Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro
+- **Versión del panel**: 0.2.33
+- **Métodos de acceso**: LinuxDO / Correo / Contraseña
+- **Latencia API**: 1102 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
+- **Observaciones**: Regístrate con este enlace de referido completo (conserva aff=CXARLY8QZFFR); multiplicador 0.25, GPT6a y créditos generosos
 
 
 #### Requisitos de registro
 
-Abre el enlace de referido completo en Telegram, conserva start=inv_8111640723 e inicia @xingchi66bot pulsando Start. Sigue las instrucciones del bot para registrarte y revisa el saldo acreditado.
+Abre el enlace de referido completo https://xingchiapi.com/register?aff=CXARLY8QZFFR y conserva aff=CXARLY8QZFFR (el formulario rellena automáticamente el código CXARLY8QZFFR y no requiere código de invitación adicional). Regístrate con un correo @gmail.com o @qq.com (requiere código de verificación por correo y Cloudflare Turnstile) o inicia sesión con LINUX DO. El restablecimiento de contraseña está desactivado en la configuración pública, así que guarda bien tu contraseña.
 
 #### Recompensas, límites y avisos importantes
 
-La información sobre la recompensa de registro, el multiplicador y el modelo fue proporcionada por el mantenedor. Revisa en el bot tu saldo real, tarifas vigentes, clave API, endpoint e ID exacto del modelo.
+La información sobre la recompensa de registro, el multiplicador y el modelo fue proporcionada por el mantenedor. Revisa en la consola de https://xingchiapi.com tu saldo real, tarifas vigentes, clave API, endpoint (la configuración pública muestra https://api.xingchiapi.com) e ID exacto del modelo.
 
 #### Configuración del cliente
 
 Crea una clave API en el panel del servicio y usa únicamente un modelo disponible para tu cuenta. Las URL base de Anthropic no incluyen /v1; las compatibles con OpenAI normalmente sí. Disponer de un endpoint de protocolo no garantiza acceso a todos los modelos ni clientes.
 
+- [Panel](https://xingchiapi.com)
 
 > 🤖 **Compatible con check-in automático**: Compatible con la extensión open-source [AnyRouter y check-in automático multisitio](https://github.com/panxunying/anyrouter-auto-checkin) · [Descargar ZIP directo](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) para realizar check-ins diarios automáticos y verificar el saldo.
 
@@ -1665,8 +1668,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.29
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 840 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 1077 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Regístrate con el enlace de referido completo, conserva aff=EAP5TEKHSWUR, haz check-in primero y usa el endpoint OpenAI Responses en https://jarvisai.to/v1
 
 
@@ -1756,8 +1759,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.33
 - **Métodos de acceso**: LinuxDO / Correo / Contraseña
-- **Latencia API**: 2373 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 1437 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Únete al grupo de Telegram “keyruo公益” desde el enlace de esta página y escribe por mensaje directo al bot para obtener un código de 100 puntos; luego regístrate en https://www.keyruo.com (o entra con LINUX DO) y canjéalo en la página “兑换”
 
 
@@ -1864,8 +1867,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.29
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 876 ms
-- **Instantánea actualizada**: 2026-12-28 06:40 UTC
+- **Latencia API**: 1110 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: Se reinicia a las 00:00 hora de Pekín: “每日领取” completa tu saldo hasta la cuota del día (al menos 200 unidades internas, no acumulable); códigos de bonificación a las 16:00 y 20:00 en https://t.me/openminds_one
 
 
@@ -1914,7 +1917,7 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: init-20260918-cbda758f
 - **Métodos de acceso**: GitHub / LinuxDO
-- **Latencia API**: 296 ms
+- **Latencia API**: 332 ms
 - **Instantánea actualizada**: 2026-09-23 14:55 UTC
 - **Observaciones**: El registro requiere una cuenta de GitHub con al menos 1 año de antigüedad
 
@@ -2029,8 +2032,8 @@ Solo se muestran los modelos devueltos por la instantánea pública; la falta de
 - **Bono por referido**: $50
 - **Créditos diarios**: $25/día · Check-in diario
 - **Estado**: Accesible
-- **Latencia API**: 200 ms
-- **Instantánea actualizada**: 2026-12-28 06:41 UTC
+- **Latencia API**: 177 ms
+- **Instantánea actualizada**: 2026-12-28 13:46 UTC
 - **Observaciones**: El registro requiere una cuenta de LinuxDO de nivel 2
 
 
@@ -2142,7 +2145,7 @@ Ya no se recomiendan para registrarse ni se incluyen en los totales o sondeos. L
 
 ## 🔔 Recibe avisos cuando cambien los créditos
 
-CI consulta los endpoints públicos cada 6 horas y compara cada campo con la captura anterior (486 muestras en ≈128.9 días hasta ahora). Cambios de créditos, caídas, recuperaciones y precios se registran automáticamente:
+CI consulta los endpoints públicos cada 6 horas y compara cada campo con la captura anterior (487 muestras en ≈129.2 días hasta ahora). Cambios de créditos, caídas, recuperaciones y precios se registran automáticamente:
 
 - Haz clic en Watch → Custom → Releases arriba a la derecha en GitHub para recibir correos ante cambios importantes
 - Suscríbete con [Canal Atom (chino)](https://panxunying.github.io/ai-coding-welfare/feed.xml) en cualquier lector RSS, Feedly o bot de Telegram
