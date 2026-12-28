@@ -355,11 +355,11 @@
       "signupExtraLabel": "일반 잔액"
     },
     "xingchi": {
-      "summary": "xingchiapi.com 웹 추천 링크로 가입 시 넉넉한 크레딧, 0.25 배율 및 GPT6a 이용이 가능합니다.",
-      "registration": "전체 추천 링크 https://xingchiapi.com/register?aff=CXARLY8QZFFR 을 열고 aff=CXARLY8QZFFR 을 유지하세요(추천 코드 CXARLY8QZFFR 이 자동 입력되며 별도의 가입 초대 코드는 필요하지 않습니다). @gmail.com 또는 @qq.com 이메일(이메일 인증 코드 및 Cloudflare Turnstile 필요)로 가입하거나 LINUX DO로 로그인할 수 있습니다. 공개 설정에서 비밀번호 재설정이 비활성화되어 있으므로 비밀번호를 안전하게 보관하세요.",
-      "notes": "가입 보상, 배율, 모델 정보는 관리자가 제공했습니다. 실제 잔액, 최신 가격, API 키, 엔드포인트(공개 설정 기준 https://api.xingchiapi.com) 및 정확한 모델 ID는 https://xingchiapi.com 콘솔에서 확인하세요.",
+      "summary": "Telegram 추천 링크로 가입 시 넉넉한 크레딧, 0.25 배율 및 GPT6a 이용이 가능합니다.",
+      "registration": "Telegram에서 전체 추천 링크를 열고 start=inv_8111640723을 유지한 채 Start를 눌러 @xingchi66bot을 실행하세요. 봇 안내에 따라 가입을 완료하고 지급된 잔액을 확인하세요.",
+      "notes": "가입 보상, 배율, 모델 정보는 관리자가 제공했습니다. 실제 잔액, 최신 가격, API 키, 엔드포인트 및 정확한 모델 ID는 봇에서 확인하세요.",
       "signupLabel": "이 추천 링크로 가입",
-      "remarks": "이 전체 추천 링크로 가입(aff=CXARLY8QZFFR 유지); 0.25 배율, GPT6a 및 넉넉한 크레딧"
+      "remarks": "0.25 배율, GPT6a 및 넉넉한 크레딧; 가입 보상을 받으려면 이 추천 링크를 사용하세요"
     },
     "jarvis": {
       "summary": "Codex 중심 공익 중계 서비스. 추천 링크로 가입 후 출석 페이지에서 매일 약 $300를 수령할 수 있습니다. 가이드에는 GPT-6.1 Sol, GPT-6.3 Astra, GPT-6 Astra가 안내되어 있습니다.",
