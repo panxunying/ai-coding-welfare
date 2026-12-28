@@ -355,11 +355,11 @@
       "signupExtraLabel": "saldo general"
     },
     "xingchi": {
-      "summary": "Registro por referido en Telegram con créditos generosos, multiplicador 0.25 y acceso a GPT6a.",
-      "registration": "Abre el enlace de referido completo en Telegram, conserva start=inv_8111640723 e inicia @xingchi66bot pulsando Start. Sigue las instrucciones del bot para registrarte y revisa el saldo acreditado.",
-      "notes": "La información sobre la recompensa de registro, el multiplicador y el modelo fue proporcionada por el mantenedor. Revisa en el bot tu saldo real, tarifas vigentes, clave API, endpoint e ID exacto del modelo.",
+      "summary": "Registro web por referido en xingchiapi.com con créditos generosos, multiplicador 0.25 y acceso a GPT6a.",
+      "registration": "Abre el enlace de referido completo https://xingchiapi.com/register?aff=CXARLY8QZFFR y conserva aff=CXARLY8QZFFR (el formulario rellena automáticamente el código CXARLY8QZFFR y no requiere código de invitación adicional). Regístrate con un correo @gmail.com o @qq.com (requiere código de verificación por correo y Cloudflare Turnstile) o inicia sesión con LINUX DO. El restablecimiento de contraseña está desactivado en la configuración pública, así que guarda bien tu contraseña.",
+      "notes": "La información sobre la recompensa de registro, el multiplicador y el modelo fue proporcionada por el mantenedor. Revisa en la consola de https://xingchiapi.com tu saldo real, tarifas vigentes, clave API, endpoint (la configuración pública muestra https://api.xingchiapi.com) e ID exacto del modelo.",
       "signupLabel": "Regístrate mediante este enlace de referido",
-      "remarks": "Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro"
+      "remarks": "Regístrate con este enlace de referido completo (conserva aff=CXARLY8QZFFR); multiplicador 0.25, GPT6a y créditos generosos"
     },
     "jarvis": {
       "summary": "Relay público centrado en Codex. Regístrate con el enlace de referido y luego reclama unos $300 al día desde la página de check-in. La guía incluye GPT-6.1 Sol, GPT-6.3 Astra y GPT-6 Astra.",

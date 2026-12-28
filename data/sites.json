@@ -860,9 +860,9 @@
       "name": "星驰管家",
       "board": "public",
       "subtitle": "通过邀请链接注册可获得 $1000 额度 · 倍率 0.25，可用 GPT6a，额度充足",
-      "remarks": "倍率 0.25，可用 GPT6a，额度充足；通过本页邀请链接注册领取",
+      "remarks": "使用本页完整邀请链接注册（保留 aff=CXARLY8QZFFR）；倍率 0.25，可用 GPT6a，额度充足",
       "recommended": false,
-      "panel": "relay",
+      "panel": "sub2api",
       "credits": {
         "signup": 1000,
         "signupLabel": "通过本页邀请链接注册",
@@ -872,10 +872,10 @@
         "unit": "usd",
         "note": "通过本页邀请链接注册可获得 $1000 额度；赠额、倍率与模型信息按维护者提供的信息登记。"
       },
-      "signupUrl": "https://t.me/xingchi66bot?start=inv_8111640723",
-      "homeUrl": "https://t.me/xingchi66bot",
+      "signupUrl": "https://xingchiapi.com/register?aff=CXARLY8QZFFR",
+      "homeUrl": "https://xingchiapi.com",
       "docsUrl": null,
-      "statusApi": "https://t.me/xingchi66bot",
+      "statusApi": "https://xingchiapi.com/api/v1/settings/public",
       "pricingApi": null,
       "mirrors": [],
       "tags": [
@@ -883,49 +883,52 @@
         "邀请注册 $1000",
         "倍率 0.25",
         "GPT6a",
-        "Telegram"
+        "Sub2API"
       ],
       "highlights": [
         "通过本页完整邀请链接注册可获得 $1000 额度",
         "倍率 0.25，可用 GPT6a，额度充足",
-        "在 Telegram 中打开星驰管家（@xingchi66bot），点击 Start / 开始后按提示完成注册"
+        "打开本页完整邀请链接 https://xingchiapi.com/register?aff=CXARLY8QZFFR（保留 aff=CXARLY8QZFFR），支持 @gmail.com / @qq.com 邮箱注册或 LINUX DO 登录"
       ],
       "endpoints": {
         "anthropic": null,
         "openai": null
       },
       "setup": {
-        "client": "机器人内查看",
-        "note": "通过 Telegram 机器人注册后，在机器人内查看接入地址、API Key、可用模型名与客户端配置说明。",
+        "client": "控制台内查看",
+        "note": "通过本页邀请链接注册并登录控制台后，查看 API 接入地址（公开配置显示为 https://api.xingchiapi.com）、API Key、可用模型名与客户端配置说明。",
         "steps": [
-          "打开本页完整邀请链接，在 Telegram 中启动星驰管家，保留 start=inv_8111640723",
-          "按机器人提示完成注册，查看 $1000 赠送额度",
-          "在机器人内查看 GPT6a 的实际调用名称、0.25 倍率及接入说明"
-        ]
+          "打开本页完整邀请链接 https://xingchiapi.com/register?aff=CXARLY8QZFFR（保留 aff=CXARLY8QZFFR，页面会自动填入推广码 CXARLY8QZFFR）",
+          "使用 @gmail.com 或 @qq.com 邮箱（需邮箱验证码与 Cloudflare Turnstile 验证）或 LINUX DO 完成注册并查看赠送额度",
+          "登录控制台查看 API Key、GPT6a 的实际调用名称、0.25 倍率及客户端接入说明"
+        ],
+        "dashboardUrl": "https://xingchiapi.com"
       },
       "modelsSummary": "GPT6a",
-      "modelsNote": "按维护者提供的信息，支持 GPT6a，倍率 0.25。完整模型清单、实际调用名称与当前价格请在机器人内查看。",
+      "modelsNote": "按维护者提供的信息，支持 GPT6a，倍率 0.25。完整模型清单、实际调用名称与当前价格请在控制台内查看。",
       "faq": [
         [
           "星驰管家邀请注册可以获得多少额度？",
-          "通过本页完整邀请链接注册可获得 $1000 额度，实际到账以机器人内显示为准。"
+          "通过本页完整邀请链接注册可获得 $1000 额度，实际到账以控制台内显示为准。"
         ],
         [
           "如何通过邀请链接注册星驰管家？",
-          "打开 https://t.me/xingchi66bot?start=inv_8111640723，在 Telegram 中点击 Start / 开始，按机器人提示完成注册。"
+          "打开 https://xingchiapi.com/register?aff=CXARLY8QZFFR（保留 aff=CXARLY8QZFFR），页面会自动填入推广码 CXARLY8QZFFR；支持 @gmail.com / @qq.com 邮箱（需邮箱验证码与 Cloudflare Turnstile 验证）或 LINUX DO 登录注册。"
         ],
         [
           "星驰管家支持什么模型，倍率是多少？",
-          "按维护者提供的信息，可用 GPT6a，倍率 0.25，额度充足；实际模型名称与当前计费规则请在机器人内查看。"
+          "按维护者提供的信息，可用 GPT6a，倍率 0.25，额度充足；实际模型名称与当前计费规则请在控制台内查看。"
         ]
       ],
       "register": {
         "methods": [
-          "Telegram 机器人"
+          "邮箱 + 密码（@gmail.com / @qq.com）",
+          "LINUX DO OAuth"
         ],
         "requirements": [
-          "需要 Telegram 账号，使用本页完整邀请链接进入 @xingchi66bot，保留 start=inv_8111640723",
-          "点击 Start / 开始，按机器人提示完成注册并查看赠送额度"
+          "使用本页完整邀请链接 https://xingchiapi.com/register?aff=CXARLY8QZFFR，保留 aff=CXARLY8QZFFR（页面会自动填入推广码 CXARLY8QZFFR；公开配置无需额外注册邀请码）",
+          "邮箱注册支持 @gmail.com 与 @qq.com 后缀，需完成邮箱验证码与 Cloudflare Turnstile 验证；也支持 LINUX DO 登录",
+          "公开配置未开启找回密码，请妥善保存登录密码"
         ]
       },
       "earnMore": [],

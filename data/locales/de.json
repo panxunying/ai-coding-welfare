@@ -355,11 +355,11 @@
       "signupExtraLabel": "allgemeines Guthaben"
     },
     "xingchi": {
-      "summary": "Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, einem Multiplikator von 0.25 und Zugang zu GPT6a.",
-      "registration": "Öffne den vollständigen Einladungslink in Telegram, behalte start=inv_8111640723 bei und starte @xingchi66bot mit Start. Folge den Registrierungsanweisungen des Bots und prüfe das gutgeschriebene Guthaben.",
-      "notes": "Die Angaben zum Registrierungsbonus, Multiplikator und Modell stammen vom Maintainer. Prüfe im Bot dein tatsächliches Guthaben, aktuelle Preise, den API-Schlüssel, den Endpunkt und die genaue Modell-ID.",
+      "summary": "Web-Registrierung über einen Einladungslink auf xingchiapi.com mit großzügigem Guthaben, einem Multiplikator von 0.25 und Zugang zu GPT6a.",
+      "registration": "Öffne den vollständigen Einladungslink https://xingchiapi.com/register?aff=CXARLY8QZFFR und behalte aff=CXARLY8QZFFR bei (der Empfehlungscode CXARLY8QZFFR wird automatisch ausgefüllt; ein separater Einladungscode ist nicht erforderlich). Registriere dich mit einer @gmail.com- oder @qq.com-E-Mail-Adresse (E-Mail-Bestätigungscode und Cloudflare Turnstile erforderlich) oder melde dich über LINUX DO an. Das Zurücksetzen des Passworts ist in den öffentlichen Einstellungen deaktiviert, bewahre dein Passwort daher sicher auf.",
+      "notes": "Die Angaben zum Registrierungsbonus, Multiplikator und Modell stammen vom Maintainer. Prüfe in der Konsole auf https://xingchiapi.com dein tatsächliches Guthaben, aktuelle Preise, den API-Schlüssel, den Endpunkt (die öffentlichen Einstellungen nennen https://api.xingchiapi.com) und die genaue Modell-ID.",
       "signupLabel": "Über diesen Einladungslink registrieren",
-      "remarks": "Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus"
+      "remarks": "Über diesen vollständigen Einladungslink registrieren (aff=CXARLY8QZFFR beibehalten); Multiplikator 0.25, GPT6a und großzügiges Guthaben"
     },
     "jarvis": {
       "summary": "Codex-orientiertes öffentliches Gateway. Über den Empfehlungslink registrieren und danach auf der Check-in-Seite ungefähr 300 $ pro Tag holen. Der Leitfaden nennt GPT-6.1 Sol, GPT-6.3 Astra und GPT-6 Astra.",
