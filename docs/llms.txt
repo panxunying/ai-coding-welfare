@@ -1,6 +1,6 @@
 # AI Coding 福利站导航
 
-> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 22 个在架站点，数据更新于 2026-12-29 07:12 UTC。
+> 免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集。当前收录 22 个在架站点，数据更新于 2026-12-29 19:59 UTC。
 
 汇总 Claude Code / Codex API 中转站与公益站，按「中转站榜单」与「公益站榜单」分别整理：中转站通常需要收费但隐私保护相对较好、更稳定、响应更快；公益站可免费使用但普遍隐私较差（部分站点数据可能被用于训练或评估模型）、不稳定经常拉闸、速度一般较慢。页面含邀请链接；本站与各站点无隶属关系、不为任何站点担保，重要项目请使用官方 API。
 
@@ -34,7 +34,7 @@
 - [KEY RUO](https://panxunying.github.io/ai-coding-welfare/sites/keyruo/): keyruo 公益站（Sub2API）· 进 TG 群私聊机器人领 100 积分兑换码，每天签到 +100 积分、连签满 3 天起每次 +300 · 无需注册邀请码，可用 LINUX DO 登录
 - [OpenMinds](https://panxunying.github.io/ai-coding-welfare/sites/openminds/): Codex（GPT）公益站 · 每天北京时间 0 点起「每日领取」把余额补满到 200 站内刀（不累积）· 每天两场 TG 福利码 · 无需邀请码
 - [AgentRouter](https://panxunying.github.io/ai-coding-welfare/sites/agentrouter/): AI Coding 公益站 · 注册即送额度，签到每日续命
-- [AnyRouter](https://panxunying.github.io/ai-coding-welfare/sites/anyrouter/): New API 中转站 · 注册送 $75，本页邀请码再加 $50，Anthropic 与 OpenAI 两条原生路由都开着（最近一次探测异常）
+- [AnyRouter](https://panxunying.github.io/ai-coding-welfare/sites/anyrouter/): New API 中转站 · 注册送 $75，本页邀请码再加 $50，Anthropic 与 OpenAI 两条原生路由都开着
 
 ## 横评与数据
 

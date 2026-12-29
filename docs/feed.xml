@@ -5,15 +5,15 @@
   <link rel="self" href="https://panxunying.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://panxunying.github.io/ai-coding-welfare/"/>
   <id>https://panxunying.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-29T07:12:24.811Z</updated>
+  <updated>2026-12-29T19:59:49.092Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
   <entry>
-    <title>2026-12-29 · 1 项变动</title>
+    <title>2026-12-29 · 2 项变动</title>
     <link href="https://panxunying.github.io/ai-coding-welfare/changelog/#2026-12-29"/>
     <id>tag:panxunying.github.io,2026-12-29:changelog</id>
-    <updated>2026-12-29T07:12:24.811Z</updated>
-    <summary>AnyRouter 探测不到了：注册页与公开接口都没响应</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🔴 AnyRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-29T19:59:49.092Z</updated>
+    <summary>AnyRouter 恢复在线（另有 1 项变动）</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🟢 AnyRouter 恢复在线&lt;/li&gt;&lt;li&gt;🔴 AnyRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>2026-12-26 · 9 项变动</title>
