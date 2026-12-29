@@ -31,6 +31,7 @@
 > **🔗 多端直连与配套开源工具**
 >
 > - 💬 **[Tokenhub FREE 社区](https://ai.6659993.xyz/)** · 交流 AI 编程、开源项目和自托管经验，查看[站点评价](https://ai.6659993.xyz/directory)与[中转站避雷榜](https://ai.6659993.xyz/risks)。
+> - **硅基流动 SiliconFlow**：新用户注册实名共得¥32代金券（认证专享礼¥16活动中心手动领取+邀请券¥16自动到账），活动至2026-12-31，PC端实名。[注册链接（含邀请链接）](https://cloud.siliconflow.cn/i/R9ROBqfm)
 > - ⚡ [打开国内直连导航](https://ai.6659993.xyz/guide/)
 > - 🤖 **配套自动签到扩展**：[AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin)（Chrome / Edge 定时自动签到 + 额度核对，覆盖 AnyRouter / OmniAI / 星驰API / ChatflowsAI / AgentRouter / KEY RUO / 贾维斯等 9 站，界面支持 16 种语言） — [免梯子下载 v2.7.1 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) · [GitHub Releases](https://github.com/panxunying/anyrouter-auto-checkin/releases/latest)
 > - 📺 **B 站频道与更新动态**：[UP 主主页（做题好恶心）](https://space.bilibili.com/430355212) · [实时榜演示视频](https://www.bilibili.com/video/BV152kZzLEPM/)
