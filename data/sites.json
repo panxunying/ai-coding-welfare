@@ -2848,6 +2848,85 @@
       "earnMore": [],
       "caveats": [],
       "community": []
+    },
+    {
+      "id": "nexroute",
+      "name": "NexRoute",
+      "board": "relay",
+      "subtitle": "OpenAI 兼容中转站 · 永久免费层：对话 granite-4.0-h-micro 与向量 bge-base-en-v1.5，每日 100,000 tokens / 200 次请求，邮箱注册即用，不需要 Telegram、手机或 KYC",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
+        "dailyQuota": 100000,
+        "approx": false,
+        "unit": "tokens",
+        "note": "永久免费层按天重置、不累积：对话模型 granite-4.0-h-micro 与向量模型 bge-base-en-v1.5，每日 100,000 tokens / 200 次请求（00:00 UTC 重置），邮箱注册即得，不需要 Telegram、手机号或 KYC。tokens 与美元没有公开换算，不计入跨站美元合计。其余模型按量付费；可选绑定 Telegram 账号，一次性赠 $0.30 付费模型额度（不影响免费层额度）。"
+      },
+      "signupUrl": "https://nexroute.run",
+      "homeUrl": "https://nexroute.run",
+      "docsUrl": "https://nexroute.run/docs",
+      "statusApi": null,
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "永久免费层",
+        "OpenAI 兼容",
+        "每日 100K tokens",
+        "邮箱注册",
+        "无需 KYC",
+        "Codex"
+      ],
+      "highlights": [
+        "永久免费层：granite-4.0-h-micro 对话与 bge-base-en-v1.5 向量模型，每日 100,000 tokens / 200 次请求，永远免费",
+        "邮箱注册即可使用免费层：不需要 Telegram、手机号、KYC 或银行卡",
+        "OpenAI 兼容接口：/chat/completions、/embeddings、/audio/transcriptions、/images/generations、/audio/speech",
+        "可选绑定 Telegram 账号：一次性赠 $0.30 付费模型额度，不影响免费层"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": "https://nexroute.run/v1"
+      },
+      "openaiWireApi": "chat",
+      "defaultModel": "granite-4.0-h-micro",
+      "modelsSummary": "granite-4.0-h-micro（免费）/ bge-base-en-v1.5（免费）/ 其余对话、向量、图像与音频模型按量付费",
+      "modelsNote": "自研网关，没有 /api/status 与 /api/pricing，本页不自动拉取模型表；完整在架模型与单价见 https://nexroute.run/v1/models（无需登录即可查看），免费层与限制见 https://nexroute.run/docs#docs-9。",
+      "faq": [
+        [
+          "NexRoute 的免费层怎么领？",
+          "邮箱注册即可，不需要 Telegram、手机号、KYC 或银行卡：对话模型 granite-4.0-h-micro 与向量模型 bge-base-en-v1.5 每日 100,000 tokens / 200 次请求，00:00 UTC 重置，永远免费。"
+        ],
+        [
+          "绑定 Telegram 有什么用？必须绑吗？",
+          "不必须。绑定是可选的，一次性赠 $0.30 付费模型额度，不改变免费层额度。"
+        ],
+        [
+          "Codex / OpenAI SDK 怎么接入？",
+          "Base URL 填 https://nexroute.run/v1，API Key 在控制台创建；免费层对话模型为 granite-4.0-h-micro。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "打开 https://nexroute.run 用邮箱注册，不需要 Telegram、手机号、KYC 或银行卡",
+          "登录后在控制台创建 API Key，Base URL 填 https://nexroute.run/v1",
+          "免费层每个 Key 每秒 1 次请求，max_tokens 超过 2048 按 2048 处理"
+        ]
+      },
+      "earnMore": [
+        "可选绑定 Telegram 账号：一次性 $0.30 付费模型额度",
+        "付费模型按量计费，充值 $2 起（USDT）"
+      ],
+      "caveats": [
+        "免费层只有 granite-4.0-h-micro 与 bge-base-en-v1.5 两个模型，每日 100,000 tokens / 200 次请求，00:00 UTC 重置、不累积",
+        "转录模型（whisper-large-v3-turbo、whisper）不在免费层内，按量计费",
+        "站点没有 /api/status 与 /api/pricing，本页不自动拉取模型表；在架模型见 https://nexroute.run/v1/models"
+      ],
+      "community": []
     }
   ]
 }

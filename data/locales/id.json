@@ -521,6 +521,11 @@
       "notes": "Gateway komersial, bukan layanan yang sepenuhnya gratis: kredit uji coba gratis hanya berlaku di web/aplikasi; akses API eksternal memerlukan paket Go (mulai $8 untuk bulan pertama, dengan bonus 1 kartu reset pada pesanan berbayar pertama lewat tautan ini) atau isi ulang dompet API bayar sesuai pemakaian. Mendukung Alipay dan Visa/Mastercard.",
       "dailyNote": "Kuota paket Go diperbarui dalam jendela bergulir 5h/7d; DeepSeek V4.1 Flash bayar sesuai pemakaian diskon 80%.",
       "remarks": "Dibuat oleh tim OpenDesign dengan 100K+ bintang; bonus kartu reset pada pesanan berbayar pertama, penyiapan sekali klik lewat CC Switch, serta dukungan Alipay dan Visa/Mastercard."
+    },
+    "nexroute": {
+      "summary": "Relay kompatibel OpenAI dengan tingkat gratis permanen: chat (granite-4.0-h-micro) dan embeddings (bge-base-en-v1.5), 100.000 token / 200 permintaan sehari, gratis selamanya; cukup daftar dengan e-mail, tanpa Telegram, telepon, atau KYC.",
+      "registration": "Daftar hanya dengan alamat e-mail: tanpa telepon, tanpa KYC, tanpa kartu. Buat kunci API di dasbor dan atur URL dasar ke https://nexroute.run/v1.",
+      "notes": "Tingkat gratis direset setiap hari pada 00:00 UTC dan tidak terakumulasi: 100.000 token / 200 permintaan sehari untuk granite-4.0-h-micro dan bge-base-en-v1.5. Token tidak memiliki konversi USD yang dipublikasikan sehingga tidak dihitung dalam total dolar. Model lainnya bayar sesuai pemakaian; menghubungkan akun Telegram bersifat opsional dan memberikan kredit sekali sebesar $0.30 untuk model berbayar (tidak mengubah kuota gratis). Tingkat gratis: 1 permintaan per detik per kunci; max_tokens di atas 2048 diperlakukan sebagai 2048. Situs tidak memiliki /api/status maupun /api/pricing, sehingga tabel model tidak ditarik otomatis; katalog langsung ada di https://nexroute.run/v1/models dan batasannya di https://nexroute.run/docs#docs-9."
     }
   }
 }

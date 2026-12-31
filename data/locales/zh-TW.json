@@ -521,6 +521,11 @@
       "notes": "商業閘道，並非純公益站：免費體驗額度僅限網頁／應用程式內使用；外部 API 呼叫須訂閱 Go 方案（首月 $8 起，經本連結完成首筆付費訂單可獲贈 1 張額度重置卡），或為按量計費的 API 錢包儲值。支援支付寶與 Visa/Mastercard。",
       "dailyNote": "Go 方案額度依 5 小時／7 天滾動週期更新；按量計費的 DeepSeek V4.1 Flash 省 80%。",
       "remarks": "由 100K+ Star 的 OpenDesign 團隊打造；首筆付費訂單加贈額度重置卡，支援 CC Switch 一鍵設定、支付寶與 Visa/Mastercard。"
+    },
+    "nexroute": {
+      "summary": "OpenAI 相容中轉站 · 永久免費層：對話 granite-4.0-h-micro 與向量 bge-base-en-v1.5，每日 100,000 tokens / 200 次請求，電子郵件註冊即用，不需要 Telegram、手機或 KYC。",
+      "registration": "僅以電子郵件註冊：不需要手機、KYC 或銀行卡。登入後在控制台建立 API Key，Base URL 填 https://nexroute.run/v1。",
+      "notes": "免費層每日 00:00 UTC 重置、不累積：granite-4.0-h-micro 與 bge-base-en-v1.5 每日 100,000 tokens / 200 次請求。tokens 與美元沒有公開換算，不計入美元總計。其餘模型按量付費；可選綁定 Telegram 帳號，一次性贈 $0.30 付費模型額度（不影響免費層額度）。免費層每個 Key 每秒 1 次請求；max_tokens 超過 2048 以 2048 處理。站點沒有 /api/status 與 /api/pricing，本頁不自動拉取模型表；在架模型見 https://nexroute.run/v1/models，限制見 https://nexroute.run/docs#docs-9。"
     }
   }
 }

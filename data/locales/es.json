@@ -521,6 +521,11 @@
       "notes": "Pasarela comercial, no exclusivamente gratuita: los créditos de prueba solo sirven dentro de la web o la app; para usar la API externa se necesita un plan Go (desde $8 el primer mes, con 1 tarjeta de reinicio de regalo en el primer pedido de pago con este enlace) o recargar el monedero de API de pago por uso. Admite Alipay y Visa/Mastercard.",
       "dailyNote": "Los planes Go se renuevan en ventanas móviles de 5h/7d; DeepSeek V4.1 Flash de pago por uso tiene un 80 % de descuento.",
       "remarks": "Creado por el equipo de OpenDesign (más de 100K estrellas); tarjeta de reinicio de regalo en el primer pedido de pago, configuración en un clic con CC Switch y pago con Alipay o Visa/Mastercard."
+    },
+    "nexroute": {
+      "summary": "Relé compatible con OpenAI con un nivel gratuito permanente: chat (granite-4.0-h-micro) y embeddings (bge-base-en-v1.5), 100.000 tokens / 200 solicitudes al día, gratis para siempre; solo con registro por correo electrónico, sin Telegram, teléfono ni KYC.",
+      "registration": "Regístrate solo con un correo electrónico: sin teléfono, sin KYC, sin tarjeta. Crea una clave API en el panel y usa la URL base https://nexroute.run/v1.",
+      "notes": "El nivel gratuito se reinicia cada día a las 00:00 UTC y no se acumula: 100.000 tokens / 200 solicitudes al día para granite-4.0-h-micro y bge-base-en-v1.5. Los tokens no tienen una conversión pública a USD y se excluyen de los totales en dólares. Los demás modelos son de pago por uso; vincular una cuenta de Telegram es opcional y otorga un crédito único de $0.30 para los modelos de pago (no cambia la cuota gratuita). Nivel gratuito: 1 solicitud por segundo por clave; un max_tokens superior a 2048 se trata como 2048. El sitio no tiene /api/status ni /api/pricing, así que la tabla de modelos no se obtiene automáticamente; el catálogo en vivo está en https://nexroute.run/v1/models y los límites en https://nexroute.run/docs#docs-9."
     }
   }
 }
