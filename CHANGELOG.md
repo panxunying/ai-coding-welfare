@@ -6,6 +6,10 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2027-01-01
+
+- 📢 Claude Agent 发了公告：## 退款与售后通道 未兑换兑换码/未交付订单请先联系核办，勿直接投诉发卡平台： - [站内工单申请退款](https://claudeagent.com.cn/tickets/?category=undelivered_refund&ref=refund)（原路或登记 TRC2 <sub>19:54 UTC</sub>
+
 ## 2026-12-29
 
 - 🟢 AnyRouter 恢复在线 <sub>19:59 UTC</sub>
@@ -318,11 +322,5 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 - 🆕 新收录 AnyRouter：注册送 $75，邀请再加 $50，每日签到 $25 <sub>13:26 UTC</sub>
 - ➖ GoRouter 下线模型：claude-opus-4-8、claude-opus-4-8-thinking <sub>12:54 UTC</sub>
 - 🆕 新收录 KKtoken AI：注册送 $75，邀请再加 $25，每日签到 $20 <sub>12:54 UTC</sub>
-
-## 2026-08-30
-
-- 🆕 新收录 GoRouter：注册送 $50，邀请再加 $20 <sub>10:21 UTC</sub>
-- 🟢 RawChat 公益站 恢复在线 <sub>08:56 UTC</sub>
-- 🆕 新收录 TaBiAI：注册送 $100，邀请再加 $20 <sub>08:56 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->

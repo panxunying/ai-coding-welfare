@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Relais%20gratuit-10%20sites-10b981" alt="Relais gratuit">
   <img src="https://img.shields.io/badge/En%20ligne-22%2F22-brightgreen" alt="En ligne">
   <img src="https://img.shields.io/badge/Max%20jour%201-Jusqu%E2%80%99%C3%A0%20%241000-success" alt="Max jour 1">
-  <img src="https://img.shields.io/badge/Instantan%C3%A9%20mis%20%C3%A0%20jour-2027--01--01%2006.58%20UTC-informational" alt="Instantané mis à jour">
+  <img src="https://img.shields.io/badge/Instantan%C3%A9%20mis%20%C3%A0%20jour-2027--01--01%2019.54%20UTC-informational" alt="Instantané mis à jour">
 </p>
 
 <p align="center">
@@ -276,7 +276,7 @@ Cet annuaire est divisé en deux classements — Relais commerciaux et Relais pu
 </tbody>
 </table>
 
-> **Instantané mis à jour:** `2027-01-01 06:58 UTC` · Crédit du premier jour = inscription + parrainage + premier check-in (ou un quota quotidien). Ce sont des soldes propres à chaque service, pas de l'argent réel. Les points, unités internes, forfaits payants, services archivés et inscriptions fermées sont exclus du total en USD. Les conditions et montants réels peuvent varier.
+> **Instantané mis à jour:** `2027-01-01 19:54 UTC` · Crédit du premier jour = inscription + parrainage + premier check-in (ou un quota quotidien). Ce sont des soldes propres à chaque service, pas de l'argent réel. Les points, unités internes, forfaits payants, services archivés et inscriptions fermées sont exclus du total en USD. Les conditions et montants réels peuvent varier.
 >
 > « Note utilisateurs » provient du [Forum Tokenhub FREE](https://ai.6659993.xyz/ratings), ne compte que les membres vérifiés et se met à jour avec cette page. Les opérateurs ne peuvent ni noter leur propre service ni payer pour modifier la note.
 >
@@ -328,8 +328,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Statut**: Accessible
 - **Version du panel**: 0.2.27
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 609 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 661 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Utilisez le lien de parrainage complet (conservez aff=DL3GJB6SVB) ; vérification par e-mail @qq.com uniquement, taux de recharge 1:1 en RMB et multiplicateur texte par défaut 0,12x avec facturation optimisée sur cache
 
 
@@ -414,8 +414,8 @@ Non précisé publiquement
 - **Note**: [Écrire un avis](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Crédits quotidiens**: Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise.
 - **Statut**: Accessible
-- **Latence API**: 261 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 158 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard.
 
 
@@ -522,8 +522,8 @@ Non précisé publiquement
 - **Crédits quotidiens**: Tirage au sort gratuit + coupons de réduction sur recharge
 - **Statut**: Accessible
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 654 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 739 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Rejoignez le groupe QQ pour débloquer bien d'autres avantages
 
 
@@ -632,8 +632,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 2.33.8
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 664 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 721 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Groupe QQ 894796942 : envoyez « /绑定 » suivi de votre e-mail d'inscription pour réclamer ; une fois par compte du site et par compte QQ
 
 
@@ -737,8 +737,8 @@ Non précisé publiquement
 - **Inscription**: ¥0.5
 - **Crédits quotidiens**: ¥0.1/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Latence API**: 1080 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 1132 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Utilisez le lien de parrainage complet (gardez c=c_g7niflo2) ; tarification en CNY à l’usage (pas USD) ; e-mail + code ou Google avec vérification Cloudflare ; tarifs des 310 modèles sans connexion sur https://llmlux.com/pricing
 
 
@@ -844,8 +844,8 @@ Non précisé publiquement
 - **Bonus de parrainage**: $10
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Latence API**: 2716 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 2081 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Les paliers de parrainage cumulent jusqu'à 300 crédits, soit environ US$3 000 d'usage GPT au tarif temporaire 10× tokens de GPT-6.2
 
 
@@ -890,10 +890,10 @@ Non précisé publiquement
 - **Inscription**: $100
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Version du panel**: 0.0.167
+- **Version du panel**: 0.0.170
 - **Méthodes de connexion**: OIDC (NodeLoc) / E-mail / Mot de passe
-- **Latence API**: 1942 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 1635 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Rejoignez le groupe QQ 367746547 et demandez au propriétaire du groupe le pack d'essai pour nouveaux utilisateurs
 
 
@@ -937,8 +937,8 @@ Non précisé publiquement
 - **Inscription**: $20
 - **Crédits quotidiens**: Check-in quotidien disponible
 - **Statut**: Accessible
-- **Latence API**: 1851 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 1521 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Obligation de rejoindre le groupe QQ 239561070
 
 
@@ -1021,8 +1021,8 @@ Non précisé publiquement
 - **Inscription**: $10
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Latence API**: 2471 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 1924 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 
 
 #### Conditions d'inscription
@@ -1065,8 +1065,8 @@ Non précisé publiquement
 - **Bonus de parrainage**: 600 points
 - **Crédits quotidiens**: Non précisé publiquement
 - **Statut**: Accessible
-- **Latence API**: 2801 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 2629 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 
 
 #### Conditions d'inscription
@@ -1110,10 +1110,10 @@ Non précisé publiquement
 - **À réclamer après avoir rejoint QQ et lié votre compte**: 50 unités internes (non USD) + ¥2 crédit général d'essai
 - **Crédits quotidiens**: Après recharge de 10 CNY : 0,1 à 1 CNY aléatoire en solde général par check-in quotidien
 - **Statut**: Accessible
-- **Version du panel**: 2.33.7
+- **Version du panel**: 2.33.8
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 2436 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 2135 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Rejoignez le groupe QQ 1064350952 et liez QQ pour réclamer ; 50 unités couvrent uniquement le groupe GPT désigné pendant un mois, tandis que les crédits d'essai/check-in vont au solde général
 
 
@@ -1218,8 +1218,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: v1.0.0-rc.21-rentals-v95-20261230
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 2748 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 2139 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Un utilisateur signale une bonne qualité de réponse sur le relais Claude facturé à l'usage.
 
 
@@ -1326,8 +1326,8 @@ Non précisé publiquement
 - **Crédits quotidiens**: Quota illimité par défaut (concurrence dynamique de 2 à 32 selon le taux de réussite ; pas de check-in).
 - **Statut**: Accessible
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 1150 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 720 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Utilisez https://free.pirten.com/?ref=77BE2CCY (gardez ref=77BE2CCY) ; @qq.com uniquement, 18+ et consentement saisi manuellement pour la licence de données (OVH FR/US) ; texte seul, projets personnels non sensibles uniquement, concurrence 2–32
 
 
@@ -1434,8 +1434,8 @@ Non précisé publiquement
 - **Bonus de parrainage**: 300 unités internes (non USD)
 - **Crédits quotidiens**: ≈100 unités internes (non USD)/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Latence API**: 903 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 919 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Inscrivez-vous via https://www.12zx.net/auth?mode=register&ref=2RC5XYZJ&via=main (conservez ref=2RC5XYZJ), puis connectez-vous sur https://api.12zx.net via OIDC du site principal ; OpenAI /v1/responses uniquement (/v1/messages et /v1/chat/completions désactivés) ; réservé au codage, collecte de données par défaut et expiration des tokens sous 24 h après échange
 
 
@@ -1522,8 +1522,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.18
 - **Méthodes de connexion**: LinuxDO / E-mail / Mot de passe
-- **Latence API**: 872 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 843 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Obtenez le code d'invitation en rejoignant le groupe Telegram https://t.me/+FSgo-MTBEN5hNGY0 et en contactant le bot en message privé ; l'aff de cette page lie uniquement le parrain. Contactez le bot en privé pour le crédit de bienvenue et les check-ins horaires (3 unités/heure, 24 fois/jour ; sans spam dans le groupe) ; la console offre aussi 50 unités internes par jour dès 12:00 heure de Pékin
 
 
@@ -1571,8 +1571,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.18
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 944 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 796 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Code d'invitation via @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) ; inscrivez-vous via le lien de cette page pour recevoir 800 unités internes après votre premier appel valide, plus 1000 après 500 de consommation valide
 
 
@@ -1621,7 +1621,7 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.33
 - **Méthodes de connexion**: LinuxDO / E-mail / Mot de passe
-- **Latence API**: 1164 ms
+- **Latence API**: 1108 ms
 - **Instantané mis à jour**: 2026-12-28 13:46 UTC
 - **Remarques**: Multiplicateur 0.25, GPT6a et crédits généreux ; utilisez ce lien de parrainage pour obtenir la récompense d'inscription
 
@@ -1668,8 +1668,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.29
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 1027 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 816 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Inscrivez-vous via le lien de parrainage complet, conservez aff=EAP5TEKHSWUR, faites le check-in d'abord et utilisez l'endpoint OpenAI Responses sur https://jarvisai.to/v1
 
 
@@ -1759,8 +1759,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.33
 - **Méthodes de connexion**: LinuxDO / E-mail / Mot de passe
-- **Latence API**: 1157 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 1048 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Rejoignez le groupe Telegram « keyruo公益 » via le lien de cette page et contactez le bot en message privé pour un code de 100 points, puis inscrivez-vous sur https://www.keyruo.com (ou via LINUX DO) et activez-le sur la page « 兑换 »
 
 
@@ -1867,8 +1867,8 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: 0.2.29
 - **Méthodes de connexion**: E-mail / Mot de passe
-- **Latence API**: 1064 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 867 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: Réinitialisation à 00:00 heure de Pékin : « 每日领取 » complète le solde jusqu'au quota du jour (au moins 200 unités internes, sans report) ; codes bonus à 16:00 et 20:00 sur https://t.me/openminds_one
 
 
@@ -1917,7 +1917,7 @@ Non précisé publiquement
 - **Statut**: Accessible
 - **Version du panel**: init-20260918-cbda758f
 - **Méthodes de connexion**: GitHub / LinuxDO
-- **Latence API**: 322 ms
+- **Latence API**: 297 ms
 - **Instantané mis à jour**: 2026-09-23 14:55 UTC
 - **Remarques**: L'inscription exige un compte GitHub âgé d'au moins 1 an
 
@@ -2032,8 +2032,8 @@ Seuls les modèles renvoyés par l'instantané public sont listés ; l'absence d
 - **Bonus de parrainage**: $50
 - **Crédits quotidiens**: $25/jour · Check-in quotidien
 - **Statut**: Accessible
-- **Latence API**: 180 ms
-- **Instantané mis à jour**: 2027-01-01 06:58 UTC
+- **Latence API**: 207 ms
+- **Instantané mis à jour**: 2027-01-01 19:54 UTC
 - **Remarques**: L'inscription exige un compte LinuxDO de niveau 2
 
 
@@ -2145,7 +2145,7 @@ Ne sont plus recommandés pour l'inscription, inclus dans les totaux ni sondés.
 
 ## 🔔 Être prévenu quand les crédits changent
 
-La CI interroge les endpoints publics toutes les 6 heures et compare chaque champ avec la capture précédente (496 échantillons sur ≈132.9 jours). Changements de crédits, pannes, retours en ligne et tarifs sont enregistrés automatiquement :
+La CI interroge les endpoints publics toutes les 6 heures et compare chaque champ avec la capture précédente (497 échantillons sur ≈133.5 jours). Changements de crédits, pannes, retours en ligne et tarifs sont enregistrés automatiquement :
 
 - Cliquez sur Watch → Custom → Releases en haut à droite sur GitHub pour recevoir un e-mail lors des changements majeurs
 - Abonnez-vous via [Flux Atom (chinois)](https://panxunying.github.io/ai-coding-welfare/feed.xml) dans un lecteur RSS, Feedly ou bot Telegram
