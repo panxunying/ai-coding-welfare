@@ -521,6 +521,11 @@
       "notes": "Passerelle commerciale, pas uniquement gratuite : les crédits d'essai ne servent que dans l'application ou sur le site ; l'accès par API externe exige un forfait Go (dès $8 le premier mois, avec 1 carte de réinitialisation offerte à la première commande payante via ce lien) ou une recharge du portefeuille API à l'usage. Alipay et Visa/Mastercard acceptés.",
       "dailyNote": "Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise.",
       "remarks": "Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard."
+    },
+    "nexroute": {
+      "summary": "Relais compatible OpenAI avec un palier gratuit permanent : chat (granite-4.0-h-micro) et embeddings (bge-base-en-v1.5), 100 000 tokens / 200 requêtes par jour, gratuit pour toujours ; inscription par e-mail seule, sans Telegram, téléphone ni KYC.",
+      "registration": "Inscrivez-vous uniquement avec une adresse e-mail : pas de téléphone, pas de KYC, pas de carte. Créez une clé API dans le tableau de bord et définissez l'URL de base sur https://nexroute.run/v1.",
+      "notes": "Le palier gratuit se réinitialise chaque jour à 00:00 UTC et ne s'accumule pas : 100 000 tokens / 200 requêtes par jour pour granite-4.0-h-micro et bge-base-en-v1.5. Les tokens n'ont pas de conversion USD publiée et sont exclus des totaux en dollars. Les autres modèles sont facturés à l'usage ; lier un compte Telegram est facultatif et rapporte un crédit unique de $0.30 pour les modèles payants (cela ne change pas le quota gratuit). Palier gratuit : 1 requête par seconde par clé ; un max_tokens supérieur à 2048 est traité comme 2048. Le site n'a ni /api/status ni /api/pricing, la table des modèles n'est donc pas récupérée automatiquement ; le catalogue en direct est sur https://nexroute.run/v1/models et les limites sur https://nexroute.run/docs#docs-9."
     }
   }
 }

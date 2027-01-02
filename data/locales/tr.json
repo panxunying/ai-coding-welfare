@@ -521,6 +521,11 @@
       "notes": "Yalnızca ücretsiz bir hizmet değil, ticari bir ağ geçididir: ücretsiz deneme kredileri yalnızca web/uygulama içinde geçerlidir; harici API erişimi için Go planı (ilk ay $8'dan başlar, bu bağlantıyla verilen ilk ücretli siparişte 1 adet kota sıfırlama kartı hediye) veya kullandıkça öde API cüzdanına bakiye yüklemek gerekir. Alipay ve Visa/Mastercard desteklenir.",
       "dailyNote": "Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir.",
       "remarks": "100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği."
+    },
+    "nexroute": {
+      "summary": "Kalıcı ücretsiz katmanlı OpenAI uyumlu aktarıcı: sohbet (granite-4.0-h-micro) ve gömüler (bge-base-en-v1.5), günde 100.000 token / 200 istek, sonsuza kadar ücretsiz; yalnızca e-posta kaydıyla, Telegram, telefon veya KYC olmadan.",
+      "registration": "Yalnızca bir e-posta adresiyle kayıt olun: telefon, KYC veya kart gerekmez. Panelde bir API anahtarı oluşturun ve temel URL olarak https://nexroute.run/v1 girin.",
+      "notes": "Ücretsiz katman her gün 00:00 UTC'de sıfırlanır ve birikmez: granite-4.0-h-micro ve bge-base-en-v1.5 için günde 100.000 token / 200 istek. Tokenların yayımlanmış bir USD karşılığı yoktur ve dolar toplamlarına dahil edilmez. Diğer modeller kullanıma göre ücretlidir; bir Telegram hesabı bağlamak isteğe bağlıdır ve ücretli modeller için tek seferlik $0.30 kredi verir (ücretsiz kotayı değiştirmez). Ücretsiz katman: anahtar başına saniyede 1 istek; 2048 üzerindeki max_tokens 2048 olarak işlenir. Sitede /api/status ve /api/pricing yoktur, bu yüzden model tablosu otomatik çekilmez; güncel katalog https://nexroute.run/v1/models, sınırlar ise https://nexroute.run/docs#docs-9 adresindedir."
     }
   }
 }

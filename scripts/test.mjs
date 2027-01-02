@@ -1476,10 +1476,10 @@ test('贾维斯排在在架站点第 6 位，使用指定邀请链接并按 Resp
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = overviewBlocks(md);
-  assert.equal(blockSiteName(rows[17]), '贾维斯');
-  assert.ok(rows[17].includes('<b>≈$300</b>') && rows[17].includes('≈$300/天'));
-  assert.ok(rows[17].includes('<a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>点此注册 →</b></a>'));
-  assert.ok(rows[17].includes('OpenAI') && !rows[17].includes('Anthropic'));
+  assert.equal(blockSiteName(rows[18]), '贾维斯');
+  assert.ok(rows[18].includes('<b>≈$300</b>') && rows[18].includes('≈$300/天'));
+  assert.ok(rows[18].includes('<a href="https://jarvisai.to/register?aff=EAP5TEKHSWUR"><b>点此注册 →</b></a>'));
+  assert.ok(rows[18].includes('OpenAI') && !rows[18].includes('Anthropic'));
   const args = { meta: META, sites: [JARVIS], live: { sites: [] }, css: '', groups: [], history: HIST };
   const jarvisMd = renderReadme(args);
   const site = renderSitePage({ ...args, site: JARVIS });
@@ -1644,8 +1644,8 @@ const GO_SAMPLE = {
     ['通过本页链接注册就送一个月 Go 吗？', '公开定价页没有这样的承诺。已公开的赠月活动是邀请者邀请 3 位好友，且三人都开通 Go 后，邀请者获得 1 个月 Go；被邀请人的权益以账号页为准。'],
   ],
 };
-test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Router 第二、LLMlux 中转第五、Pirten 开发者计划 公益第一、12ZX 公益第二，Claude Agent 排末位，Penguin Go 与 Muse 等归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', 'llmlux', 'pirten', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Router 第二、LLMlux 中转第五、Pirten 开发者计划 公益第一、12ZX 公益第二，NexRoute 排末位，Penguin Go 与 Muse 等归档站点进入历史区', () => {
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', 'llmlux', 'pirten', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent', 'nexroute']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx', 'penguin', 'muse']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -1677,8 +1677,8 @@ test('OmniAI 换用站内推广链接：邀请额度 800 站内刀不计入美�
   const live = { generatedAt: iso(0), sites: all.map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = overviewBlocks(md);
-  assert.equal(blockSiteName(rows[15]), 'OmniAI');
-  const row = rows[15];
+  assert.equal(blockSiteName(rows[16]), 'OmniAI');
+  const row = rows[16];
   assert.ok(row.includes('<a href="https://sub.omniai.cc/register?aff=CWPJYJMPCYJ8"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动锁定');
   assert.ok(row.includes('本页邀请 800 站内刀'));
@@ -1745,8 +1745,8 @@ test('ChatflowsAI 在总表第三行，首页、详情和横评都按站内刀�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = overviewBlocks(md);
-  assert.equal(blockSiteName(rows[14]), 'ChatflowsAI');
-  const row = rows[14];
+  assert.equal(blockSiteName(rows[15]), 'ChatflowsAI');
+  const row = rows[15];
   assert.ok(row.includes('<b>50 站内刀</b>') && row.includes('50 站内刀/天'));
   assert.ok(row.includes('<a href="https://ai.chatflowsai.com/register?aff=6M92RZJQCP93"><b>点此注册 →</b></a>'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
@@ -1812,8 +1812,8 @@ test('OpenMinds 在总表第十一行，首页、详情和横评都写清每日�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = overviewBlocks(md);
-  assert.equal(blockSiteName(rows[19]), 'OpenMinds');
-  const row = rows[19];
+  assert.equal(blockSiteName(rows[20]), 'OpenMinds');
+  const row = rows[20];
   assert.ok(row.includes('<b>200 站内刀</b>') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
   assert.ok(row.includes('<a href="https://openminds.one/register?aff=DH5NKGA3YEFR"><b>点此注册 →</b></a>'));
@@ -1879,8 +1879,8 @@ test('KEY RUO 在总表第十行，首页、详情和横评都写清进群领兑
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = overviewBlocks(md);
-  assert.equal(blockSiteName(rows[18]), 'KEY RUO');
-  const row = rows[18];
+  assert.equal(blockSiteName(rows[19]), 'KEY RUO');
+  const row = rows[19];
   assert.ok(row.includes('<b>200 积分</b>') && row.includes('100 积分/天'));
   assert.ok(row.includes('进群领兑换码 100 积分 + 首签 100 积分'));
   assert.ok(row.includes('Anthropic + OpenAI'));
@@ -2196,8 +2196,8 @@ test('12ZX 在总表第四行，首页、详情和横评都写清 ≈400 站内�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = overviewBlocks(md);
-  assert.equal(blockSiteName(rows[13]), '12ZX');
-  const row = rows[13];
+  assert.equal(blockSiteName(rows[14]), '12ZX');
+  const row = rows[14];
   assert.ok(row.includes('<b>≈400 站内刀</b>') && row.includes('≈100 站内刀/天'));
   assert.ok(row.includes('本页邀请 300 站内刀 + 首签 ≈100 站内刀'));
   assert.ok(row.includes('OpenAI') && !row.includes('Anthropic'));
@@ -2295,8 +2295,8 @@ test('Pirten 开发者计划在总表第五行，首页、详情和横评都写�
   const live = { generatedAt: iso(0), sites: activeSites(CATALOG).map((s) => ({ id: s.id, online: true, registerOpen: true })) };
   const md = renderReadme({ meta: META, sites: CATALOG, live, groups: [], history: HIST });
   const rows = overviewBlocks(md);
-  assert.equal(blockSiteName(rows[12]), 'Pirten 开发者计划');
-  const row = rows[12];
+  assert.equal(blockSiteName(rows[13]), 'Pirten 开发者计划');
+  const row = rows[13];
   assert.ok(row.includes('默认无限额度'));
   assert.ok(row.includes('Anthropic + OpenAI'));
   assert.ok(row.includes('<b>gpt-6.3-astra</b>'));
@@ -3717,6 +3717,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     'matrix',
     'wanjiadenghuo',
     'claudeagent',
+    'nexroute',
   ];
   const EXPECTED_PUBLIC_IDS = [
     'pirten',
@@ -3731,7 +3732,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     'anyrouter',
   ];
 
-  test('所有在架站点均显式登记合法 board，并按既定名单和原相对顺序拆入中转站榜单（12）与公益站榜单（10）', () => {
+  test('所有在架站点均显式登记合法 board，并按既定名单和原相对顺序拆入中转站榜单（13）与公益站榜单（10）', () => {
     const active = activeSites(CATALOG);
     assert.deepEqual(auditBoards(active), []);
     const grouped = splitBoards(active);
@@ -3769,7 +3770,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     const publicRows = assertValidOverviewTable(publicTable, '中文公益站榜单');
     assert.deepEqual(
       relayRows.map(blockSiteName),
-      ['无限可能 API', 'OpenDesign Router', 'DoCode', 'Redapi', 'LLMlux', 'Mirasim', 'Happy Code', 'Prime Relay', 'Codex Relay', 'Matrix', '万家灯火', 'Claude Agent'],
+      ['无限可能 API', 'OpenDesign Router', 'DoCode', 'Redapi', 'LLMlux', 'Mirasim', 'Happy Code', 'Prime Relay', 'Codex Relay', 'Matrix', '万家灯火', 'Claude Agent', 'NexRoute'],
     );
     assert.deepEqual(
       publicRows.map(blockSiteName),
@@ -3825,7 +3826,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
       assert.ok(relayTable && publicTable, `${catalog.locale}: 双榜都应渲染紧凑 HTML 总表`);
       const relayBodies = assertValidOverviewTable(relayTable, `${catalog.locale} 中转站表`);
       const publicBodies = assertValidOverviewTable(publicTable, `${catalog.locale} 公益站表`);
-      assert.equal(relayBodies.length, EXPECTED_RELAY_IDS.length, `${catalog.locale}: 中转站表应有 12 个站点`);
+      assert.equal(relayBodies.length, EXPECTED_RELAY_IDS.length, `${catalog.locale}: 中转站表应有 13 个站点`);
       assert.equal(publicBodies.length, EXPECTED_PUBLIC_IDS.length, `${catalog.locale}: 公益站表应有 10 个站点`);
       assert.equal(
         relayTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0],

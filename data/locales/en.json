@@ -521,6 +521,11 @@
       "notes": "Commercial gateway (not a free-only relay): Free trial credits are for web/app use only; external API access requires a Go plan (from $8 first month, with 1 bonus Reset Card on first paid order via this link) or pay-as-you-go API wallet top-up. Supports Alipay and Visa/Mastercard.",
       "dailyNote": "Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.",
       "remarks": "Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported."
+    },
+    "nexroute": {
+      "summary": "OpenAI-compatible relay with a permanent free tier: chat (granite-4.0-h-micro) and embeddings (bge-base-en-v1.5), 100,000 tokens / 200 requests a day, forever free; e-mail sign-up alone, no Telegram, phone or KYC.",
+      "registration": "Sign up with an e-mail address only: no phone, no KYC, no card. Create an API key in the dashboard and set the base URL to https://nexroute.run/v1.",
+      "notes": "The free tier resets every day at 00:00 UTC and does not accumulate: 100,000 tokens / 200 requests a day for granite-4.0-h-micro and bge-base-en-v1.5. Tokens have no published USD conversion and are excluded from USD totals. Other models are pay-as-you-go; linking a Telegram account is optional and pays a one-time $0.30 credit for the paid models (it does not change the free quota). Free tier: 1 request per second per key; max_tokens above 2048 is treated as 2048. The site has no /api/status or /api/pricing, so the model table is not pulled automatically; the live catalog is at https://nexroute.run/v1/models and the limits at https://nexroute.run/docs#docs-9."
     }
   }
 }
