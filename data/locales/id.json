@@ -521,6 +521,11 @@
       "notes": "Gateway komersial, bukan layanan yang sepenuhnya gratis: kredit uji coba gratis hanya berlaku di web/aplikasi; akses API eksternal memerlukan paket Go (mulai $8 untuk bulan pertama, dengan bonus 1 kartu reset pada pesanan berbayar pertama lewat tautan ini) atau isi ulang dompet API bayar sesuai pemakaian. Mendukung Alipay dan Visa/Mastercard.",
       "dailyNote": "Kuota paket Go diperbarui dalam jendela bergulir 5h/7d; DeepSeek V4.1 Flash bayar sesuai pemakaian diskon 80%.",
       "remarks": "Dibuat oleh tim OpenDesign dengan 100K+ bintang; bonus kartu reset pada pesanan berbayar pertama, penyiapan sekali klik lewat CC Switch, serta dukungan Alipay dan Visa/Mastercard."
+    },
+    "tokenloop": {
+      "summary": "Pool Token murni berbasis gotong royong: pengguna baru mendapat 300 kredit bersama gratis (tanpa isi ulang, tidak bisa ditarik, batas utang 0) dengan protokol ganda Anthropic dan OpenAI untuk Claude Code serta Codex.",
+      "registration": "Buka https://tekii.cn/tokenloop/ lalu klik tombol klaim: dompet uji terpisah dan kunci API tl-sk- langsung dibuat saat itu juga tanpa perlu mengetik kode undangan, kartu, atau kata sandi; tautan berparameter ?ref= juga memberi tepat 300 kredit. Simpan cadangan kunci Anda secara lokal.",
+      "notes": "Kredit bersama adalah satuan pencatatan internal (ditampilkan sebagai 300 poin dan tidak dihitung dalam total USD): tidak bisa dicairkan maupun dibeli dan tidak memiliki kurs dolar resmi; saat habis, pemakaian berhenti tanpa saldo minus (batas overdraft tetap 0). Permintaan diteruskan melalui server pool ke jalur pemberi pinjaman atau platform, jadi jangan kirim kode rahasia, kunci produksi, atau data pribadi. Ketersediaan model bergantung pada pasokan pemilik akun dan sakelar (misalnya codex bisa tampil sebagai pasokan ketat saat kosong dan glm tergantung sakelar); periksa https://tekii.cn/tokenloop/api/public/models sebelum memakai. Panggilan gagal mengembalikan seluruh kredit yang dibekukan, dan permintaan yang macet lebih dari 30 menit diselesaikan otomatis dengan pengembalian penuh."
     }
   }
 }

@@ -521,6 +521,11 @@
       "notes": "Gateway comercial: créditos gratuitos valem apenas no app/web; o acesso via API externa exige assinatura Go (a partir de $8 no 1º mês, com 1 Reset Card bônus na primeira compra por este link) ou recarga na carteira API. Aceita Alipay e Visa/Mastercard.",
       "dailyNote": "Planos Go renovam em janelas de 5h/7d; DeepSeek V4.1 Flash pay-as-you-go com 80% de desconto.",
       "remarks": "Da equipe OpenDesign (100K+ estrelas); Reset Card bônus na 1ª compra, integração via CC Switch, aceita Alipay e Visa/Mastercard."
+    },
+    "tokenloop": {
+      "summary": "Pool cooperativo de Tokens por créditos: novos usuários recebem 300 pontos compartilhados grátis (sem recarga, não sacável, limite de dívida 0) com protocolos Anthropic e OpenAI para Claude Code e Codex.",
+      "registration": "Abra https://tekii.cn/tokenloop/ e clique em resgatar a cota experimental: uma carteira isolada e uma chave de API tl-sk- são criadas na hora, sem código de convite manual, cartão ou senha; links com ?ref= também concedem exatamente 300 pontos. Faça backup da sua chave.",
+      "notes": "Os pontos compartilhados são unidades internas (exibidos como 300 pontos, excluídos dos totais em USD): não podem ser sacados nem comprados e não há cotação pública em dólares; ao zerar, o uso para sem saldo negativo (limite de cheque especial fixo em 0). As requisições passam pelo servidor do pool para linhas de doadores ou da plataforma — nunca envie código confidencial ou chaves de produção. A disponibilidade de modelos depende da oferta dos doadores e de interruptores (ex.: codex pode aparecer como oferta limitada e glm depende do interruptor); confira https://tekii.cn/tokenloop/api/public/models antes de usar. Falhas reembolsam integralmente o valor pré-congelado e chamadas travadas por mais de 30 minutos são liquidadas e estornadas automaticamente."
     }
   }
 }

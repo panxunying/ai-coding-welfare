@@ -1645,7 +1645,7 @@ const GO_SAMPLE = {
   ],
 };
 test('在架站点按目录排序，无限可能 API 排第一、OpenDesign Router 第二、LLMlux 中转第五、Pirten 开发者计划 公益第一、12ZX 公益第二，Claude Agent 排末位，Penguin Go 与 Muse 等归档站点进入历史区', () => {
-  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', 'llmlux', 'pirten', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent']);
+  assert.deepEqual(activeSites(CATALOG).map((site) => site.id), ['wuxiankeneng', 'opendesign-router', 'docode', 'redapi', 'llmlux', 'pirten', '12zx', 'chatflowsai', 'omniai', 'xingchi', 'jarvis', 'keyruo', 'openminds', 'agentrouter', 'mirasim', 'anyrouter', 'happycode', 'primerelay', 'codex-relay', 'matrix', 'wanjiadenghuo', 'claudeagent', 'tokenloop']);
   for (const id of ['conduit', 'omnirush', 'artbloom', 'gorouter', 'tabitoken', 'rawchat', 'cheapcodex', 'flushapi', 'justdowork', 'kktoken', 'nofx', 'penguin', 'muse']) assert.equal(isArchived(CATALOG.find((s) => s.id === id)), true);
   assert.equal(new Set(CATALOG.map((s) => s.id)).size, CATALOG.length);
   assert.equal(MIRASIM.signupUrl, 'https://mirasim.ai/r/a-yajgc4p8');
@@ -3729,9 +3729,10 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     'openminds',
     'agentrouter',
     'anyrouter',
+    'tokenloop',
   ];
 
-  test('所有在架站点均显式登记合法 board，并按既定名单和原相对顺序拆入中转站榜单（12）与公益站榜单（10）', () => {
+  test('所有在架站点均显式登记合法 board，并按既定名单和原相对顺序拆入中转站榜单（12）与公益站榜单（11）', () => {
     const active = activeSites(CATALOG);
     assert.deepEqual(auditBoards(active), []);
     const grouped = splitBoards(active);
@@ -3773,7 +3774,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
     );
     assert.deepEqual(
       publicRows.map(blockSiteName),
-      ['Pirten 开发者计划', '12ZX', 'ChatflowsAI', 'OmniAI', '星驰管家', '贾维斯', 'KEY RUO', 'OpenMinds', 'AgentRouter', 'AnyRouter'],
+            ['Pirten 开发者计划', '12ZX', 'ChatflowsAI', 'OmniAI', '星驰管家', '贾维斯', 'KEY RUO', 'OpenMinds', 'AgentRouter', 'AnyRouter', 'TokenLoop'],
     );
     const relayHeader = relayTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0];
     const publicHeader = publicTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0];
@@ -3826,7 +3827,7 @@ console.log('双榜拆分：中转站榜单与公益站榜单、原相对排名�
       const relayBodies = assertValidOverviewTable(relayTable, `${catalog.locale} 中转站表`);
       const publicBodies = assertValidOverviewTable(publicTable, `${catalog.locale} 公益站表`);
       assert.equal(relayBodies.length, EXPECTED_RELAY_IDS.length, `${catalog.locale}: 中转站表应有 12 个站点`);
-      assert.equal(publicBodies.length, EXPECTED_PUBLIC_IDS.length, `${catalog.locale}: 公益站表应有 10 个站点`);
+      assert.equal(publicBodies.length, EXPECTED_PUBLIC_IDS.length, `${catalog.locale}: 公益站表应有 11 个站点`);
       assert.equal(
         relayTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0],
         publicTable.match(/<thead>[\s\S]*?<\/thead>/)?.[0],

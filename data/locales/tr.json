@@ -521,6 +521,11 @@
       "notes": "Yalnızca ücretsiz bir hizmet değil, ticari bir ağ geçididir: ücretsiz deneme kredileri yalnızca web/uygulama içinde geçerlidir; harici API erişimi için Go planı (ilk ay $8'dan başlar, bu bağlantıyla verilen ilk ücretli siparişte 1 adet kota sıfırlama kartı hediye) veya kullandıkça öde API cüzdanına bakiye yüklemek gerekir. Alipay ve Visa/Mastercard desteklenir.",
       "dailyNote": "Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir.",
       "remarks": "100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği."
+    },
+    "tokenloop": {
+      "summary": "Saf işbirlikçi Token havuzu: yeni kullanıcılar ücretsiz 300 ortak puan alır (yükleme yok, çekilemez, borç sınırı 0); Claude Code ve Codex için Anthropic ve OpenAI çift protokol desteği sunar.",
+      "registration": "https://tekii.cn/tokenloop/ adresini açın ve alma düğmesine tıklayın: anında bağımsız bir deneme cüzdanı ve tl-sk- API anahtarı oluşturulur; davet kodu elle girilmez, kart veya parola gerekmez, ?ref= içeren bağlantılar da aynı 300 puanı verir. Anahtarınızın yedeğini yerel olarak saklayın.",
+      "notes": "Ortak puanlar dahili muhasebe birimidir (300 puan olarak gösterilir ve USD toplamlarına dahil edilmez): çekilemez veya satın alınamaz, kamuya açık dolar kuru yoktur; bakiye 0 olunca kullanım durur ve eksiye düşmez (overdraft sınırı sabit 0). İstekler havuz sunucusu üzerinden borç verenlere veya platform hatlarına iletilir; gizli kod, üretim anahtarı veya kişisel veri göndermeyin. Kullanılabilir modeller borç veren arzına ve anahtarlara bağlıdır (örn. codex arz yoksa dar kapasite gösterebilir, glm anahtara bağlıdır); kullanmadan önce https://tekii.cn/tokenloop/api/public/models adresini kontrol edin. Başarısız çağrılarda ön dondurulan puanlar tam iade edilir; 30 dakikadan uzun takılan istekler otomatik kapatılıp tam iade edilir."
     }
   }
 }

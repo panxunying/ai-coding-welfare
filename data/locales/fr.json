@@ -521,6 +521,11 @@
       "notes": "Passerelle commerciale, pas uniquement gratuite : les crédits d'essai ne servent que dans l'application ou sur le site ; l'accès par API externe exige un forfait Go (dès $8 le premier mois, avec 1 carte de réinitialisation offerte à la première commande payante via ce lien) ou une recharge du portefeuille API à l'usage. Alipay et Visa/Mastercard acceptés.",
       "dailyNote": "Les forfaits Go se renouvellent par fenêtres glissantes de 5h/7d ; DeepSeek V4.1 Flash à l'usage bénéficie de 80 % de remise.",
       "remarks": "Par l'équipe OpenDesign (plus de 100K étoiles) ; carte de réinitialisation offerte à la première commande payante, configuration en un clic avec CC Switch, paiement par Alipay ou Visa/Mastercard."
+    },
+    "tokenloop": {
+      "summary": "Pool mutualiste de Tokens à points : 300 crédits partagés gratuits pour les nouveaux (sans recharge, non retirables, découvert plafonné à 0), compatibles Anthropic et OpenAI pour Claude Code et Codex.",
+      "registration": "Ouvrez https://tekii.cn/tokenloop/ et cliquez sur le bouton de réclamation : un portefeuille dédié et une clé API tl-sk- sont créés immédiatement, sans code d'invitation à saisir, sans carte ni mot de passe ; les liens avec ?ref= donnent aussi exactement 300 crédits. Sauvegardez votre clé localement.",
+      "notes": "Les crédits partagés sont des unités internes (affichés comme 300 points, exclus des totaux en USD) : non retirables, non achetables et sans taux de change public en dollars ; une fois épuisés, le service s'arrête sans solde négatif (découvert fixé à 0). Les requêtes transitent par le serveur du pool vers les lignes des prêteurs ou de la plateforme : n'envoyez ni code confidentiel ni clés de production. La disponibilité des modèles dépend de l'offre des prêteurs et des interrupteurs (ex. codex peut être indiqué en offre tendue et glm dépend de son interrupteur) ; vérifiez https://tekii.cn/tokenloop/api/public/models. Les appels échoués remboursent l'intégralité de la préautorisation et les requêtes bloquées plus de 30 minutes sont réglées et remboursées automatiquement."
     }
   }
 }
