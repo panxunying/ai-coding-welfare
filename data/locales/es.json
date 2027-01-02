@@ -521,6 +521,11 @@
       "notes": "Pasarela comercial, no exclusivamente gratuita: los créditos de prueba solo sirven dentro de la web o la app; para usar la API externa se necesita un plan Go (desde $8 el primer mes, con 1 tarjeta de reinicio de regalo en el primer pedido de pago con este enlace) o recargar el monedero de API de pago por uso. Admite Alipay y Visa/Mastercard.",
       "dailyNote": "Los planes Go se renuevan en ventanas móviles de 5h/7d; DeepSeek V4.1 Flash de pago por uso tiene un 80 % de descuento.",
       "remarks": "Creado por el equipo de OpenDesign (más de 100K estrellas); tarjeta de reinicio de regalo en el primer pedido de pago, configuración en un clic con CC Switch y pago con Alipay o Visa/Mastercard."
+    },
+    "tokenloop": {
+      "summary": "Pool cooperativo de Tokens por puntos: los usuarios nuevos reciben 300 puntos compartidos gratis (sin recargas, no retirables, límite de deuda 0) con compatibilidad Anthropic y OpenAI para Claude Code y Codex.",
+      "registration": "Abre https://tekii.cn/tokenloop/ y pulsa el botón para reclamar la cuota de prueba: se crea una billetera independiente y una clave API tl-sk- al instante, sin código de invitación manual, tarjeta ni contraseña; los enlaces con ?ref= también dan exactamente 300 puntos. Guarda una copia de tu clave.",
+      "notes": "Los puntos compartidos son unidades internas (se muestran como 300 puntos y no se suman a los totales en USD): no se pueden retirar ni comprar y no tienen tipo de cambio público en dólares; al agotarse, el servicio se detiene sin saldo negativo (sobregiro fijo en 0). Las peticiones pasan por el servidor del pool hacia proveedores prestamistas o líneas de plataforma: no envíes código confidencial ni claves de producción. Los modelos disponibles dependen de los prestamistas y de los interruptores (p. ej., codex puede figurar como suministro escaso y glm depender del interruptor); consulta https://tekii.cn/tokenloop/api/public/models antes de usar. Las llamadas fallidas reembolsan todo el crédito prebloqueado y las peticiones atascadas más de 30 minutos se liquidan y reembolsan automáticamente."
     }
   }
 }

@@ -521,6 +521,11 @@
       "notes": "Kommerzielles Gateway: Kostenlose Testkontingente gelten nur für Web/App; externer API-Zugriff erfordert einen Go-Tarif (ab $8 im ersten Monat, inkl. 1 Bonus-Reset-Card bei Erstzahlung über diesen Link) oder Guthaben in der API-Wallet. Unterstützt Alipay sowie Visa/Mastercard.",
       "dailyNote": "Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.",
       "remarks": "Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard."
+    },
+    "tokenloop": {
+      "summary": "Reiner Token-Pooling-Kooperativservice mit Punkten: Neue Nutzer erhalten 300 Shared-Credits gratis (kein Aufladen, nicht auszahlbar, Überziehungslimit 0) für Claude Code und Codex über Anthropic- und OpenAI-Protokolle.",
+      "registration": "Öffne https://tekii.cn/tokenloop/ und klicke auf den Button zum Einlösen: Es wird sofort ein separates Guthaben-Konto und ein API-Key (tl-sk-...) erstellt – ohne manuellen Einladungscode, Karte oder Passwort; Links mit ?ref= geben ebenfalls genau 300 Credits. Sichere den Key lokal.",
+      "notes": "Die Credits sind interne Punkteinheiten (als 300 Punkte angezeigt und nicht in USD-Gesamtsummen einbezogen): Sie können weder ausgezahlt noch gekauft werden und haben keinen offiziellen Dollar-Wechselkurs; bei 0 Guthaben stoppt die Nutzung ohne negatives Saldo (Überziehungslimit fest 0). Anfragen werden über den Pool-Server an Leihgeber oder Plattformleitungen weitergeleitet – keine vertraulichen Codes oder Produktionsschlüssel senden. Die Modellverfügbarkeit schwankt je nach Leihangebot und Schaltern (z. B. kann codex bei fehlendem Kontingent als knapp markiert sein, glm hängt vom Schalter ab); prüfe https://tekii.cn/tokenloop/api/public/models. Fehlgeschlagene Aufrufe geben vorgezogene Beträge vollständig zurück, und über 30 Minuten hängengebliebene Anfragen werden automatisch abgerechnet und erstattet."
     }
   }
 }

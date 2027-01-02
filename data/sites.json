@@ -2848,6 +2848,88 @@
       "earnMore": [],
       "caveats": [],
       "community": []
+    },
+    {
+      "id": "tokenloop",
+      "name": "TokenLoop",
+      "board": "public",
+      "subtitle": "纯 Token 互助共享池 · 新人领 300 共享积分（不充值、不可提现、欠费上限 0）· Anthropic / OpenAI 双协议，支持 Claude Code 与 Codex",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 300,
+        "invite": null,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "point",
+        "note": "打开官网首页即可一键领取体验钱包，赠送 300 共享积分并签发 tl-sk- 调用 Key，无需手填邀请码、无需充值。共享积分是池内记账单位（不可提现、站点不做充值），与美元没有公开换算，按积分原样登记、不计入跨站美元合计。免费额度用完即停，欠费上限固定为 0（不会扣成负数）。积分数字于 2027-01-02 在官网及实测领号中核对（收录申请见 Issue #304）。"
+      },
+      "signupUrl": "https://tekii.cn/tokenloop/",
+      "homeUrl": "https://tekii.cn/tokenloop/",
+      "docsUrl": "https://tekii.cn/tokenloop/llms.txt",
+      "statusApi": "https://tekii.cn/tokenloop/api/public/models",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "互助共享池",
+        "纯积分不充值",
+        "Claude Code",
+        "Codex",
+        "DeepSeek",
+        "Kimi",
+        "双协议兼容"
+      ],
+      "highlights": [
+        "新人免费领 300 共享积分：打开 https://tekii.cn/tokenloop/ 点击领取体验金即自动创建独立钱包、签发 tl-sk- 调用 Key，无需手填邀请码、无需绑卡或充值",
+        "定位纯互助共享：不充值、不卖积分、不可提现；积分耗尽自动停止调用，默认欠费上限为 0，不会产生欠费债务",
+        "双协议兼容：同时支持 Anthropic Messages（Claude Code 的 ANTHROPIC_BASE_URL 填 https://tekii.cn/tokenloop）与 OpenAI Chat Completions（Base URL 填 https://tekii.cn/tokenloop/v1）",
+        "模型与协议透明：公开模型状态接口 https://tekii.cn/tokenloop/api/public/models 无需 Key 即可查看各模型实时可用状态；在线模型含 deepseek、deepseek-v4.1-flash-1214、gpt-6.3-astra、kimi、gemini 等",
+        "可只当用户，也可出借闲置包月订阅：号主可用本机连接器出借 Kimi / Codex 等包月闲置额度赚积分，自设保护线、并发与月度上限，随时可停（指南见 https://tekii.cn/tokenloop/lend.md）"
+      ],
+      "endpoints": {
+        "anthropic": "https://tekii.cn/tokenloop",
+        "openai": "https://tekii.cn/tokenloop/v1"
+      },
+      "openaiWireApi": "chat",
+      "openaiAuthRequired": true,
+      "defaultModel": "deepseek-v4.1-flash-1214",
+      "modelsSummary": "DeepSeek V4.1 Flash / GPT-6.3 Codex / Kimi / Gemini（以实时状态接口为准）",
+      "modelsNote": "TokenLoop 采用自研共享池而非 New API 面板，公开模型状态接口 https://tekii.cn/tokenloop/api/public/models 实时列出各模型 SKU 状态。2027-01-02 核对 deepseek、deepseek-v4.1-flash-1214、gpt-6.3-astra、kimi、gemini 为可用（available），glm 与 codex 的状态随开关与号主供给浮动（无号源时如实标「供应紧张 / 暂不可用」，不把空池标成可用）。定时探测采用 relay 面板请求公开状态接口判活；实时可用情况以状态接口与公开大屏 https://tekii.cn/tokenloop/board 为准。",
+      "faq": [
+        [
+          "TokenLoop 的 300 积分能提现或充值吗？",
+          "300 共享积分是 TokenLoop 内部的记账单位（页面按 300 积分原样显示），站点不开放充值、积分不可提现，也没有公开的美元兑换价，因此导航按积分单位登记、不计入跨站美元合计。新人拿到积分后可以直接调用池内模型，扣费按各模型积分规则计算，用完即停、不会倒欠。"
+        ],
+        [
+          "领号后怎么接入 Claude Code 和 Codex？",
+          "在首页领到 tl-sk- 开头的 Key 后：Claude Code 设置 ANTHROPIC_BASE_URL=https://tekii.cn/tokenloop、ANTHROPIC_AUTH_TOKEN=你的 Key；OpenAI 兼容客户端把 Base URL 填为 https://tekii.cn/tokenloop/v1，模型名填公开模型 ID（如 deepseek-v4.1-flash-1214、kimi、gpt-6.3-astra）。也可把 https://tekii.cn/tokenloop/llms.txt 交给 AI 助手按文档自助接入，或使用 GitHub 仓库 Skypow2012/tokenloop-pool 的插件。"
+        ],
+        [
+          "为什么有的模型显示「供应紧张」？失败扣费吗？",
+          "共享池依赖号主出借与平台线路：号源被占满或没有号源时，部分模型可能显示供应紧张或触发同模型排队重试；若调用最终失败，系统会自动全额退回预冻结积分（只按成功一笔扣费，超过 30 分钟未完成卡死的单也会自动清算退冻结）。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "网页一键领取体验钱包（无需注册账号密码，自动签发专属 Key）"
+        ],
+        "requirements": [
+          "打开 https://tekii.cn/tokenloop/ 点击领取体验金，直接得到体验钱包与 tl-sk- 调用 Key，Key 保存在浏览器本地，请注意自行备份",
+          "无需手填邀请码、无需绑卡即可领 300 积分；从好友邀请链接（?ref=...）打开同样领取 300 积分，被邀请人额度一样",
+          "每个公网 IP 每日限领 10 次、全站 24 小时限 200 个新手赠金名额（防囤号保护，正常个人领取不受影响）"
+        ]
+      },
+      "earnMore": [
+        "邀请好友：被邀请人真实成功消费满 20 积分后，邀请人得 300 积分（同一邀请人每天最多给 3 个同 IP 好友发奖励；不同 IP 正常发，奖励为池内积分、不可提现）",
+        "出借闲置包月额度：出借 Kimi、Codex 等包月订阅的闲置额度给其他用户使用，约 90% 消费积分记入出借人钱包，可自设窗口保护线、并发与月度上限"
+      ],
+      "caveats": [
+        "中转共享性质：请求会经 TokenLoop 池服务器转发给出借方或平台线路，请勿在池中处理涉密代码、生产密钥、个人隐私或未公开漏洞",
+        "共享积分不是现金：不可提现、不做充值、与美元无公开换算；积分耗尽或模型号源紧张时无法继续使用，非商业 SLA 保障服务",
+        "高峰与号源约束：部分模型（如 codex）供给池依赖号主出借，号源不足时会显示供应紧张；glm 等线路随后台开关开放。接入前建议先看公开大屏 https://tekii.cn/tokenloop/board 与模型状态接口",
+        "出借订阅额度涉及各厂商套餐条款，号主出借时请自行评估并设置好保护上限（信息于 2027-01-02 核对，收录申请 Issue #304）"
+      ],
+      "community": []
     }
   ]
 }

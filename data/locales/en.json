@@ -521,6 +521,11 @@
       "notes": "Commercial gateway (not a free-only relay): Free trial credits are for web/app use only; external API access requires a Go plan (from $8 first month, with 1 bonus Reset Card on first paid order via this link) or pay-as-you-go API wallet top-up. Supports Alipay and Visa/Mastercard.",
       "dailyNote": "Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.",
       "remarks": "Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported."
+    },
+    "tokenloop": {
+      "summary": "Pure shared Token pool run on mutual-aid credits: new users claim 300 shared credits free (no top-up, non-withdrawable, zero-debt cap) with Anthropic and OpenAI dual-protocol endpoints for Claude Code and Codex.",
+      "registration": "Open https://tekii.cn/tokenloop/ and click the claim button to create an isolated trial wallet and receive a tl-sk- API key instantly. No manual invite code, card, or signup password is needed; links with ?ref= grant the exact same 300 credits. Keep a local backup of your key.",
+      "notes": "Credits are internal pool points (shown as 300 points, excluded from cross-site USD totals): they cannot be withdrawn or purchased and have no public USD exchange rate. Usage stops at zero balance with a fixed overdraft limit of 0. Requests pass through the pool server to lender or platform lines, so never send confidential code or production secrets. Live model availability varies by lender supply and switches (e.g. codex may show supply-tight when unstaffed and glm depends on its switch); check https://tekii.cn/tokenloop/api/public/models before use. Failed calls fully refund pre-held credits, and requests stuck over 30 minutes are automatically settled with full refund."
     }
   }
 }

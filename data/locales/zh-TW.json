@@ -521,6 +521,11 @@
       "notes": "商業閘道，並非純公益站：免費體驗額度僅限網頁／應用程式內使用；外部 API 呼叫須訂閱 Go 方案（首月 $8 起，經本連結完成首筆付費訂單可獲贈 1 張額度重置卡），或為按量計費的 API 錢包儲值。支援支付寶與 Visa/Mastercard。",
       "dailyNote": "Go 方案額度依 5 小時／7 天滾動週期更新；按量計費的 DeepSeek V4.1 Flash 省 80%。",
       "remarks": "由 100K+ Star 的 OpenDesign 團隊打造；首筆付費訂單加贈額度重置卡，支援 CC Switch 一鍵設定、支付寶與 Visa/Mastercard。"
+    },
+    "tokenloop": {
+      "summary": "純 Token 互助共享池：新人免費領 300 共享積分（不充值、不可提現、欠費上限固定為 0），相容 Anthropic 與 OpenAI 雙協議，可接 Claude Code 與 Codex。",
+      "registration": "開啟 https://tekii.cn/tokenloop/ 點擊領取體驗金，即自動建立獨立體驗錢包並核發 tl-sk- 開頭的調用 Key；無需手填邀請碼、無需綁卡或設定密碼，帶 ?ref= 的邀請連結同樣領 300 積分，請自行備份 Key。",
+      "notes": "共享積分是池內記帳單位（按 300 積分顯示，不計入跨站美元合計），不可提現、不開放充值，也無公開美元匯率；積分用完即停，不會扣成負數。請求會經池伺服器轉發給出借方或平台線路，請勿傳送涉密代碼、生產金鑰或隱私資料。可用模型隨出借號源與開關浮動（如 codex 無號源時標「供應緊張」，glm 依開關開放），使用前請看 https://tekii.cn/tokenloop/api/public/models 與公開大屏；失敗全額退預扣，卡死超過 30 分鐘的單會自動清算退還。"
     }
   }
 }
